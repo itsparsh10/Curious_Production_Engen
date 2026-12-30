@@ -1,0 +1,551 @@
+[
+ {
+  "cut": 1,
+  "t": 0.867,
+  "from_shot": 0,
+  "to_shot": 1,
+  "words": "What if you could | trade your family in Roblox?",
+  "dur_a": 0.867,
+  "dur_b": 0.767
+ },
+ {
+  "cut": 2,
+  "t": 1.633,
+  "from_shot": 1,
+  "to_shot": 2,
+  "words": "you could trade your family in | Roblox? One",
+  "dur_a": 0.767,
+  "dur_b": 0.767
+ },
+ {
+  "cut": 3,
+  "t": 2.4,
+  "from_shot": 2,
+  "to_shot": 3,
+  "words": "in Roblox? | One night, your",
+  "dur_a": 0.767,
+  "dur_b": 0.933
+ },
+ {
+  "cut": 4,
+  "t": 3.333,
+  "from_shot": 3,
+  "to_shot": 4,
+  "words": "One night, your | profile gets a new",
+  "dur_a": 0.933,
+  "dur_b": 1.167
+ },
+ {
+  "cut": 5,
+  "t": 4.5,
+  "from_shot": 4,
+  "to_shot": 5,
+  "words": "profile gets a new button. | Trade",
+  "dur_a": 1.167,
+  "dur_b": 0.9
+ },
+ {
+  "cut": 6,
+  "t": 5.4,
+  "from_shot": 5,
+  "to_shot": 6,
+  "words": "button. Trade | family.",
+  "dur_a": 0.9,
+  "dur_b": 0.233
+ },
+ {
+  "cut": 7,
+  "t": 5.633,
+  "from_shot": 6,
+  "to_shot": 7,
+  "words": "Trade family. | Day",
+  "dur_a": 0.233,
+  "dur_b": 0.567
+ },
+ {
+  "cut": 8,
+  "t": 6.2,
+  "from_shot": 7,
+  "to_shot": 8,
+  "words": "family. | Day one,",
+  "dur_a": 0.567,
+  "dur_b": 1.867
+ },
+ {
+  "cut": 9,
+  "t": 8.067,
+  "from_shot": 8,
+  "to_shot": 9,
+  "words": "your little sister eats | your last cookie.",
+  "dur_a": 1.867,
+  "dur_b": 0.433
+ },
+ {
+  "cut": 10,
+  "t": 8.5,
+  "from_shot": 9,
+  "to_shot": 10,
+  "words": "sister eats your last | cookie. So you",
+  "dur_a": 0.433,
+  "dur_b": 0.367
+ },
+ {
+  "cut": 11,
+  "t": 8.867,
+  "from_shot": 10,
+  "to_shot": 11,
+  "words": "eats your last cookie. | So you trade her",
+  "dur_a": 0.367,
+  "dur_b": 0.333
+ },
+ {
+  "cut": 12,
+  "t": 9.2,
+  "from_shot": 11,
+  "to_shot": 12,
+  "words": "your last cookie. | So you trade her for",
+  "dur_a": 0.333,
+  "dur_b": 1.467
+ },
+ {
+  "cut": 13,
+  "t": 10.667,
+  "from_shot": 12,
+  "to_shot": 13,
+  "words": "her for a dragon. | Best",
+  "dur_a": 1.467,
+  "dur_b": 1.433
+ },
+ {
+  "cut": 14,
+  "t": 12.1,
+  "from_shot": 13,
+  "to_shot": 14,
+  "words": "Best | trade ever.",
+  "dur_a": 1.433,
+  "dur_b": 0.633
+ },
+ {
+  "cut": 15,
+  "t": 12.733,
+  "from_shot": 14,
+  "to_shot": 15,
+  "words": "trade | ever.",
+  "dur_a": 0.633,
+  "dur_b": 0.967
+ },
+ {
+  "cut": 16,
+  "t": 13.7,
+  "from_shot": 15,
+  "to_shot": 16,
+  "words": "ever. | Day",
+  "dur_a": 0.967,
+  "dur_b": 1.533
+ },
+ {
+  "cut": 17,
+  "t": 15.233,
+  "from_shot": 16,
+  "to_shot": 17,
+  "words": "Day two, | dad starts another",
+  "dur_a": 1.533,
+  "dur_b": 0.6
+ },
+ {
+  "cut": 18,
+  "t": 15.833,
+  "from_shot": 17,
+  "to_shot": 18,
+  "words": "dad starts | another joke.",
+  "dur_a": 0.6,
+  "dur_b": 0.4
+ },
+ {
+  "cut": 19,
+  "t": 16.233,
+  "from_shot": 18,
+  "to_shot": 19,
+  "words": "dad starts another | joke. Traded",
+  "dur_a": 0.4,
+  "dur_b": 0.767
+ },
+ {
+  "cut": 20,
+  "t": 17.0,
+  "from_shot": 19,
+  "to_shot": 20,
+  "words": "another joke. | Traded for one",
+  "dur_a": 0.767,
+  "dur_b": 2.433
+ },
+ {
+  "cut": 21,
+  "t": 19.433,
+  "from_shot": 20,
+  "to_shot": 21,
+  "words": "Robux. | Day three,",
+  "dur_a": 2.433,
+  "dur_b": 0.2
+ },
+ {
+  "cut": 22,
+  "t": 19.633,
+  "from_shot": 21,
+  "to_shot": 22,
+  "words": "Robux. | Day three, mom",
+  "dur_a": 0.2,
+  "dur_b": 0.933
+ },
+ {
+  "cut": 23,
+  "t": 20.567,
+  "from_shot": 22,
+  "to_shot": 23,
+  "words": "Day three, mom | says bedtime,",
+  "dur_a": 0.933,
+  "dur_b": 0.867
+ },
+ {
+  "cut": 24,
+  "t": 21.433,
+  "from_shot": 23,
+  "to_shot": 24,
+  "words": "mom says bedtime, | so you trade her",
+  "dur_a": 0.867,
+  "dur_b": 0.433
+ },
+ {
+  "cut": 25,
+  "t": 21.867,
+  "from_shot": 24,
+  "to_shot": 25,
+  "words": "says bedtime, so you | trade her for a robot",
+  "dur_a": 0.433,
+  "dur_b": 0.467
+ },
+ {
+  "cut": 26,
+  "t": 22.333,
+  "from_shot": 25,
+  "to_shot": 26,
+  "words": "so you trade her | for a robot mom.",
+  "dur_a": 0.467,
+  "dur_b": 2.533
+ },
+ {
+  "cut": 27,
+  "t": 24.867,
+  "from_shot": 26,
+  "to_shot": 27,
+  "words": "cream for dinner? | Yes. Day",
+  "dur_a": 2.533,
+  "dur_b": 0.8
+ },
+ {
+  "cut": 28,
+  "t": 25.667,
+  "from_shot": 27,
+  "to_shot": 28,
+  "words": "Yes. | Day four: grandpa,",
+  "dur_a": 0.8,
+  "dur_b": 1.2
+ },
+ {
+  "cut": 29,
+  "t": 26.867,
+  "from_shot": 28,
+  "to_shot": 29,
+  "words": "four: grandpa, | grandma, your",
+  "dur_a": 1.2,
+  "dur_b": 1.6
+ },
+ {
+  "cut": 30,
+  "t": 28.467,
+  "from_shot": 29,
+  "to_shot": 30,
+  "words": "your baby brother, | even the dog,",
+  "dur_a": 1.6,
+  "dur_b": 0.8
+ },
+ {
+  "cut": 31,
+  "t": 29.267,
+  "from_shot": 30,
+  "to_shot": 31,
+  "words": "even the dog, | all for a",
+  "dur_a": 0.8,
+  "dur_b": 1.833
+ },
+ {
+  "cut": 32,
+  "t": 31.1,
+  "from_shot": 31,
+  "to_shot": 32,
+  "words": "a gold mansion. | Everyone who subscribes",
+  "dur_a": 1.833,
+  "dur_b": 3.033
+ },
+ {
+  "cut": 33,
+  "t": 34.133,
+  "from_shot": 32,
+  "to_shot": 33,
+  "words": " | Day five,",
+  "dur_a": 3.033,
+  "dur_b": 0.967
+ },
+ {
+  "cut": 34,
+  "t": 35.1,
+  "from_shot": 33,
+  "to_shot": 34,
+  "words": "Day five, | you have everything,",
+  "dur_a": 0.967,
+  "dur_b": 2.533
+ },
+ {
+  "cut": 35,
+  "t": 37.633,
+  "from_shot": 34,
+  "to_shot": 35,
+  "words": "house is so. | Quiet.",
+  "dur_a": 2.533,
+  "dur_b": 0.667
+ },
+ {
+  "cut": 36,
+  "t": 38.3,
+  "from_shot": 35,
+  "to_shot": 36,
+  "words": "Quiet. | Then,",
+  "dur_a": 0.667,
+  "dur_b": 1.233
+ },
+ {
+  "cut": 37,
+  "t": 39.533,
+  "from_shot": 36,
+  "to_shot": 37,
+  "words": "Then, a | trade request",
+  "dur_a": 1.233,
+  "dur_b": 1.1
+ },
+ {
+  "cut": 38,
+  "t": 40.633,
+  "from_shot": 37,
+  "to_shot": 38,
+  "words": "trade request from | your little sister.",
+  "dur_a": 1.1,
+  "dur_b": 0.6
+ },
+ {
+  "cut": 39,
+  "t": 41.233,
+  "from_shot": 38,
+  "to_shot": 39,
+  "words": "from your little | sister. I saved",
+  "dur_a": 0.6,
+  "dur_b": 2.133
+ },
+ {
+  "cut": 40,
+  "t": 43.367,
+  "from_shot": 39,
+  "to_shot": 40,
+  "words": "a cookie, big brother. | Accept",
+  "dur_a": 2.133,
+  "dur_b": 0.433
+ },
+ {
+  "cut": 41,
+  "t": 43.8,
+  "from_shot": 40,
+  "to_shot": 41,
+  "words": "big brother. | Accept",
+  "dur_a": 0.433,
+  "dur_b": 0.2
+ },
+ {
+  "cut": 42,
+  "t": 44.0,
+  "from_shot": 41,
+  "to_shot": 42,
+  "words": "big brother. | Accept you",
+  "dur_a": 0.2,
+  "dur_b": 0.4
+ },
+ {
+  "cut": 43,
+  "t": 44.4,
+  "from_shot": 42,
+  "to_shot": 43,
+  "words": "Accept | you trade",
+  "dur_a": 0.4,
+  "dur_b": 0.3
+ },
+ {
+  "cut": 44,
+  "t": 44.7,
+  "from_shot": 43,
+  "to_shot": 44,
+  "words": "Accept | you trade it all",
+  "dur_a": 0.3,
+  "dur_b": 4.367
+ },
+ {
+  "cut": 45,
+  "t": 49.067,
+  "from_shot": 44,
+  "to_shot": 45,
+  "words": "your family. | Hey, kiddo, why was",
+  "dur_a": 4.367,
+  "dur_b": 0.733
+ },
+ {
+  "cut": 46,
+  "t": 49.8,
+  "from_shot": 45,
+  "to_shot": 46,
+  "words": "Hey, kiddo, | why was the cookie sad?",
+  "dur_a": 0.733,
+  "dur_b": 1.4
+ },
+ {
+  "cut": 47,
+  "t": 51.2,
+  "from_shot": 46,
+  "to_shot": 47,
+  "words": "the cookie sad? | It felt crummy.",
+  "dur_a": 1.4,
+  "dur_b": 0.4
+ },
+ {
+  "cut": 48,
+  "t": 51.6,
+  "from_shot": 47,
+  "to_shot": 48,
+  "words": "sad? It | felt crummy.",
+  "dur_a": 0.4,
+  "dur_b": 0.8
+ },
+ {
+  "cut": 49,
+  "t": 52.4,
+  "from_shot": 48,
+  "to_shot": 49,
+  "words": "It felt crummy. | Where's",
+  "dur_a": 0.8,
+  "dur_b": 0.367
+ },
+ {
+  "cut": 50,
+  "t": 52.767,
+  "from_shot": 49,
+  "to_shot": 50,
+  "words": "crummy. | Where's that",
+  "dur_a": 0.367,
+  "dur_b": 0.4
+ },
+ {
+  "cut": 51,
+  "t": 53.167,
+  "from_shot": 50,
+  "to_shot": 51,
+  "words": " | Where's that trade",
+  "dur_a": 0.4,
+  "dur_b": 0.5
+ },
+ {
+  "cut": 52,
+  "t": 53.667,
+  "from_shot": 51,
+  "to_shot": 52,
+  "words": "Where's that | trade button?",
+  "dur_a": 0.5,
+  "dur_b": 0.133
+ },
+ {
+  "cut": 53,
+  "t": 53.8,
+  "from_shot": 52,
+  "to_shot": 53,
+  "words": "Where's that | trade button?",
+  "dur_a": 0.133,
+  "dur_b": 0.5
+ },
+ {
+  "cut": 54,
+  "t": 54.3,
+  "from_shot": 53,
+  "to_shot": 54,
+  "words": "that trade button? | ",
+  "dur_a": 0.5,
+  "dur_b": 0.667
+ },
+ {
+  "cut": 55,
+  "t": 54.967,
+  "from_shot": 54,
+  "to_shot": 55,
+  "words": "button? | ",
+  "dur_a": 0.667,
+  "dur_b": 0.167
+ },
+ {
+  "cut": 56,
+  "t": 55.133,
+  "from_shot": 55,
+  "to_shot": 56,
+  "words": "button? | ",
+  "dur_a": 0.167,
+  "dur_b": 0.167
+ },
+ {
+  "cut": 57,
+  "t": 55.3,
+  "from_shot": 56,
+  "to_shot": 57,
+  "words": " | ",
+  "dur_a": 0.167,
+  "dur_b": 0.1
+ },
+ {
+  "cut": 58,
+  "t": 55.4,
+  "from_shot": 57,
+  "to_shot": 58,
+  "words": " | ",
+  "dur_a": 0.1,
+  "dur_b": 0.133
+ },
+ {
+  "cut": 59,
+  "t": 55.533,
+  "from_shot": 58,
+  "to_shot": 59,
+  "words": " | ",
+  "dur_a": 0.133,
+  "dur_b": 0.1
+ },
+ {
+  "cut": 60,
+  "t": 55.633,
+  "from_shot": 59,
+  "to_shot": 60,
+  "words": " | ",
+  "dur_a": 0.1,
+  "dur_b": 0.1
+ },
+ {
+  "cut": 61,
+  "t": 55.733,
+  "from_shot": 60,
+  "to_shot": 61,
+  "words": " | ",
+  "dur_a": 0.1,
+  "dur_b": 0.133
+ }
+]

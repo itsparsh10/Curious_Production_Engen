@@ -1,0 +1,4960 @@
+{
+ "schema": "cp-studio/1",
+ "episode": "ep03_v16",
+ "caption": {
+  "maxWords": 2,
+  "maxChars": 11,
+  "size": 120,
+  "colors": {
+   "egg": "#FFD23F",
+   "eggs": "#FFD23F",
+   "mystery": "#C58BFF",
+   "secret": "#C58BFF",
+   "power": "#FFB627",
+   "common": "#C9D2DE",
+   "boring": "#C9D2DE",
+   "rare": "#5CB8FF",
+   "shields": "#4CEB7A",
+   "scrambled": "#FFD23F",
+   "upgraded": "#4CEB7A",
+   "epic": "#C58BFF",
+   "laser": "#FF6B8A",
+   "never": "#FF4D4D",
+   "legendary": "#FFB627",
+   "speed": "#5CE1FF",
+   "mythic": "#FF7EB6",
+   "servers": "#4CEB7A",
+   "unstoppable": "#FFB627",
+   "subscribe": "#FF4D4D",
+   "10second": "#5CE1FF",
+   "shield": "#5CB8FF",
+   "ground": "#FF4D4D",
+   "red": "#FF4D4D",
+   "beeping": "#FF4D4D",
+   "stolen": "#FF4D4D",
+   "jokes": "#4CEB7A",
+   "zero": "#FF4D4D",
+   "best": "#FFD23F",
+   "brother": "#FFD23F",
+   "comment": "#FFD23F",
+   "star": "#FFD23F",
+   "again": "#C58BFF"
+  },
+  "upper": [
+   "egg",
+   "eggs",
+   "common",
+   "rare",
+   "epic",
+   "legendary",
+   "mythic",
+   "upgraded",
+   "unstoppable",
+   "zero",
+   "best",
+   "brother"
+  ]
+ },
+ "counter": {
+  "label": "EGGS STOLEN",
+  "icon": "egg",
+  "start": 0,
+  "from": {
+   "line": 4,
+   "word": 0
+  },
+  "gold": 4,
+  "values": [
+   [
+    {
+     "line": 4,
+     "word": 5
+    },
+    1
+   ],
+   [
+    {
+     "line": 7,
+     "word": 5
+    },
+    2
+   ],
+   [
+    {
+     "line": 10,
+     "word": 5
+    },
+    3
+   ],
+   [
+    {
+     "line": 12,
+     "word": 3
+    },
+    4
+   ],
+   [
+    {
+     "line": 18,
+     "word": 4
+    },
+    0
+   ]
+  ],
+  "hideDuring": [
+   [
+    {
+     "line": 23,
+     "word": 0
+    },
+    999
+   ]
+  ]
+ },
+ "rewind": {
+  "at": {
+   "line": 25,
+   "word": -1
+  },
+  "dur": 0.9
+ },
+ "scenes": [
+  {
+   "id": "pip_bedroom",
+   "kind": "room",
+   "style": "v15",
+   "palette": "dreamy_bedroom",
+   "brief": "Home hub. Hook (Pip's face on 'secret mystery eggs'), Mina offers the plain taped COMMON egg ('Pip, that plain one's yours'), Pip waves it off ('Common eggs are boring').",
+   "spots": {
+    "mina_spot": [
+     -230
+    ],
+    "door_spot": [
+     400,
+     0.25
+    ],
+    "egg_spot": [
+     180
+    ]
+   },
+   "home": true,
+   "wall": {
+    "pattern": "stars"
+   },
+   "band": {
+    "kind": "none"
+   },
+   "floor": {
+    "kind": "plain"
+   },
+   "light": {
+    "window": [
+     -300,
+     760
+    ],
+    "a": 0.4
+   },
+   "back": [
+    {
+     "part": "v_window",
+     "x": -310,
+     "y": 760,
+     "w": 360,
+     "h": 440,
+     "curtain": "@fabric",
+     "pattern": "stars",
+     "view": "street"
+    },
+    {
+     "part": "v_door",
+     "x": 400,
+     "y": 0,
+     "w": 230,
+     "h": 520,
+     "color": "@accent",
+     "sign": "PIP"
+    },
+    {
+     "part": "v_poster",
+     "x": 60,
+     "y": 860,
+     "w": 200,
+     "h": 260,
+     "kind": "game",
+     "title": "PATCH PARK"
+    },
+    {
+     "part": "v_frames",
+     "x": 400,
+     "y": 720,
+     "w": 200,
+     "h": 220,
+     "count": 1,
+     "kinds": [
+      "dino"
+     ]
+    },
+    {
+     "part": "v_clock",
+     "x": 190,
+     "y": 1080,
+     "w": 100,
+     "hours": 8
+    },
+    {
+     "part": "v_garland",
+     "x": 0,
+     "y": 1120,
+     "w": 1100,
+     "kind": "bulbs"
+    }
+   ],
+   "mid": [
+    {
+     "part": "v_bookcase",
+     "x": -470,
+     "z": 0.06,
+     "w": 260,
+     "h": 520
+    },
+    {
+     "part": "v_lamp",
+     "x": 230,
+     "z": 0.05,
+     "color": "@accent2"
+    }
+   ],
+   "front": [
+    {
+     "part": "v_bed",
+     "foot": true,
+     "x": 0,
+     "w": 1150,
+     "h": 546,
+     "dy": 440,
+     "color": "@fabric2",
+     "pattern": "stars",
+     "colors": [
+      "#BFE3FF",
+      "#FFE7A8",
+      "#FFD0DA",
+      "#D8F3E2",
+      "#FFFFFF"
+     ]
+    }
+   ],
+   "rug": {
+    "w": 420,
+    "d": 0.38,
+    "color": "@accent2"
+   }
+  },
+  {
+   "id": "dad_joke_den",
+   "kind": "room",
+   "style": "v15",
+   "palette": "playful_den",
+   "brief": "Day 1: Dad's RARE green egg hides in the sofa cushions; Dad: 'Why'd the egg quit? Too scrambled!' (joke shields pop); Pip steals it: 'Ha! Upgraded!' Spot table_egg is on the ottoman top (object dy ~100); cushion_egg is on the sofa seat.",
+   "spots": {
+    "dad_spot": [
+     -230
+    ],
+    "cushion_egg": [
+     200,
+     0.2
+    ],
+    "table_egg": [
+     300
+    ]
+   },
+   "wall": {
+    "pattern": "stripes",
+    "size": 120
+   },
+   "band": {
+    "kind": "none"
+   },
+   "floor": {
+    "kind": "plain"
+   },
+   "light": {
+    "window": [
+     0,
+     800
+    ],
+    "a": 0.25
+   },
+   "back": [
+    {
+     "part": "v_sign",
+     "x": 0,
+     "y": 930,
+     "w": 520,
+     "h": 120,
+     "text": "DAD JOKE HQ",
+     "color": "@fabric"
+    },
+    {
+     "part": "v_frames",
+     "x": -380,
+     "y": 760,
+     "w": 320,
+     "h": 420,
+     "count": 3,
+     "kinds": [
+      "dino",
+      "game",
+      "family"
+     ]
+    },
+    {
+     "part": "v_poster",
+     "x": 380,
+     "y": 800,
+     "w": 220,
+     "h": 280,
+     "kind": "star",
+     "title": "HA HA!"
+    },
+    {
+     "part": "v_shelf",
+     "x": 360,
+     "y": 520,
+     "w": 360,
+     "items": [
+      "trophy",
+      "globe",
+      "books"
+     ]
+    },
+    {
+     "part": "v_clock",
+     "x": -60,
+     "y": 860,
+     "w": 100,
+     "hours": 4
+    }
+   ],
+   "mid": [
+    {
+     "part": "v_sofa",
+     "x": 0,
+     "z": 0.12,
+     "w": 820,
+     "color": "@fabric2",
+     "cushions": 3
+    },
+    {
+     "part": "v_lamp",
+     "x": -480,
+     "z": 0.1,
+     "color": "@accent2",
+     "lit": true
+    }
+   ],
+   "front": [
+    {
+     "part": "v_table",
+     "x": 0,
+     "w": 1320,
+     "h": 706,
+     "dy": 630,
+     "cloth": "@cabinet",
+     "pattern": "gingham",
+     "check": "@fabric"
+    },
+    {
+     "part": "v_items",
+     "x": -400,
+     "w": 160,
+     "dy": -100,
+     "items": [
+      "mug"
+     ]
+    },
+    {
+     "part": "v_items",
+     "x": -230,
+     "w": 160,
+     "dy": -100,
+     "items": [
+      "books"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mom_brunch_kitchen",
+   "kind": "room",
+   "style": "v15",
+   "palette": "sunny_kitchen",
+   "brief": "Day 2: Mom's EPIC purple egg sits in the frying pan; Pip pinches it with the tongs; Mom: 'Pip. Drop the tongs.' (laser stare); Pip: 'Never. Upgraded!' Spot counter_egg is on the island top (object dy ~120); pan_egg is on the stove.",
+   "spots": {
+    "mom_spot": [
+     -230
+    ],
+    "pan_egg": [
+     340,
+     0.1
+    ],
+    "counter_egg": [
+     160
+    ]
+   },
+   "wall": {
+    "pattern": "dots"
+   },
+   "band": {
+    "kind": "tile",
+    "h": 330
+   },
+   "floor": {
+    "kind": "plain"
+   },
+   "light": {
+    "window": [
+     330,
+     700
+    ],
+    "a": 0.5
+   },
+   "back": [
+    {
+     "part": "v_cabinets",
+     "x": -170,
+     "y": 1060,
+     "w": 760,
+     "h": 290
+    },
+    {
+     "part": "v_window",
+     "x": 330,
+     "y": 690,
+     "w": 360,
+     "h": 440,
+     "curtain": "@fabric",
+     "sillPlant": true,
+     "doghouse": true
+    },
+    {
+     "part": "v_clock",
+     "x": -410,
+     "y": 700,
+     "w": 110,
+     "hours": 9
+    },
+    {
+     "part": "v_shelf",
+     "x": -180,
+     "y": 590,
+     "w": 330,
+     "items": [
+      "jar",
+      "plant"
+     ]
+    },
+    {
+     "part": "v_sign",
+     "x": -150,
+     "y": 830,
+     "w": 330,
+     "h": 90,
+     "text": "BRUNCH",
+     "color": "@accent",
+     "hang": false
+    }
+   ],
+   "mid": [
+    {
+     "part": "v_fridge",
+     "x": -560,
+     "z": 0.08,
+     "w": 260,
+     "h": 560
+    },
+    {
+     "part": "v_stove",
+     "x": 360,
+     "z": 0.1,
+     "w": 260,
+     "h": 290,
+     "on": true
+    }
+   ],
+   "front": [
+    {
+     "part": "v_counter",
+     "x": 0,
+     "w": 1400,
+     "h": 750,
+     "dy": 630,
+     "color": "@cabinet",
+     "doors": 6
+    },
+    {
+     "part": "v_items",
+     "x": -420,
+     "w": 200,
+     "dy": -120,
+     "items": [
+      "fruit"
+     ]
+    },
+    {
+     "part": "v_items",
+     "x": 470,
+     "w": 160,
+     "dy": -120,
+     "items": [
+      "kettle"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "school_library",
+   "kind": "room",
+   "style": "v15",
+   "palette": "library_calm",
+   "brief": "Day 3: Leo hides his LEGENDARY gold egg inside a hollow book at the checkout desk; Pip grabs it and zooms off with super speed, pages flying: 'Can't catch me!' Spot book_egg sits on the desk's book stack (object dy ~190).",
+   "spots": {
+    "leo_spot": [
+     -230
+    ],
+    "book_egg": [
+     145
+    ]
+   },
+   "wall": {
+    "pattern": "plain"
+   },
+   "band": {
+    "kind": "wainscot",
+    "h": 260
+   },
+   "floor": {
+    "kind": "plain"
+   },
+   "light": {
+    "window": [
+     0,
+     720
+    ],
+    "a": 0.35
+   },
+   "back": [
+    {
+     "part": "v_sign",
+     "x": 0,
+     "y": 1040,
+     "w": 460,
+     "h": 110,
+     "text": "LIBRARY",
+     "color": "@accent2",
+     "fg": "#5E3A26"
+    },
+    {
+     "part": "v_window",
+     "x": 0,
+     "y": 700,
+     "w": 330,
+     "h": 420,
+     "curtain": "@fabric",
+     "view": "street"
+    },
+    {
+     "part": "v_clock",
+     "x": 0,
+     "y": 400,
+     "w": 90,
+     "hours": 2
+    },
+    {
+     "part": "v_garland",
+     "x": 0,
+     "y": 1120,
+     "w": 1100,
+     "kind": "flags"
+    }
+   ],
+   "mid": [
+    {
+     "part": "v_bookcase",
+     "x": -430,
+     "z": 0.05,
+     "w": 330,
+     "h": 720,
+     "shelves": 5
+    },
+    {
+     "part": "v_bookcase",
+     "x": 430,
+     "z": 0.05,
+     "w": 330,
+     "h": 720,
+     "shelves": 5,
+     "seed": 7
+    }
+   ],
+   "front": [
+    {
+     "part": "v_counter",
+     "x": 0,
+     "w": 1300,
+     "h": 720,
+     "dy": 630,
+     "color": "@wood",
+     "top": "@woodDark",
+     "doors": 5
+    },
+    {
+     "part": "v_items",
+     "x": 145,
+     "w": 160,
+     "dy": -90,
+     "items": [
+      "books"
+     ]
+    },
+    {
+     "part": "v_items",
+     "x": -480,
+     "w": 160,
+     "dy": -90,
+     "items": [
+      "lamp"
+     ]
+    },
+    {
+     "part": "v_sign",
+     "x": -200,
+     "w": 340,
+     "h": 90,
+     "dy": 60,
+     "text": "CHECK OUT",
+     "color": "@accent3",
+     "hang": false
+    }
+   ]
+  },
+  {
+   "id": "mythic_hatch_arena",
+   "kind": "base",
+   "base": "hatchArena",
+   "options": {
+    "time": "afternoon",
+    "egg": "#FF4F8B",
+    "glow": 0.8,
+    "wobble": 0.3,
+    "crowd": {
+     "n": 60,
+     "mood": "cheer",
+     "scale": 0.7
+    },
+    "title": "MYTHIC EGG",
+    "timer": "LIVE",
+    "eggs": [
+     "#4CC77A",
+     "#A864F0",
+     "#FFB627",
+     "#5CE1FF"
+    ]
+   },
+   "brief": "Day 4 in the game world: the park's MYTHIC pink egg on the hatch stage, the whole server crowded round; Pip grabs it: 'Whole server's watching. Unstoppable!'"
+  },
+  {
+   "id": "mythic_hatch_arena_stolen",
+   "kind": "base",
+   "base": "hatchArena",
+   "redress_of": "mythic_hatch_arena",
+   "options": {
+    "time": "afternoon",
+    "egg": false,
+    "glow": 0,
+    "wobble": 0,
+    "crowd": {
+     "n": 60,
+     "mood": "panic",
+     "scale": 0.7
+    },
+    "title": "MYTHIC EGG",
+    "timer": "LIVE",
+    "eggs": [
+     "#4CC77A",
+     "#A864F0",
+     "#FFB627",
+     "#5CE1FF"
+    ]
+   },
+   "brief": "Day 4 after the steal (c43-c45): the same arena with the MYTHIC egg gone from the hatch stage, the whole server crowded round."
+  },
+  {
+   "id": "home_front_hall",
+   "kind": "room",
+   "style": "v15",
+   "palette": "hallway_welcome",
+   "brief": "Mid-roll gag: Pip walks in with his eggs, Mom at the front door yells GROUNDED and bounces off his 10-second subscribe egg shield: 'Yes! Mom can't ground me!'",
+   "spots": {
+    "door_spot": [
+     -360
+    ],
+    "mom_spot": [
+     -250
+    ]
+   },
+   "wall": {
+    "pattern": "dots"
+   },
+   "band": {
+    "kind": "wainscot",
+    "h": 300
+   },
+   "floor": {
+    "kind": "plain"
+   },
+   "light": {
+    "window": [
+     -360,
+     700
+    ],
+    "a": 0.3
+   },
+   "back": [
+    {
+     "part": "v_door",
+     "x": -360,
+     "y": 0,
+     "w": 280,
+     "h": 580,
+     "color": "@accent",
+     "window": true
+    },
+    {
+     "part": "v_sign",
+     "x": 120,
+     "y": 930,
+     "w": 520,
+     "h": 110,
+     "text": "HOME SWEET HOME",
+     "color": "@fabric2"
+    },
+    {
+     "part": "coatRack",
+     "x": 120,
+     "y": 700,
+     "w": 380
+    },
+    {
+     "part": "v_frames",
+     "x": 430,
+     "y": 820,
+     "w": 260,
+     "h": 380,
+     "count": 2,
+     "kinds": [
+      "family",
+      "flower"
+     ]
+    },
+    {
+     "part": "v_clock",
+     "x": -360,
+     "y": 790,
+     "w": 100
+    }
+   ],
+   "mid": [
+    {
+     "part": "v_plant",
+     "x": 470,
+     "z": 0.15,
+     "w": 240,
+     "kind": "tall"
+    }
+   ],
+   "front": [
+    {
+     "part": "v_dresser",
+     "x": 0,
+     "w": 1400,
+     "h": 706,
+     "dy": 630,
+     "items": [],
+     "color": "@wood"
+    },
+    {
+     "part": "v_items",
+     "x": -400,
+     "w": 160,
+     "dy": -76,
+     "items": [
+      "plant"
+     ]
+    },
+    {
+     "part": "v_items",
+     "x": 420,
+     "w": 160,
+     "dy": -76,
+     "items": [
+      "books"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pip_egg_stash",
+   "kind": "room",
+   "style": "v15",
+   "palette": "secret_vault",
+   "brief": "Day 5 opening: Pip's secret closet stash, the four stolen eggs glowing on named pedestals (DAD green RARE, MOM purple EPIC, LEO gold LEGENDARY, PARK pink MYTHIC) just before they crack.",
+   "spots": {
+    "pip_spot": [
+     0
+    ],
+    "mom_spot": [
+     -260
+    ],
+    "dad_spot": [
+     260
+    ]
+   },
+   "wall": {
+    "pattern": "stars"
+   },
+   "band": {
+    "kind": "wainscot",
+    "h": 260
+   },
+   "floor": {
+    "kind": "plain"
+   },
+   "glow": [
+    {
+     "x": 0,
+     "y": 700,
+     "r": 600,
+     "color": "#FFD97A",
+     "a": 0.3
+    }
+   ],
+   "back": [
+    {
+     "part": "v_sign",
+     "x": 0,
+     "y": 930,
+     "w": 520,
+     "h": 120,
+     "text": "TOP SECRET",
+     "color": "@accent",
+     "fg": "#5E3A26"
+    },
+    {
+     "part": "v_garland",
+     "x": 0,
+     "y": 980,
+     "w": 1100,
+     "kind": "bulbs",
+     "colors": [
+      "#FFD97A",
+      "#FF5EA8",
+      "#5CE1E6"
+     ]
+    },
+    {
+     "part": "v_board",
+     "x": 0,
+     "y": 720,
+     "w": 300,
+     "h": 200,
+     "kind": "white",
+     "text": "MY STASH",
+     "lines": [
+      "4 EGGS",
+      ""
+     ]
+    },
+    {
+     "part": "v_shelf",
+     "x": -470,
+     "y": 760,
+     "w": 200,
+     "items": [
+      "trophy"
+     ]
+    },
+    {
+     "part": "v_shelf",
+     "x": 470,
+     "y": 760,
+     "w": 200,
+     "items": [
+      "clock"
+     ]
+    }
+   ],
+   "mid": [
+    {
+     "part": "v_pedestal",
+     "x": -350,
+     "z": 0.04,
+     "w": 120,
+     "h": 380,
+     "label": "DAD",
+     "item": "egg",
+     "opts": {
+      "col": "#4CC77A",
+      "rarity": "RARE",
+      "glow": 0.5
+     },
+     "lit": true,
+     "trim": "@accent",
+     "dome": false
+    },
+    {
+     "part": "v_pedestal",
+     "x": -205,
+     "z": 0.04,
+     "w": 120,
+     "h": 380,
+     "label": "MOM",
+     "item": "egg",
+     "opts": {
+      "col": "#A864F0",
+      "rarity": "EPIC",
+      "glow": 0.5
+     },
+     "lit": true,
+     "trim": "@accent",
+     "dome": false
+    },
+    {
+     "part": "v_pedestal",
+     "x": 205,
+     "z": 0.04,
+     "w": 120,
+     "h": 380,
+     "label": "LEO",
+     "item": "egg",
+     "opts": {
+      "col": "#FFB627",
+      "rarity": "LEGENDARY",
+      "glow": 0.5
+     },
+     "lit": true,
+     "trim": "@accent",
+     "dome": false
+    },
+    {
+     "part": "v_pedestal",
+     "x": 350,
+     "z": 0.04,
+     "w": 120,
+     "h": 380,
+     "label": "PARK",
+     "item": "egg",
+     "opts": {
+      "col": "#FF4F8B",
+      "rarity": "MYTHIC",
+      "glow": 0.5
+     },
+     "lit": true,
+     "trim": "@accent",
+     "dome": false
+    }
+   ],
+   "front": [
+    {
+     "part": "v_table",
+     "x": 0,
+     "w": 1400,
+     "h": 720,
+     "dy": 630,
+     "cloth": "#8E7DD6",
+     "pattern": "dots",
+     "check": "@accent"
+    }
+   ]
+  },
+  {
+   "id": "pip_egg_stash_alarm",
+   "kind": "room",
+   "style": "v15",
+   "palette": "danger_alarm",
+   "brief": "Day 5 re-dress of pip_egg_stash: every stolen egg cracked hot red and beeping, red alarm light; 'Wait, why are they beeping?', Mom: 'Stolen power never stays, Pip.', Dad: 'My jokes! Back to me!'",
+   "spots": {
+    "pip_spot": [
+     0
+    ],
+    "mom_spot": [
+     -260
+    ],
+    "dad_spot": [
+     260
+    ]
+   },
+   "wall": {
+    "pattern": "stars"
+   },
+   "band": {
+    "kind": "wainscot",
+    "h": 260
+   },
+   "floor": {
+    "kind": "plain"
+   },
+   "glow": [
+    {
+     "x": 0,
+     "y": 450,
+     "r": 760,
+     "color": "#FF3B3B",
+     "a": 0.5
+    }
+   ],
+   "back": [
+    {
+     "part": "v_sign",
+     "x": 0,
+     "y": 930,
+     "w": 520,
+     "h": 120,
+     "text": "TOP SECRET",
+     "color": "@accent2",
+     "fg": "#5E3A26"
+    },
+    {
+     "part": "v_garland",
+     "x": 0,
+     "y": 980,
+     "w": 1100,
+     "kind": "bulbs",
+     "colors": [
+      "#FF3B3B",
+      "#FFC93C"
+     ]
+    },
+    {
+     "part": "v_board",
+     "x": 0,
+     "y": 720,
+     "w": 300,
+     "h": 200,
+     "kind": "white",
+     "text": "MY STASH",
+     "lines": [
+      "4 EGGS",
+      ""
+     ]
+    },
+    {
+     "part": "v_shelf",
+     "x": -470,
+     "y": 760,
+     "w": 200,
+     "items": [
+      "trophy"
+     ]
+    },
+    {
+     "part": "v_shelf",
+     "x": 470,
+     "y": 760,
+     "w": 200,
+     "items": [
+      "clock"
+     ]
+    }
+   ],
+   "mid": [
+    {
+     "part": "v_pedestal",
+     "x": -350,
+     "z": 0.04,
+     "w": 120,
+     "h": 380,
+     "label": "DAD",
+     "item": "egg",
+     "opts": {
+      "col": "#4CC77A",
+      "rarity": "RARE",
+      "glow": 0.3,
+      "crack": 0.85,
+      "red": 0.75,
+      "beep": 1
+     },
+     "lit": true,
+     "trim": "@accent",
+     "dome": false
+    },
+    {
+     "part": "v_pedestal",
+     "x": -205,
+     "z": 0.04,
+     "w": 120,
+     "h": 380,
+     "label": "MOM",
+     "item": "egg",
+     "opts": {
+      "col": "#A864F0",
+      "rarity": "EPIC",
+      "glow": 0.3,
+      "crack": 0.85,
+      "red": 0.75,
+      "beep": 1
+     },
+     "lit": true,
+     "trim": "@accent",
+     "dome": false
+    },
+    {
+     "part": "v_pedestal",
+     "x": 205,
+     "z": 0.04,
+     "w": 120,
+     "h": 380,
+     "label": "LEO",
+     "item": "egg",
+     "opts": {
+      "col": "#FFB627",
+      "rarity": "LEGENDARY",
+      "glow": 0.3,
+      "crack": 0.85,
+      "red": 0.75,
+      "beep": 1
+     },
+     "lit": true,
+     "trim": "@accent",
+     "dome": false
+    },
+    {
+     "part": "v_pedestal",
+     "x": 350,
+     "z": 0.04,
+     "w": 120,
+     "h": 380,
+     "label": "PARK",
+     "item": "egg",
+     "opts": {
+      "col": "#FF4F8B",
+      "rarity": "MYTHIC",
+      "glow": 0.3,
+      "crack": 0.85,
+      "red": 0.75,
+      "beep": 1
+     },
+     "lit": true,
+     "trim": "@accent",
+     "dome": false
+    }
+   ],
+   "front": [
+    {
+     "part": "v_table",
+     "x": 0,
+     "w": 1400,
+     "h": 720,
+     "dy": 630,
+     "cloth": "#F28C8C",
+     "pattern": "dots",
+     "check": "@accent"
+    }
+   ],
+   "env": {
+    "sat": 1.08,
+    "contrast": 1.06,
+    "bright": 0.97
+   }
+  },
+  {
+   "id": "pip_egg_stash_empty",
+   "kind": "room",
+   "style": "v15",
+   "palette": "secret_vault",
+   "brief": "Day 5 re-dress of pip_egg_stash after the eggs fly home: four empty pedestals, dimmed light; Pip: 'Zero eggs left.'",
+   "spots": {
+    "pip_spot": [
+     0
+    ],
+    "mom_spot": [
+     -260
+    ],
+    "dad_spot": [
+     260
+    ]
+   },
+   "wall": {
+    "pattern": "stars"
+   },
+   "band": {
+    "kind": "wainscot",
+    "h": 260
+   },
+   "floor": {
+    "kind": "plain"
+   },
+   "glow": [],
+   "back": [
+    {
+     "part": "v_sign",
+     "x": 0,
+     "y": 930,
+     "w": 520,
+     "h": 120,
+     "text": "TOP SECRET",
+     "color": "@accent",
+     "fg": "#5E3A26"
+    },
+    {
+     "part": "v_garland",
+     "x": 0,
+     "y": 980,
+     "w": 1100,
+     "kind": "bulbs",
+     "colors": [
+      "#FFD97A",
+      "#FF5EA8",
+      "#5CE1E6"
+     ]
+    },
+    {
+     "part": "v_board",
+     "x": 0,
+     "y": 720,
+     "w": 300,
+     "h": 200,
+     "kind": "white",
+     "text": "MY STASH",
+     "lines": [
+      "0 EGGS",
+      ""
+     ]
+    },
+    {
+     "part": "v_shelf",
+     "x": -470,
+     "y": 760,
+     "w": 200,
+     "items": [
+      "trophy"
+     ]
+    },
+    {
+     "part": "v_shelf",
+     "x": 470,
+     "y": 760,
+     "w": 200,
+     "items": [
+      "clock"
+     ]
+    }
+   ],
+   "mid": [
+    {
+     "part": "v_pedestal",
+     "x": -350,
+     "z": 0.04,
+     "w": 120,
+     "h": 380,
+     "label": "DAD",
+     "item": "none",
+     "opts": {
+      "col": "#4CC77A",
+      "rarity": "RARE",
+      "glow": 0.5
+     },
+     "lit": false,
+     "trim": "@accent",
+     "dome": false
+    },
+    {
+     "part": "v_pedestal",
+     "x": -205,
+     "z": 0.04,
+     "w": 120,
+     "h": 380,
+     "label": "MOM",
+     "item": "none",
+     "opts": {
+      "col": "#A864F0",
+      "rarity": "EPIC",
+      "glow": 0.5
+     },
+     "lit": false,
+     "trim": "@accent",
+     "dome": false
+    },
+    {
+     "part": "v_pedestal",
+     "x": 205,
+     "z": 0.04,
+     "w": 120,
+     "h": 380,
+     "label": "LEO",
+     "item": "none",
+     "opts": {
+      "col": "#FFB627",
+      "rarity": "LEGENDARY",
+      "glow": 0.5
+     },
+     "lit": false,
+     "trim": "@accent",
+     "dome": false
+    },
+    {
+     "part": "v_pedestal",
+     "x": 350,
+     "z": 0.04,
+     "w": 120,
+     "h": 380,
+     "label": "PARK",
+     "item": "none",
+     "opts": {
+      "col": "#FF4F8B",
+      "rarity": "MYTHIC",
+      "glow": 0.5
+     },
+     "lit": false,
+     "trim": "@accent",
+     "dome": false
+    }
+   ],
+   "front": [
+    {
+     "part": "v_table",
+     "x": 0,
+     "w": 1400,
+     "h": 720,
+     "dy": 630,
+     "cloth": "#8E7DD6",
+     "pattern": "dots",
+     "check": "@accent"
+    }
+   ],
+   "env": {
+    "sat": 0.95,
+    "contrast": 1.02,
+    "bright": 0.9
+   }
+  },
+  {
+   "id": "sunset_treehouse",
+   "kind": "room",
+   "style": "v15",
+   "palette": "sunset_treehouse",
+   "brief": "Payoff at sunset in a wooden-plank treehouse: Mina: 'Good thing you skipped this one', her plain taped egg opens to a gold BEST BROTHER star; Pip: 'Best brother?'; comment CTA; Button snatches the star off the toy chest. Spot egg_spot is on the toy-chest lid (object dy ~100).",
+   "spots": {
+    "mina_spot": [
+     -230
+    ],
+    "egg_spot": [
+     0
+    ],
+    "button_spot": [
+     300
+    ],
+    "chest_top": [
+     300,
+     0.3
+    ]
+   },
+   "time": "evening",
+   "wall": {
+    "pattern": "stripes",
+    "size": 70
+   },
+   "band": {
+    "kind": "beadboard",
+    "h": 560,
+    "color": "@wood"
+   },
+   "floor": {
+    "kind": "plain"
+   },
+   "light": {
+    "window": [
+     -200,
+     680
+    ],
+    "a": 0.55,
+    "color": "#FFD08A"
+   },
+   "back": [
+    {
+     "part": "v_window",
+     "x": -200,
+     "y": 660,
+     "w": 380,
+     "h": 420,
+     "curtain": "@fabric2",
+     "view": "garden"
+    },
+    {
+     "part": "v_sign",
+     "x": -120,
+     "y": 1000,
+     "w": 460,
+     "h": 100,
+     "text": "NO GROWN-UPS!",
+     "color": "@accent3",
+     "fg": "#FFFFFF"
+    },
+    {
+     "part": "v_garland",
+     "x": 0,
+     "y": 1120,
+     "w": 1100,
+     "kind": "bulbs"
+    },
+    {
+     "part": "v_poster",
+     "x": 360,
+     "y": 720,
+     "w": 190,
+     "h": 250,
+     "kind": "star",
+     "title": "PIP + MINA"
+    }
+   ],
+   "mid": [
+    {
+     "part": "ropeLadder",
+     "x": -470,
+     "z": 0.15,
+     "w": 130,
+     "h": 700
+    },
+    {
+     "part": "v_lamp",
+     "x": 480,
+     "z": 0.1,
+     "lit": true,
+     "color": "@accent"
+    },
+    {
+     "part": "v_toybox",
+     "x": 350,
+     "z": 0.28,
+     "w": 220,
+     "h": 100,
+     "toys": true,
+     "label": false,
+     "color": "@fabric"
+    }
+   ],
+   "front": [
+    {
+     "part": "v_table",
+     "x": 0,
+     "w": 1400,
+     "h": 741,
+     "dy": 630,
+     "cloth": "@fabric2",
+     "pattern": "gingham",
+     "check": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "id": "dusk_backyard",
+   "kind": "base",
+   "base": "backyard",
+   "options": {
+    "time": "evening",
+    "dogName": "BUTTON",
+    "door": 0.6
+   },
+   "brief": "Loop: Button bolts across the yard with the gold star in his mouth, Pip chasing ('Button! Drop that star!'), then 'Uh-oh. Here we go again!' rewinds to frame 0."
+  },
+  {
+   "id": "backdrop_mystery_swirl",
+   "kind": "backdrop",
+   "style": "swirl",
+   "colors": [
+    "#9B5CF0",
+    "#3B1CA8"
+   ],
+   "icons": [
+    "question",
+    "egg"
+   ],
+   "iconCount": 10,
+   "brief": "Purple = mystery / magic: the hook's mystery-egg showcase, the rarity reveals, Mom's EPIC laser-stare giant face."
+  },
+  {
+   "id": "backdrop_reward_burst",
+   "kind": "backdrop",
+   "style": "burst",
+   "colors": [
+    "#FFD447",
+    "#E8811A"
+   ],
+   "icons": [
+    "star",
+    "trophy"
+   ],
+   "iconCount": 12,
+   "brief": "Gold = reward: 'Upgraded!' giant faces, the BEST BROTHER star showcase, the comment CTA."
+  },
+  {
+   "id": "backdrop_danger_rays",
+   "kind": "backdrop",
+   "style": "rays",
+   "colors": [
+    "#FF4A3D",
+    "#8E1020"
+   ],
+   "icons": [
+    "bell"
+   ],
+   "iconCount": 8,
+   "brief": "Red = danger: Day 5 eggs crack red and beep, Pip's 'why are they beeping?' giant face."
+  },
+  {
+   "id": "backdrop_speed_stripes",
+   "kind": "backdrop",
+   "style": "stripes",
+   "colors": [
+    "#4FF0E0",
+    "#0E8C9C"
+   ],
+   "icons": [
+    "bolt"
+   ],
+   "iconCount": 8,
+   "brief": "Cyan = speed: Day 3 super-speed power-up giant face and the zoom-off showcase."
+  }
+ ],
+ "missing_parts": [
+  {
+   "part": "dog run cycle",
+   "where": "c55",
+   "need": "Button travels with the dash beat (a bob, no leg cycle): CP.drawDog has no run pose"
+  },
+  {
+   "part": "whip-pan transition",
+   "where": "loop",
+   "need": "the competitor sometimes ends on a 0.7 s whip pan; we use the rewind montage"
+  },
+  {
+   "part": "arena crowd density",
+   "where": "c28",
+   "need": "the hatchArena crowd is sparse at high_overview: the base set has no crowd-density option"
+  }
+ ],
+ "cards": [
+  {
+   "id": "c01",
+   "start": {
+    "line": 0,
+    "word": 0
+   },
+   "template": "full_body",
+   "place": "pip_bedroom",
+   "purpose": "hook",
+   "picture": "Pip in his room eyes the glowing mystery egg on the bed, already scheming",
+   "change": "he leans in toward the egg as it wobbles and glows",
+   "cast": [
+    {
+     "id": "pip",
+     "at": [
+      -200
+     ],
+     "face": "scheme",
+     "clip": "idle",
+     "beats": [
+      [
+       0.15,
+       "lean_in",
+       {
+        "dir": 1,
+        "k": 1,
+        "dur": 2
+       }
+      ]
+     ],
+     "looks": [
+      [
+       0,
+       [
+        1500,
+        1150
+       ]
+      ]
+     ]
+    }
+   ],
+   "object": {
+    "prop": "egg",
+    "at": "egg_spot",
+    "dx": -120,
+    "dy": 120,
+    "w": 120,
+    "opts": {
+     "col": "#9B5CF0",
+     "rarity": "???",
+     "glow": 1.0,
+     "wobble": 0.4
+    }
+   },
+   "graphics": [
+    {
+     "type": "symbol",
+     "kind": "question",
+     "at": 0.3
+    }
+   ],
+   "vfx": [
+    {
+     "type": "glow",
+     "onObject": true,
+     "color": "#C58BFF",
+     "r": 260
+    },
+    {
+     "type": "motes",
+     "kind": "dot",
+     "color": "#FFF4C2"
+    }
+   ],
+   "camera": {
+    "dx": 130
+   }
+  },
+  {
+   "id": "c02",
+   "start": {
+    "line": 0,
+    "word": 4
+   },
+   "template": "group",
+   "place": "pip_bedroom",
+   "purpose": "hook",
+   "picture": "the whole family behind Pip's bed hiding eggs behind their backs, acting innocent",
+   "change": "they rock innocently; Dad sweats",
+   "cast": [
+    {
+     "id": "mom",
+     "at": [
+      -420
+     ],
+     "face": "nervous",
+     "clip": "innocent"
+    },
+    {
+     "id": "dad",
+     "at": [
+      -140
+     ],
+     "face": "guilty",
+     "clip": "innocent"
+    },
+    {
+     "id": "leo",
+     "at": [
+      140
+     ],
+     "face": "mischief",
+     "clip": "innocent"
+    },
+    {
+     "id": "mina",
+     "at": [
+      420
+     ],
+     "face": "smile",
+     "clip": "innocent"
+    }
+   ],
+   "listen": false,
+   "graphics": [
+    {
+     "type": "symbol",
+     "kind": "music",
+     "at": 0.1,
+     "who": "mom"
+    },
+    {
+     "type": "symbol",
+     "kind": "sweat",
+     "at": 0.15,
+     "who": "dad"
+    },
+    {
+     "type": "symbol",
+     "kind": "music",
+     "at": 0.25,
+     "who": "mina"
+    }
+   ]
+  },
+  {
+   "id": "c03",
+   "start": {
+    "line": 0,
+    "word": 6
+   },
+   "template": "mcu",
+   "place": "pip_bedroom",
+   "purpose": "hook",
+   "picture": "Pip face to face with the mystery egg floating up off the bed, the MYSTERY EGG label pops",
+   "change": "his face goes from shock to a hungry grin",
+   "cast": [
+    {
+     "id": "pip",
+     "at": [
+      -170
+     ],
+     "face": "shock",
+     "faces": [
+      [
+       0.4,
+       "grin"
+      ]
+     ],
+     "beats": [
+      [
+       0.4,
+       "act",
+       {
+        "dir": 1,
+        "k": 0.7
+       }
+      ]
+     ],
+     "looks": [
+      [
+       0,
+       [
+        800,
+        1300
+       ]
+      ]
+     ]
+    }
+   ],
+   "object": {
+    "prop": "egg",
+    "at": "egg_spot",
+    "dx": -150,
+    "dy": 240,
+    "w": 100,
+    "opts": {
+     "col": "#9B5CF0",
+     "rarity": "???",
+     "glow": 1.0,
+     "wobble": 0.4
+    }
+   },
+   "graphics": [
+    {
+     "type": "label",
+     "text": "MYSTERY EGG",
+     "style": "pill",
+     "color": "#8B4DFF",
+     "y": 0.17,
+     "at": 0.3,
+     "size": 64
+    }
+   ],
+   "vfx": [
+    {
+     "type": "sparks",
+     "onObject": true,
+     "at": 0.3
+    },
+    {
+     "type": "glow",
+     "onObject": true,
+     "color": "#C58BFF",
+     "r": 220
+    }
+   ],
+   "camera": {
+    "dx": 85
+   }
+  },
+  {
+   "id": "c03b",
+   "start": {
+    "line": 0,
+    "word": 7
+   },
+   "template": "insert_object",
+   "place": "pip_bedroom",
+   "purpose": "hook",
+   "picture": "the mystery egg on the bed, glowing and wobbling",
+   "change": "it rocks and its glow pulses",
+   "object": {
+    "prop": "egg",
+    "at": "egg_spot",
+    "dx": -40,
+    "dy": 120,
+    "w": 110,
+    "frame": 0.42,
+    "opts": {
+     "col": "#9B5CF0",
+     "rarity": "???",
+     "glow": 1.0,
+     "wobble": 0.4
+    }
+   },
+   "graphics": [
+    {
+     "type": "tag",
+     "rarity": "MYTHIC",
+     "sub": "???",
+     "y": 0.15,
+     "at": 0.05
+    }
+   ],
+   "vfx": [
+    {
+     "type": "rings",
+     "onObject": true,
+     "at": 0.05,
+     "color": "#C58BFF"
+    }
+   ]
+  },
+  {
+   "id": "c04",
+   "start": {
+    "line": 1,
+    "word": 1
+   },
+   "template": "two_shot",
+   "place": "pip_bedroom",
+   "purpose": "premise",
+   "picture": "Pip snatches the mystery egg off the bed right in front of Dad",
+   "change": "a poof: the egg is in Pip's hand; Dad recoils, jaw dropping",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "left",
+     "face": "mischief",
+     "clip": "present",
+     "dx": 110,
+     "params": {
+      "up": true
+     }
+    },
+    {
+     "id": "dad",
+     "at": "right",
+     "face": "proud",
+     "dx": -110,
+     "flip": true,
+     "faces": [
+      [
+       0.3,
+       "jawdrop"
+      ]
+     ],
+     "beats": [
+      [
+       0.3,
+       "hit",
+       {
+        "dir": -1,
+        "k": 1
+       }
+      ]
+     ]
+    }
+   ],
+   "subject": "pip",
+   "object": {
+    "prop": "egg",
+    "at": "hand",
+    "holder": "pip",
+    "w": 150,
+    "from": 0.22,
+    "opts": {
+     "col": "#9B5CF0",
+     "rarity": "???",
+     "glow": 1.0,
+     "wobble": 0.4
+    }
+   },
+   "graphics": [
+    {
+     "type": "word",
+     "text": "YOINK!",
+     "at": 0.22,
+     "style": "orange",
+     "y": 0.18
+    }
+   ],
+   "vfx": [
+    {
+     "type": "poof",
+     "at": 0.12,
+     "r": 120,
+     "x": 0.42,
+     "y": 0.5
+    },
+    {
+     "type": "sparks",
+     "at": 0.25,
+     "x": 0.4,
+     "y": 0.45,
+     "n": 14
+    }
+   ]
+  },
+  {
+   "id": "c05",
+   "start": {
+    "line": 1,
+    "word": 6
+   },
+   "template": "giant_face",
+   "place": "pip_bedroom",
+   "purpose": "power",
+   "picture": "Pip's face fills the frame as the stolen power hits him",
+   "change": "eyes snap to stars on \"power\"",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "left",
+     "face": "determined",
+     "faces": [
+      [
+       0.12,
+       "starstruck"
+      ]
+     ],
+     "dx": 90
+    }
+   ],
+   "graphics": [
+    {
+     "type": "symbol",
+     "kind": "sparkles",
+     "at": 0.2
+    }
+   ],
+   "vfx": [
+    {
+     "type": "rings",
+     "at": 0.12,
+     "k": 1.3,
+     "color": "#4CEB7A"
+    },
+    {
+     "type": "glow",
+     "k": 1.4,
+     "color": "#4CEB7A",
+     "r": 300
+    }
+   ]
+  },
+  {
+   "id": "c06",
+   "start": {
+    "line": 2,
+    "word": 0
+   },
+   "template": "two_shot",
+   "place": "pip_bedroom",
+   "purpose": "setup",
+   "picture": "Mina holds out her plain taped egg to Pip between them",
+   "change": "she lifts it toward him, hopeful; Pip glances over",
+   "cast": [
+    {
+     "id": "mina",
+     "at": "mina_spot",
+     "face": "smile",
+     "clip": "present",
+     "dx": 40,
+     "params": {
+      "up": true
+     }
+    },
+    {
+     "id": "pip",
+     "at": "right",
+     "face": "smug",
+     "dx": -40,
+     "flip": true
+    }
+   ],
+   "subject": "mina",
+   "object": {
+    "prop": "egg",
+    "at": "hand",
+    "holder": "mina",
+    "w": 110,
+    "opts": {
+     "rarity": "COMMON",
+     "tape": true,
+     "glow": 0.2
+    }
+   },
+   "graphics": [
+    {
+     "type": "symbol",
+     "kind": "heart",
+     "at": 0.3,
+     "who": "mina"
+    }
+   ]
+  },
+  {
+   "id": "c07",
+   "start": {
+    "line": 2,
+    "word": 4
+   },
+   "template": "mcu",
+   "place": "pip_bedroom",
+   "purpose": "setup",
+   "picture": "Mina hugs the little plain egg near her face",
+   "change": "her smile turns to hopeful heart eyes",
+   "cast": [
+    {
+     "id": "mina",
+     "at": "mina_spot",
+     "face": "smile",
+     "clip": "present",
+     "faces": [
+      [
+       0.2,
+       "love"
+      ]
+     ]
+    }
+   ],
+   "object": {
+    "prop": "egg",
+    "at": "hand",
+    "holder": "mina",
+    "w": 110,
+    "opts": {
+     "rarity": "COMMON",
+     "tape": true,
+     "glow": 0.2
+    }
+   },
+   "vfx": [
+    {
+     "type": "glow",
+     "color": "#FFE9A8",
+     "r": 260
+    }
+   ]
+  },
+  {
+   "id": "c08",
+   "start": {
+    "line": 3,
+    "word": 0
+   },
+   "template": "two_shot",
+   "place": "pip_bedroom",
+   "purpose": "joke",
+   "picture": "Pip turns his back on Mina's egg, nose up",
+   "change": "he shakes his head and turns away; her smile drops",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "right",
+     "face": "smug",
+     "clip": "cross",
+     "dx": -40,
+     "beats": [
+      [
+       0.1,
+       "headshake",
+       {
+        "k": 1
+       }
+      ]
+     ]
+    },
+    {
+     "id": "mina",
+     "at": "mina_spot",
+     "face": "smile",
+     "clip": "present",
+     "dx": 40,
+     "faces": [
+      [
+       0.55,
+       "sad"
+      ]
+     ],
+     "beats": [
+      [
+       0.6,
+       "slump",
+       {
+        "k": 0.8
+       }
+      ]
+     ]
+    }
+   ],
+   "subject": "pip",
+   "object": {
+    "prop": "egg",
+    "at": "hand",
+    "holder": "mina",
+    "w": 110,
+    "opts": {
+     "rarity": "COMMON",
+     "tape": true,
+     "glow": 0.2
+    }
+   },
+   "graphics": [
+    {
+     "type": "symbol",
+     "kind": "anger",
+     "at": 0.05,
+     "who": "mina"
+    }
+   ]
+  },
+  {
+   "id": "c08b",
+   "start": {
+    "line": 3,
+    "word": 1
+   },
+   "template": "insert_object",
+   "place": "pip_bedroom",
+   "purpose": "sad",
+   "picture": "the little plain egg droops in Mina's hand",
+   "change": "her hand sinks with it",
+   "cast": [
+    {
+     "id": "mina",
+     "at": "mina_spot",
+     "face": "sad",
+     "clip": "present",
+     "beats": [
+      [
+       0.1,
+       "slump",
+       {
+        "k": 1
+       }
+      ]
+     ]
+    }
+   ],
+   "object": {
+    "prop": "egg",
+    "at": "hand",
+    "holder": "mina",
+    "w": 110,
+    "frame": 0.42,
+    "opts": {
+     "rarity": "COMMON",
+     "tape": true,
+     "glow": 0.2
+    }
+   },
+   "graphics": [
+    {
+     "type": "label",
+     "text": "COMMON",
+     "style": "pill",
+     "color": "#9AA3B5",
+     "y": 0.16,
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "id": "c09",
+   "start": {
+    "line": 3,
+    "word": 4
+   },
+   "template": "face_cu",
+   "place": "pip_bedroom",
+   "purpose": "sad",
+   "picture": "Mina's face, hurt but holding it in",
+   "change": "her eyes well up",
+   "cast": [
+    {
+     "id": "mina",
+     "at": "mina_spot",
+     "face": "sad",
+     "faces": [
+      [
+       0.3,
+       "cry"
+      ]
+     ]
+    }
+   ],
+   "vfx": [
+    {
+     "type": "motes",
+     "kind": "dot",
+     "color": "#BFD9F5"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "start": {
+    "line": 4,
+    "word": 0
+   },
+   "template": "wide_establish",
+   "place": "dad_joke_den",
+   "purpose": "escalation",
+   "picture": "Dad's joke den: Dad on his feet by the sofa, his green egg in hand",
+   "change": "DAY 1 writes on as Dad shows the egg off",
+   "cast": [
+    {
+     "id": "dad",
+     "at": "dad_spot",
+     "face": "laugh",
+     "clip": "present",
+     "params": {
+      "up": true
+     }
+    }
+   ],
+   "object": {
+    "prop": "egg",
+    "at": "hand",
+    "holder": "dad",
+    "w": 110,
+    "opts": {
+     "col": "#4CC77A",
+     "rarity": "RARE",
+     "glow": 0.7
+    }
+   },
+   "day": 1,
+   "scene": {
+    "dayO": {
+     "y": 620
+    }
+   },
+   "vfx": [
+    {
+     "type": "motes",
+     "kind": "dot",
+     "color": "#FFF4C2"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "start": {
+    "line": 4,
+    "word": 2
+   },
+   "template": "ms",
+   "place": "dad_joke_den",
+   "purpose": "reveal",
+   "picture": "Dad lifts the green RARE egg beside his grin",
+   "change": "the RARE tag slams in",
+   "cast": [
+    {
+     "id": "dad",
+     "at": "dad_spot",
+     "face": "grin",
+     "clip": "present",
+     "params": {
+      "up": true
+     }
+    }
+   ],
+   "object": {
+    "prop": "egg",
+    "at": "hand",
+    "holder": "dad",
+    "w": 110,
+    "opts": {
+     "col": "#4CC77A",
+     "rarity": "RARE",
+     "glow": 0.8
+    }
+   },
+   "graphics": [
+    {
+     "type": "tag",
+     "rarity": "RARE",
+     "at": 0.05,
+     "y": 0.15,
+     "sub": "DAD'S EGG"
+    }
+   ]
+  },
+  {
+   "id": "c11b",
+   "start": {
+    "line": 4,
+    "word": 3
+   },
+   "template": "insert_object",
+   "place": "dad_joke_den",
+   "purpose": "reveal",
+   "picture": "Dad's hand cradling the green RARE egg",
+   "change": "the egg glints in his fingers",
+   "cast": [
+    {
+     "id": "dad",
+     "at": "dad_spot",
+     "face": "grin",
+     "clip": "present",
+     "params": {
+      "up": true
+     }
+    }
+   ],
+   "object": {
+    "prop": "egg",
+    "at": "hand",
+    "holder": "dad",
+    "w": 110,
+    "frame": 0.42,
+    "opts": {
+     "col": "#4CC77A",
+     "rarity": "RARE",
+     "glow": 1.0
+    }
+   },
+   "vfx": [
+    {
+     "type": "sparks",
+     "x": 0.5,
+     "y": 0.4,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "start": {
+    "line": 4,
+    "word": 5
+   },
+   "template": "two_shot",
+   "place": "dad_joke_den",
+   "purpose": "escalation",
+   "picture": "Pip yanks the egg from Dad's hand; a dad-joke shield bubbles up round Pip",
+   "change": "hand to hand, Dad stumbles back, the shield forms",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "table_egg",
+     "face": "mischief",
+     "clip": "present",
+     "dx": -60,
+     "params": {
+      "up": true
+     }
+    },
+    {
+     "id": "dad",
+     "at": "dad_spot",
+     "face": "happy",
+     "clip": "present",
+     "dx": 60,
+     "faces": [
+      [
+       0.2,
+       "jawdrop"
+      ]
+     ],
+     "beats": [
+      [
+       0.2,
+       "hit",
+       {
+        "dir": 1,
+        "k": 1.2
+       }
+      ]
+     ]
+    }
+   ],
+   "subject": "pip",
+   "object": {
+    "prop": "egg",
+    "at": "hand",
+    "holder": "dad",
+    "w": 150,
+    "handoff": [
+     [
+      0.15,
+      "pip"
+     ]
+    ],
+    "opts": {
+     "col": "#4CC77A",
+     "rarity": "RARE",
+     "glow": 0.8
+    }
+   },
+   "shield": {
+    "who": "pip",
+    "at": 0.9,
+    "color": "#4CEB7A"
+   },
+   "graphics": [
+    {
+     "type": "word",
+     "text": "YOINK!",
+     "at": 0.15,
+     "style": "orange",
+     "y": 0.18
+    },
+    {
+     "type": "label",
+     "text": "DAD JOKE SHIELD",
+     "style": "pill",
+     "color": "#22C46E",
+     "y": 0.16,
+     "at": 0.95,
+     "size": 52
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "start": {
+    "line": 5,
+    "word": 0
+   },
+   "template": "two_shot",
+   "place": "dad_joke_den",
+   "purpose": "joke",
+   "picture": "Dad fires his pun at Pip; the joke bounces off Pip's shield and knocks Dad back",
+   "change": "bulb, punchline, BOINK: Dad flies back, Pip smirks inside the bubble",
+   "cast": [
+    {
+     "id": "dad",
+     "at": "dad_spot",
+     "face": "mischief",
+     "clip": "point",
+     "dx": 135,
+     "faces": [
+      [
+       1.7,
+       "dizzy"
+      ]
+     ]
+    },
+    {
+     "id": "pip",
+     "at": "table_egg",
+     "face": "smug",
+     "clip": "hips",
+     "dx": -60,
+     "faces": [
+      [
+       1.7,
+       "smugmax"
+      ]
+     ],
+     "beats": [
+      [
+       1.7,
+       "bounce",
+       {
+        "k": 1.3,
+        "dur": 0.6
+       }
+      ]
+     ]
+    }
+   ],
+   "subject": "dad",
+   "hold": true,
+   "object": {
+    "prop": "egg",
+    "at": "hand",
+    "holder": "pip",
+    "w": 110,
+    "opts": {
+     "col": "#4CC77A",
+     "rarity": "RARE",
+     "glow": 0.8
+    }
+   },
+   "shield": {
+    "who": "pip",
+    "at": -1,
+    "color": "#4CEB7A",
+    "hits": [
+     1.64
+    ]
+   },
+   "effects": [
+    {
+     "type": "shieldHit",
+     "from": "dad",
+     "to": "pip",
+     "at": 1.64,
+     "k": 0.6
+    }
+   ],
+   "graphics": [
+    {
+     "type": "symbol",
+     "kind": "bulb",
+     "at": 0.1,
+     "who": "dad"
+    },
+    {
+     "type": "word",
+     "text": "BOINK!",
+     "at": 1.64,
+     "style": "pink",
+     "y": 0.18
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "start": {
+    "line": 6,
+    "word": 0
+   },
+   "template": "ms",
+   "place": "dad_joke_den",
+   "purpose": "joke",
+   "picture": "Pip laughs inside his shield, egg held high",
+   "change": "he cheers, bouncing",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "table_egg",
+     "face": "laugh",
+     "clip": "victory"
+    }
+   ],
+   "object": {
+    "prop": "egg",
+    "at": "hand",
+    "holder": "pip",
+    "w": 110,
+    "opts": {
+     "col": "#4CC77A",
+     "rarity": "RARE",
+     "glow": 0.8
+    }
+   },
+   "shield": {
+    "who": "pip",
+    "at": -1,
+    "color": "#4CEB7A"
+   },
+   "graphics": [
+    {
+     "type": "symbol",
+     "kind": "music",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "start": {
+    "line": 6,
+    "word": 1
+   },
+   "template": "giant_face",
+   "place": "backdrop_reward_burst",
+   "purpose": "payoff",
+   "picture": "Pip's smug face on a gold burst",
+   "change": "one brow up, lids drop",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "hero",
+     "face": "grin",
+     "faces": [
+      [
+       0.1,
+       "smugmax"
+      ]
+     ]
+    }
+   ],
+   "graphics": [
+    {
+     "type": "symbol",
+     "kind": "sparkles",
+     "at": 0.05
+    }
+   ],
+   "vfx": [
+    {
+     "type": "sparks",
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "start": {
+    "line": 7,
+    "word": 0
+   },
+   "template": "wide_establish",
+   "place": "mom_brunch_kitchen",
+   "purpose": "escalation",
+   "picture": "Mom's brunch kitchen: Mom holds her purple egg in her tongs",
+   "change": "DAY 2 writes on; the pan steams",
+   "cast": [
+    {
+     "id": "mom",
+     "at": "mom_spot",
+     "face": "smile",
+     "clip": "present",
+     "params": {
+      "up": true
+     }
+    }
+   ],
+   "object": {
+    "prop": "tongs",
+    "at": "hand",
+    "holder": "mom",
+    "w": 130,
+    "opts": {
+     "eggOpts": {
+      "col": "#A864F0",
+      "rarity": "EPIC",
+      "glow": 0.7
+     }
+    }
+   },
+   "day": 2,
+   "scene": {
+    "dayO": {
+     "y": 620
+    }
+   },
+   "vfx": [
+    {
+     "type": "motes",
+     "kind": "dot",
+     "color": "#FFF4C2"
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "start": {
+    "line": 7,
+    "word": 2
+   },
+   "template": "ms",
+   "place": "mom_brunch_kitchen",
+   "purpose": "reveal",
+   "picture": "Mom raises the tongs with the EPIC egg beside her face",
+   "change": "the EPIC tag slams in",
+   "cast": [
+    {
+     "id": "mom",
+     "at": "mom_spot",
+     "face": "smile",
+     "clip": "present",
+     "params": {
+      "up": true
+     },
+     "faces": [
+      [
+       0.3,
+       "happy"
+      ]
+     ]
+    }
+   ],
+   "object": {
+    "prop": "tongs",
+    "at": "hand",
+    "holder": "mom",
+    "w": 130,
+    "opts": {
+     "eggOpts": {
+      "col": "#A864F0",
+      "rarity": "EPIC",
+      "glow": 0.7
+     }
+    }
+   },
+   "graphics": [
+    {
+     "type": "tag",
+     "rarity": "EPIC",
+     "at": 0.05,
+     "y": 0.15,
+     "sub": "MOM'S EGG"
+    }
+   ],
+   "vfx": [
+    {
+     "type": "sparks",
+     "x": 0.68,
+     "y": 0.34,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "id": "c17b",
+   "start": 17.78,
+   "template": "insert_object",
+   "place": "mom_brunch_kitchen",
+   "purpose": "reveal",
+   "picture": "Mom's tongs pinching the purple EPIC egg",
+   "change": "the egg sparkles between the tongs",
+   "cast": [
+    {
+     "id": "mom",
+     "at": "mom_spot",
+     "face": "smile",
+     "clip": "present",
+     "params": {
+      "up": true
+     }
+    }
+   ],
+   "object": {
+    "prop": "tongs",
+    "at": "hand",
+    "holder": "mom",
+    "w": 130,
+    "frame": 0.42,
+    "opts": {
+     "eggOpts": {
+      "col": "#A864F0",
+      "rarity": "EPIC",
+      "glow": 0.7
+     }
+    }
+   },
+   "vfx": [
+    {
+     "type": "sparks",
+     "x": 0.5,
+     "y": 0.4,
+     "at": 0.05,
+     "colors": [
+      "#C58BFF",
+      "#FFFFFF"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c18",
+   "start": {
+    "line": 7,
+    "word": 5
+   },
+   "template": "two_shot",
+   "place": "mom_brunch_kitchen",
+   "purpose": "escalation",
+   "picture": "Pip pinches the tongs, egg and all, right out of Mom's hand",
+   "change": "hand to hand; Mom's empty hand jerks back",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "counter_egg",
+     "face": "mischief",
+     "clip": "present",
+     "dx": -40,
+     "params": {
+      "up": true
+     }
+    },
+    {
+     "id": "mom",
+     "at": "mom_spot",
+     "face": "smile",
+     "clip": "present",
+     "dx": 25,
+     "faces": [
+      [
+       0.2,
+       "shock"
+      ]
+     ],
+     "beats": [
+      [
+       0.2,
+       "hit",
+       {
+        "dir": 1,
+        "k": 1
+       }
+      ]
+     ]
+    }
+   ],
+   "subject": "pip",
+   "object": {
+    "prop": "tongs",
+    "at": "hand",
+    "holder": "mom",
+    "w": 160,
+    "handoff": [
+     [
+      0.12,
+      "pip"
+     ]
+    ],
+    "opts": {
+     "eggOpts": {
+      "col": "#A864F0",
+      "rarity": "EPIC",
+      "glow": 0.7
+     }
+    }
+   },
+   "graphics": [
+    {
+     "type": "word",
+     "text": "SNATCH!",
+     "at": 0.12,
+     "style": "pink",
+     "y": 0.18
+    }
+   ]
+  },
+  {
+   "id": "c19",
+   "start": {
+    "line": 7,
+    "word": 7
+   },
+   "template": "giant_face",
+   "place": "mom_brunch_kitchen",
+   "purpose": "power",
+   "picture": "Pip's eyes ignite violet: Mom's laser stare is his now",
+   "change": "two violet beams fire out of frame",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "counter_egg",
+     "face": "determined",
+     "faces": [
+      [
+       0.1,
+       "rage"
+      ]
+     ]
+    }
+   ],
+   "effects": [
+    {
+     "type": "beamHit",
+     "from": "pip",
+     "x": 1.1,
+     "y": 0.3,
+     "at": 0.15,
+     "until": 0.75,
+     "color": "#C58BFF"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "word",
+     "text": "ZZZAP!",
+     "at": 0.2,
+     "style": "pink",
+     "y": 0.2,
+     "dx": -120
+    }
+   ]
+  },
+  {
+   "id": "c20",
+   "start": {
+    "line": 8,
+    "word": 0
+   },
+   "template": "ms",
+   "place": "mom_brunch_kitchen",
+   "purpose": "threat",
+   "picture": "Mom, hands empty, points at Pip",
+   "change": "she snaps from cross to furious on \"Drop\"",
+   "cast": [
+    {
+     "id": "mom",
+     "at": "mom_spot",
+     "face": "angry",
+     "clip": "point",
+     "faces": [
+      [
+       0.45,
+       "rage"
+      ]
+     ]
+    }
+   ],
+   "graphics": [
+    {
+     "type": "symbol",
+     "kind": "anger",
+     "at": 0.45
+    }
+   ]
+  },
+  {
+   "id": "c21",
+   "start": {
+    "line": 8,
+    "word": 3
+   },
+   "template": "ms",
+   "place": "mom_brunch_kitchen",
+   "purpose": "joke",
+   "picture": "Pip clicks Mom's tongs with her egg in them, cheeky",
+   "change": "he waggles the tongs",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "counter_egg",
+     "face": "mischief",
+     "clip": "present"
+    }
+   ],
+   "object": {
+    "prop": "tongs",
+    "at": "hand",
+    "holder": "pip",
+    "w": 130,
+    "opts": {
+     "eggOpts": {
+      "col": "#A864F0",
+      "rarity": "EPIC",
+      "glow": 0.7
+     }
+    }
+   },
+   "graphics": [
+    {
+     "type": "symbol",
+     "kind": "music",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "id": "c22",
+   "start": {
+    "line": 9,
+    "word": 0
+   },
+   "template": "two_shot",
+   "place": "mom_brunch_kitchen",
+   "purpose": "payoff",
+   "picture": "Pip's laser sweeps over Mom's head and blasts the BRUNCH sign; Mom ducks",
+   "change": "beams fire, Mom ducks, the sign bursts",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "counter_egg",
+     "face": "determined",
+     "clip": "present",
+     "dx": -40,
+     "faces": [
+      [
+       0.5,
+       "laugh"
+      ]
+     ],
+     "params": {
+      "up": true
+     }
+    },
+    {
+     "id": "mom",
+     "at": "mom_spot",
+     "face": "shock",
+     "clip": "scared",
+     "dx": 5,
+     "faces": [
+      [
+       0.25,
+       "scream"
+      ]
+     ]
+    }
+   ],
+   "subject": "pip",
+   "object": {
+    "prop": "tongs",
+    "at": "hand",
+    "holder": "pip",
+    "w": 130,
+    "opts": {
+     "eggOpts": {
+      "col": "#A864F0",
+      "rarity": "EPIC",
+      "glow": 0.7
+     }
+    }
+   },
+   "effects": [
+    {
+     "type": "beamHit",
+     "from": "pip",
+     "to": "mom",
+     "at": 0.2,
+     "until": 0.9,
+     "react": "duck",
+     "over": 1.6,
+     "color": "#FF6B8A",
+     "dur": 0.7
+    }
+   ],
+   "graphics": [
+    {
+     "type": "word",
+     "text": "ZAP!",
+     "at": 0.7,
+     "style": "pink",
+     "y": 0.26,
+     "dx": -80
+    }
+   ]
+  },
+  {
+   "id": "c23",
+   "start": {
+    "line": 10,
+    "word": 0
+   },
+   "template": "wide_establish",
+   "place": "school_library",
+   "purpose": "escalation",
+   "picture": "the library: Leo at the checkout desk guards his gold egg in an open book",
+   "change": "DAY 3 writes on; Leo glances round",
+   "cast": [
+    {
+     "id": "leo",
+     "at": "leo_spot",
+     "face": "suspicious",
+     "clip": "lookAround"
+    }
+   ],
+   "object": {
+    "prop": "egg",
+    "at": "book_egg",
+    "dy": 160,
+    "w": 100,
+    "opts": {
+     "col": "#FFB627",
+     "rarity": "LEGENDARY",
+     "glow": 0.7
+    }
+   },
+   "day": 3,
+   "vfx": [
+    {
+     "type": "motes",
+     "kind": "dot",
+     "color": "#FFF4C2"
+    }
+   ]
+  },
+  {
+   "id": "c24",
+   "start": {
+    "line": 10,
+    "word": 2
+   },
+   "template": "ms",
+   "place": "school_library",
+   "purpose": "reveal",
+   "picture": "Leo lifts the gold LEGENDARY egg beside his face",
+   "change": "the LEGENDARY tag slams in",
+   "cast": [
+    {
+     "id": "leo",
+     "at": "leo_spot",
+     "face": "smile",
+     "clip": "present",
+     "params": {
+      "up": true
+     }
+    }
+   ],
+   "object": {
+    "prop": "egg",
+    "at": "hand",
+    "holder": "leo",
+    "w": 110,
+    "opts": {
+     "col": "#FFB627",
+     "rarity": "LEGENDARY",
+     "glow": 0.9
+    }
+   },
+   "graphics": [
+    {
+     "type": "tag",
+     "rarity": "LEGENDARY",
+     "at": 0.05,
+     "y": 0.15,
+     "sub": "LEO'S EGG"
+    }
+   ],
+   "vfx": [
+    {
+     "type": "sparks",
+     "x": 0.7,
+     "y": 0.36,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "id": "c24b",
+   "start": {
+    "line": 10,
+    "word": 3
+   },
+   "template": "insert_object",
+   "place": "school_library",
+   "purpose": "reveal",
+   "picture": "Leo's hands around the gold LEGENDARY egg",
+   "change": "the egg flares gold",
+   "cast": [
+    {
+     "id": "leo",
+     "at": "leo_spot",
+     "face": "smile",
+     "clip": "present",
+     "params": {
+      "up": true
+     }
+    }
+   ],
+   "object": {
+    "prop": "egg",
+    "at": "hand",
+    "holder": "leo",
+    "w": 110,
+    "frame": 0.42,
+    "opts": {
+     "col": "#FFB627",
+     "rarity": "LEGENDARY",
+     "glow": 1.0
+    }
+   },
+   "vfx": [
+    {
+     "type": "rings",
+     "x": 0.5,
+     "y": 0.42,
+     "at": 0.05,
+     "color": "#FFD23C"
+    }
+   ]
+  },
+  {
+   "id": "c25",
+   "start": {
+    "line": 10,
+    "word": 5
+   },
+   "template": "two_shot",
+   "place": "school_library",
+   "purpose": "escalation",
+   "picture": "Pip whips the gold egg out of Leo's hands",
+   "change": "hand to hand; Leo jolts, pages fly",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "book_egg",
+     "face": "mischief",
+     "clip": "present",
+     "dx": 60,
+     "params": {
+      "up": true
+     },
+     "flip": true
+    },
+    {
+     "id": "leo",
+     "at": "leo_spot",
+     "face": "smile",
+     "clip": "present",
+     "dx": 80,
+     "params": {
+      "up": true
+     },
+     "faces": [
+      [
+       0.15,
+       "jawdrop"
+      ]
+     ],
+     "beats": [
+      [
+       0.15,
+       "hit",
+       {
+        "dir": 1,
+        "k": 1.1
+       }
+      ]
+     ]
+    }
+   ],
+   "subject": "pip",
+   "object": {
+    "prop": "egg",
+    "at": "hand",
+    "holder": "leo",
+    "w": 150,
+    "handoff": [
+     [
+      0.1,
+      "pip"
+     ]
+    ],
+    "opts": {
+     "col": "#FFB627",
+     "rarity": "LEGENDARY",
+     "glow": 0.9
+    }
+   },
+   "effects": [
+    {
+     "type": "scatter",
+     "kind": "paper",
+     "who": "leo",
+     "at": 0.15,
+     "n": 12,
+     "dir": 1
+    }
+   ],
+   "graphics": [
+    {
+     "type": "word",
+     "text": "SWOOSH!",
+     "at": 0.1,
+     "style": "blue",
+     "y": 0.18
+    }
+   ]
+  },
+  {
+   "id": "c26",
+   "start": {
+    "line": 10,
+    "word": 7
+   },
+   "template": "chase_track",
+   "place": "school_library",
+   "purpose": "chase",
+   "picture": "Pip blasts down the library with the gold egg, after-images and speed lines behind",
+   "change": "he crosses the whole room in a second; pages whirl",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "leo_spot",
+     "face": "laugh",
+     "clip": "run",
+     "dx": -700,
+     "params": {
+      "toDx": 2000,
+      "dur": 1.3
+     }
+    }
+   ],
+   "object": {
+    "prop": "egg",
+    "at": "hand",
+    "holder": "pip",
+    "w": 130,
+    "opts": {
+     "col": "#FFB627",
+     "rarity": "LEGENDARY",
+     "glow": 0.6
+    }
+   },
+   "effects": [
+    {
+     "type": "scatter",
+     "kind": "paper",
+     "x": 0.3,
+     "y": 0.5,
+     "at": 0.1,
+     "n": 14,
+     "dir": -1
+    }
+   ],
+   "graphics": [
+    {
+     "type": "word",
+     "text": "ZOOM!",
+     "at": 0.15,
+     "style": "blue",
+     "y": 0.18
+    }
+   ]
+  },
+  {
+   "id": "c27",
+   "start": {
+    "line": 11,
+    "word": 2
+   },
+   "template": "ms",
+   "place": "school_library",
+   "purpose": "reaction",
+   "picture": "Leo spins on the spot as the pages fall round him",
+   "change": "he spins, then wobbles dizzy",
+   "cast": [
+    {
+     "id": "leo",
+     "at": "leo_spot",
+     "face": "shock",
+     "faces": [
+      [
+       0.4,
+       "dizzy"
+      ]
+     ]
+    }
+   ],
+   "graphics": [
+    {
+     "type": "symbol",
+     "kind": "dizzy",
+     "at": 0.45
+    }
+   ],
+   "effects": [
+    {
+     "type": "spin",
+     "who": "leo",
+     "at": 0,
+     "dur": 0.4
+    },
+    {
+     "type": "scatter",
+     "kind": "paper",
+     "x": 0.5,
+     "y": 0.2,
+     "at": 0,
+     "n": 10
+    }
+   ]
+  },
+  {
+   "id": "c28",
+   "start": {
+    "line": 12,
+    "word": 0
+   },
+   "template": "high_overview",
+   "place": "mythic_hatch_arena",
+   "purpose": "escalation",
+   "picture": "Patch Park's hatch arena from above: the whole server crowds round the pink egg",
+   "change": "DAY 4 writes on; Pip walks in",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "l",
+     "face": "scheme",
+     "clip": "walk",
+     "params": {
+      "toDx": 140
+     }
+    }
+   ],
+   "day": 4,
+   "vfx": [
+    {
+     "type": "motes",
+     "kind": "dot",
+     "color": "#FFF4C2"
+    }
+   ]
+  },
+  {
+   "id": "c29",
+   "start": {
+    "line": 12,
+    "word": 3
+   },
+   "template": "transformation",
+   "place": "mythic_hatch_arena",
+   "purpose": "escalation",
+   "picture": "Pip grabs the pink MYTHIC egg off the stage",
+   "change": "a poof, and the egg is in his hand",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "smugmax",
+     "clip": "present",
+     "params": {
+      "up": true
+     }
+    }
+   ],
+   "object": {
+    "prop": "egg",
+    "at": "hand",
+    "holder": "pip",
+    "w": 110,
+    "from": 0.12,
+    "opts": {
+     "col": "#FF4F8B",
+     "rarity": "MYTHIC",
+     "glow": 0.8
+    }
+   },
+   "graphics": [
+    {
+     "type": "word",
+     "text": "GOTCHA!",
+     "at": 0.12,
+     "style": "pink",
+     "y": 0.18
+    }
+   ],
+   "vfx": [
+    {
+     "type": "poof",
+     "at": 0,
+     "k": 0.4,
+     "r": 150
+    }
+   ]
+  },
+  {
+   "id": "c30",
+   "start": {
+    "line": 12,
+    "word": 6
+   },
+   "template": "insert_object",
+   "place": "mythic_hatch_arena_stolen",
+   "purpose": "reveal",
+   "picture": "the pink MYTHIC egg in Pip's hand, the crowd blurred behind",
+   "change": "the MYTHIC tag slams in",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "grin",
+     "clip": "present",
+     "params": {
+      "up": true
+     }
+    }
+   ],
+   "object": {
+    "prop": "egg",
+    "at": "hand",
+    "holder": "pip",
+    "w": 110,
+    "frame": 0.42,
+    "opts": {
+     "col": "#FF4F8B",
+     "rarity": "MYTHIC",
+     "glow": 0.9
+    }
+   },
+   "graphics": [
+    {
+     "type": "tag",
+     "rarity": "MYTHIC",
+     "at": 0.05,
+     "y": 0.15,
+     "sub": "THE PARK'S EGG"
+    }
+   ],
+   "vfx": [
+    {
+     "type": "sparks",
+     "x": 0.5,
+     "y": 0.4,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "id": "c31",
+   "start": {
+    "line": 13,
+    "word": 0
+   },
+   "template": "full_body",
+   "place": "mythic_hatch_arena_stolen",
+   "purpose": "escalation",
+   "picture": "Pip shows off to the watching crowd, LIVE counter climbing",
+   "change": "he struts and waves the egg",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "smugmax",
+     "clip": "victory"
+    }
+   ],
+   "object": {
+    "prop": "egg",
+    "at": "hand",
+    "holder": "pip",
+    "w": 110,
+    "opts": {
+     "col": "#FF4F8B",
+     "rarity": "MYTHIC",
+     "glow": 0.8
+    }
+   },
+   "graphics": [
+    {
+     "type": "label",
+     "text": "LIVE  9,999",
+     "style": "pill",
+     "color": "#E8424F",
+     "y": 0.16,
+     "at": 0.1,
+     "size": 52
+    }
+   ]
+  },
+  {
+   "id": "c32",
+   "start": {
+    "line": 13,
+    "word": 3
+   },
+   "template": "low_angle",
+   "place": "mythic_hatch_arena_stolen",
+   "purpose": "power",
+   "picture": "Pip roars with the egg up, a power ring blasting out",
+   "change": "rings burst out of the egg",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "yell",
+     "clip": "present",
+     "params": {
+      "up": true
+     },
+     "faces": [
+      [
+       0.15,
+       "roar"
+      ]
+     ]
+    }
+   ],
+   "object": {
+    "prop": "egg",
+    "at": "hand",
+    "holder": "pip",
+    "w": 110,
+    "opts": {
+     "col": "#FF4F8B",
+     "rarity": "MYTHIC",
+     "glow": 1.0
+    }
+   },
+   "graphics": [
+    {
+     "type": "symbol",
+     "kind": "exclaim",
+     "at": 0.1
+    }
+   ],
+   "vfx": [
+    {
+     "type": "rings",
+     "at": 0.1,
+     "k": 1.2,
+     "color": "#FF7EB6"
+    }
+   ]
+  },
+  {
+   "id": "c33",
+   "start": {
+    "line": 14,
+    "word": 0
+   },
+   "template": "wide_establish",
+   "place": "home_front_hall",
+   "purpose": "cta",
+   "picture": "Pip walks into the front hall loaded with stolen eggs; SUBSCRIBE pops",
+   "change": "he struts in; the button gets pressed",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "hero",
+     "face": "happy",
+     "clip": "walk",
+     "dx": -160,
+     "params": {
+      "toDx": 160
+     }
+    }
+   ],
+   "graphics": [
+    {
+     "type": "subscribe",
+     "y": 0.2,
+     "at": 0.2,
+     "press": 0.7
+    }
+   ]
+  },
+  {
+   "id": "c34",
+   "start": {
+    "line": 14,
+    "word": 4
+   },
+   "template": "full_body",
+   "place": "home_front_hall",
+   "purpose": "power",
+   "picture": "an egg shield bubbles up round Pip",
+   "change": "the bubble pops on; he flexes",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "hero",
+     "face": "grin",
+     "clip": "cheer"
+    }
+   ],
+   "shield": {
+    "who": "pip",
+    "at": 0.55,
+    "color": "#5CB8FF"
+   },
+   "graphics": [
+    {
+     "type": "label",
+     "text": "10 SEC SHIELD",
+     "style": "pill",
+     "color": "#2F6BFF",
+     "y": 0.16,
+     "at": 0.55,
+     "size": 52
+    }
+   ]
+  },
+  {
+   "id": "c35",
+   "start": {
+    "line": 15,
+    "word": 0
+   },
+   "template": "face_cu",
+   "place": "home_front_hall",
+   "purpose": "reaction",
+   "picture": "Pip inside the shield, delighted",
+   "change": "a grin cracks wide",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "hero",
+     "face": "happy",
+     "faces": [
+      [
+       0.1,
+       "laugh"
+      ]
+     ]
+    }
+   ],
+   "shield": {
+    "who": "pip",
+    "at": -1,
+    "color": "#5CB8FF"
+   }
+  },
+  {
+   "id": "c36",
+   "start": {
+    "line": 15,
+    "word": 1
+   },
+   "template": "two_shot",
+   "place": "home_front_hall",
+   "purpose": "joke",
+   "picture": "Mom points and yells GROUNDED; her pointing hand bounces off Pip's shield",
+   "change": "Mom is bounced back; Pip folds his arms",
+   "cast": [
+    {
+     "id": "mom",
+     "at": "mom_spot",
+     "face": "angry",
+     "clip": "point",
+     "dx": 125,
+     "faces": [
+      [
+       0.3,
+       "rage"
+      ]
+     ]
+    },
+    {
+     "id": "pip",
+     "at": "right",
+     "face": "smug",
+     "clip": "cross",
+     "dx": -60,
+     "faces": [
+      [
+       0.75,
+       "smugmax"
+      ]
+     ]
+    }
+   ],
+   "subject": "mom",
+   "hold": true,
+   "shield": {
+    "who": "pip",
+    "at": -1,
+    "color": "#5CB8FF",
+    "hits": [
+     0.67
+    ]
+   },
+   "effects": [
+    {
+     "type": "shieldHit",
+     "from": "mom",
+     "to": "pip",
+     "at": 0.67,
+     "k": 0.6
+    }
+   ],
+   "graphics": [
+    {
+     "type": "word",
+     "text": "GROUNDED!",
+     "at": 0.62,
+     "style": "red",
+     "y": 0.18
+    }
+   ]
+  },
+  {
+   "id": "c37",
+   "start": {
+    "line": 16,
+    "word": 0
+   },
+   "template": "wide_establish",
+   "place": "pip_egg_stash",
+   "purpose": "escalation",
+   "picture": "Pip's secret stash: four stolen eggs glowing on named stands",
+   "change": "DAY 5 writes on; Pip stands proud",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "pip_spot",
+     "face": "smug",
+     "clip": "gloat"
+    }
+   ],
+   "day": 5,
+   "scene": {
+    "dayO": {
+     "y": 620
+    }
+   },
+   "vfx": [
+    {
+     "type": "motes",
+     "kind": "dot",
+     "color": "#FFF4C2"
+    }
+   ]
+  },
+  {
+   "id": "c38",
+   "start": {
+    "line": 16,
+    "word": 2
+   },
+   "template": "ms",
+   "place": "pip_egg_stash",
+   "purpose": "escalation",
+   "picture": "Pip gloats in front of the eggs",
+   "change": "chin up, hands on hips",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "pip_spot",
+     "face": "smugmax",
+     "clip": "gloat"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "label",
+     "text": "MY COLLECTION",
+     "style": "pill",
+     "color": "#8B4DFF",
+     "y": 0.16,
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "id": "c39",
+   "start": {
+    "line": 16,
+    "word": 5
+   },
+   "template": "insert_object",
+   "place": "pip_egg_stash",
+   "purpose": "shock",
+   "picture": "Leo's gold egg on its LEO stand splits a red crack",
+   "change": "the crack runs and glows red",
+   "object": {
+    "prop": "egg",
+    "at": "pip_spot",
+    "dx": 205,
+    "dy": 572,
+    "w": 74,
+    "frame": 0.45,
+    "owner": "pip",
+    "opts": {
+     "col": "#FFB627",
+     "rarity": "LEGENDARY",
+     "glow": 0.5,
+     "crack": [
+      [
+       0,
+       0
+      ],
+      [
+       0.35,
+       0.85
+      ]
+     ],
+     "red": [
+      [
+       0,
+       0
+      ],
+      [
+       0.45,
+       0.75
+      ]
+     ]
+    }
+   },
+   "graphics": [
+    {
+     "type": "word",
+     "text": "CRACK!",
+     "at": 0.1,
+     "style": "red",
+     "y": 0.18
+    }
+   ],
+   "vfx": [
+    {
+     "type": "sparks",
+     "onObject": true,
+     "at": 0.3,
+     "colors": [
+      "#FF4D4D",
+      "#FFFFFF"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c40",
+   "start": {
+    "line": 16,
+    "word": 6
+   },
+   "template": "full_body",
+   "place": "pip_egg_stash_alarm",
+   "purpose": "shock",
+   "picture": "every egg in the stash glows red and beeps; Pip jumps back",
+   "change": "red spreads; Pip recoils",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "pip_spot",
+     "face": "shock",
+     "clip": "recoil",
+     "faces": [
+      [
+       0.1,
+       "scream"
+      ]
+     ]
+    }
+   ],
+   "graphics": [
+    {
+     "type": "alarm",
+     "text": "WARNING",
+     "y": 0.8,
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "id": "c41",
+   "start": {
+    "line": 17,
+    "word": 0
+   },
+   "template": "face_cu",
+   "place": "pip_egg_stash_alarm",
+   "purpose": "shock",
+   "picture": "Pip's eyes dart from egg to egg, sweating",
+   "change": "panic builds",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "pip_spot",
+     "face": "panic",
+     "faces": [
+      [
+       0.4,
+       "scream"
+      ]
+     ],
+     "looks": [
+      [
+       0,
+       [
+        -600,
+        900
+       ]
+      ],
+      [
+       0.35,
+       [
+        600,
+        900
+       ]
+      ]
+     ]
+    }
+   ],
+   "graphics": [
+    {
+     "type": "symbol",
+     "kind": "sweat",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "id": "c42",
+   "start": {
+    "line": 17,
+    "word": 4
+   },
+   "template": "insert_object",
+   "place": "pip_egg_stash_alarm",
+   "purpose": "reveal",
+   "picture": "the cracked gold egg beeping red on the LEO stand",
+   "change": "its LED blinks and it wobbles",
+   "object": {
+    "prop": "egg",
+    "at": "pip_spot",
+    "dx": 205,
+    "dy": 572,
+    "w": 74,
+    "frame": 0.45,
+    "owner": "pip",
+    "opts": {
+     "col": "#FFB627",
+     "rarity": "LEGENDARY",
+     "glow": 0.5,
+     "crack": 0.85,
+     "red": 0.75,
+     "beep": 1,
+     "wobble": 0.6
+    }
+   },
+   "graphics": [
+    {
+     "type": "word",
+     "text": "BEEP!",
+     "at": 0.05,
+     "style": "red",
+     "y": 0.18
+    }
+   ]
+  },
+  {
+   "id": "c43",
+   "start": {
+    "line": 18,
+    "word": 0
+   },
+   "template": "two_shot",
+   "place": "pip_egg_stash_alarm",
+   "purpose": "setup",
+   "picture": "Mom in the doorway of the stash, arms folded; Pip caught red-handed",
+   "change": "Mom shakes her head; Pip shrinks",
+   "cast": [
+    {
+     "id": "mom",
+     "at": "mom_spot",
+     "face": "angry",
+     "clip": "cross",
+     "beats": [
+      [
+       0.4,
+       "headshake",
+       {
+        "k": 1.4
+       }
+      ]
+     ],
+     "dx": -40
+    },
+    {
+     "id": "pip",
+     "at": "pip_spot",
+     "face": "busted",
+     "clip": "idle",
+     "beats": [
+      [
+       0.5,
+       "slump",
+       {
+        "k": 1.4
+       }
+      ]
+     ],
+     "dx": 30
+    }
+   ],
+   "subject": "mom",
+   "graphics": [
+    {
+     "type": "symbol",
+     "kind": "sweat",
+     "at": 0.3,
+     "who": "pip"
+    }
+   ]
+  },
+  {
+   "id": "c43b",
+   "start": {
+    "line": 18,
+    "word": 3
+   },
+   "template": "face_cu",
+   "place": "pip_egg_stash_alarm",
+   "purpose": "reaction",
+   "picture": "Pip gulps",
+   "change": "his face drops to busted",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "pip_spot",
+     "face": "worried",
+     "faces": [
+      [
+       0.1,
+       "busted"
+      ]
+     ]
+    }
+   ],
+   "graphics": [
+    {
+     "type": "symbol",
+     "kind": "sweat",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "id": "c44",
+   "start": {
+    "line": 18,
+    "word": 4
+   },
+   "template": "wide_establish",
+   "place": "pip_egg_stash_empty",
+   "purpose": "reveal",
+   "picture": "the eggs shoot off their stands and fly home past Pip",
+   "change": "whoosh: stars of light fly out; Pip spins round",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "pip_spot",
+     "face": "shock",
+     "faces": [
+      [
+       0.2,
+       "jawdrop"
+      ]
+     ]
+    },
+    {
+     "id": "mom",
+     "at": "mom_spot",
+     "face": "angry",
+     "clip": "cross"
+    }
+   ],
+   "subject": "pip",
+   "effects": [
+    {
+     "type": "flyOut",
+     "at": 0.05,
+     "dur": 0.55,
+     "items": [
+      {
+       "prop": "egg",
+       "opts": {
+        "col": "#4CC77A",
+        "rarity": "RARE",
+        "glow": 0.8
+       },
+       "from": [
+        -350,
+        610
+       ],
+       "to": [
+        -0.15,
+        0.05
+       ],
+       "w": 74
+      },
+      {
+       "prop": "egg",
+       "opts": {
+        "col": "#A864F0",
+        "rarity": "EPIC",
+        "glow": 0.8
+       },
+       "from": [
+        -205,
+        610
+       ],
+       "to": [
+        0.2,
+        -0.15
+       ],
+       "w": 74
+      },
+      {
+       "prop": "egg",
+       "opts": {
+        "col": "#FFB627",
+        "rarity": "LEGENDARY",
+        "glow": 0.8
+       },
+       "from": [
+        205,
+        610
+       ],
+       "to": [
+        0.8,
+        -0.15
+       ],
+       "w": 74
+      },
+      {
+       "prop": "egg",
+       "opts": {
+        "col": "#FF4F8B",
+        "rarity": "MYTHIC",
+        "glow": 0.8
+       },
+       "from": [
+        350,
+        610
+       ],
+       "to": [
+        1.15,
+        0.05
+       ],
+       "w": 74
+      }
+     ]
+    },
+    {
+     "type": "spin",
+     "who": "pip",
+     "at": 0.15,
+     "dur": 0.3
+    }
+   ],
+   "graphics": [
+    {
+     "type": "symbol",
+     "kind": "exclaim",
+     "at": 0.05,
+     "who": "pip"
+    }
+   ]
+  },
+  {
+   "id": "c45",
+   "start": {
+    "line": 19,
+    "word": 0
+   },
+   "template": "two_shot",
+   "place": "pip_egg_stash_empty",
+   "purpose": "payoff",
+   "picture": "the green egg lands back in Dad's arms and he hugs it",
+   "change": "the egg pops into his hug; Dad laughs, Pip deflates",
+   "cast": [
+    {
+     "id": "dad",
+     "at": "dad_spot",
+     "face": "happy",
+     "clip": "present",
+     "dx": -70,
+     "params": {
+      "up": true
+     },
+     "faces": [
+      [
+       0.97,
+       "laugh"
+      ]
+     ]
+    },
+    {
+     "id": "pip",
+     "at": "pip_spot",
+     "face": "sad",
+     "clip": "deflate",
+     "dx": -160
+    }
+   ],
+   "subject": "dad",
+   "hold": true,
+   "object": {
+    "prop": "egg",
+    "at": "hand",
+    "holder": "dad",
+    "w": 150,
+    "from": 0.97,
+    "opts": {
+     "col": "#4CC77A",
+     "rarity": "RARE",
+     "glow": 0.9
+    }
+   },
+   "effects": [
+    {
+     "type": "impact",
+     "who": "dad",
+     "at": 0.97,
+     "s": 0.5
+    }
+   ],
+   "graphics": [
+    {
+     "type": "symbol",
+     "kind": "hearts",
+     "at": 1.0,
+     "who": "dad"
+    }
+   ],
+   "vfx": [
+    {
+     "type": "sparks",
+     "at": 0.97,
+     "x": 0.45,
+     "y": 0.45
+    }
+   ]
+  },
+  {
+   "id": "c46",
+   "start": {
+    "line": 20,
+    "word": 0
+   },
+   "template": "high_overview",
+   "place": "pip_egg_stash_empty",
+   "purpose": "sad",
+   "picture": "Pip alone among the empty stands",
+   "change": "he slumps, small in the big room",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "pip_spot",
+     "face": "sad",
+     "clip": "deflate",
+     "beats": [
+      [
+       0.3,
+       "slump",
+       {
+        "k": 1
+       }
+      ]
+     ]
+    }
+   ],
+   "vfx": [
+    {
+     "type": "motes",
+     "kind": "dot",
+     "color": "#FFF4C2"
+    }
+   ]
+  },
+  {
+   "id": "c47",
+   "start": {
+    "line": 20,
+    "word": 2
+   },
+   "template": "face_cu",
+   "place": "pip_egg_stash_empty",
+   "purpose": "sad",
+   "picture": "Pip's face as it sinks in",
+   "change": "tears well",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "pip_spot",
+     "face": "sad",
+     "faces": [
+      [
+       0.25,
+       "cry"
+      ]
+     ]
+    }
+   ],
+   "vfx": [
+    {
+     "type": "motes",
+     "kind": "dot",
+     "color": "#BFD9F5"
+    }
+   ]
+  },
+  {
+   "id": "c48",
+   "start": {
+    "line": 21,
+    "word": 0
+   },
+   "template": "two_shot",
+   "place": "sunset_treehouse",
+   "purpose": "setup",
+   "picture": "at sunset in the treehouse Mina holds out her plain egg to sad Pip",
+   "change": "Pip lifts his head toward her",
+   "cast": [
+    {
+     "id": "mina",
+     "at": "mina_spot",
+     "face": "smile",
+     "clip": "present",
+     "dx": 40,
+     "params": {
+      "up": true
+     }
+    },
+    {
+     "id": "pip",
+     "at": "right",
+     "face": "sad",
+     "dx": -40,
+     "flip": true
+    }
+   ],
+   "subject": "mina",
+   "object": {
+    "prop": "egg",
+    "at": "hand",
+    "holder": "mina",
+    "w": 110,
+    "opts": {
+     "rarity": "COMMON",
+     "tape": true,
+     "glow": 0.4,
+     "open": 0,
+     "inside": "starNote"
+    }
+   },
+   "graphics": [
+    {
+     "type": "symbol",
+     "kind": "sparkles",
+     "at": 0.3,
+     "who": "mina"
+    }
+   ],
+   "vfx": [
+    {
+     "type": "glow",
+     "color": "#FFD08A",
+     "r": 420
+    },
+    {
+     "type": "motes",
+     "kind": "dot",
+     "color": "#FFF4C2"
+    }
+   ]
+  },
+  {
+   "id": "c49",
+   "start": {
+    "line": 21,
+    "word": 5
+   },
+   "template": "insert_object",
+   "place": "sunset_treehouse",
+   "purpose": "reveal",
+   "picture": "the plain taped egg in Mina's hands, sunset light on it",
+   "change": "it wobbles and its top starts to lift",
+   "cast": [
+    {
+     "id": "mina",
+     "at": "mina_spot",
+     "face": "smile",
+     "clip": "present",
+     "params": {
+      "up": true
+     }
+    }
+   ],
+   "object": {
+    "prop": "egg",
+    "at": "hand",
+    "holder": "mina",
+    "w": 110,
+    "frame": 0.4,
+    "opts": {
+     "rarity": "COMMON",
+     "tape": true,
+     "glow": 0.4,
+     "open": [
+      [
+       0,
+       0
+      ],
+      [
+       0.5,
+       0.25
+      ]
+     ],
+     "inside": "starNote",
+     "wobble": 0.5
+    }
+   },
+   "vfx": [
+    {
+     "type": "glow",
+     "x": 0.5,
+     "y": 0.42,
+     "color": "#FFE9A8"
+    }
+   ]
+  },
+  {
+   "id": "c50",
+   "start": {
+    "line": 22,
+    "word": 0
+   },
+   "template": "face_cu",
+   "place": "sunset_treehouse",
+   "purpose": "reveal",
+   "picture": "Pip's face lit gold from below",
+   "change": "his jaw drops as the light grows",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "right",
+     "face": "sad",
+     "faces": [
+      [
+       0.5,
+       "jawdrop"
+      ]
+     ]
+    }
+   ],
+   "graphics": [
+    {
+     "type": "symbol",
+     "kind": "exclaim",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": "c51",
+   "start": {
+    "line": 22,
+    "word": 1
+   },
+   "template": "showcase",
+   "place": "backdrop_reward_burst",
+   "purpose": "payoff",
+   "picture": "the gold BEST BROTHER star rises out of the egg on a gold burst",
+   "change": "the star pops up and sparkles",
+   "object": {
+    "prop": "starNote",
+    "w": 170
+   },
+   "vfx": [
+    {
+     "type": "confetti",
+     "at": 0.05
+    },
+    {
+     "type": "rings",
+     "at": 0.05,
+     "x": 0.5,
+     "y": 0.55
+    }
+   ]
+  },
+  {
+   "id": "c52",
+   "start": {
+    "line": 22,
+    "word": 2
+   },
+   "template": "two_shot",
+   "place": "sunset_treehouse",
+   "purpose": "payoff",
+   "picture": "Pip holds the star and turns to Mina; she beams; one comment card floats above them",
+   "change": "Pip melts, Mina winks",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "right",
+     "face": "shock",
+     "clip": "present",
+     "dx": -40,
+     "flip": true,
+     "faces": [
+      [
+       0.35,
+       "love"
+      ]
+     ],
+     "params": {
+      "up": true
+     },
+     "looks": [
+      [
+       0,
+       "mina"
+      ]
+     ]
+    },
+    {
+     "id": "mina",
+     "at": "mina_spot",
+     "face": "smile",
+     "dx": 40,
+     "faces": [
+      [
+       0.9,
+       "wink"
+      ]
+     ]
+    }
+   ],
+   "subject": "pip",
+   "hold": true,
+   "object": {
+    "prop": "starNote",
+    "at": "hand",
+    "holder": "pip",
+    "w": 90,
+    "opts": {}
+   },
+   "graphics": [
+    {
+     "type": "comments",
+     "at": 0.75,
+     "word": "EGG",
+     "y": 0.035,
+     "h": 0.17,
+     "x": 0.12,
+     "w": 0.76,
+     "comments": [
+      {
+       "user": "@PatchFan",
+       "text": "EGG! best sister ever",
+       "likes": 920
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "face": 0.5
+   },
+   "vfx": [
+    {
+     "type": "glow",
+     "color": "#FFE9A8",
+     "r": 420
+    }
+   ]
+  },
+  {
+   "id": "c53",
+   "start": {
+    "line": 24,
+    "word": 0
+   },
+   "template": "two_shot",
+   "place": "sunset_treehouse",
+   "purpose": "joke",
+   "picture": "Button leaps onto the toy chest and chomps the star out of Pip's hand",
+   "change": "the star jumps from Pip to Button's mouth",
+   "cast": [
+    {
+     "id": "pip",
+     "at": [
+      -120
+     ],
+     "face": "love",
+     "clip": "present",
+     "faces": [
+      [
+       0.25,
+       "shock"
+      ]
+     ],
+     "beats": [
+      [
+       0.25,
+       "hit",
+       {
+        "dir": 1,
+        "k": 1
+       }
+      ]
+     ]
+    },
+    {
+     "id": "button",
+     "at": "chest_top",
+     "face": "happy",
+     "dx": 60,
+     "beats": [
+      [
+       0.05,
+       "startle",
+       {
+        "k": 1.3
+       }
+      ]
+     ]
+    }
+   ],
+   "subject": "button",
+   "object": {
+    "prop": "starNote",
+    "at": "follow",
+    "who": "button",
+    "dx": 70,
+    "dy": 40,
+    "w": 70,
+    "from": 0.25
+   },
+   "allow": {
+    "props-face": "the star is in Button's mouth (the gag)"
+   },
+   "graphics": [
+    {
+     "type": "word",
+     "text": "CHOMP!",
+     "at": 0.25,
+     "style": "orange",
+     "y": 0.18
+    }
+   ],
+   "effects": [
+    {
+     "type": "impact",
+     "who": "button",
+     "at": 0.25,
+     "s": 0.5
+    }
+   ]
+  },
+  {
+   "id": "c54",
+   "start": {
+    "line": 24,
+    "word": 1
+   },
+   "template": "face_cu",
+   "place": "sunset_treehouse",
+   "purpose": "escalation",
+   "picture": "Pip yells at the dog",
+   "change": "anger snaps on",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "right",
+     "face": "yell",
+     "faces": [
+      [
+       0.15,
+       "rage"
+      ]
+     ]
+    }
+   ],
+   "graphics": [
+    {
+     "type": "symbol",
+     "kind": "anger",
+     "at": 0.15
+    }
+   ]
+  },
+  {
+   "id": "c55",
+   "start": {
+    "line": 24,
+    "word": 3
+   },
+   "template": "two_shot",
+   "place": "dusk_backyard",
+   "purpose": "chase",
+   "picture": "Button tears across the yard with the star in his mouth, Pip right behind",
+   "change": "they race past in front of the fence",
+   "cast": [
+    {
+     "id": "button",
+     "at": "center",
+     "face": "laugh",
+     "dx": 120,
+     "beats": [
+      [
+       0,
+       "dash",
+       {
+        "dx": 260,
+        "dur": 0.6
+       }
+      ]
+     ]
+    },
+    {
+     "id": "pip",
+     "at": "center",
+     "face": "yell",
+     "clip": "run",
+     "dx": -220,
+     "params": {
+      "toDx": 200,
+      "dur": 0.6
+     }
+    }
+   ],
+   "subject": "button",
+   "object": {
+    "prop": "starNote",
+    "at": "follow",
+    "who": "button",
+    "dx": 70,
+    "dy": 40,
+    "w": 70
+   },
+   "allow": {
+    "props-face": "the star is in Button's mouth (the gag)"
+   },
+   "listen": false,
+   "setO": {
+    "fg": false
+   },
+   "effects": [
+    {
+     "type": "dust",
+     "who": "pip",
+     "at": 0.1
+    }
+   ],
+   "vfx": [
+    {
+     "type": "speedLines",
+     "kind": "parallel",
+     "alpha": 0.5
+    }
+   ]
+  },
+  {
+   "id": "c56",
+   "start": {
+    "line": 25,
+    "word": 0
+   },
+   "template": "wide_establish",
+   "place": "dusk_backyard",
+   "purpose": "loop",
+   "picture": "Pip skids to a stop as Button vanishes into the doghouse",
+   "change": "Pip throws his hands up",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "left",
+     "face": "panic",
+     "clip": "shrug"
+    },
+    {
+     "id": "button",
+     "at": "doghouse",
+     "face": "mischief",
+     "dx": -120,
+     "beats": [
+      [
+       0,
+       "dash",
+       {
+        "dx": 160,
+        "dur": 0.35
+       }
+      ]
+     ]
+    }
+   ],
+   "listen": false,
+   "camera": {
+    "dx": 420
+   },
+   "object": {
+    "prop": "starNote",
+    "at": "follow",
+    "who": "button",
+    "dx": 70,
+    "dy": 40,
+    "w": 70
+   },
+   "allow": {
+    "props-face": "the star is in Button's mouth"
+   },
+   "graphics": [
+    {
+     "type": "word",
+     "text": "UH-OH!",
+     "at": 0.05,
+     "style": "yellow",
+     "y": 0.18
+    }
+   ],
+   "effects": [
+    {
+     "type": "dust",
+     "who": "pip",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "c57",
+   "start": {
+    "line": 25,
+    "word": 1
+   },
+   "template": "full_body",
+   "place": "pip_bedroom",
+   "purpose": "loop",
+   "picture": "back where it began: Pip in his room eyeing a glowing mystery egg (the frame-0 composition)",
+   "change": "he leans in again",
+   "cast": [
+    {
+     "id": "pip",
+     "at": [
+      -200
+     ],
+     "face": "scheme",
+     "clip": "idle",
+     "beats": [
+      [
+       0.15,
+       "lean_in",
+       {
+        "dir": 1,
+        "k": 1,
+        "dur": 2
+       }
+      ]
+     ],
+     "looks": [
+      [
+       0,
+       [
+        1500,
+        1150
+       ]
+      ]
+     ]
+    }
+   ],
+   "object": {
+    "prop": "egg",
+    "at": "egg_spot",
+    "dx": -120,
+    "dy": 120,
+    "w": 120,
+    "opts": {
+     "col": "#9B5CF0",
+     "rarity": "???",
+     "glow": 1.0,
+     "wobble": 0.4
+    }
+   },
+   "graphics": [
+    {
+     "type": "symbol",
+     "kind": "question",
+     "at": 0.3
+    }
+   ],
+   "vfx": [
+    {
+     "type": "glow",
+     "onObject": true,
+     "color": "#C58BFF",
+     "r": 260
+    },
+    {
+     "type": "motes",
+     "kind": "dot",
+     "color": "#FFF4C2"
+    }
+   ],
+   "camera": {
+    "dx": 130
+   }
+  }
+ ],
+ "sound": "off",
+ "v16": {
+  "version": 16,
+  "acting": {},
+  "framing": {}
+ }
+}

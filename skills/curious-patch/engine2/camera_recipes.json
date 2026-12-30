@@ -1,0 +1,1269 @@
+{
+  "about": "Camera recipe per story beat and per format (short = 9:16 1080x1920, long = 16:9 1920x1080). Sources: bible/08_CAMERA.md (beat pass over S1-S8, L1-L6) and bible/09_V7_LOOK_AND_FORMAT.md section 3 (framing.py). Units: push = zoom rate per second (0.05 = 5 %/s, exp), push_max caps the in-shot zoom (a rush), settle / punch_mag / impact are fractions of scale, shake a fraction of frame width, dutch in degrees, dur in seconds. size is a FRAMING name (cam.js: head width / frame width) or insert | POV | OTS; single = size for one speaker on two-shot beats; angle eye | high | low, angle_game = angle on game sets (in-game establishing shots look down), angle_k scales the angle. transition_out is cut unless noted: whip only out of the hook and on the loop, poof for transformations, never flash. Generate web/recipes.js with tools/recipes_js.py.",
+  "targets": {
+    "short": {
+      "size_share": {
+        "MS": [
+          0.39,
+          0.46
+        ],
+        "WS": [
+          0.14,
+          0.24
+        ],
+        "MCU": [
+          0.11,
+          0.17
+        ],
+        "CU": [
+          0.06,
+          0.18
+        ],
+        "POV/screen": [
+          0.06,
+          0.23
+        ],
+        "insert": [
+          0.02,
+          0.07
+        ],
+        "OTS": [
+          0,
+          0.02
+        ]
+      },
+      "push_rate": [
+        0.03,
+        0.13
+      ],
+      "push_share": [
+        0.47,
+        0.64
+      ],
+      "settle_share": 0.12,
+      "punch_per_min": [
+        22,
+        50
+      ],
+      "hard_cut_share": [
+        0.85,
+        0.95
+      ]
+    },
+    "long": {
+      "size_share": {
+        "MS": [
+          0.3,
+          0.35
+        ],
+        "WS": [
+          0.14,
+          0.22
+        ],
+        "MCU": [
+          0.12,
+          0.18
+        ],
+        "CU": [
+          0.08,
+          0.1
+        ],
+        "insert": [
+          0.08,
+          0.12
+        ],
+        "EWS": [
+          0.05,
+          0.08
+        ],
+        "OTS/POV": [
+          0,
+          0.08
+        ]
+      },
+      "push_rate": [
+        0.019,
+        0.048
+      ],
+      "push_share": [
+        0.5,
+        0.74
+      ],
+      "settle_share": 0.05,
+      "punch_per_min": [
+        9,
+        18
+      ],
+      "hard_cut_share": [
+        0.85,
+        0.95
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "beat": "hook",
+      "short": {
+        "size": "MS",
+        "alt": [
+          "WS",
+          "MCU"
+        ],
+        "angle": "eye",
+        "angle_game": "high",
+        "dutch": 0,
+        "push": 0.1,
+        "settle": 0,
+        "punch_on": "keyword",
+        "punch_mag": 0.04,
+        "impact": 0,
+        "shake": 0,
+        "dur": [
+          0.6,
+          1.0
+        ],
+        "transition_out": "whip",
+        "next": [
+          "hook_word",
+          "MCU",
+          "ECU"
+        ]
+      },
+      "long": {
+        "size": "MS",
+        "alt": [
+          "WS",
+          "ECU"
+        ],
+        "angle": "eye",
+        "angle_game": "high",
+        "dutch": 0,
+        "push": 0.12,
+        "push_max": 1.9,
+        "settle": 0,
+        "punch_on": "keyword",
+        "punch_mag": 0.025,
+        "impact": 0,
+        "shake": 0,
+        "dur": [
+          3.0,
+          8.0
+        ],
+        "transition_out": "whip",
+        "next": [
+          "insert",
+          "WS",
+          "MS"
+        ]
+      },
+      "why": "Shot 1 of a short is the hero mid-action in MS/WS with a 7-12 %/s push (S5, S6); long-form holds one MS creep of 1.2-1.9x under the question. A looming subject wins the swipe decision. Use OPENING() for the whole first 3 s; the whip is the hook-out."
+    },
+    {
+      "beat": "hook_word",
+      "short": {
+        "size": "MCU",
+        "alt": [
+          "ECU",
+          "CU"
+        ],
+        "angle": "eye",
+        "dutch": 0,
+        "push": 0.04,
+        "settle": 0,
+        "punch_on": "keyword",
+        "punch_mag": 0.06,
+        "impact": 0.08,
+        "shake": 0,
+        "dur": [
+          0.3,
+          0.7
+        ],
+        "transition_out": "cut",
+        "next": [
+          "hook_proof",
+          "POV",
+          "insert"
+        ]
+      },
+      "long": {
+        "size": "CU",
+        "alt": [
+          "MCU",
+          "ECU"
+        ],
+        "angle": "eye",
+        "dutch": 0,
+        "push": 0.03,
+        "settle": 0,
+        "punch_on": "keyword",
+        "punch_mag": 0.03,
+        "impact": 0.06,
+        "shake": 0,
+        "dur": [
+          0.6,
+          1.5
+        ],
+        "transition_out": "cut",
+        "next": [
+          "insert",
+          "MS"
+        ]
+      },
+      "why": "The stressed premise word smash-cuts to a face (S5 ECU eyes on NEVER, S6 MCU dad on DAD at 0.77 s), so a face is on screen by 0.8-1.7 s."
+    },
+    {
+      "beat": "hook_proof",
+      "short": {
+        "size": "insert",
+        "alt": [
+          "POV"
+        ],
+        "angle": "eye",
+        "dutch": 0,
+        "push": 0.02,
+        "settle": 0,
+        "punch_on": "keyword",
+        "punch_mag": 0.04,
+        "impact": 0.06,
+        "shake": 0,
+        "dur": [
+          0.6,
+          1.0
+        ],
+        "transition_out": "cut",
+        "next": [
+          "hook_face",
+          "MCU",
+          "MS"
+        ]
+      },
+      "long": {
+        "size": "insert",
+        "alt": [
+          "POV"
+        ],
+        "angle": "eye",
+        "dutch": 0,
+        "push": 0.02,
+        "settle": 0,
+        "punch_on": "keyword",
+        "punch_mag": 0.025,
+        "impact": 0,
+        "shake": 0,
+        "dur": [
+          0.8,
+          1.5
+        ],
+        "transition_out": "cut",
+        "next": [
+          "MCU",
+          "MS"
+        ]
+      },
+      "why": "A POV of the tablet or an insert of working game UI proves the premise at 1.1-1.5 s (S5 1.13, S6 1.43)."
+    },
+    {
+      "beat": "hook_face",
+      "short": {
+        "size": "MCU",
+        "alt": [
+          "CU",
+          "MS"
+        ],
+        "angle": "eye",
+        "dutch": 0,
+        "push": 0.04,
+        "settle": 0,
+        "punch_on": "keyword",
+        "punch_mag": 0.05,
+        "impact": 0,
+        "shake": 0,
+        "dur": [
+          0.6,
+          1.3
+        ],
+        "transition_out": "whip",
+        "next": [
+          "day_card",
+          "MS"
+        ]
+      },
+      "long": {
+        "size": "MCU",
+        "alt": [
+          "CU",
+          "MS"
+        ],
+        "angle": "eye",
+        "dutch": 0,
+        "push": 0.03,
+        "settle": 0,
+        "punch_on": "keyword",
+        "punch_mag": 0.025,
+        "impact": 0,
+        "shake": 0,
+        "dur": [
+          0.8,
+          1.5
+        ],
+        "transition_out": "cut",
+        "next": [
+          "MS",
+          "WS"
+        ]
+      },
+      "why": "The reaction face closes the hook (S6 MS kid at 2.17 s, S2 CU at 2.6 s) and the whip carries the viewer into the story."
+    },
+    {
+      "beat": "premise_reveal",
+      "short": {
+        "size": "insert",
+        "alt": [
+          "POV",
+          "CU"
+        ],
+        "angle": "eye",
+        "dutch": 0,
+        "push": 0.025,
+        "settle": 0.06,
+        "punch_on": "keyword",
+        "punch_mag": 0.05,
+        "impact": 0.1,
+        "shake": 0,
+        "dur": [
+          0.8,
+          1.4
+        ],
+        "transition_out": "cut",
+        "next": [
+          "CU",
+          "MS"
+        ]
+      },
+      "long": {
+        "size": "insert",
+        "alt": [
+          "POV",
+          "MS"
+        ],
+        "angle": "eye",
+        "dutch": 0,
+        "push": 0.02,
+        "settle": 0,
+        "punch_on": "keyword",
+        "punch_mag": 0.045,
+        "impact": 0.1,
+        "shake": 0,
+        "dur": [
+          1.5,
+          4.4
+        ],
+        "transition_out": "cut",
+        "next": [
+          "MS",
+          "CU"
+        ]
+      },
+      "why": "The premise is proved as working game UI (button, tag, trade window, coin) inside 1.1-2.7 s, so the claim becomes a visible fact the child can read. A zoom-through into a screen is allowed here, set it on the shot."
+    },
+    {
+      "beat": "rule_setup",
+      "short": {
+        "size": "MS",
+        "alt": [
+          "insert",
+          "MCU"
+        ],
+        "angle": "eye",
+        "angle_game": "high",
+        "dutch": 0,
+        "push": 0.03,
+        "settle": 0,
+        "punch_on": "keyword",
+        "punch_mag": 0.029,
+        "impact": 0,
+        "shake": 0,
+        "dur": [
+          1.5,
+          3.5
+        ],
+        "transition_out": "cut",
+        "next": [
+          "insert",
+          "MS"
+        ]
+      },
+      "long": {
+        "size": "MS",
+        "alt": [
+          "insert",
+          "WS"
+        ],
+        "angle": "eye",
+        "angle_game": "high",
+        "dutch": 0,
+        "push": 0.006,
+        "settle": 0,
+        "punch_on": "none",
+        "punch_mag": 0,
+        "impact": 0,
+        "shake": 0,
+        "dur": [
+          2.0,
+          5.0
+        ],
+        "transition_out": "cut",
+        "next": [
+          "insert",
+          "WS"
+        ]
+      },
+      "why": "Rules are information, so the camera calms down (near-static, no punches in long-form) and each rule is acted out by an extra in a readable MS."
+    },
+    {
+      "beat": "day_card",
+      "short": {
+        "size": "WS",
+        "alt": [
+          "MS",
+          "EWS"
+        ],
+        "angle": "eye",
+        "angle_game": "high",
+        "dutch": 0,
+        "push": 0.05,
+        "settle": 0.06,
+        "punch_on": "keyword",
+        "punch_mag": 0.03,
+        "impact": 0.08,
+        "shake": 0,
+        "dur": [
+          1.0,
+          2.1
+        ],
+        "transition_out": "cut",
+        "next": [
+          "insert",
+          "MCU",
+          "MS"
+        ]
+      },
+      "long": {
+        "size": "WS",
+        "alt": [
+          "EWS",
+          "MS"
+        ],
+        "angle": "eye",
+        "angle_game": "high",
+        "dutch": 0,
+        "push": 0.029,
+        "settle": 0.04,
+        "punch_on": "none",
+        "punch_mag": 0,
+        "impact": 0.08,
+        "shake": 0,
+        "dur": [
+          2.2,
+          4.5
+        ],
+        "transition_out": "cut",
+        "next": [
+          "MS",
+          "insert"
+        ]
+      },
+      "why": "A hard cut on the spoken word Day to a new place, the DAY title written over this first shot (pass day: n), and the one settle-in of the sequence reset attention. In-game places open looking down (S6 Day 1, L6 1:52)."
+    },
+    {
+      "beat": "escalation",
+      "short": {
+        "size": "MCU",
+        "alt": [
+          "MS",
+          "insert"
+        ],
+        "angle": "eye",
+        "dutch": 0,
+        "push": 0.03,
+        "settle": 0,
+        "punch_on": "every_chunk",
+        "punch_mag": 0.032,
+        "impact": 0,
+        "shake": 0,
+        "dur": [
+          0.9,
+          2.0
+        ],
+        "transition_out": "cut",
+        "next": [
+          "MCU",
+          "WS"
+        ]
+      },
+      "long": {
+        "size": "MS",
+        "alt": [
+          "WS",
+          "insert"
+        ],
+        "angle": "eye",
+        "dutch": 0,
+        "push": 0.02,
+        "settle": 0,
+        "punch_on": "keyword",
+        "punch_mag": 0.027,
+        "impact": 0,
+        "shake": 0,
+        "dur": [
+          1.9,
+          3.3
+        ],
+        "transition_out": "cut",
+        "next": [
+          "MS",
+          "WS"
+        ]
+      },
+      "why": "List montages repeat one framing with a rising counter and a punch per item, so the only thing that changes is the stakes, and a pull-out at the end shows the pile."
+    },
+    {
+      "beat": "joke",
+      "short": {
+        "size": "MS",
+        "alt": [
+          "WS",
+          "MCU"
+        ],
+        "angle": "eye",
+        "dutch": 0,
+        "push": 0.05,
+        "settle": 0,
+        "punch_on": "every_chunk",
+        "punch_mag": 0.075,
+        "impact": 0.1,
+        "shake": 0,
+        "dur": [
+          1.1,
+          1.9
+        ],
+        "transition_out": "cut",
+        "next": [
+          "MCU",
+          "WS"
+        ]
+      },
+      "long": {
+        "size": "MS",
+        "alt": [
+          "WS",
+          "MCU"
+        ],
+        "angle": "eye",
+        "dutch": 0,
+        "push": 0.035,
+        "settle": 0,
+        "punch_on": "keyword",
+        "punch_mag": 0.025,
+        "impact": 0,
+        "shake": 0,
+        "dur": [
+          1.5,
+          4.6
+        ],
+        "transition_out": "cut",
+        "next": [
+          "MCU",
+          "CU"
+        ]
+      },
+      "why": "Physical gags need the whole body and the environment in frame (two people: a two-shot), and the biggest punches (8-35 %) land exactly on the punchline word or SFX. Shake only on the hit itself."
+    },
+    {
+      "beat": "reaction",
+      "short": {
+        "size": "MCU",
+        "alt": [
+          "CU"
+        ],
+        "angle": "eye",
+        "dutch": 0,
+        "push": 0.04,
+        "settle": 0,
+        "punch_on": "every_chunk",
+        "punch_mag": 0.06,
+        "impact": 0,
+        "shake": 0,
+        "dur": [
+          0.4,
+          1.5
+        ],
+        "transition_out": "cut",
+        "next": [
+          "MS",
+          "WS"
+        ]
+      },
+      "long": {
+        "size": "MCU",
+        "alt": [
+          "CU",
+          "MS"
+        ],
+        "angle": "eye",
+        "dutch": 0,
+        "push": 0.035,
+        "settle": 0,
+        "punch_on": "keyword",
+        "punch_mag": 0.03,
+        "impact": 0,
+        "shake": 0,
+        "dur": [
+          1.3,
+          2.9
+        ],
+        "transition_out": "cut",
+        "next": [
+          "MS",
+          "WS"
+        ]
+      },
+      "why": "A face after the gag tells the child how to feel about it, whole head in frame, and it stays short (median 0.87 s) so the cut back to action keeps momentum."
+    },
+    {
+      "beat": "shock",
+      "short": {
+        "size": "CU",
+        "alt": [
+          "ECU",
+          "MCU"
+        ],
+        "angle": "eye",
+        "dutch": 6,
+        "push": 0.015,
+        "settle": 0,
+        "punch_on": "every_chunk",
+        "punch_mag": 0.04,
+        "impact": 0.12,
+        "shake": 0.02,
+        "dur": [
+          0.5,
+          1.05
+        ],
+        "transition_out": "cut",
+        "next": [
+          "MS",
+          "insert"
+        ]
+      },
+      "long": {
+        "size": "CU",
+        "alt": [
+          "ECU",
+          "MS"
+        ],
+        "angle": "eye",
+        "dutch": 5,
+        "push": 0.025,
+        "settle": 0,
+        "punch_on": "keyword",
+        "punch_mag": 0.034,
+        "impact": 0.12,
+        "shake": 0.01,
+        "dur": [
+          0.75,
+          1.5
+        ],
+        "transition_out": "cut",
+        "next": [
+          "MS",
+          "WS"
+        ]
+      },
+      "why": "Screams are the closest, shortest shots, with an impact zoom, a few frames of shake and a dutch roll: panic is the one calm-breaking beat where the frame tilts."
+    },
+    {
+      "beat": "threat",
+      "short": {
+        "size": "WS",
+        "alt": [
+          "MCU",
+          "EWS"
+        ],
+        "angle": "low",
+        "dutch": 0,
+        "push": 0.045,
+        "settle": 0,
+        "punch_on": "every_chunk",
+        "punch_mag": 0.03,
+        "impact": 0.15,
+        "shake": 0.015,
+        "dur": [
+          0.6,
+          3.6
+        ],
+        "transition_out": "cut",
+        "next": [
+          "CU",
+          "MCU"
+        ]
+      },
+      "long": {
+        "size": "WS",
+        "alt": [
+          "EWS",
+          "ECU",
+          "POV"
+        ],
+        "angle": "low",
+        "dutch": 0,
+        "push": 0.02,
+        "settle": 0,
+        "punch_on": "keyword",
+        "punch_mag": 0.032,
+        "impact": 0.1,
+        "shake": 0.01,
+        "dur": [
+          1.9,
+          3.9
+        ],
+        "transition_out": "cut",
+        "next": [
+          "CU",
+          "MS"
+        ]
+      },
+      "why": "Threats are shown as scale: a low WS on the big thing (tower, lava sea, giant) so it towers, or a fast pull-out reveal, then a quick cut to a frightened face."
+    },
+    {
+      "beat": "power",
+      "short": {
+        "size": "MCU",
+        "alt": [
+          "MS",
+          "CU"
+        ],
+        "angle": "low",
+        "dutch": 0,
+        "push": 0.034,
+        "settle": 0,
+        "punch_on": "every_chunk",
+        "punch_mag": 0.023,
+        "impact": 0.1,
+        "shake": 0,
+        "dur": [
+          2.0,
+          2.9
+        ],
+        "transition_out": "cut",
+        "next": [
+          "CU",
+          "MS"
+        ]
+      },
+      "long": {
+        "size": "MCU",
+        "alt": [
+          "CU",
+          "MS"
+        ],
+        "angle": "low",
+        "dutch": 0,
+        "push": 0.025,
+        "settle": 0,
+        "punch_on": "keyword",
+        "punch_mag": 0.037,
+        "impact": 0.1,
+        "shake": 0,
+        "dur": [
+          1.4,
+          3.2
+        ],
+        "transition_out": "cut",
+        "next": [
+          "MS",
+          "insert"
+        ]
+      },
+      "why": "Parents and teachers get the longest-held, centred, low-angle character shots (S1 mom 2.1 s, S8 teacher 2.5 s); the low angle makes them tower over the kid."
+    },
+    {
+      "beat": "sad",
+      "short": {
+        "size": "CU",
+        "alt": [
+          "MCU",
+          "EWS"
+        ],
+        "angle": "high",
+        "angle_k": 0.6,
+        "dutch": 0,
+        "push": 0.04,
+        "settle": 0,
+        "punch_on": "none",
+        "punch_mag": 0,
+        "impact": 0,
+        "shake": 0,
+        "dur": [
+          0.9,
+          2.2
+        ],
+        "transition_out": "cut",
+        "next": [
+          "insert",
+          "CU"
+        ]
+      },
+      "long": {
+        "size": "MCU",
+        "alt": [
+          "CU",
+          "EWS"
+        ],
+        "angle": "high",
+        "angle_k": 0.6,
+        "dutch": 0,
+        "push": 0.03,
+        "settle": 0,
+        "punch_on": "none",
+        "punch_mag": 0,
+        "impact": 0,
+        "shake": 0,
+        "dur": [
+          1.0,
+          5.0
+        ],
+        "transition_out": "cut",
+        "next": [
+          "CU",
+          "MS"
+        ]
+      },
+      "why": "The low point is the one place the camera stops punching: a steady push into a tear-streaked face from slightly above (small), background blurred, where close-ups raise empathy most."
+    },
+    {
+      "beat": "realization",
+      "short": {
+        "size": "MS",
+        "alt": [
+          "MCU",
+          "CU"
+        ],
+        "angle": "eye",
+        "dutch": 0,
+        "push": 0.55,
+        "push_max": 1.9,
+        "settle": 0,
+        "punch_on": "keyword",
+        "punch_mag": 0.09,
+        "impact": 0.1,
+        "shake": 0,
+        "dur": [
+          0.8,
+          1.4
+        ],
+        "transition_out": "cut",
+        "next": [
+          "insert",
+          "WS"
+        ]
+      },
+      "long": {
+        "size": "MCU",
+        "alt": [
+          "CU",
+          "MS"
+        ],
+        "angle": "eye",
+        "dutch": 0,
+        "push": 0.045,
+        "settle": 0,
+        "punch_on": "keyword",
+        "punch_mag": 0.06,
+        "impact": 0.1,
+        "shake": 0,
+        "dur": [
+          1.5,
+          4.9
+        ],
+        "transition_out": "cut",
+        "next": [
+          "insert",
+          "WS"
+        ]
+      },
+      "why": "The idea is a fast in-shot rush from MS to CU (S6 1.91x in 1.1 s, capped at 1.9x and centred on the eyes) with a punch on the trigger word, then an insert of the object that solves it."
+    },
+    {
+      "beat": "triumph",
+      "short": {
+        "size": "MS",
+        "alt": [
+          "WS",
+          "MCU"
+        ],
+        "angle": "low",
+        "dutch": 0,
+        "push": 0.03,
+        "settle": 0,
+        "punch_on": "every_chunk",
+        "punch_mag": 0.032,
+        "impact": 0.1,
+        "shake": 0,
+        "dur": [
+          0.5,
+          2.1
+        ],
+        "transition_out": "cut",
+        "next": [
+          "WS",
+          "MS"
+        ]
+      },
+      "long": {
+        "size": "WS",
+        "alt": [
+          "MS",
+          "EWS"
+        ],
+        "angle": "low",
+        "dutch": 0,
+        "push": 0.043,
+        "settle": 0,
+        "punch_on": "keyword",
+        "punch_mag": 0.037,
+        "impact": 0,
+        "shake": 0,
+        "dur": [
+          2.6,
+          3.5
+        ],
+        "transition_out": "cut",
+        "next": [
+          "MS",
+          "CU"
+        ]
+      },
+      "why": "The win is full-body from below (the hero's win pose towers) on a sunburst, short-cut in shorts, then one longer celebration hold or crowd pull-out to share it."
+    },
+    {
+      "beat": "chase",
+      "short": {
+        "size": "WS",
+        "alt": [
+          "MS"
+        ],
+        "angle": "eye",
+        "angle_game": "high",
+        "dutch": 4,
+        "push": 0.045,
+        "settle": 0,
+        "punch_on": "keyword",
+        "punch_mag": 0.05,
+        "impact": 0,
+        "shake": 0.015,
+        "dur": [
+          1.4,
+          2.3
+        ],
+        "transition_out": "cut",
+        "next": [
+          "CU",
+          "WS"
+        ]
+      },
+      "long": {
+        "size": "WS",
+        "alt": [
+          "MS",
+          "EWS"
+        ],
+        "angle": "eye",
+        "angle_game": "high",
+        "dutch": 0,
+        "push": 0.02,
+        "settle": 0,
+        "punch_on": "keyword",
+        "punch_mag": 0.024,
+        "impact": 0,
+        "shake": 0.01,
+        "dur": [
+          1.4,
+          5.5
+        ],
+        "transition_out": "cut",
+        "next": [
+          "CU",
+          "WS"
+        ]
+      },
+      "why": "Chases track the runner or let him run at the lens; in-game runs look down on the course (L6 obby). Chaos is the other beat where a small dutch roll is allowed (shorts)."
+    },
+    {
+      "beat": "dialogue",
+      "short": {
+        "size": "MS",
+        "single": "MCU",
+        "two_shot": true,
+        "alt": [
+          "MCU",
+          "CU"
+        ],
+        "angle": "eye",
+        "dutch": 0,
+        "push": 0.03,
+        "settle": 0,
+        "punch_on": "every_chunk",
+        "punch_mag": 0.04,
+        "impact": 0,
+        "shake": 0,
+        "dur": [
+          0.8,
+          1.5
+        ],
+        "transition_out": "cut",
+        "next": [
+          "MCU",
+          "MS"
+        ]
+      },
+      "long": {
+        "size": "MS",
+        "single": "MCU",
+        "two_shot": true,
+        "alt": [
+          "MCU",
+          "OTS"
+        ],
+        "angle": "eye",
+        "dutch": 0,
+        "push": 0.019,
+        "settle": 0,
+        "punch_on": "keyword",
+        "punch_mag": 0.031,
+        "impact": 0,
+        "shake": 0,
+        "dur": [
+          2.7,
+          4.6
+        ],
+        "transition_out": "cut",
+        "next": [
+          "MCU",
+          "MS"
+        ]
+      },
+      "why": "Two speakers share a frontal two-shot (on: [a, b] or with: b) so both reactions read at once; a single speaker gets an MCU that faces the lens."
+    },
+    {
+      "beat": "insert",
+      "short": {
+        "size": "insert",
+        "alt": [
+          "POV",
+          "ECU"
+        ],
+        "angle": "eye",
+        "dutch": 0,
+        "push": 0.005,
+        "settle": 0,
+        "punch_on": "keyword",
+        "punch_mag": 0.021,
+        "impact": 0,
+        "shake": 0,
+        "dur": [
+          0.6,
+          1.5
+        ],
+        "transition_out": "cut",
+        "next": [
+          "CU",
+          "MS"
+        ]
+      },
+      "long": {
+        "size": "insert",
+        "alt": [
+          "POV",
+          "ECU"
+        ],
+        "angle": "eye",
+        "dutch": 0,
+        "push": 0.018,
+        "settle": 0,
+        "punch_on": "keyword",
+        "punch_mag": 0.018,
+        "impact": 0,
+        "shake": 0,
+        "dur": [
+          1.0,
+          4.2
+        ],
+        "transition_out": "cut",
+        "next": [
+          "MCU",
+          "MS"
+        ]
+      },
+      "why": "Screens and UI carry every plot fact, so they sit almost still (0.5 %/s) long enough to read, with a small punch on the tap or stamp. A zoom-through into the screen is a per-shot choice."
+    },
+    {
+      "beat": "transformation",
+      "short": {
+        "size": "MS",
+        "alt": [
+          "WS",
+          "CU"
+        ],
+        "angle": "eye",
+        "dutch": 0,
+        "push": 0.015,
+        "settle": 0,
+        "punch_on": "keyword",
+        "punch_mag": 0.029,
+        "impact": 0.1,
+        "shake": 0,
+        "dur": [
+          0.5,
+          4.3
+        ],
+        "transition_out": "poof",
+        "next": [
+          "MS",
+          "CU"
+        ]
+      },
+      "long": {
+        "size": "WS",
+        "alt": [
+          "MS",
+          "EWS"
+        ],
+        "angle": "eye",
+        "dutch": 0,
+        "push": 0.024,
+        "settle": 0,
+        "punch_on": "keyword",
+        "punch_mag": 0.028,
+        "impact": 0,
+        "shake": 0,
+        "dur": [
+          3.0,
+          7.0
+        ],
+        "transition_out": "poof",
+        "next": [
+          "MS",
+          "CU"
+        ]
+      },
+      "why": "Changes happen in place on a held frame (poof, sparkle sweep, set morph) so the before and after share one composition; a poof cloud hides the swap."
+    },
+    {
+      "beat": "cta",
+      "short": {
+        "size": "insert",
+        "alt": [
+          "MS",
+          "CU"
+        ],
+        "angle": "eye",
+        "dutch": 0,
+        "push": 0.0,
+        "settle": 0,
+        "punch_on": "every_chunk",
+        "punch_mag": 0.025,
+        "impact": 0,
+        "shake": 0,
+        "dur": [
+          2.3,
+          3.2
+        ],
+        "transition_out": "cut",
+        "next": [
+          "MS",
+          "CU"
+        ]
+      },
+      "long": {
+        "size": "insert",
+        "alt": [
+          "MS",
+          "CU"
+        ],
+        "angle": "eye",
+        "dutch": 0,
+        "push": 0.008,
+        "settle": 0,
+        "punch_on": "keyword",
+        "punch_mag": 0.036,
+        "impact": 0,
+        "shake": 0,
+        "dur": [
+          3.5,
+          6.4
+        ],
+        "transition_out": "cut",
+        "next": [
+          "MS",
+          "CU"
+        ]
+      },
+      "why": "The subscribe and comment gags hold a near-static frame over a blurred background so the button and keyword read, and the punch lands on the keyword."
+    },
+    {
+      "beat": "loop",
+      "short": {
+        "size": "insert",
+        "alt": [
+          "MS",
+          "WS",
+          "CU"
+        ],
+        "angle": "eye",
+        "dutch": 0,
+        "push": 0.0,
+        "settle": 0,
+        "punch_on": "none",
+        "punch_mag": 0,
+        "impact": 0,
+        "shake": 0,
+        "dur": [
+          0.1,
+          0.28
+        ],
+        "transition_out": "whip",
+        "next": [
+          "CU",
+          "WS"
+        ]
+      },
+      "long": {
+        "size": "insert",
+        "alt": [
+          "MS",
+          "WS",
+          "CU"
+        ],
+        "angle": "eye",
+        "dutch": 0,
+        "push": 0.0,
+        "settle": 0,
+        "punch_on": "none",
+        "punch_mag": 0,
+        "impact": 0,
+        "shake": 0,
+        "dur": [
+          0.1,
+          0.22
+        ],
+        "transition_out": "whip",
+        "next": [
+          "CU",
+          "WS"
+        ]
+      },
+      "why": "The VHS rewind replays earlier shots at 3-6 frames each in reverse and lands on frame 0 (seam difference 2-3/255); a whip may carry into the rewind, nothing else."
+    }
+  ]
+}

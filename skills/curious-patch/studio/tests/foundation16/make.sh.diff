@@ -1,0 +1,37 @@
+--- sealed/engine2/make.sh
++++ repaired/engine2/make.sh
+@@ -80,7 +80,11 @@
+ done_stage DELIVERED "$DIR/deliver/$NAME.mp4"
+ echo "done: $DIR/deliver/$NAME.mp4"
+ }
+-if [ "${2:-}" = approve ]; then final_stages; exit 0; fi
++if [ "${2:-}" = approve ]; then
++  python3 "$E2/tools/lock_check.py" verify --quiet || exit 1
++  final_stages
++  exit 0
++fi
+ 
+ # ---------- prepare: copy the canonical engine, fonts and cast; record their hashes ----------
+ CUR=prepare
+@@ -95,8 +99,11 @@
+ # V11: protected foundations (../LOCK.json). A production build stops on an unsealed change; a diagnostic build reports it.
+ if [ "$MODE" = diagnostic ]; then python3 "$E2/tools/lock_check.py" verify --quiet --warn || true
+ else python3 "$E2/tools/lock_check.py" verify --quiet || fail "a protected file changed without a sealed fix (python3 engine2/tools/lock_check.py status)"; fi
+-ENGINE_FILES="core.js palette.js motion.js physics.js acting.js cam.js light.js fx.js props.js creatures.js ui.js recipes.js direct.js camdir.js stage.js comp.js dress.js index.html"
++ENGINE_FILES="core.js palette.js char_views.js motion_life.js motion.js physics.js acting.js cam.js light.js fx.js props.js creatures.js ui.js recipes.js direct.js camdir.js stage.js comp.js dress.js index.html"
+ for f in $ENGINE_FILES; do cp "$E2/web/$f" web/; done
++# V12: the dress layer files exist from the first page load (written for real in the compile stage)
++[ -f web/dress_data.js ] || echo 'window.DRESS = null;' > web/dress_data.js
++[ -f web/dress_pre.js ] || : > web/dress_pre.js
+ cp "$E2/web/"sets_*.js web/
+ cp "$CP/cast/cast.js" web/cast.js
+ mkdir -p web/fonts; cp "$CP/assets/fonts/"*.ttf web/fonts/
+@@ -189,7 +196,7 @@
+ # DRESS=keep keeps a web/dress_data.js written by hand-run direction_pass.py (a silent animatic folder, a test)
+ if [ "${DRESS:-}" = keep ] && [ -f web/dress_data.js ]; then echo "== dress: keeping web/dress_data.js"
+ elif [ "$V11" = 1 ] && [ "${DRESS:-1}" != 0 ]; then python3 "$E2/tools/direction_pass.py" "$DIR" || fail "direction pass failed"
+-else echo 'window.DRESS = null;' > web/dress_data.js; fi
++else echo 'window.DRESS = null;' > web/dress_data.js; : > web/dress_pre.js; fi
+ node "$E2/tools/render.js" probe > audio/probe.json || fail "probe failed: the page did not compile"
+ cat audio/probe.json
+ echo "== sound cues"; node "$E2/tools/render.js" cues || fail "cues: the page did not load (see the errors above)"

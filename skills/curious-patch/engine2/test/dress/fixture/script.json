@@ -1,0 +1,161 @@
+[
+ {
+  "id": "L001",
+  "who": "pip",
+  "text": "What if every snack I steal... comes alive?",
+  "emotion": "conspiratorial whisper turning to wonder"
+ },
+ {
+  "id": "L002",
+  "who": "cracker_critter",
+  "kind": "creature",
+  "text": "(tiny startled squeak, then a giggle as it runs)",
+  "emotion": "startled, then gleeful",
+  "event": "squeak",
+  "caption": "EEP!"
+ },
+ {
+  "id": "L003",
+  "who": "mom",
+  "text": "Pip! No snacks before dinner!",
+  "emotion": "calm, firm, from the next room"
+ },
+ {
+  "id": "L004",
+  "who": "narrator",
+  "kind": "nonverbal",
+  "text": "(Pip's stomach: a long, gurgly growl)",
+  "emotion": "comic hunger",
+  "event": "growl",
+  "caption": "GRRRMBLE!"
+ },
+ {
+  "id": "L005",
+  "who": "mina",
+  "text": "Want a strawberry?",
+  "emotion": "sweet, offering"
+ },
+ {
+  "id": "L006",
+  "who": "pip",
+  "text": "Nah. Sneaky snacks taste better.",
+  "emotion": "smug, whispered"
+ },
+ {
+  "id": "L007",
+  "who": "pip",
+  "text": "Popcorn can't run away.",
+  "emotion": "confident kid logic"
+ },
+ {
+  "id": "L008",
+  "who": "popcorn_peeps",
+  "kind": "creature",
+  "text": "(a chorus of tiny, excited peeps)",
+  "emotion": "excited, many voices",
+  "event": "peeps",
+  "caption": "PEEP PEEP!"
+ },
+ {
+  "id": "L009",
+  "who": "mina",
+  "text": "Pip... your snacks have faces!",
+  "emotion": "amazed, a little scared"
+ },
+ {
+  "id": "L010",
+  "who": "pip",
+  "text": "One bite of Dad's sandwich. Then I stop.",
+  "emotion": "desperate bargaining"
+ },
+ {
+  "id": "L011",
+  "who": "tower_sandwich",
+  "kind": "creature",
+  "text": "(a deep, slow, sleepy yawn)",
+  "emotion": "big, sleepy, unbothered",
+  "event": "yawn",
+  "caption": "YAAAWN"
+ },
+ {
+  "id": "L012",
+  "who": "pip",
+  "text": "No, no, no! Not that way!",
+  "emotion": "panic, chasing"
+ },
+ {
+  "id": "L013",
+  "who": "dad",
+  "text": "Ha! Fast food!",
+  "emotion": "delighted with his own pun"
+ },
+ {
+  "id": "L014",
+  "who": "dad",
+  "kind": "nonverbal",
+  "text": "(big proud laugh at his own joke)",
+  "emotion": "proud",
+  "event": "laugh",
+  "caption": "HA HA HA!"
+ },
+ {
+  "id": "L015",
+  "who": "mom",
+  "text": "Pip. Why is Dad's sandwich walking?",
+  "emotion": "deadpan"
+ },
+ {
+  "id": "L016",
+  "who": "pip",
+  "text": "I stole it. And the popcorn. And a cracker.",
+  "emotion": "guilty, honest"
+ },
+ {
+  "id": "L017",
+  "who": "narrator",
+  "kind": "nonverbal",
+  "text": "(Pip's stomach: an even louder growl)",
+  "emotion": "comic hunger, bigger",
+  "event": "growl",
+  "caption": "GRRRRRMBLE!"
+ },
+ {
+  "id": "L018",
+  "who": "mina",
+  "text": "Still want a strawberry?",
+  "emotion": "kind, a small smile"
+ },
+ {
+  "id": "L019",
+  "who": "pip",
+  "text": "Yes, please.",
+  "emotion": "humble, grateful"
+ },
+ {
+  "id": "L020",
+  "who": "pip",
+  "text": "It's just a strawberry!",
+  "emotion": "relieved delight"
+ },
+ {
+  "id": "L021",
+  "who": "pip",
+  "text": "Shared snacks taste better.",
+  "emotion": "warm, mouth half full"
+ },
+ {
+  "id": "L022",
+  "who": "strawberry_critter",
+  "kind": "creature",
+  "text": "(tiny surprised squeak)",
+  "emotion": "surprised",
+  "event": "squeak",
+  "caption": "EEP!"
+ },
+ {
+  "id": "L023",
+  "who": "pip",
+  "text": "Button! You stole it!",
+  "emotion": "gleeful outrage"
+ }
+]

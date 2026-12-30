@@ -1,0 +1,19 @@
+[
+ {"who": "pip", "text": "Ew... a dirty sock."},
+ {"who": "pip", "text": "Two points!"},
+ {"who": "mom", "text": "Pip. Whose sock is this?"},
+ {"who": "pip", "text": "Not... mine?"},
+ {"who": "pip", "text": "Bed launch in three, two..."},
+ {"who": "pip", "text": "Ow."},
+ {"who": "pip", "text": "Whoa, whoa, whoa!"},
+ {"who": "pip", "text": "Made it."},
+ {"who": "mina", "text": "The floor is lava! Only the golden sock can touch it."},
+ {"who": "pip", "text": "Hot, hot, hot!"},
+ {"who": "pip", "text": "Wait. Is that a GOLDEN sock?"},
+ {"who": "pip", "text": "I'm late, I'm late, I'm late!"},
+ {"who": "pip", "text": "I can explain. It's, um, a science project?"},
+ {"who": "dad", "text": "Stand back. This basket is no match for Dad."},
+ {"who": "dad", "text": "Nobody saw that."},
+ {"who": "mina", "text": "Hey, Pip... the floor is LAVA."},
+ {"who": "pip", "text": "Wait, what?!"}
+]

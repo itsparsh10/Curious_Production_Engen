@@ -1,0 +1,26 @@
+line,id,speaker,voice,text,kind,event,caption,emotion,intention,emphasis,tags,pause_after,action,pronounce,file
+0,L001,pip,,What if Nana's game controller could pause real life?,speech,,,curious,,,,0.0,,,L001_pip.wav
+1,L002,nana,,"Press start, sweetie. Grandma's got this one.",speech,,,"proud, playful",,,,0.0,,,L002_nana.wav
+2,L003,narrator,,Day one. The kitchen.,speech,,,storyteller,,,,0.0,,,L003_narrator.wav
+3,L004,narrator,,"(the milk freezes mid-spill, hanging in the air)",nonverbal,,PAUSE!,comic,,,,0.0,,,L004_narrator.wav
+4,L005,pip,,Nana! You paused the milk in the air!,speech,,,amazed,,,,0.0,,,L005_pip.wav
+5,L006,nana,,And saved the floor. Speedrun.,speech,,,smug,,,,0.0,,,L006_nana.wav
+6,L007,narrator,,Day two. The street. The rain.,speech,,,storyteller,,,,0.0,,,L007_narrator.wav
+7,L008,pip,,"The raindrops are just hanging there, like glitter!",speech,,,delight,,,,0.0,,,L008_pip.wav
+8,L009,nana,,Umbrellas are for beginners.,speech,,,smug,,,,0.0,,,L009_nana.wav
+9,L010,narrator,,Day three. The backyard. Pause the bee.,speech,,,storyteller,,,,0.0,,,L010_narrator.wav
+10,L011,mina,,The bee is stuck in the air! It's waving!,speech,,,"amazed, a little scared",,,,0.0,,,L011_mina.wav
+11,L012,nana,,Bees can wait. Lemonade can't.,speech,,,proud,,,,0.0,,,L012_nana.wav
+12,L013,narrator,,Day four. Pip's class. Pop quiz.,speech,,,storyteller,,,,0.0,,,L013_narrator.wav
+13,L014,pip,,Nana paused the quiz! I have forever to finish!,speech,,,"excited, greedy",,,,0.0,,,L014_pip.wav
+14,L015,pip,,Everyone who subscribes gets one free pause!,speech,,,"excited, to the camera",,,,0.0,,,L015_pip.wav
+15,L016,narrator,,Day five. Movie night. Bean finds the controller.,speech,,,"storyteller, building",,,,0.0,,,L016_narrator.wav
+16,L017,narrator,,"(a tiny click, and Nana freezes mid-dance)",nonverbal,,CLICK!,comic,,,,0.0,,,L017_narrator.wav
+17,L018,pip,,Bean paused Nana! Mid-dance!,speech,,,panic,,,,0.0,,,L018_pip.wav
+18,L019,mina,,"Bean, press it again! Gently, please!",speech,,,worried,,,,0.0,,,L019_mina.wav
+19,L020,pip,,"Nana, blink twice if you can hear us!",speech,,,"worried, kind",,,,0.0,,,L020_pip.wav
+20,L021,narrator,,(Bean presses every button at once),nonverbal,,BEEP BOOP!,comic,,,,0.0,,,L021_narrator.wav
+21,L022,nana,,Pause is fun. Hugs are better unpaused.,speech,,,warm,,,,0.0,,,L022_nana.wav
+22,L023,mom,,"Group hug, everybody. No pausing allowed.",speech,,,warm,,,,0.0,,,L023_mom.wav
+23,L024,pip,,Comment PAUSE if you'd pause your homework!,speech,,,"excited, to the camera",,,,0.0,,,L024_pip.wav
+24,L025,narrator,,(Bean presses rewind... and everyone walks backwards),nonverbal,,REWIND!,comic,,,,0.0,,,L025_narrator.wav

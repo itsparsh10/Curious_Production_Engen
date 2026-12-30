@@ -1,0 +1,503 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Curious Patch production plan (cp-plan/11)",
+ "type": "object",
+ "required": [
+  "schema",
+  "episode",
+  "premise",
+  "objective",
+  "scenes",
+  "requirements"
+ ],
+ "properties": {
+  "schema": {
+   "const": "cp-plan/11"
+  },
+  "episode": {
+   "type": "object",
+   "required": [
+    "title",
+    "format"
+   ],
+   "properties": {
+    "id": {
+     "type": "string"
+    },
+    "title": {
+     "type": "string"
+    },
+    "format": {
+     "enum": [
+      "short",
+      "long"
+     ]
+    },
+    "target_s": {
+     "type": "number"
+    },
+    "look": {
+     "enum": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    "script_revision": {
+     "type": "string"
+    },
+    "voice": {
+     "type": "object",
+     "properties": {
+      "mode": {
+       "enum": [
+        "pending",
+        "external",
+        "kokoro",
+        "none"
+       ]
+      },
+      "revision": {
+       "type": "string"
+      }
+     }
+    }
+   }
+  },
+  "premise": {
+   "type": "string"
+  },
+  "objective": {
+   "type": "string"
+  },
+  "stakes": {
+   "type": "string"
+  },
+  "concept": {
+   "type": "object",
+   "properties": {
+    "selected": {
+     "type": "string"
+    },
+    "reasons": {
+     "type": "string"
+    },
+    "alternatives": {
+     "type": "array"
+    },
+    "visual_brief": {
+     "type": "object"
+    },
+    "recurring_motifs": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "rules": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "rule"
+    ],
+    "properties": {
+     "rule": {
+      "type": "string"
+     },
+     "established_in": {
+      "type": "string"
+     },
+     "shown_by": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "script": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "line"
+    ],
+    "properties": {
+     "line": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "id": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "assets": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "kind"
+    ],
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "kind": {
+      "enum": [
+       "prop",
+       "creature",
+       "set",
+       "ui",
+       "fx",
+       "graphic",
+       "light"
+      ]
+     },
+     "status": {
+      "enum": [
+       "planned",
+       "built",
+       "tested"
+      ]
+     }
+    }
+   }
+  },
+  "requirements": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "event",
+     "importance",
+     "resolution"
+    ],
+    "properties": {
+     "importance": {
+      "enum": [
+       "critical",
+       "major",
+       "minor"
+      ]
+     },
+     "resolution": {
+      "enum": [
+       "existing",
+       "combination",
+       "episode_asset",
+       "episode_choreography",
+       "engine_extension",
+       "blocker"
+      ]
+     },
+     "uses": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     }
+    }
+   }
+  },
+  "scenes": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "location",
+     "beats"
+    ],
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "dur": {
+      "type": "number"
+     },
+     "location": {
+      "type": "string"
+     },
+     "beats": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "id",
+        "what"
+       ],
+       "properties": {
+        "id": {
+         "type": "string"
+        },
+        "what": {
+         "type": "string"
+        },
+        "line": {
+         "type": "integer"
+        },
+        "camera": {
+         "type": [
+          "object",
+          "string"
+         ]
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "verification": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "story": {
+   "type": "object",
+   "description": "V12 Phase 5 story engine (engine2/tools/story_check.py). structure days = the competitor engine; free = our own shapes.",
+   "required": [
+    "structure",
+    "rule"
+   ],
+   "properties": {
+    "structure": {
+     "enum": [
+      "days",
+      "free"
+     ]
+    },
+    "rule": {
+     "type": "object",
+     "required": [
+      "line"
+     ],
+     "properties": {
+      "line": {
+       "type": "integer"
+      },
+      "text": {
+       "type": "string"
+      }
+     }
+    },
+    "days": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "day",
+       "line",
+       "location"
+      ],
+      "properties": {
+       "day": {
+        "type": "integer"
+       },
+       "line": {
+        "type": "integer"
+       },
+       "location": {
+        "type": "string"
+       },
+       "gag": {
+        "type": "string"
+       },
+       "escalates": {
+        "type": "string"
+       },
+       "sub": {
+        "type": "string"
+       }
+      }
+     }
+    },
+    "twist": {
+     "type": "object",
+     "required": [
+      "line"
+     ],
+     "properties": {
+      "line": {
+       "type": "integer"
+      },
+      "reverses": {
+       "type": "string"
+      }
+     }
+    },
+    "warm": {
+     "type": "object",
+     "required": [
+      "line"
+     ],
+     "properties": {
+      "line": {
+       "type": "integer",
+       "minimum": 0
+      }
+     }
+    },
+    "button": {
+     "type": "object",
+     "required": [
+      "line"
+     ],
+     "properties": {
+      "line": {
+       "type": "integer",
+       "minimum": 0
+      }
+     }
+    },
+    "turn": {
+     "type": "object",
+     "required": [
+      "line"
+     ],
+     "properties": {
+      "line": {
+       "type": "integer",
+       "minimum": 0
+      }
+     }
+    },
+    "payoff": {
+     "type": "object",
+     "required": [
+      "line"
+     ],
+     "properties": {
+      "line": {
+       "type": "integer",
+       "minimum": 0
+      }
+     }
+    },
+    "midroll": {
+     "type": "object",
+     "required": [
+      "line"
+     ],
+     "properties": {
+      "line": {
+       "type": "integer"
+      },
+      "reward": {
+       "type": "string"
+      },
+      "label": {
+       "type": "string"
+      },
+      "done": {
+       "type": "string"
+      },
+      "dur": {
+       "type": "number"
+      }
+     }
+    },
+    "cta": {
+     "type": "object",
+     "required": [
+      "line",
+      "word"
+     ],
+     "properties": {
+      "line": {
+       "type": "integer"
+      },
+      "word": {
+       "type": "string"
+      },
+      "dur": {
+       "type": "number"
+      },
+      "comments": {
+       "type": "array"
+      }
+     }
+    },
+    "escalations": {
+     "type": "array",
+     "items": {
+      "type": "integer"
+     }
+    },
+    "kickers": {
+     "type": "array",
+     "items": {
+      "type": "integer"
+     }
+    },
+    "plants": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "line",
+       "payoff_line"
+      ],
+      "properties": {
+       "what": {
+        "type": "string"
+       },
+       "line": {
+        "type": "integer"
+       },
+       "payoff_line": {
+        "type": "integer"
+       }
+      }
+     }
+    },
+    "catchphrase": {
+     "type": "string"
+    },
+    "list_montage": {
+     "type": "object"
+    },
+    "silence_gag": {
+     "type": "object",
+     "required": [
+      "line"
+     ],
+     "properties": {
+      "line": {
+       "type": "integer",
+       "minimum": 0
+      }
+     }
+    },
+    "twist_recolour": {
+     "type": "object",
+     "properties": {
+      "line": {
+       "type": "integer"
+      },
+      "look": {
+       "type": "string"
+      }
+     }
+    },
+    "ending": {
+     "type": "object",
+     "properties": {
+      "rewind": {}
+     }
+    }
+   }
+  },
+  "dress": {
+   "type": "object",
+   "description": "V12 Phases 2-4 direction pass options (engine2/tools/direction_pass.py): counter, symbols, extremes, life, energy, reframes, rewind, days, subscribe, cta, extra_words, auto."
+  }
+ }
+}

@@ -1,0 +1,3211 @@
+{
+ "summary": {
+  "shots": 63,
+  "concurrency_median": 2.0,
+  "frozen_body_share": 0.02531645569620253,
+  "face_change_share": 0.4810126582278481,
+  "listeners_looking": 0.8,
+  "foot_slide_frames": 0,
+  "repeated_performances": 0,
+  "star_eye_shots": {},
+  "camera_tilted_shots": 0,
+  "max_close_tilt_deg": 1.9881635491039567,
+  "defect_shots": 0
+ },
+ "shots": [
+  {
+   "shot": 0,
+   "card": "c01",
+   "template": "full_body",
+   "t0": 0,
+   "t1": 0.9386666666666666,
+   "dur": 0.9386666666666666,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "pip": {
+     "parts_moving_median": 2.0,
+     "parts_moving_max": 4,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "head",
+      "mouth",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 0,
+     "faces": [
+      "scheme"
+     ],
+     "max_tilt": 0.055,
+     "max_lean": 0.045,
+     "arm_range": 0.8238,
+     "torso_range": 0.08,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      420,
+      644.7,
+      273
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 2.0
+  },
+  {
+   "shot": 1,
+   "card": "c02",
+   "template": "group",
+   "t0": 0.9386666666666666,
+   "t1": 1.6866666666666665,
+   "dur": 0.7479999999999999,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "dad": {
+     "parts_moving_median": 0.0,
+     "parts_moving_max": 4,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "head",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 0,
+     "faces": [
+      "guilty"
+     ],
+     "max_tilt": 0.055,
+     "max_lean": 0.035,
+     "arm_range": 0.8291999999999999,
+     "torso_range": 0.038900000000000004,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": 0.0,
+     "screen_face": [
+      420.5,
+      1215.2,
+      138.4
+     ]
+    },
+    "leo": {
+     "parts_moving_median": 0.0,
+     "parts_moving_max": 4,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "head",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 0,
+     "faces": [
+      "mischief"
+     ],
+     "max_tilt": 0.055,
+     "max_lean": 0.035,
+     "arm_range": 0.8291999999999999,
+     "torso_range": 0.028600000000000004,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": 0.0,
+     "screen_face": [
+      668.9,
+      1254.6,
+      125.1
+     ]
+    },
+    "mina": {
+     "parts_moving_median": 1.0,
+     "parts_moving_max": 4,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "head",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 0,
+     "faces": [
+      "smile"
+     ],
+     "max_tilt": 0.055,
+     "max_lean": 0.035,
+     "arm_range": 0.8291999999999999,
+     "torso_range": 0.025900000000000003,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": 0.0,
+     "screen_face": [
+      917.3,
+      1306,
+      109.1
+     ]
+    },
+    "mom": {
+     "parts_moving_median": 2.0,
+     "parts_moving_max": 4,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "head",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 0,
+     "faces": [
+      "nervous"
+     ],
+     "max_tilt": 0.0743,
+     "max_lean": 0.1004,
+     "arm_range": 0.8291999999999999,
+     "torso_range": 0.1403,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      172,
+      1238.6,
+      133.1
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 2.0
+  },
+  {
+   "shot": 2,
+   "card": "c03",
+   "template": "mcu",
+   "t0": 1.6866666666666665,
+   "t1": 2.2096666666666667,
+   "dur": 0.5230000000000001,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "pip": {
+     "parts_moving_median": 3.0,
+     "parts_moving_max": 4,
+     "active_parts": [
+      "arms",
+      "face",
+      "head",
+      "mouth",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 1,
+     "faces": [
+      "shock",
+      "grin"
+     ],
+     "max_tilt": 0.02,
+     "max_lean": 0.0521,
+     "arm_range": 3.032,
+     "torso_range": 0.09559999999999999,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      292,
+      666.9,
+      416.2
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 3.0
+  },
+  {
+   "shot": 3,
+   "card": "c03b",
+   "template": "insert_object",
+   "t0": 2.2096666666666667,
+   "t1": 3.0316666666666667,
+   "dur": 0.8220000000000001,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {},
+   "defects": [],
+   "concurrency": 0
+  },
+  {
+   "shot": 4,
+   "card": "c04",
+   "template": "two_shot",
+   "t0": 3.0316666666666667,
+   "t1": 4.302666666666667,
+   "dur": 1.2710000000000004,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "dad": {
+     "parts_moving_median": 1.0,
+     "parts_moving_max": 4,
+     "active_parts": [
+      "eyes",
+      "face",
+      "head",
+      "root",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 1,
+     "faces": [
+      "proud",
+      "x:74"
+     ],
+     "max_tilt": 0.0857,
+     "max_lean": 0.1351,
+     "arm_range": 0.06180000000000001,
+     "torso_range": 0.20650000000000002,
+     "root_range": 34,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": 1.0,
+     "screen_face": [
+      838.5,
+      729.2,
+      249.2
+     ]
+    },
+    "pip": {
+     "parts_moving_median": 2.0,
+     "parts_moving_max": 3,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "head",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 0,
+     "faces": [
+      "mischief"
+     ],
+     "max_tilt": 0.0948,
+     "max_lean": 0.0975,
+     "arm_range": 2.3253000000000004,
+     "torso_range": 0.1304,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 0.8205128205128205,
+     "looks_at_subject": null,
+     "screen_face": [
+      308.8,
+      800.1,
+      225.3
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 2.0
+  },
+  {
+   "shot": 5,
+   "card": "c05",
+   "template": "giant_face",
+   "t0": 4.302666666666667,
+   "t1": 4.975666666666667,
+   "dur": 0.673,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "pip": {
+     "parts_moving_median": 0.0,
+     "parts_moving_max": 2,
+     "active_parts": [
+      "face",
+      "head",
+      "torso"
+     ],
+     "frozen_body": true,
+     "face_changes": 1,
+     "faces": [
+      "determined",
+      "x:58"
+     ],
+     "max_tilt": 0.02,
+     "max_lean": 0.0068,
+     "arm_range": 0.066,
+     "torso_range": 0.0106,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      534.8,
+      760.9,
+      818.7
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 0.0
+  },
+  {
+   "shot": 6,
+   "card": "c06",
+   "template": "two_shot",
+   "t0": 4.975666666666667,
+   "t1": 6.321666666666667,
+   "dur": 1.346,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "mina": {
+     "parts_moving_median": 1.0,
+     "parts_moving_max": 4,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "head",
+      "mouth",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 0,
+     "faces": [
+      "smile"
+     ],
+     "max_tilt": 0.055,
+     "max_lean": 0.0192,
+     "arm_range": 1.9041000000000001,
+     "torso_range": 0.015,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 1.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      226.4,
+      775.1,
+      193.7
+     ]
+    },
+    "pip": {
+     "parts_moving_median": 0.0,
+     "parts_moving_max": 4,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "face",
+      "head",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 1,
+     "faces": [
+      "smug",
+      "happy"
+     ],
+     "max_tilt": 0.055,
+     "max_lean": 0.035,
+     "arm_range": 0.1948,
+     "torso_range": 0.07,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": 1.0,
+     "screen_face": [
+      872.2,
+      683.7,
+      222.1
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 1.0
+  },
+  {
+   "shot": 7,
+   "card": "c07",
+   "template": "mcu",
+   "t0": 6.321666666666667,
+   "t1": 6.994666666666666,
+   "dur": 0.6729999999999992,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "mina": {
+     "parts_moving_median": 1.0,
+     "parts_moving_max": 4,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "face",
+      "head",
+      "mouth",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 1,
+     "faces": [
+      "smile",
+      "love"
+     ],
+     "max_tilt": 0.02,
+     "max_lean": 0.01,
+     "arm_range": 1.3719,
+     "torso_range": 0.02,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 1.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      543.9,
+      664.5,
+      226.5
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 1.0
+  },
+  {
+   "shot": 8,
+   "card": "c08",
+   "template": "two_shot",
+   "t0": 6.994666666666666,
+   "t1": 7.443666666666667,
+   "dur": 0.44900000000000073,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "mina": {
+     "parts_moving_median": 3.0,
+     "parts_moving_max": 5,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "head",
+      "mouth",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 0,
+     "faces": [
+      "smile"
+     ],
+     "max_tilt": 0.055,
+     "max_lean": 0.035,
+     "arm_range": 1.4988,
+     "torso_range": 0.0675,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 1.0,
+     "looks_at_subject": 1.0,
+     "screen_face": [
+      218.9,
+      777.7,
+      190.3
+     ]
+    },
+    "pip": {
+     "parts_moving_median": 1.0,
+     "parts_moving_max": 4,
+     "active_parts": [
+      "arms",
+      "head",
+      "mouth",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 0,
+     "faces": [
+      "smug"
+     ],
+     "max_tilt": 0.055,
+     "max_lean": 0.035,
+     "arm_range": 0.34909999999999997,
+     "torso_range": 0.023,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      853.3,
+      688,
+      218.2
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 3.0
+  },
+  {
+   "shot": 9,
+   "card": "c08b",
+   "template": "insert_object",
+   "t0": 7.443666666666667,
+   "t1": 8.265666666666666,
+   "dur": 0.8219999999999992,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "mina": {
+     "parts_moving_median": 2.0,
+     "parts_moving_max": 3,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "head",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 0,
+     "faces": [
+      "sad"
+     ],
+     "max_tilt": 0.055,
+     "max_lean": 0.035,
+     "arm_range": 1.3723,
+     "torso_range": 0.0539,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 1.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      -250.6,
+      738.7,
+      532.7
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 2.0
+  },
+  {
+   "shot": 10,
+   "card": "c09",
+   "template": "face_cu",
+   "t0": 8.265666666666666,
+   "t1": 9.162666666666667,
+   "dur": 0.8970000000000002,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "mina": {
+     "parts_moving_median": 0.0,
+     "parts_moving_max": 3,
+     "active_parts": [
+      "arms",
+      "face",
+      "head",
+      "torso"
+     ],
+     "frozen_body": true,
+     "face_changes": 1,
+     "faces": [
+      "sad",
+      "cry"
+     ],
+     "max_tilt": 0.02,
+     "max_lean": 0.01,
+     "arm_range": 0.15569999999999998,
+     "torso_range": 0.02,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      545.3,
+      736.7,
+      611.4
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 0.0
+  },
+  {
+   "shot": 11,
+   "card": "c10",
+   "template": "wide_establish",
+   "t0": 9.162666666666667,
+   "t1": 9.985666666666667,
+   "dur": 0.8230000000000004,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "dad": {
+     "parts_moving_median": 2.0,
+     "parts_moving_max": 3,
+     "active_parts": [
+      "arms",
+      "head",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 0,
+     "faces": [
+      "laugh"
+     ],
+     "max_tilt": 0.0966,
+     "max_lean": 0.0939,
+     "arm_range": 2.2839,
+     "torso_range": 0.1296,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 1.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      492,
+      986.9,
+      235.5
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 2.0
+  },
+  {
+   "shot": 12,
+   "card": "c11",
+   "template": "ms",
+   "t0": 9.985666666666667,
+   "t1": 10.433666666666667,
+   "dur": 0.4480000000000004,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "dad": {
+     "parts_moving_median": 3.0,
+     "parts_moving_max": 3,
+     "active_parts": [
+      "arms",
+      "head",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 0,
+     "faces": [
+      "grin"
+     ],
+     "max_tilt": 0.101,
+     "max_lean": 0.095,
+     "arm_range": 2.2333,
+     "torso_range": 0.1398,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 1.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      542.4,
+      706.2,
+      262.4
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 3.0
+  },
+  {
+   "shot": 13,
+   "card": "c11b",
+   "template": "insert_object",
+   "t0": 10.433666666666667,
+   "t1": 10.957666666666666,
+   "dur": 0.5239999999999991,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "dad": {
+     "parts_moving_median": 1.0,
+     "parts_moving_max": 3,
+     "active_parts": [
+      "arms",
+      "head",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 0,
+     "faces": [
+      "grin"
+     ],
+     "max_tilt": 0.055,
+     "max_lean": 0.035,
+     "arm_range": 1.6488999999999998,
+     "torso_range": 0.014499999999999999,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 1.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      -335.9,
+      1074.6,
+      675.2
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 1.0
+  },
+  {
+   "shot": 14,
+   "card": "c12",
+   "template": "two_shot",
+   "t0": 10.957666666666666,
+   "t1": 12.602666666666666,
+   "dur": 1.6449999999999996,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "dad": {
+     "parts_moving_median": 1.0,
+     "parts_moving_max": 5,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "face",
+      "head",
+      "root",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 1,
+     "faces": [
+      "happy",
+      "x:74"
+     ],
+     "max_tilt": 0.0896,
+     "max_lean": 0.1186,
+     "arm_range": 1.4248,
+     "torso_range": 0.2246,
+     "root_range": 40.80000000000001,
+     "foot_slide_frames": 0,
+     "holds_object": 0.1,
+     "looks_at_subject": 1.0,
+     "screen_face": [
+      178.9,
+      683.2,
+      237.9
+     ]
+    },
+    "pip": {
+     "parts_moving_median": 1.0,
+     "parts_moving_max": 4,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "head",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 0,
+     "faces": [
+      "mischief"
+     ],
+     "max_tilt": 0.0594,
+     "max_lean": 0.0812,
+     "arm_range": 2.1237000000000004,
+     "torso_range": 0.1305,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 0.9,
+     "looks_at_subject": null,
+     "screen_face": [
+      842.3,
+      750.9,
+      215
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 1.0
+  },
+  {
+   "shot": 15,
+   "card": "c13",
+   "template": "two_shot",
+   "t0": 12.602666666666666,
+   "t1": 15.069666666666667,
+   "dur": 2.4670000000000005,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "dad": {
+     "parts_moving_median": 2.0,
+     "parts_moving_max": 5,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "face",
+      "head",
+      "mouth",
+      "root",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 1,
+     "faces": [
+      "mischief",
+      "dizzy"
+     ],
+     "max_tilt": 0.0769,
+     "max_lean": 0.2078,
+     "arm_range": 0.16280000000000006,
+     "torso_range": 0.2248,
+     "root_range": 108,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      257,
+      712,
+      249.2
+     ]
+    },
+    "pip": {
+     "parts_moving_median": 0.0,
+     "parts_moving_max": 4,
+     "active_parts": [
+      "eyes",
+      "face",
+      "head",
+      "root",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 1,
+     "faces": [
+      "smug",
+      "x:87"
+     ],
+     "max_tilt": 0.055,
+     "max_lean": 0.035,
+     "arm_range": 0.0,
+     "torso_range": 0.0519,
+     "root_range": 20.800000000000182,
+     "foot_slide_frames": 0,
+     "holds_object": 1.0,
+     "looks_at_subject": 1.0,
+     "screen_face": [
+      792.3,
+      782.9,
+      225.3
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 2.0
+  },
+  {
+   "shot": 16,
+   "card": "c14",
+   "template": "ms",
+   "t0": 15.069666666666667,
+   "t1": 15.667666666666667,
+   "dur": 0.5980000000000008,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "pip": {
+     "parts_moving_median": 3.0,
+     "parts_moving_max": 5,
+     "active_parts": [
+      "arms",
+      "head",
+      "mouth",
+      "root",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 0,
+     "faces": [
+      "laugh"
+     ],
+     "max_tilt": 0.0961,
+     "max_lean": 0.0925,
+     "arm_range": 0.21439999999999992,
+     "torso_range": 0.1315,
+     "root_range": 13.399999999999864,
+     "foot_slide_frames": 0,
+     "holds_object": 1.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      543.7,
+      681.9,
+      258
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 3.0
+  },
+  {
+   "shot": 17,
+   "card": "c15",
+   "template": "giant_face",
+   "t0": 15.667666666666667,
+   "t1": 16.564666666666664,
+   "dur": 0.8969999999999967,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "pip": {
+     "parts_moving_median": 1.0,
+     "parts_moving_max": 4,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "face",
+      "head",
+      "mouth",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 1,
+     "faces": [
+      "grin",
+      "x:87"
+     ],
+     "max_tilt": 0.02,
+     "max_lean": 0.01,
+     "arm_range": 0.29700000000000004,
+     "torso_range": 0.0177,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      545.8,
+      759.7,
+      824.3
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 1.0
+  },
+  {
+   "shot": 18,
+   "card": "c16",
+   "template": "wide_establish",
+   "t0": 16.564666666666664,
+   "t1": 17.312666666666665,
+   "dur": 0.7480000000000011,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "mom": {
+     "parts_moving_median": 2.0,
+     "parts_moving_max": 4,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "head",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 0,
+     "faces": [
+      "smile"
+     ],
+     "max_tilt": 0.0923,
+     "max_lean": 0.1021,
+     "arm_range": 2.346,
+     "torso_range": 0.1303,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 1.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      488,
+      990.7,
+      241.3
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 2.0
+  },
+  {
+   "shot": 19,
+   "card": "c17",
+   "template": "ms",
+   "t0": 17.312666666666665,
+   "t1": 17.78,
+   "dur": 0.46733333333333604,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "mom": {
+     "parts_moving_median": 3.0,
+     "parts_moving_max": 3,
+     "active_parts": [
+      "arms",
+      "face",
+      "head",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 1,
+     "faces": [
+      "smile",
+      "happy"
+     ],
+     "max_tilt": 0.0999,
+     "max_lean": 0.0905,
+     "arm_range": 2.0220000000000002,
+     "torso_range": 0.1387,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 1.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      542.5,
+      706.2,
+      262.5
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 3.0
+  },
+  {
+   "shot": 20,
+   "card": "c17b",
+   "template": "insert_object",
+   "t0": 17.78,
+   "t1": 18.433666666666664,
+   "dur": 0.6536666666666626,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "mom": {
+     "parts_moving_median": 0.0,
+     "parts_moving_max": 3,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "head",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 0,
+     "faces": [
+      "smile"
+     ],
+     "max_tilt": 0.0423,
+     "max_lean": 0.0306,
+     "arm_range": 2.0437000000000003,
+     "torso_range": 0.0241,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 1.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      -173.8,
+      1038.6,
+      545.3
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 0.0
+  },
+  {
+   "shot": 21,
+   "card": "c18",
+   "template": "two_shot",
+   "t0": 18.433666666666664,
+   "t1": 19.106666666666666,
+   "dur": 0.6730000000000018,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "mom": {
+     "parts_moving_median": 3.0,
+     "parts_moving_max": 5,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "face",
+      "head",
+      "root",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 1,
+     "faces": [
+      "smile",
+      "shock"
+     ],
+     "max_tilt": 0.055,
+     "max_lean": 0.1131,
+     "arm_range": 1.1623999999999999,
+     "torso_range": 0.1856,
+     "root_range": 34,
+     "foot_slide_frames": 0,
+     "holds_object": 0.15,
+     "looks_at_subject": 1.0,
+     "screen_face": [
+      212.6,
+      716.1,
+      253.2
+     ]
+    },
+    "pip": {
+     "parts_moving_median": 2.0,
+     "parts_moving_max": 3,
+     "active_parts": [
+      "arms",
+      "head",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 0,
+     "faces": [
+      "mischief"
+     ],
+     "max_tilt": 0.0697,
+     "max_lean": 0.0798,
+     "arm_range": 1.6488999999999998,
+     "torso_range": 0.1409,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 0.85,
+     "looks_at_subject": null,
+     "screen_face": [
+      818.5,
+      746.5,
+      238
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 3.0
+  },
+  {
+   "shot": 22,
+   "card": "c19",
+   "template": "giant_face",
+   "t0": 19.106666666666666,
+   "t1": 19.910666666666664,
+   "dur": 0.8039999999999985,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "pip": {
+     "parts_moving_median": 2.0,
+     "parts_moving_max": 3,
+     "active_parts": [
+      "eyes",
+      "face",
+      "head",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 1,
+     "faces": [
+      "determined",
+      "x:114"
+     ],
+     "max_tilt": 0.0347,
+     "max_lean": 0.0571,
+     "arm_range": 0.0805,
+     "torso_range": 0.10919999999999999,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      534.1,
+      760.1,
+      822.1
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 2.0
+  },
+  {
+   "shot": 23,
+   "card": "c20",
+   "template": "ms",
+   "t0": 19.910666666666664,
+   "t1": 20.882666666666665,
+   "dur": 0.9720000000000013,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "mom": {
+     "parts_moving_median": 2.0,
+     "parts_moving_max": 4,
+     "active_parts": [
+      "arms",
+      "face",
+      "head",
+      "mouth",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 1,
+     "faces": [
+      "angry",
+      "x:114"
+     ],
+     "max_tilt": 0.0988,
+     "max_lean": 0.0811,
+     "arm_range": 0.16890000000000005,
+     "torso_range": 0.1573,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      533.5,
+      695.7,
+      273.8
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 2.0
+  },
+  {
+   "shot": 24,
+   "card": "c21",
+   "template": "ms",
+   "t0": 20.882666666666665,
+   "t1": 21.630666666666666,
+   "dur": 0.7480000000000011,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "pip": {
+     "parts_moving_median": 2.0,
+     "parts_moving_max": 3,
+     "active_parts": [
+      "arms",
+      "head",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 0,
+     "faces": [
+      "mischief"
+     ],
+     "max_tilt": 0.0693,
+     "max_lean": 0.1028,
+     "arm_range": 1.5055,
+     "torso_range": 0.1408,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 1.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      544.5,
+      703.2,
+      260.3
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 2.0
+  },
+  {
+   "shot": 25,
+   "card": "c22",
+   "template": "two_shot",
+   "t0": 21.630666666666666,
+   "t1": 23.274666666666665,
+   "dur": 1.6439999999999984,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "mom": {
+     "parts_moving_median": 2.0,
+     "parts_moving_max": 5,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "face",
+      "head",
+      "mouth",
+      "root",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 1,
+     "faces": [
+      "shock",
+      "x:75"
+     ],
+     "max_tilt": 0.055,
+     "max_lean": 0.035,
+     "arm_range": 0.3557000000000001,
+     "torso_range": 0.2772,
+     "root_range": 22.0,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": 1.0,
+     "screen_face": [
+      231.9,
+      735.2,
+      256
+     ]
+    },
+    "pip": {
+     "parts_moving_median": 2.0,
+     "parts_moving_max": 4,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "face",
+      "head",
+      "mouth",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 1,
+     "faces": [
+      "determined",
+      "laugh"
+     ],
+     "max_tilt": 0.0713,
+     "max_lean": 0.0717,
+     "arm_range": 2.3251999999999997,
+     "torso_range": 0.1174,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 1.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      824.3,
+      728.4,
+      240.7
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 2.0
+  },
+  {
+   "shot": 26,
+   "card": "c23",
+   "template": "wide_establish",
+   "t0": 23.274666666666665,
+   "t1": 24.022666666666666,
+   "dur": 0.7480000000000011,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "leo": {
+     "parts_moving_median": 2.0,
+     "parts_moving_max": 3,
+     "active_parts": [
+      "eyes",
+      "head",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 0,
+     "faces": [
+      "suspicious"
+     ],
+     "max_tilt": 0.0632,
+     "max_lean": 0.0713,
+     "arm_range": 0.040600000000000004,
+     "torso_range": 0.1402,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      477,
+      1009.7,
+      231.5
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 2.0
+  },
+  {
+   "shot": 27,
+   "card": "c24",
+   "template": "ms",
+   "t0": 24.022666666666666,
+   "t1": 24.620666666666665,
+   "dur": 0.597999999999999,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "leo": {
+     "parts_moving_median": 2.0,
+     "parts_moving_max": 4,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "head",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 0,
+     "faces": [
+      "smile"
+     ],
+     "max_tilt": 0.1005,
+     "max_lean": 0.0779,
+     "arm_range": 2.3603,
+     "torso_range": 0.1363,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 1.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      535.3,
+      705.6,
+      257.8
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 2.0
+  },
+  {
+   "shot": 28,
+   "card": "c24b",
+   "template": "insert_object",
+   "t0": 24.620666666666665,
+   "t1": 25.368666666666666,
+   "dur": 0.7480000000000011,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "leo": {
+     "parts_moving_median": 0.0,
+     "parts_moving_max": 3,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "head",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 0,
+     "faces": [
+      "smile"
+     ],
+     "max_tilt": 0.055,
+     "max_lean": 0.0286,
+     "arm_range": 2.2906,
+     "torso_range": 0.0249,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 1.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      -254.8,
+      1047,
+      607.5
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 0.0
+  },
+  {
+   "shot": 29,
+   "card": "c25",
+   "template": "two_shot",
+   "t0": 25.368666666666666,
+   "t1": 26.190666666666665,
+   "dur": 0.8219999999999992,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "leo": {
+     "parts_moving_median": 3.0,
+     "parts_moving_max": 5,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "face",
+      "head",
+      "root",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 1,
+     "faces": [
+      "smile",
+      "x:74"
+     ],
+     "max_tilt": 0.0952,
+     "max_lean": 0.0978,
+     "arm_range": 1.6941000000000002,
+     "torso_range": 0.1866,
+     "root_range": 37.39999999999998,
+     "foot_slide_frames": 0,
+     "holds_object": 0.125,
+     "looks_at_subject": 1.0,
+     "screen_face": [
+      165.8,
+      711.9,
+      242.8
+     ]
+    },
+    "pip": {
+     "parts_moving_median": 2.0,
+     "parts_moving_max": 3,
+     "active_parts": [
+      "arms",
+      "head",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 0,
+     "faces": [
+      "mischief"
+     ],
+     "max_tilt": 0.084,
+     "max_lean": 0.0921,
+     "arm_range": 1.6941000000000002,
+     "torso_range": 0.1313,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 0.875,
+     "looks_at_subject": null,
+     "screen_face": [
+      839.7,
+      711.9,
+      242.8
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 3.0
+  },
+  {
+   "shot": 30,
+   "card": "c26",
+   "template": "chase_track",
+   "t0": 26.190666666666665,
+   "t1": 27.611666666666665,
+   "dur": 1.4209999999999994,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "pip": {
+     "parts_moving_median": 3.0,
+     "parts_moving_max": 4,
+     "active_parts": [
+      "arms",
+      "head",
+      "mouth",
+      "root",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 0,
+     "faces": [
+      "laugh"
+     ],
+     "max_tilt": 0.055,
+     "max_lean": 0.035,
+     "arm_range": 0.8231,
+     "torso_range": 0.07,
+     "root_range": 1998.8,
+     "foot_slide_frames": 0,
+     "holds_object": 1.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      374,
+      878.2,
+      323
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 3.0
+  },
+  {
+   "shot": 31,
+   "card": "c27",
+   "template": "ms",
+   "t0": 27.611666666666665,
+   "t1": 28.134666666666664,
+   "dur": 0.5229999999999997,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "leo": {
+     "parts_moving_median": 3.0,
+     "parts_moving_max": 4,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "face",
+      "head",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 1,
+     "faces": [
+      "shock",
+      "dizzy"
+     ],
+     "max_tilt": 0.1216,
+     "max_lean": 0.0844,
+     "arm_range": 2.9907,
+     "torso_range": 0.1194,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      535.6,
+      705.8,
+      257.5
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 3.0
+  },
+  {
+   "shot": 32,
+   "card": "c28",
+   "template": "high_overview",
+   "t0": 28.134666666666664,
+   "t1": 29.330666666666666,
+   "dur": 1.1960000000000015,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "pip": {
+     "parts_moving_median": 2.0,
+     "parts_moving_max": 4,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "head",
+      "mouth",
+      "root",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 0,
+     "faces": [
+      "scheme"
+     ],
+     "max_tilt": 0.055,
+     "max_lean": 0.035,
+     "arm_range": 1.0163,
+     "torso_range": 0.07,
+     "root_range": 139.1,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      532.3,
+      818.3,
+      134.8
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 2.0
+  },
+  {
+   "shot": 33,
+   "card": "c29",
+   "template": "transformation",
+   "t0": 29.330666666666666,
+   "t1": 30.228666666666665,
+   "dur": 0.8979999999999997,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "pip": {
+     "parts_moving_median": 2.0,
+     "parts_moving_max": 3,
+     "active_parts": [
+      "arms",
+      "head",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 0,
+     "faces": [
+      "x:87"
+     ],
+     "max_tilt": 0.0787,
+     "max_lean": 0.1004,
+     "arm_range": 2.3653999999999997,
+     "torso_range": 0.1301,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 0.8518518518518519,
+     "looks_at_subject": null,
+     "screen_face": [
+      545.3,
+      715.5,
+      266.8
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 2.0
+  },
+  {
+   "shot": 34,
+   "card": "c30",
+   "template": "insert_object",
+   "t0": 30.228666666666665,
+   "t1": 31.172666666666665,
+   "dur": 0.9439999999999991,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "pip": {
+     "parts_moving_median": 0.0,
+     "parts_moving_max": 3,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "head",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 0,
+     "faces": [
+      "grin"
+     ],
+     "max_tilt": 0.055,
+     "max_lean": 0.035,
+     "arm_range": 2.2634,
+     "torso_range": 0.019,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 1.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      -228.8,
+      1070.7,
+      614
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 0.0
+  },
+  {
+   "shot": 35,
+   "card": "c31",
+   "template": "full_body",
+   "t0": 31.172666666666665,
+   "t1": 32.66766666666667,
+   "dur": 1.4950000000000045,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "pip": {
+     "parts_moving_median": 3.0,
+     "parts_moving_max": 4,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "head",
+      "mouth",
+      "root",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 0,
+     "faces": [
+      "x:87"
+     ],
+     "max_tilt": 0.0969,
+     "max_lean": 0.094,
+     "arm_range": 0.22820000000000018,
+     "torso_range": 0.1297,
+     "root_range": 13.699999999999818,
+     "foot_slide_frames": 0,
+     "holds_object": 1.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      530.7,
+      1003.8,
+      204.5
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 3.0
+  },
+  {
+   "shot": 36,
+   "card": "c32",
+   "template": "low_angle",
+   "t0": 32.66766666666667,
+   "t1": 33.86366666666667,
+   "dur": 1.195999999999998,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "pip": {
+     "parts_moving_median": 2.0,
+     "parts_moving_max": 5,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "face",
+      "head",
+      "mouth",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 1,
+     "faces": [
+      "yell",
+      "x:84"
+     ],
+     "max_tilt": 0.0952,
+     "max_lean": 0.0648,
+     "arm_range": 1.6669,
+     "torso_range": 0.1311,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 1.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      389.5,
+      887.7,
+      269.7
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 2.0
+  },
+  {
+   "shot": 37,
+   "card": "c33",
+   "template": "wide_establish",
+   "t0": 33.86366666666667,
+   "t1": 34.91666666666667,
+   "dur": 1.0530000000000044,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "pip": {
+     "parts_moving_median": 4.0,
+     "parts_moving_max": 5,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "head",
+      "root",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 0,
+     "faces": [
+      "happy"
+     ],
+     "max_tilt": 0.0959,
+     "max_lean": 0.1021,
+     "arm_range": 0.3357,
+     "torso_range": 0.1702,
+     "root_range": 160,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      779.2,
+      1010.4,
+      233.8
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 4.0
+  },
+  {
+   "shot": 38,
+   "card": "c34",
+   "template": "full_body",
+   "t0": 34.91666666666667,
+   "t1": 36.284666666666666,
+   "dur": 1.367999999999995,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "pip": {
+     "parts_moving_median": 3.0,
+     "parts_moving_max": 4,
+     "active_parts": [
+      "arms",
+      "head",
+      "root",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 0,
+     "faces": [
+      "grin"
+     ],
+     "max_tilt": 0.0966,
+     "max_lean": 0.0922,
+     "arm_range": 0.4260999999999999,
+     "torso_range": 0.1301,
+     "root_range": 17.799999999999955,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      549.2,
+      610.8,
+      272.5
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 3.0
+  },
+  {
+   "shot": 39,
+   "card": "c35",
+   "template": "face_cu",
+   "t0": 36.284666666666666,
+   "t1": 36.73266666666667,
+   "dur": 0.4480000000000004,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "pip": {
+     "parts_moving_median": 3.0,
+     "parts_moving_max": 4,
+     "active_parts": [
+      "arms",
+      "face",
+      "head",
+      "mouth",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 1,
+     "faces": [
+      "happy",
+      "laugh"
+     ],
+     "max_tilt": 0.02,
+     "max_lean": 0.01,
+     "arm_range": 0.3706,
+     "torso_range": 0.02,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      541.9,
+      736.9,
+      600.4
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 3.0
+  },
+  {
+   "shot": 40,
+   "card": "c36",
+   "template": "two_shot",
+   "t0": 36.73266666666667,
+   "t1": 38.153666666666666,
+   "dur": 1.4209999999999994,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "mom": {
+     "parts_moving_median": 2.0,
+     "parts_moving_max": 3,
+     "active_parts": [
+      "arms",
+      "face",
+      "head",
+      "root",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 1,
+     "faces": [
+      "angry",
+      "x:114"
+     ],
+     "max_tilt": 0.0585,
+     "max_lean": 0.1381,
+     "arm_range": 0.22849999999999993,
+     "torso_range": 0.2257,
+     "root_range": 108,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      272.1,
+      713.7,
+      256
+     ]
+    },
+    "pip": {
+     "parts_moving_median": 2.0,
+     "parts_moving_max": 5,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "face",
+      "head",
+      "mouth",
+      "root",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 1,
+     "faces": [
+      "smug",
+      "x:87"
+     ],
+     "max_tilt": 0.055,
+     "max_lean": 0.035,
+     "arm_range": 0.35,
+     "torso_range": 0.0319,
+     "root_range": 12.700000000000045,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": 1.0,
+     "screen_face": [
+      826.8,
+      744.4,
+      240.7
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 2.0
+  },
+  {
+   "shot": 41,
+   "card": "c37",
+   "template": "wide_establish",
+   "t0": 38.153666666666666,
+   "t1": 39.05066666666667,
+   "dur": 0.8970000000000056,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "pip": {
+     "parts_moving_median": 2.0,
+     "parts_moving_max": 4,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "head",
+      "mouth",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 0,
+     "faces": [
+      "smug"
+     ],
+     "max_tilt": 0.0918,
+     "max_lean": 0.0858,
+     "arm_range": 0.37539999999999996,
+     "torso_range": 0.1422,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      545.5,
+      1010,
+      232.4
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 2.0
+  },
+  {
+   "shot": 42,
+   "card": "c38",
+   "template": "ms",
+   "t0": 39.05066666666667,
+   "t1": 40.17266666666667,
+   "dur": 1.1219999999999999,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "pip": {
+     "parts_moving_median": 2.0,
+     "parts_moving_max": 3,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "head",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 0,
+     "faces": [
+      "x:87"
+     ],
+     "max_tilt": 0.068,
+     "max_lean": 0.0845,
+     "arm_range": 0.35350000000000004,
+     "torso_range": 0.1311,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      532.5,
+      700,
+      263.8
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 2.0
+  },
+  {
+   "shot": 43,
+   "card": "c39",
+   "template": "insert_object",
+   "t0": 40.17266666666667,
+   "t1": 40.69566666666667,
+   "dur": 0.5229999999999961,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {},
+   "defects": [],
+   "concurrency": 0
+  },
+  {
+   "shot": 44,
+   "card": "c40",
+   "template": "full_body",
+   "t0": 40.69566666666667,
+   "t1": 41.443666666666665,
+   "dur": 0.7479999999999976,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "pip": {
+     "parts_moving_median": 3.0,
+     "parts_moving_max": 5,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "face",
+      "head",
+      "root",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 1,
+     "faces": [
+      "shock",
+      "x:75"
+     ],
+     "max_tilt": 0.055,
+     "max_lean": 0.0529,
+     "arm_range": 0.8842,
+     "torso_range": 0.1297,
+     "root_range": 27.5,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      478,
+      652.2,
+      266.4
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 3.0
+  },
+  {
+   "shot": 45,
+   "card": "c41",
+   "template": "face_cu",
+   "t0": 41.443666666666665,
+   "t1": 42.48966666666667,
+   "dur": 1.0460000000000065,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "pip": {
+     "parts_moving_median": 2.0,
+     "parts_moving_max": 3,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "face",
+      "head",
+      "mouth",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 1,
+     "faces": [
+      "panic",
+      "x:75"
+     ],
+     "max_tilt": 0.02,
+     "max_lean": 0.01,
+     "arm_range": 0.3267,
+     "torso_range": 0.0117,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      546.7,
+      736.6,
+      615
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 2.0
+  },
+  {
+   "shot": 46,
+   "card": "c42",
+   "template": "insert_object",
+   "t0": 42.48966666666667,
+   "t1": 43.23766666666667,
+   "dur": 0.7479999999999976,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {},
+   "defects": [],
+   "concurrency": 0
+  },
+  {
+   "shot": 47,
+   "card": "c43",
+   "template": "two_shot",
+   "t0": 43.23766666666667,
+   "t1": 44.50866666666667,
+   "dur": 1.2710000000000008,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "mom": {
+     "parts_moving_median": 1.0,
+     "parts_moving_max": 3,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "head",
+      "mouth",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 0,
+     "faces": [
+      "angry"
+     ],
+     "max_tilt": 0.055,
+     "max_lean": 0.035,
+     "arm_range": 0.3257,
+     "torso_range": 0.0125,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      250,
+      710.2,
+      256
+     ]
+    },
+    "pip": {
+     "parts_moving_median": 2.0,
+     "parts_moving_max": 4,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "face",
+      "head",
+      "mouth",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 1,
+     "faces": [
+      "x:93",
+      "happy"
+     ],
+     "max_tilt": 0.055,
+     "max_lean": 0.035,
+     "arm_range": 0.5683,
+     "torso_range": 0.0864,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": 1.0,
+     "screen_face": [
+      813.3,
+      741,
+      240.7
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 2.0
+  },
+  {
+   "shot": 48,
+   "card": "c43b",
+   "template": "face_cu",
+   "t0": 44.50866666666667,
+   "t1": 44.95766666666667,
+   "dur": 0.44899999999999807,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "pip": {
+     "parts_moving_median": 0.0,
+     "parts_moving_max": 3,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "face",
+      "head",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 1,
+     "faces": [
+      "worried",
+      "x:93"
+     ],
+     "max_tilt": 0.02,
+     "max_lean": 0.01,
+     "arm_range": 0.04580000000000001,
+     "torso_range": 0.011200000000000002,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      542.1,
+      736.9,
+      600.7
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 0.0
+  },
+  {
+   "shot": 49,
+   "card": "c44",
+   "template": "wide_establish",
+   "t0": 44.95766666666667,
+   "t1": 45.55566666666667,
+   "dur": 0.597999999999999,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "mom": {
+     "parts_moving_median": 1.0,
+     "parts_moving_max": 4,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "face",
+      "head",
+      "mouth",
+      "root",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 1,
+     "faces": [
+      "angry",
+      "shock"
+     ],
+     "max_tilt": 0.055,
+     "max_lean": 0.035,
+     "arm_range": 0.3475,
+     "torso_range": 0.11750000000000001,
+     "root_range": 13.100000000000136,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": 1.0,
+     "screen_face": [
+      336.1,
+      990.4,
+      239.2
+     ]
+    },
+    "pip": {
+     "parts_moving_median": 3.0,
+     "parts_moving_max": 4,
+     "active_parts": [
+      "arms",
+      "face",
+      "head",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 1,
+     "faces": [
+      "shock",
+      "x:74"
+     ],
+     "max_tilt": 0.0693,
+     "max_lean": 0.0937,
+     "arm_range": 2.7994,
+     "torso_range": 0.1371,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      750.6,
+      1019.1,
+      224.8
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 3.0
+  },
+  {
+   "shot": 50,
+   "card": "c45",
+   "template": "two_shot",
+   "t0": 45.55566666666667,
+   "t1": 47.42466666666667,
+   "dur": 1.8689999999999998,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "dad": {
+     "parts_moving_median": 2.0,
+     "parts_moving_max": 4,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "face",
+      "head",
+      "mouth",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 1,
+     "faces": [
+      "happy",
+      "laugh"
+     ],
+     "max_tilt": 0.0572,
+     "max_lean": 0.0923,
+     "arm_range": 2.3587,
+     "torso_range": 0.1366,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 0.48214285714285715,
+     "looks_at_subject": null,
+     "screen_face": [
+      832.6,
+      700,
+      249.2
+     ]
+    },
+    "pip": {
+     "parts_moving_median": 0.0,
+     "parts_moving_max": 4,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "face",
+      "head",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 1,
+     "faces": [
+      "sad",
+      "happy"
+     ],
+     "max_tilt": 0.0427,
+     "max_lean": 0.035,
+     "arm_range": 0.2382,
+     "torso_range": 0.061200000000000004,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": 1.0,
+     "screen_face": [
+      273.4,
+      770.9,
+      225.3
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 2.0
+  },
+  {
+   "shot": 51,
+   "card": "c46",
+   "template": "high_overview",
+   "t0": 47.42466666666667,
+   "t1": 48.24666666666667,
+   "dur": 0.8220000000000027,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "pip": {
+     "parts_moving_median": 2.0,
+     "parts_moving_max": 4,
+     "active_parts": [
+      "arms",
+      "head",
+      "mouth",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 0,
+     "faces": [
+      "sad"
+     ],
+     "max_tilt": 0.055,
+     "max_lean": 0.02,
+     "arm_range": 0.1863,
+     "torso_range": 0.0668,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      544.9,
+      1200.4,
+      133.3
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 2.0
+  },
+  {
+   "shot": 52,
+   "card": "c47",
+   "template": "face_cu",
+   "t0": 48.24666666666667,
+   "t1": 48.77066666666667,
+   "dur": 0.5240000000000009,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "pip": {
+     "parts_moving_median": 2.0,
+     "parts_moving_max": 3,
+     "active_parts": [
+      "arms",
+      "face",
+      "head",
+      "mouth",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 1,
+     "faces": [
+      "sad",
+      "cry"
+     ],
+     "max_tilt": 0.02,
+     "max_lean": 0.01,
+     "arm_range": 0.32189999999999996,
+     "torso_range": 0.0137,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      543,
+      736.9,
+      602.6
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 2.0
+  },
+  {
+   "shot": 53,
+   "card": "c48",
+   "template": "two_shot",
+   "t0": 48.77066666666667,
+   "t1": 49.96666666666667,
+   "dur": 1.195999999999998,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "mina": {
+     "parts_moving_median": 1.0,
+     "parts_moving_max": 5,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "head",
+      "mouth",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 0,
+     "faces": [
+      "smile"
+     ],
+     "max_tilt": 0.055,
+     "max_lean": 0.0113,
+     "arm_range": 1.749,
+     "torso_range": 0.0126,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 1.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      224.9,
+      775,
+      193.7
+     ]
+    },
+    "pip": {
+     "parts_moving_median": 1.0,
+     "parts_moving_max": 4,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "face",
+      "head",
+      "mouth",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 1,
+     "faces": [
+      "sad",
+      "happy"
+     ],
+     "max_tilt": 0.055,
+     "max_lean": 0.035,
+     "arm_range": 0.5700000000000001,
+     "torso_range": 0.0643,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": 1.0,
+     "screen_face": [
+      870.7,
+      683.7,
+      222.1
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 1.0
+  },
+  {
+   "shot": 54,
+   "card": "c49",
+   "template": "insert_object",
+   "t0": 49.96666666666667,
+   "t1": 50.48966666666667,
+   "dur": 0.5230000000000032,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "mina": {
+     "parts_moving_median": 2.0,
+     "parts_moving_max": 4,
+     "active_parts": [
+      "arms",
+      "head",
+      "mouth",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 0,
+     "faces": [
+      "smile"
+     ],
+     "max_tilt": 0.055,
+     "max_lean": 0.0191,
+     "arm_range": 2.4088000000000003,
+     "torso_range": 0.0322,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 1.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      -87.8,
+      1031.5,
+      496.1
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 2.0
+  },
+  {
+   "shot": 55,
+   "card": "c50",
+   "template": "face_cu",
+   "t0": 50.48966666666667,
+   "t1": 51.16266666666667,
+   "dur": 0.6729999999999947,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "pip": {
+     "parts_moving_median": 2.0,
+     "parts_moving_max": 4,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "face",
+      "head",
+      "mouth",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 1,
+     "faces": [
+      "sad",
+      "x:74"
+     ],
+     "max_tilt": 0.02,
+     "max_lean": 0.01,
+     "arm_range": 0.4856,
+     "torso_range": 0.014400000000000001,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      543.9,
+      736.7,
+      607.7
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 2.0
+  },
+  {
+   "shot": 56,
+   "card": "c51",
+   "template": "showcase",
+   "t0": 51.16266666666667,
+   "t1": 51.61166666666667,
+   "dur": 0.4490000000000052,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {},
+   "defects": [],
+   "concurrency": 0
+  },
+  {
+   "shot": 57,
+   "card": "c52",
+   "template": "two_shot",
+   "t0": 51.61166666666667,
+   "t1": 54.00366666666667,
+   "dur": 2.391999999999996,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "mina": {
+     "parts_moving_median": 1.0,
+     "parts_moving_max": 3,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "face",
+      "head",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 1,
+     "faces": [
+      "smile",
+      "wink"
+     ],
+     "max_tilt": 0.055,
+     "max_lean": 0.035,
+     "arm_range": 1.1174,
+     "torso_range": 0.07,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": 1.0,
+     "screen_face": [
+      234,
+      933,
+      193.7
+     ]
+    },
+    "pip": {
+     "parts_moving_median": 0.0,
+     "parts_moving_max": 4,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "face",
+      "head",
+      "mouth",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 1,
+     "faces": [
+      "shock",
+      "love"
+     ],
+     "max_tilt": 0.0986,
+     "max_lean": 0.0944,
+     "arm_range": 1.9893999999999998,
+     "torso_range": 0.1303,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 1.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      879.7,
+      841.6,
+      222.1
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 1.0
+  },
+  {
+   "shot": 58,
+   "card": "c53",
+   "template": "two_shot",
+   "t0": 54.00366666666667,
+   "t1": 54.52766666666667,
+   "dur": 0.5240000000000009,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "button": {
+     "parts_moving_median": 2.0,
+     "parts_moving_max": 3,
+     "active_parts": [
+      "head",
+      "root",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 0,
+     "faces": [
+      "happy"
+     ],
+     "max_tilt": 0.0322,
+     "max_lean": 0.0216,
+     "arm_range": 0.0505,
+     "torso_range": 0.1575,
+     "root_range": 71.39999999999986,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      875.2,
+      673.2,
+      187.1
+     ]
+    },
+    "pip": {
+     "parts_moving_median": 2.5,
+     "parts_moving_max": 6,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "face",
+      "head",
+      "mouth",
+      "root",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 1,
+     "faces": [
+      "love",
+      "shock"
+     ],
+     "max_tilt": 0.0915,
+     "max_lean": 0.1035,
+     "arm_range": 1.217,
+     "torso_range": 0.1807,
+     "root_range": 34,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": 1.0,
+     "screen_face": [
+      190.6,
+      727.1,
+      195.4
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 2.5
+  },
+  {
+   "shot": 59,
+   "card": "c54",
+   "template": "face_cu",
+   "t0": 54.52766666666667,
+   "t1": 54.97566666666667,
+   "dur": 0.4480000000000004,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "pip": {
+     "parts_moving_median": 2.0,
+     "parts_moving_max": 4,
+     "active_parts": [
+      "arms",
+      "face",
+      "head",
+      "mouth",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 1,
+     "faces": [
+      "yell",
+      "x:114"
+     ],
+     "max_tilt": 0.02,
+     "max_lean": 0.01,
+     "arm_range": 0.41589999999999994,
+     "torso_range": 0.0177,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      542.3,
+      736.9,
+      601.1
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 2.0
+  },
+  {
+   "shot": 60,
+   "card": "c55",
+   "template": "two_shot",
+   "t0": 54.97566666666667,
+   "t1": 55.57366666666667,
+   "dur": 0.597999999999999,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "button": {
+     "parts_moving_median": 2.0,
+     "parts_moving_max": 4,
+     "active_parts": [
+      "arms",
+      "head",
+      "root",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 0,
+     "faces": [
+      "laugh"
+     ],
+     "max_tilt": 0.055,
+     "max_lean": 0.115,
+     "arm_range": 0.2563,
+     "torso_range": 0.0193,
+     "root_range": 258.5999999999999,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      799.3,
+      1068.3,
+      190.3
+     ]
+    },
+    "pip": {
+     "parts_moving_median": 3.0,
+     "parts_moving_max": 4,
+     "active_parts": [
+      "arms",
+      "head",
+      "mouth",
+      "root",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 0,
+     "faces": [
+      "yell"
+     ],
+     "max_tilt": 0.0243,
+     "max_lean": 0.035,
+     "arm_range": 1.3768,
+     "torso_range": 0.07,
+     "root_range": 198.89999999999998,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": 1.0,
+     "screen_face": [
+      322.2,
+      848.9,
+      198.8
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 3.0
+  },
+  {
+   "shot": 61,
+   "card": "c56",
+   "template": "wide_establish",
+   "t0": 55.57366666666667,
+   "t1": 56.17266666666667,
+   "dur": 0.5990000000000038,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "button": {
+     "parts_moving_median": 1.0,
+     "parts_moving_max": 3,
+     "active_parts": [
+      "head",
+      "root",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 0,
+     "faces": [
+      "mischief"
+     ],
+     "max_tilt": 0.0098,
+     "max_lean": 0.0856,
+     "arm_range": 0.061200000000000004,
+     "torso_range": 0.09359999999999999,
+     "root_range": 157.39999999999998,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": 0.0,
+     "screen_face": [
+      682.2,
+      1096.2,
+      155.1
+     ]
+    },
+    "pip": {
+     "parts_moving_median": 1.0,
+     "parts_moving_max": 4,
+     "active_parts": [
+      "arms",
+      "head",
+      "mouth",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 0,
+     "faces": [
+      "panic"
+     ],
+     "max_tilt": 0.055,
+     "max_lean": 0.0239,
+     "arm_range": 0.26299999999999996,
+     "torso_range": 0.0296,
+     "root_range": 0,
+     "foot_slide_frames": 0,
+     "holds_object": 0.0,
+     "looks_at_subject": null,
+     "screen_face": [
+      52.5,
+      965.8,
+      162
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 1.0
+  },
+  {
+   "shot": 62,
+   "card": "c57",
+   "template": "full_body",
+   "t0": 56.17266666666667,
+   "t1": 57.554,
+   "dur": 1.3813333333333304,
+   "cam_roll": 0,
+   "cam_key": 0,
+   "chars": {
+    "pip": {
+     "parts_moving_median": 2.0,
+     "parts_moving_max": 7,
+     "active_parts": [
+      "arms",
+      "eyes",
+      "face",
+      "head",
+      "mouth",
+      "root",
+      "torso"
+     ],
+     "frozen_body": false,
+     "face_changes": 5,
+     "faces": [
+      "scheme",
+      "sad",
+      "x:93",
+      "laugh",
+      "smug",
+      "scheme"
+     ],
+     "max_tilt": 0.055,
+     "max_lean": 0.045,
+     "arm_range": 1.4192999999999998,
+     "torso_range": 0.08,
+     "root_range": 460,
+     "foot_slide_frames": 0,
+     "holds_object": 0.09375,
+     "looks_at_subject": null,
+     "screen_face": [
+      406,
+      645.9,
+      272.1
+     ]
+    }
+   },
+   "defects": [],
+   "concurrency": 2.0
+  }
+ ]
+}

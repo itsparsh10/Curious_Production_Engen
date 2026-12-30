@@ -1,0 +1,87 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Cross-scene continuity record",
+ "type": "object",
+ "required": [
+  "scenes"
+ ],
+ "properties": {
+  "scenes": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id"
+    ],
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "characters": {
+      "type": "object",
+      "additionalProperties": {
+       "type": "object",
+       "properties": {
+        "position": {
+         "type": "string"
+        },
+        "knows": {
+         "type": "string"
+        },
+        "objective": {
+         "type": "string"
+        },
+        "emotion": {
+         "type": "string"
+        },
+        "clothing": {
+         "type": "string"
+        },
+        "inventory": {
+         "type": "array"
+        }
+       }
+      }
+     },
+     "props": {
+      "type": "object",
+      "additionalProperties": {
+       "type": "object",
+       "properties": {
+        "owner": {
+         "type": "string"
+        },
+        "location": {
+         "type": "string"
+        },
+        "state": {
+         "type": "string"
+        }
+       }
+      }
+     },
+     "environment": {
+      "type": "object",
+      "properties": {
+       "state": {
+        "type": "string"
+       },
+       "time_of_day": {
+        "type": "string"
+       },
+       "lighting": {
+        "type": "string"
+       }
+      }
+     },
+     "rules": {
+      "type": "array"
+     },
+     "unresolved": {
+      "type": "array"
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,4 @@
+[
+ {"who": "pip", "text": "Replace these lines with the approved script."},
+ {"who": "mina", "text": "One object per line: who, text (optional pause)."}
+]

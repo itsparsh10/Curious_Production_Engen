@@ -1,0 +1,317 @@
+[
+ {
+  "cut": 1,
+  "t": 1.167,
+  "from_shot": 0,
+  "to_shot": 1,
+  "words": "What if you became a | Roblox NPC?",
+  "dur_a": 1.167,
+  "dur_b": 1.333
+ },
+ {
+  "cut": 2,
+  "t": 2.5,
+  "from_shot": 1,
+  "to_shot": 2,
+  "words": "NPC? | You wake up in the spawn",
+  "dur_a": 1.333,
+  "dur_b": 0.133
+ },
+ {
+  "cut": 3,
+  "t": 2.633,
+  "from_shot": 2,
+  "to_shot": 3,
+  "words": "NPC? You | wake up in the spawn",
+  "dur_a": 0.133,
+  "dur_b": 0.9
+ },
+ {
+  "cut": 4,
+  "t": 3.533,
+  "from_shot": 3,
+  "to_shot": 4,
+  "words": "You wake up in the spawn | village with a quest",
+  "dur_a": 0.9,
+  "dur_b": 0.833
+ },
+ {
+  "cut": 5,
+  "t": 4.367,
+  "from_shot": 4,
+  "to_shot": 5,
+  "words": "village with a | quest marker over your",
+  "dur_a": 0.833,
+  "dur_b": 2.467
+ },
+ {
+  "cut": 6,
+  "t": 6.833,
+  "from_shot": 5,
+  "to_shot": 6,
+  "words": "You only have | one line.",
+  "dur_a": 2.467,
+  "dur_b": 0.333
+ },
+ {
+  "cut": 7,
+  "t": 7.167,
+  "from_shot": 6,
+  "to_shot": 7,
+  "words": "You only have one | line. Welcome,",
+  "dur_a": 0.333,
+  "dur_b": 0.7
+ },
+ {
+  "cut": 8,
+  "t": 7.867,
+  "from_shot": 7,
+  "to_shot": 8,
+  "words": "one line. | Welcome, traveler!",
+  "dur_a": 0.7,
+  "dur_b": 0.633
+ },
+ {
+  "cut": 9,
+  "t": 8.5,
+  "from_shot": 8,
+  "to_shot": 9,
+  "words": "Welcome, traveler! | Bring",
+  "dur_a": 0.633,
+  "dur_b": 1.633
+ },
+ {
+  "cut": 10,
+  "t": 10.133,
+  "from_shot": 9,
+  "to_shot": 10,
+  "words": "Bring me 10 | apples! Day",
+  "dur_a": 1.633,
+  "dur_b": 0.9
+ },
+ {
+  "cut": 11,
+  "t": 11.033,
+  "from_shot": 10,
+  "to_shot": 11,
+  "words": "apples! | Day one: every",
+  "dur_a": 0.9,
+  "dur_b": 0.867
+ },
+ {
+  "cut": 12,
+  "t": 11.9,
+  "from_shot": 11,
+  "to_shot": 12,
+  "words": "Day one: | every player presses E,",
+  "dur_a": 0.867,
+  "dur_b": 3.067
+ },
+ {
+  "cut": 13,
+  "t": 14.967,
+  "from_shot": 12,
+  "to_shot": 13,
+  "words": "and never comes | back.",
+  "dur_a": 3.067,
+  "dur_b": 1.3
+ },
+ {
+  "cut": 14,
+  "t": 16.267,
+  "from_shot": 13,
+  "to_shot": 14,
+  "words": "back. Day | two, you try",
+  "dur_a": 1.3,
+  "dur_b": 0.8
+ },
+ {
+  "cut": 15,
+  "t": 17.067,
+  "from_shot": 14,
+  "to_shot": 15,
+  "words": "Day two, you | try to run away, but",
+  "dur_a": 0.8,
+  "dur_b": 1.8
+ },
+ {
+  "cut": 16,
+  "t": 18.867,
+  "from_shot": 15,
+  "to_shot": 16,
+  "words": "but your legs Only | walk your NPC",
+  "dur_a": 1.8,
+  "dur_b": 0.5
+ },
+ {
+  "cut": 17,
+  "t": 19.367,
+  "from_shot": 16,
+  "to_shot": 17,
+  "words": "Only walk your | NPC path. Left,",
+  "dur_a": 0.5,
+  "dur_b": 0.9
+ },
+ {
+  "cut": 18,
+  "t": 20.267,
+  "from_shot": 17,
+  "to_shot": 18,
+  "words": "your NPC path. | Left, right,",
+  "dur_a": 0.9,
+  "dur_b": 2.933
+ },
+ {
+  "cut": 19,
+  "t": 23.2,
+  "from_shot": 18,
+  "to_shot": 19,
+  "words": "wall. | Day three,",
+  "dur_a": 2.933,
+  "dur_b": 1.7
+ },
+ {
+  "cut": 20,
+  "t": 24.9,
+  "from_shot": 19,
+  "to_shot": 20,
+  "words": "10,000 | players skip your dialogue.",
+  "dur_a": 1.7,
+  "dur_b": 3.167
+ },
+ {
+  "cut": 21,
+  "t": 28.067,
+  "from_shot": 20,
+  "to_shot": 21,
+  "words": "click. | Welcome,",
+  "dur_a": 3.167,
+  "dur_b": 2.1
+ },
+ {
+  "cut": 22,
+  "t": 30.167,
+  "from_shot": 21,
+  "to_shot": 22,
+  "words": " | Day four,",
+  "dur_a": 2.1,
+  "dur_b": 3.533
+ },
+ {
+  "cut": 23,
+  "t": 33.7,
+  "from_shot": 22,
+  "to_shot": 23,
+  "words": "skip the obby. | Everyone who subscribes",
+  "dur_a": 3.533,
+  "dur_b": 3.3
+ },
+ {
+  "cut": 24,
+  "t": 37.0,
+  "from_shot": 23,
+  "to_shot": 24,
+  "words": " | Day five.",
+  "dur_a": 3.3,
+  "dur_b": 2.0
+ },
+ {
+  "cut": 25,
+  "t": 39.0,
+  "from_shot": 24,
+  "to_shot": 25,
+  "words": "Your little sister logs | in. She presses",
+  "dur_a": 2.0,
+  "dur_b": 1.8
+ },
+ {
+  "cut": 26,
+  "t": 40.8,
+  "from_shot": 25,
+  "to_shot": 26,
+  "words": "E and reads | every word.",
+  "dur_a": 1.8,
+  "dur_b": 0.467
+ },
+ {
+  "cut": 27,
+  "t": 41.267,
+  "from_shot": 26,
+  "to_shot": 27,
+  "words": "and reads every | word. Ten",
+  "dur_a": 0.467,
+  "dur_b": 4.067
+ },
+ {
+  "cut": 28,
+  "t": 45.333,
+  "from_shot": 27,
+  "to_shot": 28,
+  "words": "Your sister brings you | ten apples. Quest",
+  "dur_a": 4.067,
+  "dur_b": 5.7
+ },
+ {
+  "cut": 29,
+  "t": 51.033,
+  "from_shot": 28,
+  "to_shot": 29,
+  "words": "the dialogue. | Sweetie,",
+  "dur_a": 5.7,
+  "dur_b": 0.7
+ },
+ {
+  "cut": 30,
+  "t": 51.733,
+  "from_shot": 29,
+  "to_shot": 30,
+  "words": "Sweetie, | how was your",
+  "dur_a": 0.7,
+  "dur_b": 0.667
+ },
+ {
+  "cut": 31,
+  "t": 52.4,
+  "from_shot": 30,
+  "to_shot": 31,
+  "words": "how | was your day?",
+  "dur_a": 0.667,
+  "dur_b": 2.3
+ },
+ {
+  "cut": 32,
+  "t": 54.7,
+  "from_shot": 31,
+  "to_shot": 32,
+  "words": "traveler. | ",
+  "dur_a": 2.3,
+  "dur_b": 0.467
+ },
+ {
+  "cut": 33,
+  "t": 55.167,
+  "from_shot": 32,
+  "to_shot": 33,
+  "words": "traveler. | ",
+  "dur_a": 0.467,
+  "dur_b": 0.5
+ },
+ {
+  "cut": 34,
+  "t": 55.667,
+  "from_shot": 33,
+  "to_shot": 34,
+  "words": " | ",
+  "dur_a": 0.5,
+  "dur_b": 0.333
+ },
+ {
+  "cut": 35,
+  "t": 56.0,
+  "from_shot": 34,
+  "to_shot": 35,
+  "words": " | ",
+  "dur_a": 0.333,
+  "dur_b": 0.067
+ }
+]

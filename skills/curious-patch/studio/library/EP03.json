@@ -1,0 +1,1120 @@
+{
+"short": "EP03",
+"shots": [
+{
+"i": 0,
+"template": "ms",
+"angle": "eye",
+"place": "bedroom",
+"graphic": [
+"none"
+],
+"vfx": [
+"sparkles"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "hook"
+},
+{
+"i": 1,
+"template": "face_cu",
+"angle": "eye",
+"place": "bedroom",
+"graphic": [
+"comic_word",
+"emotion_symbol"
+],
+"vfx": [
+"none"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "hook"
+},
+{
+"i": 2,
+"template": "wide_establish",
+"angle": "eye",
+"place": "egg_vault",
+"graphic": [
+"none"
+],
+"vfx": [
+"sparkles"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": "yes"
+},
+"character_scale": "medium",
+"purpose": "premise"
+},
+{
+"i": 3,
+"template": "insert_object",
+"angle": "eye",
+"place": "egg_vault",
+"graphic": [
+"none"
+],
+"vfx": [
+"sparkles"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "premise"
+},
+{
+"i": 4,
+"template": "wide_establish",
+"angle": "high",
+"place": "hatch_arena",
+"graphic": [
+"label_tag"
+],
+"vfx": [
+"glow"
+],
+"background": {
+"type": "game_world",
+"foreground_object": "yes"
+},
+"character_scale": "medium",
+"purpose": "premise"
+},
+{
+"i": 5,
+"template": "mcu",
+"angle": "eye",
+"place": "bedroom",
+"graphic": [
+"counter"
+],
+"vfx": [
+"rings",
+"sparkles",
+"glow"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "hook"
+},
+{
+"i": 6,
+"template": "ms",
+"angle": "eye",
+"place": "bedroom",
+"graphic": [
+"counter"
+],
+"vfx": [
+"none"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "setup"
+},
+{
+"i": 7,
+"template": "insert_object",
+"angle": "eye",
+"place": "bedroom",
+"graphic": [
+"counter",
+"label_tag"
+],
+"vfx": [
+"none"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "setup"
+},
+{
+"i": 8,
+"template": "two_shot",
+"angle": "eye",
+"place": "bedroom",
+"graphic": [
+"counter"
+],
+"vfx": [
+"none"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "setup"
+},
+{
+"i": 9,
+"template": "mcu",
+"angle": "eye",
+"place": "bedroom",
+"graphic": [
+"counter",
+"comic_word"
+],
+"vfx": [
+"none"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "joke"
+},
+{
+"i": 10,
+"template": "two_shot",
+"angle": "low",
+"place": "bedroom",
+"graphic": [
+"counter"
+],
+"vfx": [
+"none"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "joke"
+},
+{
+"i": 11,
+"template": "face_cu",
+"angle": "eye",
+"place": "bedroom",
+"graphic": [
+"counter"
+],
+"vfx": [
+"none"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "reaction"
+},
+{
+"i": 12,
+"template": "wide_establish",
+"angle": "eye",
+"place": "living_room",
+"graphic": [
+"counter",
+"day_card"
+],
+"vfx": [
+"glow"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": "yes"
+},
+"character_scale": "medium",
+"purpose": "escalation"
+},
+{
+"i": 13,
+"template": "insert_object",
+"angle": "eye",
+"place": "living_room",
+"graphic": [
+"counter",
+"label_tag"
+],
+"vfx": [
+"poof"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "escalation"
+},
+{
+"i": 14,
+"template": "ms",
+"angle": "low",
+"place": "living_room",
+"graphic": [
+"counter",
+"label_tag"
+],
+"vfx": [
+"glow"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "escalation"
+},
+{
+"i": 15,
+"template": "mcu",
+"angle": "eye",
+"place": "living_room",
+"graphic": [
+"counter",
+"emotion_symbol"
+],
+"vfx": [
+"none"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "joke"
+},
+{
+"i": 16,
+"template": "two_shot",
+"angle": "eye",
+"place": "living_room",
+"graphic": [
+"counter",
+"comic_word"
+],
+"vfx": [
+"glow",
+"rings"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "joke"
+},
+{
+"i": 17,
+"template": "face_cu",
+"angle": "eye",
+"place": "living_room",
+"graphic": [
+"counter"
+],
+"vfx": [
+"none"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "reaction"
+},
+{
+"i": 18,
+"template": "ms",
+"angle": "low",
+"place": "living_room",
+"graphic": [
+"counter",
+"comic_word",
+"emotion_symbol"
+],
+"vfx": [
+"confetti",
+"sparkles"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "payoff"
+},
+{
+"i": 19,
+"template": "ms",
+"angle": "eye",
+"place": "kitchen",
+"graphic": [
+"counter",
+"day_card"
+],
+"vfx": [
+"none"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "escalation"
+},
+{
+"i": 20,
+"template": "insert_object",
+"angle": "eye",
+"place": "kitchen",
+"graphic": [
+"counter",
+"label_tag"
+],
+"vfx": [
+"poof"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "escalation"
+},
+{
+"i": 21,
+"template": "mcu",
+"angle": "eye",
+"place": "kitchen",
+"graphic": [
+"counter"
+],
+"vfx": [
+"glow"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "escalation"
+},
+{
+"i": 22,
+"template": "mcu",
+"angle": "low",
+"place": "kitchen",
+"graphic": [
+"counter",
+"emotion_symbol"
+],
+"vfx": [
+"none"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "joke"
+},
+{
+"i": 23,
+"template": "ms",
+"angle": "eye",
+"place": "kitchen",
+"graphic": [
+"counter"
+],
+"vfx": [
+"none"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "joke"
+},
+{
+"i": 24,
+"template": "face_cu",
+"angle": "eye",
+"place": "kitchen",
+"graphic": [
+"counter"
+],
+"vfx": [
+"none"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "reaction"
+},
+{
+"i": 25,
+"template": "two_shot",
+"angle": "eye",
+"place": "kitchen",
+"graphic": [
+"counter",
+"comic_word"
+],
+"vfx": [
+"glow",
+"smoke",
+"shake"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "payoff"
+},
+{
+"i": 26,
+"template": "ms",
+"angle": "eye",
+"place": "school_hallway",
+"graphic": [
+"counter",
+"day_card"
+],
+"vfx": [
+"glow"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "escalation"
+},
+{
+"i": 27,
+"template": "ms",
+"angle": "eye",
+"place": "school_hallway",
+"graphic": [
+"counter",
+"label_tag"
+],
+"vfx": [
+"poof",
+"speed_lines"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "escalation"
+},
+{
+"i": 28,
+"template": "chase_track",
+"angle": "eye",
+"place": "school_hallway",
+"graphic": [
+"counter",
+"comic_word"
+],
+"vfx": [
+"speed_lines",
+"trail"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "escalation"
+},
+{
+"i": 29,
+"template": "ms",
+"angle": "dutch",
+"place": "school_hallway",
+"graphic": [
+"counter",
+"ui_panel",
+"emotion_symbol"
+],
+"vfx": [
+"none"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "joke"
+},
+{
+"i": 30,
+"template": "wide_establish",
+"angle": "high",
+"place": "patch_park",
+"graphic": [
+"counter",
+"day_card"
+],
+"vfx": [
+"glow"
+],
+"background": {
+"type": "game_world",
+"foreground_object": "yes"
+},
+"character_scale": "medium",
+"purpose": "escalation"
+},
+{
+"i": 31,
+"template": "ms",
+"angle": "low",
+"place": "patch_park",
+"graphic": [
+"counter"
+],
+"vfx": [
+"rings"
+],
+"background": {
+"type": "game_world",
+"foreground_object": "yes"
+},
+"character_scale": "medium",
+"purpose": "escalation"
+},
+{
+"i": 32,
+"template": "insert_object",
+"angle": "eye",
+"place": "patch_park",
+"graphic": [
+"counter",
+"label_tag"
+],
+"vfx": [
+"sparkles"
+],
+"background": {
+"type": "game_world",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "escalation"
+},
+{
+"i": 33,
+"template": "crowd_ews",
+"angle": "high",
+"place": "patch_park",
+"graphic": [
+"counter",
+"ui_panel"
+],
+"vfx": [
+"none"
+],
+"background": {
+"type": "game_world",
+"foreground_object": "yes"
+},
+"character_scale": "medium",
+"purpose": "reaction"
+},
+{
+"i": 34,
+"template": "ms",
+"angle": "low",
+"place": "patch_park",
+"graphic": [
+"counter",
+"emotion_symbol"
+],
+"vfx": [
+"sunburst",
+"confetti",
+"sparkles"
+],
+"background": {
+"type": "game_world",
+"foreground_object": "yes"
+},
+"character_scale": "medium",
+"purpose": "payoff"
+},
+{
+"i": 35,
+"template": "ms",
+"angle": "eye",
+"place": "patch_park",
+"graphic": [
+"counter",
+"ui_panel"
+],
+"vfx": [
+"none"
+],
+"background": {
+"type": "game_world",
+"foreground_object": "yes"
+},
+"character_scale": "medium",
+"purpose": "cta"
+},
+{
+"i": 36,
+"template": "ms",
+"angle": "eye",
+"place": "patch_park",
+"graphic": [
+"counter",
+"label_tag"
+],
+"vfx": [
+"glow"
+],
+"background": {
+"type": "game_world",
+"foreground_object": "yes"
+},
+"character_scale": "medium",
+"purpose": "escalation"
+},
+{
+"i": 37,
+"template": "face_cu",
+"angle": "eye",
+"place": "patch_park",
+"graphic": [
+"counter"
+],
+"vfx": [
+"glow"
+],
+"background": {
+"type": "game_world",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "reaction"
+},
+{
+"i": 38,
+"template": "full_body",
+"angle": "eye",
+"place": "patch_park",
+"graphic": [
+"counter",
+"comic_word"
+],
+"vfx": [
+"glow",
+"rings"
+],
+"background": {
+"type": "game_world",
+"foreground_object": "yes"
+},
+"character_scale": "medium",
+"purpose": "joke"
+},
+{
+"i": 39,
+"template": "full_body",
+"angle": "eye",
+"place": "egg_vault",
+"graphic": [
+"counter",
+"day_card"
+],
+"vfx": [
+"sparkles"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "escalation"
+},
+{
+"i": 40,
+"template": "insert_object",
+"angle": "eye",
+"place": "egg_vault",
+"graphic": [
+"counter"
+],
+"vfx": [
+"sparkles"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "escalation"
+},
+{
+"i": 41,
+"template": "insert_object",
+"angle": "eye",
+"place": "egg_vault",
+"graphic": [
+"counter",
+"ui_panel"
+],
+"vfx": [
+"impact_frame",
+"shake",
+"glow"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "reveal"
+},
+{
+"i": 42,
+"template": "face_cu",
+"angle": "dutch",
+"place": "egg_vault",
+"graphic": [
+"counter",
+"emotion_symbol"
+],
+"vfx": [
+"none"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "reaction"
+},
+{
+"i": 43,
+"template": "insert_object",
+"angle": "eye",
+"place": "egg_vault",
+"graphic": [
+"counter",
+"comic_word"
+],
+"vfx": [
+"shake",
+"glow"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "reveal"
+},
+{
+"i": 44,
+"template": "mcu",
+"angle": "eye",
+"place": "living_room",
+"graphic": [
+"counter"
+],
+"vfx": [
+"none"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "setup"
+},
+{
+"i": 45,
+"template": "group",
+"angle": "eye",
+"place": "living_room",
+"graphic": [
+"counter"
+],
+"vfx": [
+"glow"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "payoff"
+},
+{
+"i": 46,
+"template": "ms",
+"angle": "eye",
+"place": "living_room",
+"graphic": [
+"counter",
+"emotion_symbol"
+],
+"vfx": [
+"rings",
+"sparkles"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "payoff"
+},
+{
+"i": 47,
+"template": "ms",
+"angle": "eye",
+"place": "living_room",
+"graphic": [
+"counter",
+"comic_word"
+],
+"vfx": [
+"trail",
+"poof"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "payoff"
+},
+{
+"i": 48,
+"template": "mcu",
+"angle": "eye",
+"place": "living_room",
+"graphic": [
+"counter"
+],
+"vfx": [
+"none"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "reaction"
+},
+{
+"i": 49,
+"template": "two_shot",
+"angle": "eye",
+"place": "living_room",
+"graphic": [
+"counter"
+],
+"vfx": [
+"sparkles"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "payoff"
+},
+{
+"i": 50,
+"template": "insert_object",
+"angle": "eye",
+"place": "living_room",
+"graphic": [
+"counter"
+],
+"vfx": [
+"none"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "payoff"
+},
+{
+"i": 51,
+"template": "mcu",
+"angle": "eye",
+"place": "living_room",
+"graphic": [
+"counter"
+],
+"vfx": [
+"confetti",
+"sparkles"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "reveal"
+},
+{
+"i": 52,
+"template": "showcase",
+"angle": "eye",
+"place": "living_room",
+"graphic": [
+"counter"
+],
+"vfx": [
+"sunburst",
+"sparkles"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "reveal"
+},
+{
+"i": 53,
+"template": "mcu",
+"angle": "eye",
+"place": "living_room",
+"graphic": [
+"counter",
+"emotion_symbol"
+],
+"vfx": [
+"none"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "payoff"
+},
+{
+"i": 54,
+"template": "two_shot",
+"angle": "eye",
+"place": "living_room",
+"graphic": [
+"ui_panel"
+],
+"vfx": [
+"none"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "cta"
+},
+{
+"i": 55,
+"template": "full_body",
+"angle": "eye",
+"place": "living_room",
+"graphic": [
+"counter",
+"comic_word"
+],
+"vfx": [
+"smoke"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "joke"
+},
+{
+"i": 56,
+"template": "chase_track",
+"angle": "eye",
+"place": "living_room",
+"graphic": [
+"counter"
+],
+"vfx": [
+"speed_lines"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "joke"
+},
+{
+"i": 57,
+"template": "insert_object",
+"angle": "eye",
+"place": "bedroom",
+"graphic": [
+"counter",
+"emotion_symbol"
+],
+"vfx": [
+"none"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "transition"
+},
+{
+"i": 58,
+"template": "ms",
+"angle": "eye",
+"place": "bedroom",
+"graphic": [
+"counter"
+],
+"vfx": [
+"sparkles"
+],
+"background": {
+"type": "room_interior",
+"foreground_object": null
+},
+"character_scale": "medium",
+"purpose": "loop"
+}
+]
+}

@@ -1,0 +1,164 @@
+[
+ {
+  "id": "L001",
+  "who": "pip",
+  "text": "What if every sticky note Dad writes... comes true?",
+  "emotion": "curious, a secret"
+ },
+ {
+  "id": "L002",
+  "who": "dad",
+  "text": "Note one: breakfast makes itself.",
+  "emotion": "proud, showing off"
+ },
+ {
+  "id": "L003",
+  "who": "narrator",
+  "text": "Day one. The kitchen.",
+  "emotion": "storyteller"
+ },
+ {
+  "id": "L004",
+  "who": "narrator",
+  "text": "(pancakes flip themselves onto every plate)",
+  "emotion": "comic"
+ },
+ {
+  "id": "L005",
+  "who": "pip",
+  "text": "Dad, the pancakes are flipping themselves!",
+  "emotion": "amazed"
+ },
+ {
+  "id": "L006",
+  "who": "dad",
+  "text": "Told you. Notes work.",
+  "emotion": "smug"
+ },
+ {
+  "id": "L007",
+  "who": "narrator",
+  "text": "Day two. The street.",
+  "emotion": "storyteller"
+ },
+ {
+  "id": "L008",
+  "who": "dad",
+  "text": "Note two: the car washes itself.",
+  "emotion": "proud"
+ },
+ {
+  "id": "L009",
+  "who": "pip",
+  "text": "It's washing the mailman too!",
+  "emotion": "panic, laughing"
+ },
+ {
+  "id": "L010",
+  "who": "narrator",
+  "text": "Day three. The backyard.",
+  "emotion": "storyteller"
+ },
+ {
+  "id": "L011",
+  "who": "dad",
+  "text": "Note three: the grass cuts itself.",
+  "emotion": "confident"
+ },
+ {
+  "id": "L012",
+  "who": "mina",
+  "text": "Dad, it cut a giant smiley face!",
+  "emotion": "delight"
+ },
+ {
+  "id": "L013",
+  "who": "dad",
+  "text": "Art. Pure art.",
+  "emotion": "proud"
+ },
+ {
+  "id": "L014",
+  "who": "narrator",
+  "text": "Day four. The living room.",
+  "emotion": "storyteller"
+ },
+ {
+  "id": "L015",
+  "who": "dad",
+  "text": "Note four: the toys clean up.",
+  "emotion": "confident"
+ },
+ {
+  "id": "L016",
+  "who": "pip",
+  "text": "Everyone who subscribes gets one free sticky note!",
+  "emotion": "excited, to the camera"
+ },
+ {
+  "id": "L017",
+  "who": "narrator",
+  "text": "(the toys march into the toy box like a parade)",
+  "emotion": "comic"
+ },
+ {
+  "id": "L018",
+  "who": "narrator",
+  "text": "Day five. Bedtime.",
+  "emotion": "storyteller, quieter"
+ },
+ {
+  "id": "L019",
+  "who": "mom",
+  "text": "Pip, did you see Dad's notes?",
+  "emotion": "suspicious"
+ },
+ {
+  "id": "L020",
+  "who": "pip",
+  "text": "I wrote one too. Dad does my homework.",
+  "emotion": "mischief"
+ },
+ {
+  "id": "L021",
+  "who": "dad",
+  "text": "Wait. Who wrote 'Dad sleeps standing up'?",
+  "emotion": "shock"
+ },
+ {
+  "id": "L022",
+  "who": "mina",
+  "text": "Me. Goodnight, Daddy.",
+  "emotion": "sweet, sly"
+ },
+ {
+  "id": "L023",
+  "who": "narrator",
+  "text": "(Dad snores, standing up, like a flamingo)",
+  "emotion": "comic"
+ },
+ {
+  "id": "L024",
+  "who": "mom",
+  "text": "Notes are fun. Hugs are better.",
+  "emotion": "warm"
+ },
+ {
+  "id": "L025",
+  "who": "dad",
+  "text": "Note five: family hug.",
+  "emotion": "warm, sleepy"
+ },
+ {
+  "id": "L026",
+  "who": "pip",
+  "text": "Comment NOTE if you'd write one too!",
+  "emotion": "excited, to the camera"
+ },
+ {
+  "id": "L027",
+  "who": "pip",
+  "text": "Wait... who wrote 'Pip cleans his room'?",
+  "emotion": "busted, horrified"
+ }
+]

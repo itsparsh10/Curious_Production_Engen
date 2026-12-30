@@ -1,0 +1,4196 @@
+{
+ "engine": "engine2",
+ "modules": [
+  "core.js",
+  "cast.js",
+  "palette.js",
+  "motion.js",
+  "physics.js",
+  "acting.js",
+  "cam.js",
+  "light.js",
+  "sets_base.js",
+  "sets_home.js",
+  "sets_world.js",
+  "fx.js",
+  "props.js",
+  "creatures.js",
+  "ui.js",
+  "recipes.js",
+  "direct.js",
+  "camdir.js",
+  "stage.js"
+ ],
+ "load_errors": [],
+ "ns": {
+  "CP": {
+   "ARM": {
+    "type": "object",
+    "keys": [
+     "hand",
+     "r",
+     "top",
+     "extra",
+     "drop"
+    ]
+   },
+   "BUILD": {
+    "type": "object",
+    "keys": [
+     "adult",
+     "dad",
+     "mom",
+     "elder",
+     "kid",
+     "small",
+     "baby"
+    ]
+   },
+   "C": {
+    "type": "object",
+    "keys": [
+     "pale",
+     "paleSh",
+     "fair",
+     "fairSh",
+     "light",
+     "lightSh",
+     "tan",
+     "tanSh",
+     "honey",
+     "honeySh",
+     "brown",
+     "brownSh",
+     "deep",
+     "deepSh",
+     "cobalt",
+     "sun",
+     "coral",
+     "kelly",
+     "tang",
+     "grape",
+     "lilac",
+     "teal",
+     "mint",
+     "magenta",
+     "berry",
+     "aqua",
+     "navy",
+     "cream",
+     "white",
+     "charcoal",
+     "khaki",
+     "choc"
+    ]
+   },
+   "CAST": {
+    "type": "object",
+    "keys": [
+     "pip",
+     "mina",
+     "bean",
+     "mom",
+     "dad",
+     "nana",
+     "pops",
+     "leo",
+     "bloom",
+     "zoe",
+     "hollow",
+     "noob"
+    ]
+   },
+   "FACES": {
+    "type": "object",
+    "keys": [
+     "happy",
+     "grin",
+     "laugh",
+     "shock",
+     "sad",
+     "cry",
+     "sob",
+     "angry",
+     "smug",
+     "love",
+     "starry",
+     "sleepy",
+     "wink",
+     "worried",
+     "scheme",
+     "dizzy",
+     "blank",
+     "smile",
+     "curious",
+     "suspicious",
+     "determined",
+     "relieved",
+     "confused",
+     "guilty",
+     "mischief",
+     "panic",
+     "disappointed",
+     "embarrassed",
+     "greedy",
+     "nervous",
+     "overconfident",
+     "yell"
+    ]
+   },
+   "INK": {
+    "type": "string",
+    "value": "\"#2A1F24\""
+   },
+   "INK_SOFT": {
+    "type": "string",
+    "value": "\"#4B3A45\""
+   },
+   "POSES": {
+    "type": "object",
+    "keys": [
+     "idle",
+     "wave",
+     "cheer",
+     "point",
+     "shrug",
+     "hips",
+     "think",
+     "run",
+     "hug",
+     "jump",
+     "sit",
+     "cross"
+    ]
+   },
+   "block": {
+    "type": "function",
+    "arity": 8,
+    "head": "function block(ctx, x, y, w, h, r, col, lw, o = {}) {"
+   },
+   "body": {
+    "type": "function",
+    "arity": 8,
+    "head": "function body(ctx, x, y, w, h, r, col, lw, o = {}) {"
+   },
+   "dadVariants": {
+    "type": "object",
+    "keys": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   "deepen": {
+    "type": "function",
+    "arity": 1,
+    "head": "function deepen(hex, k = 0.05) {"
+   },
+   "draw": {
+    "type": "function",
+    "arity": 2,
+    "head": "function draw(ctx, o) {"
+   },
+   "drawDog": {
+    "type": "function",
+    "arity": 2,
+    "head": "function drawDog(ctx, o) {"
+   },
+   "ell": {
+    "type": "function",
+    "arity": 6,
+    "head": "function ell(ctx, x, y, rx, ry, fill, lw = 0, rot = 0, ink = INK) {"
+   },
+   "halfWidth": {
+    "type": "function",
+    "arity": 3,
+    "head": "function halfWidth(id, s, pose) {"
+   },
+   "headOffset": {
+    "type": "function",
+    "arity": 2,
+    "head": "function headOffset(id, s) { return metrics(id, s).headCenterOffset; }"
+   },
+   "heart": {
+    "type": "function",
+    "arity": 5,
+    "head": "function heart(ctx, x, y, r, fill, lw = 0) {"
+   },
+   "inkOf": {
+    "type": "function",
+    "arity": 1,
+    "head": "function inkOf(hex) {"
+   },
+   "light": {
+    "type": "function",
+    "arity": 1,
+    "head": "function light(hex, k = 0.2) {"
+   },
+   "line": {
+    "type": "function",
+    "arity": 3,
+    "head": "function line(ctx, pts, lw, col = INK) {"
+   },
+   "metrics": {
+    "type": "function",
+    "arity": 2,
+    "head": "function metrics(id, s) {"
+   },
+   "mix": {
+    "type": "function",
+    "arity": 3,
+    "head": "function mix(a, b, t) {"
+   },
+   "rgba": {
+    "type": "function",
+    "arity": 2,
+    "head": "function rgba(hex, a) {"
+   },
+   "rr": {
+    "type": "function",
+    "arity": 6,
+    "head": "function rr(ctx, x, y, w, h, r) {"
+   },
+   "rr4": {
+    "type": "function",
+    "arity": 7,
+    "head": "function rr4(ctx, x, y, w, h, rT, rB) {"
+   },
+   "rrPath": {
+    "type": "function",
+    "arity": 6,
+    "head": "function rrPath(p, x, y, w, h, r) {"
+   },
+   "scaleOf": {
+    "type": "function",
+    "arity": 1,
+    "head": "function scaleOf(id) {"
+   },
+   "shade": {
+    "type": "function",
+    "arity": 1,
+    "head": "function shade(hex, k = 0.2) {"
+   },
+   "shoulder": {
+    "type": "function",
+    "arity": 2,
+    "head": "function shoulder(g, side) {"
+   },
+   "star": {
+    "type": "function",
+    "arity": 5,
+    "head": "function star(ctx, x, y, r, fill, lw = 0, rot = -Math.PI / 2, inner = 0.48) {"
+   },
+   "stitch": {
+    "type": "function",
+    "arity": 7,
+    "head": "function stitch(ctx, x, y, w, h, r, lw, col = 'rgba(255,255,255,0.88)') {"
+   },
+   "totalHeight": {
+    "type": "function",
+    "arity": 2,
+    "head": "function totalHeight(id, s) { return metrics(id, s).totalH; }"
+   }
+  },
+  "ACT": {
+   "CLIPS": {
+    "type": "object",
+    "keys": [
+     "idle",
+     "turn",
+     "fall",
+     "sit",
+     "stand",
+     "talk",
+     "wave",
+     "cheer",
+     "point",
+     "shrug",
+     "facepalm",
+     "cheeks",
+     "shock",
+     "think",
+     "cross",
+     "hips",
+     "stare",
+     "present",
+     "shake",
+     "nod",
+     "carry",
+     "reach",
+     "typing",
+     "hug",
+     "cry",
+     "scared",
+     "dance",
+     "victory",
+     "recoil",
+     "tremble",
+     "hold",
+     "walk",
+     "run",
+     "jump",
+     "hop",
+     "teeter",
+     "pickup",
+     "toss",
+     "lift",
+     "slip"
+    ]
+   },
+   "EMOARMS": {
+    "type": "object",
+    "keys": [
+     "happy",
+     "grin",
+     "laugh",
+     "starry",
+     "love",
+     "angry",
+     "sad",
+     "worried",
+     "scheme",
+     "wink"
+    ]
+   },
+   "EMOTE": {
+    "type": "object",
+    "keys": [
+     "worried",
+     "sad",
+     "cry",
+     "sob",
+     "smug",
+     "scheme",
+     "angry",
+     "laugh",
+     "grin",
+     "love",
+     "starry",
+     "shock",
+     "dizzy",
+     "sleepy",
+     "wink",
+     "happy"
+    ]
+   },
+   "GESTURES": {
+    "type": "array",
+    "value": "[[\"rest\",1.6,null],[\"palmR\",2,null],[\"palmL\",1.5,null],[\"open\",2,null],[\"upR\",1,"
+   },
+   "MOUTHS": {
+    "type": "object",
+    "keys": [
+     "base",
+     "worried",
+     "sad",
+     "cry",
+     "sob",
+     "angry",
+     "yell",
+     "firm",
+     "mischief",
+     "shock",
+     "smug",
+     "scheme",
+     "dizzy",
+     "suspicious",
+     "determined",
+     "disappointed",
+     "blank",
+     "curious",
+     "nervous",
+     "guilty",
+     "confused",
+     "embarrassed",
+     "panic",
+     "greedy",
+     "overconfident"
+    ]
+   },
+   "PERSONA": {
+    "type": "object",
+    "keys": [
+     "pip",
+     "mina",
+     "bean",
+     "mom",
+     "dad",
+     "nana",
+     "pops",
+     "leo",
+     "bloom",
+     "zoe",
+     "hollow",
+     "noob"
+    ]
+   },
+   "PHYS": {
+    "type": "object",
+    "keys": [
+     "legs",
+     "corner",
+     "dropFor",
+     "stand",
+     "toBody",
+     "reach",
+     "GAZE",
+     "gazeOf",
+     "gait",
+     "gaitDrop",
+     "jumpPlan",
+     "jumpEvents",
+     "hopPlan",
+     "travel",
+     "slipObject",
+     "settle",
+     "hopSink",
+     "WALKSTYLE",
+     "styleWalk",
+     "styleSpeed"
+    ]
+   },
+   "STANDING": {
+    "type": "object",
+    "keys": []
+   },
+   "STYLE": {
+    "type": "string",
+    "value": "\"rigid\""
+   },
+   "_beat": {
+    "type": "function",
+    "arity": 5,
+    "head": "function (spec, t, clipT0, name, p) {"
+   },
+   "_ranges": {
+    "type": "function",
+    "arity": 1,
+    "head": "function (spec) {"
+   },
+   "anchor": {
+    "type": "function",
+    "arity": 3,
+    "head": "function (id, x, y, s = S0) {"
+   },
+   "blink": {
+    "type": "function",
+    "arity": 1,
+    "head": "function (t, seed = 0) {"
+   },
+   "clipStart": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (spec, name, n = 1) { let c = 0; for (const a of spec.do.slice().sort((x, y) => x[0] - y[0])) if (a[1] === name && ++c === n) return a; return null; }"
+   },
+   "draw": {
+    "type": "function",
+    "arity": 3,
+    "head": "function (ctx, spec, lt, t = lt, o = {}) {"
+   },
+   "drawAll": {
+    "type": "function",
+    "arity": 3,
+    "head": "function (ctx, specs, lt, t = lt, o = {}) {"
+   },
+   "eval": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (spec, lt, t = lt, others = {}) {"
+   },
+   "ik": {
+    "type": "function",
+    "arity": 4,
+    "head": "function (g, side, tx, ty, out = 1) {"
+   },
+   "make": {
+    "type": "function",
+    "arity": 1,
+    "head": "function (id, o = {}) {"
+   },
+   "mouthAt": {
+    "type": "function",
+    "arity": 3,
+    "head": "function (spec, t, face) {"
+   },
+   "personaOf": {
+    "type": "function",
+    "arity": 1,
+    "head": "id => ACT.PERSONA[id] || ACT.PERSONA.pip"
+   },
+   "speaking": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (spec, t) {"
+   },
+   "stateAt": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (spec, t) {"
+   },
+   "timeline": {
+    "type": "function",
+    "arity": 1,
+    "head": "function (spec) {"
+   }
+  },
+  "ACT.CLIPS": {
+   "adjustSpecs": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "carry": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "cheeks": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "cheer": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "cover": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "cross": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "cry": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "dance": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "deflate": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "blend",
+     "pose",
+     "end"
+    ]
+   },
+   "doubleTake": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "explain": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "facepalm": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "fall": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "fist": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "gloat": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "blend",
+     "pose",
+     "end"
+    ]
+   },
+   "hips": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "hold": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "hop": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "hug": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "idle": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "innocent": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "blend",
+     "pose",
+     "end"
+    ]
+   },
+   "jump": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "lean": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "blend",
+     "pose",
+     "end"
+    ]
+   },
+   "lift": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "lookAround": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "nod": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "pickup": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "point": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "pointAt": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "present": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "reach": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "recoil": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "run": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "scared": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "scratch": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "blend",
+     "pose",
+     "end"
+    ]
+   },
+   "shake": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "shock": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "shrug": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "shrugGrin": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "sit": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "slip": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "stand": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "stare": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "stopPalm": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "talk": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "teeter": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "think": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "toss": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "tremble": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "turn": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "typing": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "victory": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "walk": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   },
+   "wave": {
+    "type": "object",
+    "keys": [
+     "dur",
+     "pose",
+     "end"
+    ]
+   }
+  },
+  "PHYS": {
+   "GAZE": {
+    "type": "object",
+    "keys": [
+     "pip",
+     "mom",
+     "mina",
+     "dad",
+     "_"
+    ]
+   },
+   "WALKSTYLE": {
+    "type": "object",
+    "keys": [
+     "normal",
+     "nervous",
+     "proud",
+     "excited",
+     "angry",
+     "tired",
+     "late",
+     "sneak"
+    ]
+   },
+   "corner": {
+    "type": "function",
+    "arity": 2,
+    "head": "(L, a) => (L.legW / 2 - L.r) * Math.abs(Math.sin(a)) + L.r * (1 - Math.cos(a))"
+   },
+   "dropFor": {
+    "type": "function",
+    "arity": 2,
+    "head": "(L, off, crouch = 0) => { const a = Math.asin(clamp(off / L.legH, -.9, .9)); return L.legH - (L.legH * Math.cos(a) + PHYS.corner(L, a)) * (1 - .44 * clamp(crouc"
+   },
+   "gait": {
+    "type": "function",
+    "arity": 3,
+    "head": "function (st, to, d, o = {}) {"
+   },
+   "gaitDrop": {
+    "type": "function",
+    "arity": 1,
+    "head": "G => PHYS.dropFor(G.L, G.vmax * G.c * G.T / 2)"
+   },
+   "gazeOf": {
+    "type": "function",
+    "arity": 1,
+    "head": "id => PHYS.GAZE[id] || PHYS.GAZE._"
+   },
+   "hopPlan": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (p, st) {"
+   },
+   "hopSink": {
+    "type": "function",
+    "arity": 4,
+    "head": "function (H, i, lt, depth, stay = i === H.contacts.length - 1) {"
+   },
+   "jumpEvents": {
+    "type": "function",
+    "arity": 2,
+    "head": "(J, st) => {"
+   },
+   "jumpPlan": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (p, st) {"
+   },
+   "legs": {
+    "type": "function",
+    "arity": 1,
+    "head": "st => { const g = st.g || CP.metrics(st.id, st.s); const legW = g.tW / 2; return { legH: g.legH, legW, r: legW * .15, g }; }"
+   },
+   "reach": {
+    "type": "function",
+    "arity": 3,
+    "head": "(st, side, B) => { const r = _rigid(st.g, side, B[0], B[1]); return { a: r.a, s: r.s }; }"
+   },
+   "settle": {
+    "type": "function",
+    "arity": 4,
+    "head": "function (from, to, t, st) {"
+   },
+   "slipObject": {
+    "type": "function",
+    "arity": 3,
+    "head": "function (p, st, lt, r = 20 * U) {"
+   },
+   "stand": {
+    "type": "function",
+    "arity": 1,
+    "head": "(st, x = st.x, y = st.y, wide = 1) => { const L = PHYS.legs(st), n = L.legW / 2 * wide; return { l: { x: x - n, y, plant: true }, r: { x: x + n, y, plant: true "
+   },
+   "styleSpeed": {
+    "type": "function",
+    "arity": 1,
+    "head": "p => (PHYS.WALKSTYLE[p.style] || {}).speed || 1"
+   },
+   "styleWalk": {
+    "type": "function",
+    "arity": 8,
+    "head": "function (f, S, G, t, st, to, fl, fr) {"
+   },
+   "toBody": {
+    "type": "function",
+    "arity": 3,
+    "head": "(st, P, root, lean = 0, drop = 0, fl = 1) => {"
+   },
+   "travel": {
+    "type": "function",
+    "arity": 5,
+    "head": "function (lt, p, st, d, kind) {"
+   }
+  },
+  "CAM": {
+   "angle": {
+    "type": "function",
+    "arity": 2,
+    "head": "angle(cam, kind, k = 1) {"
+   },
+   "base": {
+    "type": "function",
+    "arity": 0,
+    "head": "base(o = {}) { return Object.assign({ x: CX, y: CY, z: 1, r: 0, tilt: 0, focus: 1, dof: 0 }, o); }"
+   },
+   "blurAt": {
+    "type": "function",
+    "arity": 2,
+    "head": "blurAt(cam, p) { return cam.dof ? Math.min(24 * U, Math.abs(p - (cam.focus ?? 1)) * cam.dof) : 0; }"
+   },
+   "dolly": {
+    "type": "function",
+    "arity": 5,
+    "head": "dolly(a, b, lt, t0, t1, fn = ease) { return mixv(a, b, fn(inv(t0, t1, lt))); }"
+   },
+   "float": {
+    "type": "function",
+    "arity": 1,
+    "head": "float(lt, amp = 4 * U, seed = 0) { return [fbm1(lt * .6, seed) * amp, fbm1(lt * .5, seed + 9) * amp * .7]; }"
+   },
+   "frame": {
+    "type": "function",
+    "arity": 1,
+    "head": "frame(sub, size = 'MS', o = {}) {"
+   },
+   "frame2": {
+    "type": "function",
+    "arity": 2,
+    "head": "frame2(a, b, o = {}) {"
+   },
+   "horizon": {
+    "type": "function",
+    "arity": 2,
+    "head": "horizon(cam, worldY) { return H / 2 + (worldY - cam.y) * cam.z + (cam.tilt || 0) * H * .12; }"
+   },
+   "impact": {
+    "type": "function",
+    "arity": 3,
+    "head": "impact(cam, lt, t0, mag = .12, hold = .08, tau = .12) {"
+   },
+   "keyMag": {
+    "type": "function",
+    "arity": 1,
+    "head": "keyMag(deg, y = CY) { if (!deg) return 1; const K = _cam_key(deg, y); return K.den(y - CY) * K.m / K.f; }"
+   },
+   "keys": {
+    "type": "function",
+    "arity": 2,
+    "head": "keys(lt, keys, fn = ease) { return kf(lt, keys, fn); }"
+   },
+   "keystone": {
+    "type": "function",
+    "arity": 2,
+    "head": "keystone(ctx, deg, ay = CY) {"
+   },
+   "pull": {
+    "type": "function",
+    "arity": 2,
+    "head": "pull(cam, lt, rate = CAMNORM.push) { return _cam_z(cam, cam.z * Math.exp(-rate * lt)); }"
+   },
+   "punch": {
+    "type": "function",
+    "arity": 3,
+    "head": "punch(cam, lt, times, mag = CAMNORM.punch, tau = CAMNORM.punchTau) {"
+   },
+   "push": {
+    "type": "function",
+    "arity": 2,
+    "head": "push(cam, lt, rate = CAMNORM.push, max = Infinity) { return _cam_z(cam, cam.z * Math.min(max, Math.exp(rate * lt))); }"
+   },
+   "rect": {
+    "type": "function",
+    "arity": 4,
+    "head": "rect(x0, y0, x1, y1, o = {}) {"
+   },
+   "roll": {
+    "type": "function",
+    "arity": 3,
+    "head": "roll(cam, lt, ang, t0 = 0, d = .3) { return Object.assign({}, cam, { r: (cam.r || 0) + ang * ease(inv(t0, t0 + d, lt)) }); }"
+   },
+   "settle": {
+    "type": "function",
+    "arity": 2,
+    "head": "settle(cam, lt, amt = CAMNORM.settle, dur = CAMNORM.settleDur) { return _cam_z(cam, cam.z * (1 + amt * (1 - easeOut(clamp(lt / dur))))); }"
+   },
+   "shake": {
+    "type": "function",
+    "arity": 2,
+    "head": "shake(lt, t0, amp = 18 * U, dur = .35, f = 22) {"
+   },
+   "style": {
+    "type": "function",
+    "arity": 2,
+    "head": "style(cam, lt, o = {}) {"
+   },
+   "track": {
+    "type": "function",
+    "arity": 2,
+    "head": "track(lt, target, o = {}) {"
+   },
+   "warp": {
+    "type": "function",
+    "arity": 2,
+    "head": "warp(ctx, cam) { if (cam && cam.key) CAM.keystone(ctx, cam.key, cam.keyY ?? CY); }"
+   },
+   "warpPt": {
+    "type": "function",
+    "arity": 3,
+    "head": "warpPt(cam, x, y) {"
+   }
+  },
+  "CAMDIR": {
+   "FLOOR": {
+    "type": "number",
+    "value": "0.84"
+   },
+   "SIZE": {
+    "type": "object",
+    "keys": [
+     "establish",
+     "action",
+     "walk",
+     "comedy",
+     "dialogue",
+     "twoShot",
+     "emotion",
+     "reaction"
+    ]
+   },
+   "bounds": {
+    "type": "function",
+    "arity": 1,
+    "head": "(actors, t0 = 0, t1 = t0, step = .1) => {"
+   },
+   "move": {
+    "type": "function",
+    "arity": 5,
+    "head": "(a, b, lt, t0, t1, ease = 'inOut') => { const k = EASE2[ease](clamp((lt - t0) / Math.max(1e-3, t1 - t0))); return Object.assign({}, a, { x: lerp(a.x, b.x, k), y"
+   },
+   "shake": {
+    "type": "function",
+    "arity": 3,
+    "head": "(cam, lt, t0, amp = 14 * U, dur = .25) => withShake(cam, CAM.shake(lt, t0, amp, dur))"
+   },
+   "shot": {
+    "type": "function",
+    "arity": 1,
+    "head": "(intent, o = {}) => {"
+   },
+   "track": {
+    "type": "function",
+    "arity": 2,
+    "head": "(spec, lt, o = {}) => {"
+   }
+  },
+  "LIGHT": {
+   "CAST": {
+    "type": "object",
+    "keys": [
+     "morning",
+     "afternoon",
+     "evening",
+     "night",
+     "warm",
+     "danger",
+     "sad",
+     "mystery",
+     "hype",
+     "emo:happy",
+     "emo:sad",
+     "emo:scared",
+     "emo:angry",
+     "emo:love",
+     "emo:shock",
+     "emo:triumph"
+    ]
+   },
+   "LOOKS": {
+    "type": "object",
+    "keys": [
+     "morning",
+     "afternoon",
+     "evening",
+     "night",
+     "warm",
+     "danger",
+     "sad",
+     "mystery",
+     "hype",
+     "emo:happy",
+     "emo:sad",
+     "emo:scared",
+     "emo:angry",
+     "emo:love",
+     "emo:shock",
+     "emo:triumph"
+    ]
+   },
+   "backdrop": {
+    "type": "function",
+    "arity": 1,
+    "head": "(ctx, k = 1, o = {}) => {"
+   },
+   "castLight": {
+    "type": "function",
+    "arity": 2,
+    "head": "(c, look, k = 1, o = {}) => {"
+   },
+   "castOf": {
+    "type": "function",
+    "arity": 1,
+    "head": "(look, k = 1, mood = null, moodK = 1) => {"
+   },
+   "castShadow": {
+    "type": "function",
+    "arity": 2,
+    "head": "(ctx, drawFn, o = {}) => {"
+   },
+   "colorPulse": {
+    "type": "function",
+    "arity": 2,
+    "head": "(ctx, t, col = '#FF2A3A', rate = 1.5, k = 1) => {"
+   },
+   "contact": {
+    "type": "function",
+    "arity": 4,
+    "head": "(ctx, x, y, w, k = 1, o = {}) => {"
+   },
+   "dayCycle": {
+    "type": "function",
+    "arity": 2,
+    "head": "(ctx, k, o = {}) => {"
+   },
+   "emotion": {
+    "type": "function",
+    "arity": 2,
+    "head": "(ctx, mood, k = 1, o = {}) => LIGHT.grade(ctx, 'emo:' + mood, k, o)"
+   },
+   "flicker": {
+    "type": "function",
+    "arity": 1,
+    "head": "(t, o = {}) => {"
+   },
+   "godRays": {
+    "type": "function",
+    "arity": 3,
+    "head": "(ctx, x, y, t = 0, o = {}) => {"
+   },
+   "grade": {
+    "type": "function",
+    "arity": 2,
+    "head": "(ctx, look, k = 1, o = {}) => {"
+   },
+   "gradeMix": {
+    "type": "function",
+    "arity": 4,
+    "head": "(ctx, lookA, lookB, k, o = {}) => _l_run(ctx, _l_mix(LIGHT.look(lookA), LIGHT.look(lookB), clamp(k)), o)"
+   },
+   "halo": {
+    "type": "function",
+    "arity": 2,
+    "head": "(ctx, drawFn, o = {}) => {"
+   },
+   "lightning": {
+    "type": "function",
+    "arity": 3,
+    "head": "(ctx, t, t0, o = {}) => {"
+   },
+   "look": {
+    "type": "function",
+    "arity": 1,
+    "head": "look => Object.assign({}, _l_ID, typeof look === 'string' ? (LIGHT.LOOKS[look] || (console.warn('LIGHT: unknown look ' + look), {})) : (look || {}))"
+   },
+   "pool": {
+    "type": "function",
+    "arity": 4,
+    "head": "(ctx, x, y, r, col = '#FFE3A6', k = 1, o = {}) => {"
+   },
+   "reflect": {
+    "type": "function",
+    "arity": 3,
+    "head": "(ctx, drawFn, floorY, o = {}) => {"
+   },
+   "rim": {
+    "type": "function",
+    "arity": 2,
+    "head": "(ctx, drawFn, o = {}) => {"
+   },
+   "screenGlow": {
+    "type": "function",
+    "arity": 5,
+    "head": "(ctx, x, y, w, h, col = '#9EE6FF', k = 1, t = 0, o = {}) => {"
+   },
+   "spot": {
+    "type": "function",
+    "arity": 3,
+    "head": "(ctx, x, y, angle = Math.PI / 2, spread = .3, len = H * .75, col = '#FFF3D0', k = 1, o = {}) => {"
+   },
+   "vignette": {
+    "type": "function",
+    "arity": 1,
+    "head": "(ctx, k = .4, col = '#24142A', o = {}) => {"
+   }
+  },
+  "SETS": {
+   "backyard": {
+    "type": "function",
+    "arity": 3,
+    "head": "(ctx, cam, t, o = {}) => {"
+   },
+   "bedroom": {
+    "type": "function",
+    "arity": 3,
+    "head": "(ctx, cam, t, o = {}) => {"
+   },
+   "classroom": {
+    "type": "function",
+    "arity": 3,
+    "head": "(ctx, cam, t, o = {}) => {"
+   },
+   "hallway": {
+    "type": "function",
+    "arity": 3,
+    "head": "(ctx, cam, t, o = {}) => {"
+   },
+   "hatchArena": {
+    "type": "function",
+    "arity": 3,
+    "head": "function (ctx, cam, t, o = {}) {"
+   },
+   "kitchen": {
+    "type": "function",
+    "arity": 3,
+    "head": "(ctx, cam, t, o = {}) => {"
+   },
+   "lava": {
+    "type": "function",
+    "arity": 3,
+    "head": "function (ctx, cam, t, o = {}) {"
+   },
+   "livingRoom": {
+    "type": "function",
+    "arity": 3,
+    "head": "(ctx, cam, t, o = {}) => {"
+   },
+   "obby": {
+    "type": "function",
+    "arity": 3,
+    "head": "function (ctx, cam, t, o = {}) {"
+   },
+   "patchPark": {
+    "type": "function",
+    "arity": 3,
+    "head": "function (ctx, cam, t, o = {}) {"
+   },
+   "schoolExterior": {
+    "type": "function",
+    "arity": 3,
+    "head": "(ctx, cam, t, o = {}) => {"
+   },
+   "skyIsland": {
+    "type": "function",
+    "arity": 3,
+    "head": "function (ctx, cam, t, o = {}) {"
+   },
+   "street": {
+    "type": "function",
+    "arity": 3,
+    "head": "(ctx, cam, t, o = {}) => {"
+   },
+   "tycoon": {
+    "type": "function",
+    "arity": 3,
+    "head": "function (ctx, cam, t, o = {}) {"
+   },
+   "voidServer": {
+    "type": "function",
+    "arity": 3,
+    "head": "function (ctx, cam, t, o = {}) {"
+   }
+  },
+  "SETKIT": {
+   "GOLD": {
+    "type": "string",
+    "value": "\"#C69B34\""
+   },
+   "LW": {
+    "type": "number",
+    "value": "4.5"
+   },
+   "LW2": {
+    "type": "number",
+    "value": "3.2"
+   },
+   "LW3": {
+    "type": "number",
+    "value": "2.2"
+   },
+   "PW": {
+    "type": "number",
+    "value": "0.85"
+   },
+   "THREAD": {
+    "type": "string",
+    "value": "\"#FFFBF2\""
+   },
+   "_exterior": {
+    "type": "function",
+    "arity": 5,
+    "head": "function _h_exterior(ctx, cam, t, o, S) {"
+   },
+   "_interior": {
+    "type": "function",
+    "arity": 5,
+    "head": "function _h_interior(ctx, cam, t, o, S) {"
+   },
+   "alphabet": {
+    "type": "function",
+    "arity": 5,
+    "head": "(ctx, x0, x1, y, h, o = {}) => {"
+   },
+   "archPanel": {
+    "type": "function",
+    "arity": 6,
+    "head": "(ctx, x, y, w, h, col, o = {}) => {"
+   },
+   "archPath": {
+    "type": "function",
+    "arity": 5,
+    "head": "(ctx, x, y, w, h, b = 0) => {"
+   },
+   "armchair": {
+    "type": "function",
+    "arity": 4,
+    "head": "(ctx, x, y, w, o = {}) => K.sofa(ctx, x, y, w, Object.assign({ seats: 1, pillows: [] }, o))"
+   },
+   "at": {
+    "type": "function",
+    "arity": 4,
+    "head": "(ctx, cam, p, fn) => {"
+   },
+   "band": {
+    "type": "function",
+    "arity": 9,
+    "head": "(ctx, cam, x0, x1, y0, p0, y1, p1, fill, o = {}) => {"
+   },
+   "bcol": {
+    "type": "function",
+    "arity": 2,
+    "head": "(c, b) => !b || b <= 0 ? c : b >= 1 ? _b_prim(c) : mixc(c, _b_prim(c), b)"
+   },
+   "beam": {
+    "type": "function",
+    "arity": 6,
+    "head": "(ctx, pts, y0, y1, col, a) => {"
+   },
+   "bed": {
+    "type": "function",
+    "arity": 5,
+    "head": "(ctx, x, yB, yF, w, o = {}) => {"
+   },
+   "blob": {
+    "type": "function",
+    "arity": 3,
+    "head": "(ctx, cs, col, lw = L2, ink = INK) => {"
+   },
+   "board": {
+    "type": "function",
+    "arity": 6,
+    "head": "(ctx, x, y, w, h, t, o = {}) => {"
+   },
+   "bookcase": {
+    "type": "function",
+    "arity": 5,
+    "head": "(ctx, x, y, w, h, seed = 1, o = {}) => {"
+   },
+   "books": {
+    "type": "function",
+    "arity": 4,
+    "head": "(ctx, x, y, w, seed = 1, o = {}) => {"
+   },
+   "box": {
+    "type": "function",
+    "arity": 6,
+    "head": "(ctx, x, y, w, h, col, o = {}) => {"
+   },
+   "building": {
+    "type": "function",
+    "arity": 5,
+    "head": "(ctx, x, y, w, h, seed = 1, o = {}) => {"
+   },
+   "bunk": {
+    "type": "function",
+    "arity": 4,
+    "head": "(ctx, x, y, w, o = {}) => {"
+   },
+   "bunting": {
+    "type": "function",
+    "arity": 6,
+    "head": "(ctx, x0, y0, x1, y1, sag, o = {}) => {"
+   },
+   "bus": {
+    "type": "function",
+    "arity": 4,
+    "head": "(ctx, x, y, w, o = {}) => {"
+   },
+   "bush": {
+    "type": "function",
+    "arity": 5,
+    "head": "(ctx, x, y, w, h, seed = 1, o = {}) => {"
+   },
+   "button": {
+    "type": "function",
+    "arity": 4,
+    "head": "(ctx, x, y, r, col = '#5390C5', o = {}) => {"
+   },
+   "buttonTop": {
+    "type": "function",
+    "arity": 6,
+    "head": "(ctx, x, y, rx, ry, col, o = {}) => {"
+   },
+   "cabinets": {
+    "type": "function",
+    "arity": 5,
+    "head": "(ctx, x0, x1, y, h, o = {}) => {"
+   },
+   "car": {
+    "type": "function",
+    "arity": 4,
+    "head": "(ctx, x, y, w, seed = 1, o = {}) => {"
+   },
+   "chair": {
+    "type": "function",
+    "arity": 4,
+    "head": "(ctx, x, y, s, o = {}) => {"
+   },
+   "clock": {
+    "type": "function",
+    "arity": 4,
+    "head": "(ctx, x, y, r, hours = 3, o = {}) => {"
+   },
+   "cloud": {
+    "type": "function",
+    "arity": 4,
+    "head": "(ctx, x, y, s, col = '#FFFFFF', sh = '#D6E7F7', b = 0) => {"
+   },
+   "constellations": {
+    "type": "function",
+    "arity": 5,
+    "head": "(ctx, x, y, w, h, seed = 1, t = 0) => {"
+   },
+   "corkboard": {
+    "type": "function",
+    "arity": 5,
+    "head": "(ctx, x, y, w, h, seed = 1, o = {}) => {"
+   },
+   "counter": {
+    "type": "function",
+    "arity": 5,
+    "head": "(ctx, x0, x1, y, h, o = {}) => {"
+   },
+   "crack": {
+    "type": "function",
+    "arity": 6,
+    "head": "(ctx, x, y, len, f, seed, o = {}) => {"
+   },
+   "ctx": {
+    "type": "function",
+    "arity": 2,
+    "head": "(cam, t, o = {}, spec = {}) => {"
+   },
+   "cube": {
+    "type": "function",
+    "arity": 7,
+    "head": "(ctx, x, y, w, h, d, col, o = {}) => {"
+   },
+   "curtains": {
+    "type": "function",
+    "arity": 6,
+    "head": "(ctx, x, y, w, h, col, open = 1, o = {}) => {"
+   },
+   "damageFloor": {
+    "type": "function",
+    "arity": 3,
+    "head": "(ctx, F, R, o = {}) => {"
+   },
+   "damagePieces": {
+    "type": "function",
+    "arity": 4,
+    "head": "(ctx, R, pieces, floorY) => {"
+   },
+   "damageWall": {
+    "type": "function",
+    "arity": 3,
+    "head": "(ctx, R, area, o = {}) => {"
+   },
+   "desk": {
+    "type": "function",
+    "arity": 5,
+    "head": "(ctx, x, y, w, h, o = {}) => {"
+   },
+   "digital": {
+    "type": "function",
+    "arity": 6,
+    "head": "(ctx, x, y, w, h, str, o = {}) => {"
+   },
+   "doghouse": {
+    "type": "function",
+    "arity": 4,
+    "head": "(ctx, x, y, s, o = {}) => {"
+   },
+   "door": {
+    "type": "function",
+    "arity": 5,
+    "head": "(ctx, x, yB, w, h, o = {}) => {"
+   },
+   "doorLight": {
+    "type": "function",
+    "arity": 5,
+    "head": "(ctx, F, x, w, open, col = '#CF9C4B', a = .35) => {"
+   },
+   "fence": {
+    "type": "function",
+    "arity": 5,
+    "head": "(ctx, x0, x1, y, h, o = {}) => {"
+   },
+   "flag": {
+    "type": "function",
+    "arity": 5,
+    "head": "(ctx, x, y, h, t, o = {}) => {"
+   },
+   "floor": {
+    "type": "function",
+    "arity": 3,
+    "head": "(ctx, F, R, o = {}) => {"
+   },
+   "floorTiles": {
+    "type": "function",
+    "arity": 7,
+    "head": "(ctx, F, R, col, sz, u0, u1) => {"
+   },
+   "frame": {
+    "type": "function",
+    "arity": 5,
+    "head": "(ctx, x, y, w, h, o = {}) => {"
+   },
+   "fridge": {
+    "type": "function",
+    "arity": 6,
+    "head": "(ctx, x, y, w, h, t, o = {}) => {"
+   },
+   "fromHsl": {
+    "type": "function",
+    "arity": 3,
+    "head": "function _b_fromHsl(h, s, l) {"
+   },
+   "gingham": {
+    "type": "function",
+    "arity": 6,
+    "head": "(ctx, x, y, w, h, col, q = 26 * U, a = .38) => {"
+   },
+   "glow": {
+    "type": "function",
+    "arity": 5,
+    "head": "(ctx, x, y, r, col, a = .5, comp = 'screen') => {"
+   },
+   "heartPath": {
+    "type": "function",
+    "arity": 4,
+    "head": "(ctx, x, y, r) => {"
+   },
+   "hills": {
+    "type": "function",
+    "arity": 6,
+    "head": "(ctx, x0, x1, y, h, col, seed = 1, o = {}) => {"
+   },
+   "house": {
+    "type": "function",
+    "arity": 5,
+    "head": "(ctx, x, y, w, h, seed = 1, o = {}) => {"
+   },
+   "hsl": {
+    "type": "function",
+    "arity": 1,
+    "head": "function _b_hsl(hex) {"
+   },
+   "hydrant": {
+    "type": "function",
+    "arity": 3,
+    "head": "(ctx, x, y, s = 90 * U, o = {}) => {"
+   },
+   "item": {
+    "type": "function",
+    "arity": 2,
+    "head": "(ctx, kind, seed = 1, b = 0) => _b_item(ctx, kind, rng(seed), b)"
+   },
+   "lamp": {
+    "type": "function",
+    "arity": 3,
+    "head": "(ctx, x, y, o = {}) => {"
+   },
+   "lavaFloor": {
+    "type": "function",
+    "arity": 5,
+    "head": "(c, F, R, k, t, o = {}) => {"
+   },
+   "lockers": {
+    "type": "function",
+    "arity": 5,
+    "head": "(ctx, x0, x1, yB, h, o = {}) => {"
+   },
+   "mailbox": {
+    "type": "function",
+    "arity": 3,
+    "head": "(ctx, x, y, s = 150 * U, o = {}) => {"
+   },
+   "mess": {
+    "type": "function",
+    "arity": 3,
+    "head": "(ctx, F, R, o = {}) => {"
+   },
+   "monitor": {
+    "type": "function",
+    "arity": 6,
+    "head": "(ctx, x, y, w, h, t, o = {}) => {"
+   },
+   "moon": {
+    "type": "function",
+    "arity": 4,
+    "head": "(ctx, x, y, r, b = 0) => {"
+   },
+   "morph": {
+    "type": "function",
+    "arity": 5,
+    "head": "(ctx, ph, ax, ay, fn, size = 200 * U) => {"
+   },
+   "onF": {
+    "type": "function",
+    "arity": 4,
+    "head": "(ctx, F, u, v, flat = 0) => { const s = F(u, v), r = F.cam.r || 0; ctx.setTransform(s[2], 0, 0, s[2], s[0], s[1]); ctx.rotate(r); if (flat) ctx.scale(1, 1 - fla"
+   },
+   "patch": {
+    "type": "function",
+    "arity": 4,
+    "head": "(ctx, x, y, r, kind = 'star', col = '#C84F44', o = {}) => {"
+   },
+   "patchF": {
+    "type": "function",
+    "arity": 9,
+    "head": "(ctx, F, xa, xb, va, vb, skew, col, a, panes = 2) => {"
+   },
+   "patchStar": {
+    "type": "function",
+    "arity": 4,
+    "head": "(ctx, x, y, r, o = {}) => K.patch(ctx, x, y, r, 'star', K.GOLD, { thread: '#FFF6E0', b: o.b, rot: o.rot, lw: o.lw ?? L2 })"
+   },
+   "patchworkRect": {
+    "type": "function",
+    "arity": 7,
+    "head": "(ctx, x, y, w, h, q, cols, seed = 1, o = {}) => {"
+   },
+   "plane": {
+    "type": "function",
+    "arity": 2,
+    "head": "(cam, sp) => {"
+   },
+   "plant": {
+    "type": "function",
+    "arity": 4,
+    "head": "(ctx, x, y, s, o = {}) => {"
+   },
+   "polka": {
+    "type": "function",
+    "arity": 6,
+    "head": "(ctx, x, y, w, h, col, q = 40 * U, r = 6 * U) => {"
+   },
+   "polyF": {
+    "type": "function",
+    "arity": 3,
+    "head": "(ctx, F, pts) => { pts.forEach(([u, v], i) => { const s = F(u, v); i ? ctx.lineTo(s[0], s[1]) : ctx.moveTo(s[0], s[1]); }); ctx.closePath(); }"
+   },
+   "poster": {
+    "type": "function",
+    "arity": 5,
+    "head": "(ctx, x, y, w, h, o = {}) => {"
+   },
+   "prim": {
+    "type": "function",
+    "arity": 1,
+    "head": "function _b_prim(c) {"
+   },
+   "quadF": {
+    "type": "function",
+    "arity": 6,
+    "head": "(ctx, F, u0, v0, u1, v1) => {"
+   },
+   "quilt": {
+    "type": "function",
+    "arity": 5,
+    "head": "(ctx, x, y, w, h, q = 60 * U, col = K.THREAD, o = {}) => {"
+   },
+   "rug": {
+    "type": "function",
+    "arity": 6,
+    "head": "(ctx, F, u, v, ru, rv, o = {}) => {"
+   },
+   "scallop": {
+    "type": "function",
+    "arity": 6,
+    "head": "(ctx, x0, x1, y, r, col, o = {}) => {"
+   },
+   "scenery": {
+    "type": "function",
+    "arity": 5,
+    "head": "(ctx, cam, t, R, box, kind = 'garden', o = {}) => {"
+   },
+   "screen": {
+    "type": "function",
+    "arity": 6,
+    "head": "(ctx, x, y, w, h, t, mode = 'off', o = {}) => {"
+   },
+   "shadow": {
+    "type": "function",
+    "arity": 5,
+    "head": "(ctx, x, y, rx, ry, a = .17) => {"
+   },
+   "shelf": {
+    "type": "function",
+    "arity": 4,
+    "head": "(ctx, x, y, w, seed = 1, o = {}) => {"
+   },
+   "sink": {
+    "type": "function",
+    "arity": 4,
+    "head": "(ctx, x, yTop, w, o = {}) => {"
+   },
+   "skyBodies": {
+    "type": "function",
+    "arity": 5,
+    "head": "(ctx, cam, t, R, box, o = {}) => {"
+   },
+   "skyFill": {
+    "type": "function",
+    "arity": 5,
+    "head": "(ctx, cam, R, yTop, yBot, p = .1) => {"
+   },
+   "sofa": {
+    "type": "function",
+    "arity": 4,
+    "head": "(ctx, x, y, w, o = {}) => {"
+   },
+   "sparkle": {
+    "type": "function",
+    "arity": 4,
+    "head": "(ctx, x, y, r, col = '#FFFFFF', a = 1) => {"
+   },
+   "spool": {
+    "type": "function",
+    "arity": 5,
+    "head": "(ctx, x, y, w, h, col = '#C18F49', thread = '#C84F44', o = {}) => {"
+   },
+   "starPath": {
+    "type": "function",
+    "arity": 4,
+    "head": "(ctx, x, y, r, ri = .5, rot = 0) => {"
+   },
+   "stars": {
+    "type": "function",
+    "arity": 8,
+    "head": "(ctx, x0, y0, x1, y1, n, seed, t, a = 1) => {"
+   },
+   "stitch": {
+    "type": "function",
+    "arity": 1,
+    "head": "(ctx, col = K.THREAD, lw = 2.6 * U, dash = 1) => {"
+   },
+   "stitchRect": {
+    "type": "function",
+    "arity": 5,
+    "head": "(ctx, x, y, w, h, r = 8 * U, col = K.THREAD, o = {}) => {"
+   },
+   "stove": {
+    "type": "function",
+    "arity": 6,
+    "head": "(ctx, x, y, w, h, t, o = {}) => {"
+   },
+   "streetLamp": {
+    "type": "function",
+    "arity": 4,
+    "head": "(ctx, x, y, h, o = {}) => {"
+   },
+   "studentDesk": {
+    "type": "function",
+    "arity": 4,
+    "head": "(ctx, x, y, w, o = {}) => {"
+   },
+   "studs": {
+    "type": "function",
+    "arity": 5,
+    "head": "(ctx, x, y, w, col, a = 1) => {"
+   },
+   "studsTop": {
+    "type": "function",
+    "arity": 5,
+    "head": "(ctx, x0, x1, y, col, a = 1, ry = 5 * U) => {"
+   },
+   "sun": {
+    "type": "function",
+    "arity": 5,
+    "head": "(ctx, x, y, r, td, b = 0, t = 0) => {"
+   },
+   "table": {
+    "type": "function",
+    "arity": 5,
+    "head": "(ctx, x, y, w, h, o = {}) => {"
+   },
+   "teacherDesk": {
+    "type": "function",
+    "arity": 5,
+    "head": "(ctx, x, y, w, h, o = {}) => {"
+   },
+   "thread": {
+    "type": "function",
+    "arity": 6,
+    "head": "(ctx, x0, y0, x1, y1, sag, col = INK, lw = 2.5 * U) => {"
+   },
+   "threadLights": {
+    "type": "function",
+    "arity": 6,
+    "head": "(ctx, x0, y0, x1, y1, sag, o = {}) => {"
+   },
+   "tiles": {
+    "type": "function",
+    "arity": 9,
+    "head": "(ctx, R, x0, y0, x1, y1, ts, colFn, V, o = {}) => {"
+   },
+   "tiltOf": {
+    "type": "function",
+    "arity": 1,
+    "head": "(R, i = 0) => {"
+   },
+   "tod": {
+    "type": "function",
+    "arity": 1,
+    "head": "o => { const n = (o && o.time) || 'afternoon'; return Object.assign({ name: n }, _b_TOD[n] || _b_TOD.afternoon); }"
+   },
+   "toyChest": {
+    "type": "function",
+    "arity": 5,
+    "head": "(ctx, x, y, w, h, o = {}) => {"
+   },
+   "tree": {
+    "type": "function",
+    "arity": 4,
+    "head": "(ctx, x, y, s, seed = 1, o = {}) => {"
+   },
+   "treeLine": {
+    "type": "function",
+    "arity": 6,
+    "head": "(ctx, x0, x1, y, s, col, seed = 1, b = 0) => {"
+   },
+   "tv": {
+    "type": "function",
+    "arity": 6,
+    "head": "(ctx, x, y, w, h, t, o = {}) => {"
+   },
+   "uSpan": {
+    "type": "function",
+    "arity": 2,
+    "head": "(F, u) => { const a = F(u, 0)[0], b = F(u, F.vmax)[0]; return [Math.min(a, b), Math.max(a, b)]; }"
+   },
+   "view": {
+    "type": "function",
+    "arity": 1,
+    "head": "(cam, p = 1, m = 0) => {"
+   },
+   "vis": {
+    "type": "function",
+    "arity": 3,
+    "head": "(V, x0, x1) => x1 >= V.x0 && x0 <= V.x1"
+   },
+   "wall": {
+    "type": "function",
+    "arity": 4,
+    "head": "(ctx, R, V, o) => {"
+   },
+   "win": {
+    "type": "function",
+    "arity": 5,
+    "head": "(ctx, x, y, w, h, o = {}) => {"
+   },
+   "window": {
+    "type": "function",
+    "arity": 8,
+    "head": "(ctx, cam, t, R, x, y, w, h, o = {}) => {"
+   },
+   "windowLight": {
+    "type": "function",
+    "arity": 8,
+    "head": "(ctx, F, R, cam, x, w, gy, gb, o = {}) => {"
+   },
+   "yarnBall": {
+    "type": "function",
+    "arity": 4,
+    "head": "(ctx, x, y, r, col = '#C84F44', o = {}) => {"
+   },
+   "zoomAt": {
+    "type": "function",
+    "arity": 2,
+    "head": "(cam, p) => 1 + ((cam.z || 1) - 1) * p"
+   }
+  },
+  "WORLDKIT": {
+   "TYPES": {
+    "type": "object",
+    "keys": [
+     "SHOP",
+     "OBBY",
+     "BUILD!",
+     "PIZZA",
+     "PET HATCH",
+     "ARCADE",
+     "CAFE",
+     "QUEST"
+    ]
+   },
+   "Y0": {
+    "type": "number",
+    "value": "844.8"
+   },
+   "ZF": {
+    "type": "number",
+    "value": "1000"
+   },
+   "_": {
+    "type": "object",
+    "keys": [
+     "P",
+     "view",
+     "block",
+     "prism",
+     "ring",
+     "gpoly",
+     "building",
+     "tree",
+     "island",
+     "truss",
+     "pad",
+     "env",
+     "sky",
+     "ground",
+     "grid",
+     "finish",
+     "add",
+     "addFg",
+     "bblock",
+     "brkState",
+     "debris",
+     "crowd3",
+     "shadow",
+     "xr",
+     "kc",
+     "label",
+     "spots",
+     "lamp",
+     "Y0",
+     "ZF"
+    ]
+   },
+   "block": {
+    "type": "function",
+    "arity": 7,
+    "head": "function (ctx, x, y, w, h, d, col, o = {}) {"
+   },
+   "blockTree": {
+    "type": "function",
+    "arity": 4,
+    "head": "function (ctx, x, y, s, seed = 1, o = {}) {"
+   },
+   "building": {
+    "type": "function",
+    "arity": 5,
+    "head": "function (ctx, x, y, w, h, seed = 1, o = {}) {"
+   },
+   "cloud": {
+    "type": "function",
+    "arity": 4,
+    "head": "function (ctx, x, y, s, seed = 1, o = {}) {"
+   },
+   "egg": {
+    "type": "function",
+    "arity": 7,
+    "head": "(ctx, x, y, w, h, col, o) => _w_egg(ctx, x, y, w, h, col, o)"
+   },
+   "groundY": {
+    "type": "function",
+    "arity": 1,
+    "head": "p => _w_Y0 + _w_GF * p"
+   },
+   "island": {
+    "type": "function",
+    "arity": 4,
+    "head": "function (ctx, x, y, w, seed = 1, o = {}) { const vp = o.vp || [CX, _w_Y0]; _w_island(ctx, _w_pr2(vp[0], vp[1], y), x, 0, w * .35, w, seed, o); }"
+   },
+   "pad": {
+    "type": "function",
+    "arity": 4,
+    "head": "function (ctx, x, y, w, t = 0, o = {}) { const vp = o.vp || [CX, _w_Y0]; return _w_pad(ctx, _w_pr2(vp[0], vp[1], y), x, w * .5, w, Object.assign({ t }, o)); }"
+   },
+   "sky": {
+    "type": "function",
+    "arity": 3,
+    "head": "(ctx, cam, t, o = {}) => _w_sky(ctx, _w_env(ctx, cam, t, o), o)"
+   },
+   "studs": {
+    "type": "function",
+    "arity": 6,
+    "head": "function (ctx, x, y, w, h, col, o = {}) {"
+   },
+   "truss": {
+    "type": "function",
+    "arity": 5,
+    "head": "function (ctx, x, y, w, h, o = {}) { const vp = o.vp || [CX, _w_Y0]; _w_truss(ctx, _w_pr2(vp[0], vp[1], y), x, w * .5, w, h, o); }"
+   }
+  },
+  "CROWD": {
+   "avatar": {
+    "type": "function",
+    "arity": 4,
+    "head": "function (ctx, x, y, s, seed = 1, o = {}) { const A = _w_avatar(seed); _w_avBatch(ctx, [{ x, y, s, A, mood: o.mood || 'idle', arms: o.arms, face: o.face, name: "
+   },
+   "draw": {
+    "type": "function",
+    "arity": 3,
+    "head": "function (ctx, cam, t, o = {}) {"
+   },
+   "name": {
+    "type": "function",
+    "arity": 1,
+    "head": "seed => _w_avatar(seed).name"
+   },
+   "world": {
+    "type": "function",
+    "arity": 4,
+    "head": "(ctx, cam, t, o) => { const E = _w_env(ctx, cam, t, {}); ctx.save(); SCREEN(ctx); _w_crowd3(ctx, E, o); ctx.restore(); }"
+   }
+  },
+  "FX": {
+   "TIMING": {
+    "type": "object",
+    "keys": [
+     "pop",
+     "wordIn",
+     "wordHold",
+     "wordFade",
+     "impactFrame",
+     "impactStar",
+     "flash",
+     "whip",
+     "poofIn",
+     "poofHold",
+     "poofOut",
+     "ring",
+     "reward",
+     "beam",
+     "shatter",
+     "rewindShot",
+     "fireFlicker",
+     "iceSpread",
+     "stamp"
+    ]
+   },
+   "coins": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, t, o = {}) {"
+   },
+   "confetti": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, t, o = {}) {"
+   },
+   "dust": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, t, o = {}) {"
+   },
+   "emit": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, t, o = {}) {"
+   },
+   "explosion": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, t, o = {}) {"
+   },
+   "fire": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, t, o = {}) {"
+   },
+   "glow": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, t, o = {}) {"
+   },
+   "headOf": {
+    "type": "function",
+    "arity": 4,
+    "head": "function (id, x, y, s) {"
+   },
+   "ice": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, t, o = {}) {"
+   },
+   "icon": {
+    "type": "function",
+    "arity": 5,
+    "head": "function (ctx, kind, x, y, r, o = {}) {"
+   },
+   "impactFrame": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, t, o = {}) {"
+   },
+   "impactStar": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, t, o = {}) {"
+   },
+   "morph": {
+    "type": "function",
+    "arity": 5,
+    "head": "function (ctx, t, drawA, drawB, k, style = 'sparkle-wipe') {"
+   },
+   "poof": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, t, o = {}) {"
+   },
+   "respawnBeam": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, t, o = {}) {"
+   },
+   "reward": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, t, o = {}) {"
+   },
+   "rewind": {
+    "type": "function",
+    "arity": 3,
+    "head": "function (ctx, t, k, o = {}) {"
+   },
+   "rings": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, t, o = {}) {"
+   },
+   "shatter": {
+    "type": "function",
+    "arity": 4,
+    "head": "function (ctx, t, t0, drawFn, o = {}) {"
+   },
+   "smoke": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, t, o = {}) {"
+   },
+   "sparks": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, t, o = {}) {"
+   },
+   "speedLines": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, t, o = {}) {"
+   },
+   "splitScreen": {
+    "type": "function",
+    "arity": 3,
+    "head": "function (ctx, drawLeft, drawRight, o = {}) {"
+   },
+   "sunburst": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, t, o = {}) {"
+   },
+   "symbol": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, t, o = {}) {"
+   },
+   "trail": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, t, o = {}) {"
+   },
+   "water": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, t, o = {}) {"
+   },
+   "word": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, t, o = {}) {"
+   }
+  },
+  "TRANS": {
+   "cut": {
+    "type": "function",
+    "arity": 4,
+    "head": "(out, A, B, k) => { _fx_reset(out); out.drawImage(k < .5 ? A : B, 0, 0); }"
+   },
+   "dip": {
+    "type": "function",
+    "arity": 4,
+    "head": "(out, A, B, k, o = {}) => { _fx_reset(out); out.drawImage(k < .5 ? A : B, 0, 0); out.fillStyle = rgba(o.col || '#140E1C', clamp((1 - Math.abs(2 * k - 1)) * 1.5)"
+   },
+   "flash": {
+    "type": "function",
+    "arity": 4,
+    "head": "(out, A, B, k, o = {}) => { _fx_reset(out); out.drawImage(k < .5 ? A : B, 0, 0); out.fillStyle = rgba(o.col || '#FFFFFF', clamp((1 - Math.pow(Math.abs(2 * k - 1"
+   },
+   "glitch": {
+    "type": "function",
+    "arity": 4,
+    "head": "(out, A, B, k, o = {}) => {"
+   },
+   "iris": {
+    "type": "function",
+    "arity": 4,
+    "head": "(out, A, B, k, o = {}) => _fx_iris(out, A, B, k, o, 'circle')"
+   },
+   "pixel": {
+    "type": "function",
+    "arity": 4,
+    "head": "(out, A, B, k, o = {}) => {"
+   },
+   "poof": {
+    "type": "function",
+    "arity": 4,
+    "head": "(out, A, B, k, o = {}) => {"
+   },
+   "push": {
+    "type": "function",
+    "arity": 4,
+    "head": "(out, A, B, k, o = {}) => {"
+   },
+   "smear": {
+    "type": "function",
+    "arity": 4,
+    "head": "(out, A, B, k, o = {}) => {"
+   },
+   "smoke": {
+    "type": "function",
+    "arity": 4,
+    "head": "(out, A, B, k, o = {}) => {"
+   },
+   "spin": {
+    "type": "function",
+    "arity": 4,
+    "head": "(out, A, B, k, o = {}) => {"
+   },
+   "starIris": {
+    "type": "function",
+    "arity": 4,
+    "head": "(out, A, B, k, o = {}) => _fx_iris(out, A, B, k, o, 'star')"
+   },
+   "stitch": {
+    "type": "function",
+    "arity": 4,
+    "head": "(out, A, B, k, o = {}) => {"
+   },
+   "whip": {
+    "type": "function",
+    "arity": 4,
+    "head": "(out, A, B, k, o = {}) => {"
+   },
+   "wipe": {
+    "type": "function",
+    "arity": 4,
+    "head": "(out, A, B, k, o = {}) => {"
+   },
+   "zoomThrough": {
+    "type": "function",
+    "arity": 4,
+    "head": "(out, A, B, k, o = {}) => {"
+   }
+  },
+  "PROPS": {
+   "bbox": {
+    "type": "function",
+    "arity": 1,
+    "head": "p => {"
+   },
+   "gripOf": {
+    "type": "function",
+    "arity": 1,
+    "head": "p => { const g = p.grip || [0, -p.w * .45], r = _rot(g, p.rot || 0); return [p.at[0] + r[0], p.at[1] + r[1]]; }"
+   },
+   "gripsOf": {
+    "type": "function",
+    "arity": 1,
+    "head": "p => (p.grips || [[-p.w * .5, -p.w * .5], [p.w * .5, -p.w * .5]]).map(g => { const r = _rot(g, p.rot || 0); return [p.at[0] + r[0], p.at[1] + r[1]]; })"
+   },
+   "inside": {
+    "type": "function",
+    "arity": 1,
+    "head": "(c, dx = 0) => { const h = c.w * (c.container.h ?? .62), fill = c.container.fill ?? .55; return [c.at[0] + dx, c.at[1] - h * fill]; }"
+   },
+   "opening": {
+    "type": "function",
+    "arity": 1,
+    "head": "c => { const o = (c.container.open ?? .8) * c.w / 2; return [c.at[0] - o, c.at[0] + o, c.at[1] - c.w * (c.container.h ?? .62)]; }"
+   }
+  },
+  "PROP": {
+   "ball": {
+    "type": "function",
+    "arity": 0,
+    "head": "(o = {}) => (ctx, w) => { const c = o.col || '#FF5A7A'; ctx.beginPath(); ctx.arc(0, -w / 2, w / 2, 0, TAU); ctx.fillStyle = c; ctx.fill(); ctx.lineWidth = Math."
+   },
+   "basket": {
+    "type": "function",
+    "arity": 0,
+    "head": "(o = {}) => (ctx, w, u, lw = 4 * U, part, e = {}) => {"
+   },
+   "books": {
+    "type": "function",
+    "arity": 0,
+    "head": "(o = {}) => (ctx, w, u, lw = 4 * U) => { const cols = o.cols || ['#C84F44', '#5390C5', '#F2B33D']; let y = 0; cols.forEach((c, i) => { const bw = w * (1 - i * ."
+   },
+   "coin": {
+    "type": "function",
+    "arity": 0,
+    "head": "() => (ctx, w) => { ctx.beginPath(); ctx.arc(0, -w / 2, w / 2, 0, TAU); ctx.fillStyle = '#FFC93C'; ctx.fill(); ctx.lineWidth = Math.max(2, w * .08); ctx.strokeS"
+   },
+   "comic": {
+    "type": "function",
+    "arity": 0,
+    "head": "(o = {}) => (ctx, w) => {"
+   },
+   "goldSock": {
+    "type": "function",
+    "arity": 0,
+    "head": "() => (ctx, w, u, lw) => { PROP.sock({ col: '#FFC93C', stripe: '#FF8A1F' })(ctx, w, u, lw); ctx.save(); ctx.globalAlpha = .9; FX.icon && FX.icon(ctx, 'star', -w"
+   },
+   "patchPlatform": {
+    "type": "function",
+    "arity": 0,
+    "head": "(o = {}) => (ctx, w) => {"
+   },
+   "pillow": {
+    "type": "function",
+    "arity": 0,
+    "head": "(o = {}) => (ctx, w, u, lw = 4 * U, part, e = {}) => {"
+   },
+   "shirt": {
+    "type": "function",
+    "arity": 0,
+    "head": "(o = {}) => (ctx, w, u, lw = 4 * U) => { const c = o.col || '#FF7EB6', h = w * .8, l2 = Math.max(2, w * .03); const p = new Path2D(); p.moveTo(-w * .2, -h); p.l"
+   },
+   "sock": {
+    "type": "function",
+    "arity": 0,
+    "head": "(o = {}) => (ctx, w, u, lw = 4 * U) => {"
+   },
+   "starMobile": {
+    "type": "function",
+    "arity": 0,
+    "head": "(o = {}) => (ctx, w) => {"
+   },
+   "toyCar": {
+    "type": "function",
+    "arity": 0,
+    "head": "(o = {}) => (ctx, w) => { const c = o.col || '#3E8EF7', h = w * .42; blk(ctx, -w / 2, -h * .95, w, h * .6, c, h * .18, Math.max(2, w * .03)); blk(ctx, -w * .28,"
+   },
+   "wallClock": {
+    "type": "function",
+    "arity": 0,
+    "head": "(o = {}) => (ctx, w) => {"
+   },
+   "washer": {
+    "type": "function",
+    "arity": 0,
+    "head": "(o = {}) => (ctx, w, u, lw = 4 * U) => {"
+   }
+  },
+  "CREATURE": {
+   "TYPES": {
+    "type": "object",
+    "keys": [
+     "cracker",
+     "popcorn",
+     "sandwich",
+     "strawberry"
+    ]
+   },
+   "box": {
+    "type": "function",
+    "arity": 2,
+    "head": "(spec, t) => { const T = C.TYPES[spec.type], st = C.eval(spec, t), h = spec.s * T.ratio, b = st.y - T.legH * spec.s * st.legs + st.bob; return [st.x - spec.s / "
+   },
+   "draw": {
+    "type": "function",
+    "arity": 3,
+    "head": "(ctx, spec, t, o = {}) => {"
+   },
+   "eval": {
+    "type": "function",
+    "arity": 2,
+    "head": "(spec, t) => {"
+   },
+   "make": {
+    "type": "function",
+    "arity": 1,
+    "head": "(type, o = {}) => Object.assign({ type, id: o.id || type, x: 0, y: FLOOR, s: 80 * U, flip: false, seed: 1, do: [[0, 'idle']], faces: [[0, 'happy']], look: [] },"
+   },
+   "outline": {
+    "type": "function",
+    "arity": 2,
+    "head": "(type, s) => {"
+   },
+   "stitch": {
+    "type": "function",
+    "arity": 5,
+    "head": "(ctx, spec, t, t0, dur, o = {}) => {"
+   },
+   "swarm": {
+    "type": "function",
+    "arity": 1,
+    "head": "(o) => {"
+   }
+  },
+  "CREATURE.TYPES": {
+   "cracker": {
+    "type": "object",
+    "keys": [
+     "ratio",
+     "legs",
+     "gait",
+     "stride",
+     "speed",
+     "legH",
+     "legW",
+     "gap",
+     "eyeY",
+     "eyeX",
+     "eyeR",
+     "mouthY",
+     "col",
+     "persona"
+    ]
+   },
+   "popcorn": {
+    "type": "object",
+    "keys": [
+     "ratio",
+     "legs",
+     "gait",
+     "stride",
+     "speed",
+     "legH",
+     "legW",
+     "gap",
+     "eyeY",
+     "eyeX",
+     "eyeR",
+     "mouthY",
+     "col",
+     "persona"
+    ]
+   },
+   "sandwich": {
+    "type": "object",
+    "keys": [
+     "ratio",
+     "legs",
+     "gait",
+     "stride",
+     "speed",
+     "legH",
+     "legW",
+     "gap",
+     "eyeY",
+     "eyeX",
+     "eyeR",
+     "mouthY",
+     "col",
+     "persona"
+    ]
+   },
+   "strawberry": {
+    "type": "object",
+    "keys": [
+     "ratio",
+     "legs",
+     "gait",
+     "stride",
+     "speed",
+     "legH",
+     "legW",
+     "gap",
+     "eyeY",
+     "eyeX",
+     "eyeR",
+     "mouthY",
+     "col",
+     "persona"
+    ]
+   }
+  },
+  "UI": {
+   "RARITY": {
+    "type": "object",
+    "keys": [
+     "COMMON",
+     "RARE",
+     "EPIC",
+     "LEGENDARY",
+     "MYTHIC",
+     "PRICELESS"
+    ]
+   },
+   "adminPanel": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, lt, o = {}) {"
+   },
+   "avatar": {
+    "type": "function",
+    "arity": 6,
+    "head": "(ctx, x, y, r, id, o) => _ui_avatar(ctx, x, y, r, id, o)"
+   },
+   "banScreen": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, lt, o = {}) {"
+   },
+   "button": {
+    "type": "function",
+    "arity": 8,
+    "head": "(ctx, cx, cy, w, h, col, label, o) => _ui_button(ctx, cx, cy, w, h, col, label, o)"
+   },
+   "captionBand": {
+    "type": "array",
+    "value": "[1075.2,1382.3999999999999]"
+   },
+   "chat": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, lt, o = {}) {"
+   },
+   "commentSheet": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, lt, o = {}) {"
+   },
+   "counter": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, lt, o = {}) {"
+   },
+   "cursor": {
+    "type": "function",
+    "arity": 5,
+    "head": "(ctx, x, y, s, o) => _ui_cursor(ctx, x, y, s, o)"
+   },
+   "dayCard": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, lt, o = {}) {"
+   },
+   "dayCardDur": {
+    "type": "number",
+    "value": "1.1"
+   },
+   "dayCardLen": {
+    "type": "function",
+    "arity": 0,
+    "head": "(o = {}) => o.style === 'plate' ? (o.dur ?? 2.5) : (o.dur ?? UI.dayCardDur)"
+   },
+   "emoteWheel": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, lt, o = {}) {"
+   },
+   "error": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, lt, o = {}) {"
+   },
+   "face": {
+    "type": "function",
+    "arity": 6,
+    "head": "(ctx, x, y, s, kind, o) => _ui_face(ctx, x, y, s, kind, o)"
+   },
+   "facecam": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, lt, o = {}) {"
+   },
+   "gameHud": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, lt, o = {}) {"
+   },
+   "hatchTimer": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, lt, o = {}) {"
+   },
+   "icon": {
+    "type": "function",
+    "arity": 6,
+    "head": "(ctx, kind, x, y, r, o) => _ui_icon(ctx, kind, x, y, r, o)"
+   },
+   "kfmt": {
+    "type": "function",
+    "arity": 1,
+    "head": "n => { const a = Math.abs(n); const f1 = (x, s) => (x).toFixed(x >= 100 ? 0 : 1).replace(/\\.0$/, '') + s;"
+   },
+   "label": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, lt, o = {}) {"
+   },
+   "levelPatch": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, lt, o = {}) {"
+   },
+   "levelPatchDur": {
+    "type": "number",
+    "value": "1.1"
+   },
+   "loading": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, lt, o = {}) {"
+   },
+   "meter": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, lt, o = {}) {"
+   },
+   "modal": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, lt, o = {}) {"
+   },
+   "monitor": {
+    "type": "function",
+    "arity": 2,
+    "head": "(ctx, lt, o = {}) => _ui_device(ctx, lt, o, 'monitor')"
+   },
+   "nameplate": {
+    "type": "function",
+    "arity": 4,
+    "head": "function (ctx, x, y, name, o = {}) {"
+   },
+   "notify": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, lt, o = {}) {"
+   },
+   "phone": {
+    "type": "function",
+    "arity": 2,
+    "head": "(ctx, lt, o = {}) => _ui_device(ctx, lt, o, 'phone')"
+   },
+   "players": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, lt, o = {}) {"
+   },
+   "progressDots": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, lt, o = {}) { _ui_scr(ctx); if (lt < 0) return; _ui_dots(ctx, lt, o.x ?? CX, o.y ?? H * .08, o); }"
+   },
+   "questTracker": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, lt, o = {}) {"
+   },
+   "ruleCard": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, lt, o = {}) {"
+   },
+   "rules": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, lt, o = {}) {"
+   },
+   "shopCard": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, lt, o = {}) {"
+   },
+   "speech": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, lt, o = {}) {"
+   },
+   "speedCheck": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, lt, o = {}) {"
+   },
+   "subscribeGag": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, lt, o = {}) {"
+   },
+   "tablet": {
+    "type": "function",
+    "arity": 2,
+    "head": "(ctx, lt, o = {}) => _ui_device(ctx, lt, o, 'tablet')"
+   },
+   "thought": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, lt, o = {}) {"
+   },
+   "timer": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, lt, o = {}) {"
+   },
+   "toast": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, lt, o = {}) {"
+   },
+   "tradeWindow": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, lt, o = {}) {"
+   },
+   "typewriter": {
+    "type": "function",
+    "arity": 5,
+    "head": "function (ctx, lt, text, x, y, o = {}) { _ui_scr(ctx); return _ui_type(ctx, lt, text, x, y, o); }"
+   },
+   "videoPlayer": {
+    "type": "function",
+    "arity": 2,
+    "head": "function (ctx, lt, o = {}) {"
+   }
+  },
+  "RECIPES": {
+   "chase": {
+    "type": "object",
+    "keys": [
+     "beat",
+     "short",
+     "long",
+     "why"
+    ]
+   },
+   "cta": {
+    "type": "object",
+    "keys": [
+     "beat",
+     "short",
+     "long",
+     "why"
+    ]
+   },
+   "day_card": {
+    "type": "object",
+    "keys": [
+     "beat",
+     "short",
+     "long",
+     "why"
+    ]
+   },
+   "dialogue": {
+    "type": "object",
+    "keys": [
+     "beat",
+     "short",
+     "long",
+     "why"
+    ]
+   },
+   "escalation": {
+    "type": "object",
+    "keys": [
+     "beat",
+     "short",
+     "long",
+     "why"
+    ]
+   },
+   "hook": {
+    "type": "object",
+    "keys": [
+     "beat",
+     "short",
+     "long",
+     "why"
+    ]
+   },
+   "hook_face": {
+    "type": "object",
+    "keys": [
+     "beat",
+     "short",
+     "long",
+     "why"
+    ]
+   },
+   "hook_proof": {
+    "type": "object",
+    "keys": [
+     "beat",
+     "short",
+     "long",
+     "why"
+    ]
+   },
+   "hook_word": {
+    "type": "object",
+    "keys": [
+     "beat",
+     "short",
+     "long",
+     "why"
+    ]
+   },
+   "insert": {
+    "type": "object",
+    "keys": [
+     "beat",
+     "short",
+     "long",
+     "why"
+    ]
+   },
+   "joke": {
+    "type": "object",
+    "keys": [
+     "beat",
+     "short",
+     "long",
+     "why"
+    ]
+   },
+   "loop": {
+    "type": "object",
+    "keys": [
+     "beat",
+     "short",
+     "long",
+     "why"
+    ]
+   },
+   "power": {
+    "type": "object",
+    "keys": [
+     "beat",
+     "short",
+     "long",
+     "why"
+    ]
+   },
+   "premise_reveal": {
+    "type": "object",
+    "keys": [
+     "beat",
+     "short",
+     "long",
+     "why"
+    ]
+   },
+   "reaction": {
+    "type": "object",
+    "keys": [
+     "beat",
+     "short",
+     "long",
+     "why"
+    ]
+   },
+   "realization": {
+    "type": "object",
+    "keys": [
+     "beat",
+     "short",
+     "long",
+     "why"
+    ]
+   },
+   "rule_setup": {
+    "type": "object",
+    "keys": [
+     "beat",
+     "short",
+     "long",
+     "why"
+    ]
+   },
+   "sad": {
+    "type": "object",
+    "keys": [
+     "beat",
+     "short",
+     "long",
+     "why"
+    ]
+   },
+   "shock": {
+    "type": "object",
+    "keys": [
+     "beat",
+     "short",
+     "long",
+     "why"
+    ]
+   },
+   "threat": {
+    "type": "object",
+    "keys": [
+     "beat",
+     "short",
+     "long",
+     "why"
+    ]
+   },
+   "transformation": {
+    "type": "object",
+    "keys": [
+     "beat",
+     "short",
+     "long",
+     "why"
+    ]
+   },
+   "triumph": {
+    "type": "object",
+    "keys": [
+     "beat",
+     "short",
+     "long",
+     "why"
+    ]
+   }
+  },
+  "LOOK": {
+   "CAST": {
+    "type": "object",
+    "keys": [
+     "pip",
+     "mom",
+     "dad",
+     "mina"
+    ]
+   },
+   "MEANING": {
+    "type": "object",
+    "keys": [
+     "player",
+     "safe",
+     "reward",
+     "danger",
+     "heat",
+     "magic",
+     "checkpoint",
+     "neutral"
+    ]
+   },
+   "VARIANTS": {
+    "type": "object",
+    "keys": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   "_scene": {
+    "type": "object",
+    "value": "null"
+   },
+   "backing": {
+    "type": "function",
+    "arity": 2,
+    "head": "(ctx, b) => {"
+   },
+   "c": {
+    "type": "function",
+    "arity": 2,
+    "head": "(key, fallback) => { const o = L._scene ? L._scene[key] : undefined; if (o !== undefined) return o; const v = L.v().set[key]; return v !== undefined ? v : fallb"
+   },
+   "envTreat": {
+    "type": "function",
+    "arity": 1,
+    "head": "(ctx, o = {}) => {"
+   },
+   "keyLight": {
+    "type": "function",
+    "arity": 2,
+    "head": "(ctx, focus, o = {}) => {"
+   },
+   "name": {
+    "type": "function",
+    "arity": 0,
+    "head": "() => (typeof EPISODE !== 'undefined' && EPISODE.look) || 'C'"
+   },
+   "on": {
+    "type": "function",
+    "arity": 0,
+    "head": "() => L.name() !== 'A'"
+   },
+   "propScale": {
+    "type": "function",
+    "arity": 1,
+    "head": "p => (L.v().propScale !== 1 && p.story) ? L.v().propScale : 1"
+   },
+   "rim": {
+    "type": "function",
+    "arity": 1,
+    "head": "p => L.v().hier && p.story !== false && (p.story || p.rim)"
+   },
+   "v": {
+    "type": "function",
+    "arity": 0,
+    "head": "() => L.VARIANTS[L.name()] || L.VARIANTS.C"
+   }
+  },
+  "CP.POSES": {
+   "cheer": {
+    "type": "object",
+    "keys": [
+     "aL",
+     "aR"
+    ]
+   },
+   "cross": {
+    "type": "object",
+    "keys": [
+     "aL",
+     "aR",
+     "front"
+    ]
+   },
+   "hips": {
+    "type": "object",
+    "keys": [
+     "aL",
+     "aR"
+    ]
+   },
+   "hug": {
+    "type": "object",
+    "keys": [
+     "aL",
+     "aR"
+    ]
+   },
+   "idle": {
+    "type": "object",
+    "keys": [
+     "aL",
+     "aR"
+    ]
+   },
+   "jump": {
+    "type": "object",
+    "keys": [
+     "aL",
+     "aR",
+     "lL",
+     "lR"
+    ]
+   },
+   "point": {
+    "type": "object",
+    "keys": [
+     "aL",
+     "aR"
+    ]
+   },
+   "run": {
+    "type": "object",
+    "keys": [
+     "aL",
+     "aR",
+     "lL",
+     "lR"
+    ]
+   },
+   "shrug": {
+    "type": "object",
+    "keys": [
+     "aL",
+     "aR"
+    ]
+   },
+   "sit": {
+    "type": "object",
+    "keys": [
+     "aL",
+     "aR",
+     "sit"
+    ]
+   },
+   "think": {
+    "type": "object",
+    "keys": [
+     "aL",
+     "aR",
+     "front"
+    ]
+   },
+   "wave": {
+    "type": "object",
+    "keys": [
+     "aL",
+     "aR"
+    ]
+   }
+  },
+  "CP.FACES": {
+   "angry": {
+    "type": "object",
+    "keys": [
+     "eyes",
+     "brows",
+     "mouth",
+     "redface",
+     "lid"
+    ]
+   },
+   "blank": {
+    "type": "object",
+    "keys": [
+     "eyes",
+     "brows",
+     "mouth"
+    ]
+   },
+   "confused": {
+    "type": "object",
+    "keys": [
+     "eyes",
+     "brows",
+     "mouth"
+    ]
+   },
+   "cry": {
+    "type": "object",
+    "keys": [
+     "eyes",
+     "brows",
+     "mouth",
+     "tears",
+     "lid"
+    ]
+   },
+   "curious": {
+    "type": "object",
+    "keys": [
+     "eyes",
+     "brows",
+     "mouth"
+    ]
+   },
+   "determined": {
+    "type": "object",
+    "keys": [
+     "eyes",
+     "brows",
+     "mouth",
+     "lid",
+     "lidK"
+    ]
+   },
+   "disappointed": {
+    "type": "object",
+    "keys": [
+     "eyes",
+     "brows",
+     "mouth"
+    ]
+   },
+   "dizzy": {
+    "type": "object",
+    "keys": [
+     "eyes",
+     "brows",
+     "mouth"
+    ]
+   },
+   "embarrassed": {
+    "type": "object",
+    "keys": [
+     "eyes",
+     "brows",
+     "mouth",
+     "redface"
+    ]
+   },
+   "greedy": {
+    "type": "object",
+    "keys": [
+     "eyes",
+     "brows",
+     "mouth",
+     "lid",
+     "lidK"
+    ]
+   },
+   "grin": {
+    "type": "object",
+    "keys": [
+     "eyes",
+     "brows",
+     "mouth"
+    ]
+   },
+   "guilty": {
+    "type": "object",
+    "keys": [
+     "eyes",
+     "brows",
+     "mouth",
+     "lid",
+     "lidK",
+     "sweat"
+    ]
+   },
+   "happy": {
+    "type": "object",
+    "keys": [
+     "eyes",
+     "brows",
+     "mouth"
+    ]
+   },
+   "laugh": {
+    "type": "object",
+    "keys": [
+     "eyes",
+     "brows",
+     "mouth"
+    ]
+   },
+   "love": {
+    "type": "object",
+    "keys": [
+     "eyes",
+     "brows",
+     "mouth"
+    ]
+   },
+   "mischief": {
+    "type": "object",
+    "keys": [
+     "eyes",
+     "brows",
+     "mouth"
+    ]
+   },
+   "nervous": {
+    "type": "object",
+    "keys": [
+     "eyes",
+     "brows",
+     "mouth",
+     "lid",
+     "lidK"
+    ]
+   },
+   "overconfident": {
+    "type": "object",
+    "keys": [
+     "eyes",
+     "brows",
+     "mouth"
+    ]
+   },
+   "panic": {
+    "type": "object",
+    "keys": [
+     "eyes",
+     "brows",
+     "mouth",
+     "sweat"
+    ]
+   },
+   "relieved": {
+    "type": "object",
+    "keys": [
+     "eyes",
+     "brows",
+     "mouth"
+    ]
+   },
+   "sad": {
+    "type": "object",
+    "keys": [
+     "eyes",
+     "brows",
+     "mouth",
+     "tears",
+     "lid"
+    ]
+   },
+   "scheme": {
+    "type": "object",
+    "keys": [
+     "eyes",
+     "brows",
+     "mouth",
+     "lid",
+     "lidK"
+    ]
+   },
+   "shock": {
+    "type": "object",
+    "keys": [
+     "eyes",
+     "brows",
+     "mouth"
+    ]
+   },
+   "sleepy": {
+    "type": "object",
+    "keys": [
+     "eyes",
+     "brows",
+     "mouth",
+     "zzz"
+    ]
+   },
+   "smile": {
+    "type": "object",
+    "keys": [
+     "eyes",
+     "brows",
+     "mouth"
+    ]
+   },
+   "smug": {
+    "type": "object",
+    "keys": [
+     "eyes",
+     "brows",
+     "mouth"
+    ]
+   },
+   "sob": {
+    "type": "object",
+    "keys": [
+     "eyes",
+     "brows",
+     "mouth",
+     "tears"
+    ]
+   },
+   "starry": {
+    "type": "object",
+    "keys": [
+     "eyes",
+     "brows",
+     "mouth"
+    ]
+   },
+   "suspicious": {
+    "type": "object",
+    "keys": [
+     "eyes",
+     "brows",
+     "mouth",
+     "lid",
+     "lidK"
+    ]
+   },
+   "wink": {
+    "type": "object",
+    "keys": [
+     "eyes",
+     "brows",
+     "mouth"
+    ]
+   },
+   "worried": {
+    "type": "object",
+    "keys": [
+     "eyes",
+     "brows",
+     "mouth",
+     "sweat",
+     "lid",
+     "lidK"
+    ]
+   },
+   "yell": {
+    "type": "object",
+    "keys": [
+     "eyes",
+     "brows",
+     "mouth",
+     "redface",
+     "lid"
+    ]
+   }
+  },
+  "CP.CAST": {
+   "bean": {
+    "type": "object",
+    "keys": [
+     "name",
+     "role",
+     "tag",
+     "build",
+     "skin",
+     "skinSh",
+     "hair",
+     "hairCol",
+     "top",
+     "shirt",
+     "sleeve",
+     "pants",
+     "shoes",
+     "emblem",
+     "emblemCol",
+     "eyes",
+     "eyeK",
+     "sleeves",
+     "paci",
+     "brow"
+    ]
+   },
+   "bloom": {
+    "type": "object",
+    "keys": [
+     "name",
+     "role",
+     "tag",
+     "build",
+     "skin",
+     "skinSh",
+     "hair",
+     "hairCol",
+     "pencil",
+     "top",
+     "shirt",
+     "sleeve",
+     "inner",
+     "brooch",
+     "apple",
+     "pants",
+     "shoes",
+     "sole",
+     "glasses",
+     "glassesBig",
+     "eyes",
+     "eyeK",
+     "lashes",
+     "lips",
+     "lipCol",
+     "sleeves",
+     "brow"
+    ]
+   },
+   "dad": {
+    "type": "object",
+    "keys": [
+     "name",
+     "role",
+     "tag",
+     "build",
+     "skin",
+     "skinSh",
+     "hair",
+     "hairCol",
+     "glasses",
+     "glassesSq",
+     "stache",
+     "stacheCol",
+     "mouthK",
+     "mouthH",
+     "eyeY",
+     "blushX",
+     "browW",
+     "browGap",
+     "top",
+     "shirt",
+     "sleeve",
+     "collar",
+     "belt",
+     "buckle",
+     "pants",
+     "shoes",
+     "sole",
+     "shoeAccent",
+     "socks",
+     "watch",
+     "eyes",
+     "eyeK",
+     "sleeves",
+     "brow",
+     "dadV3"
+    ]
+   },
+   "hollow": {
+    "type": "object",
+    "keys": [
+     "name",
+     "role",
+     "tag",
+     "build",
+     "skin",
+     "skinSh",
+     "hair",
+     "hairCol",
+     "top",
+     "shirt",
+     "sleeve",
+     "strings",
+     "emblem",
+     "pants",
+     "shoes",
+     "sole",
+     "eyes",
+     "sleeves",
+     "hollow",
+     "handCol"
+    ]
+   },
+   "leo": {
+    "type": "object",
+    "keys": [
+     "name",
+     "role",
+     "tag",
+     "build",
+     "skin",
+     "skinSh",
+     "hair",
+     "hairCol",
+     "capCol",
+     "top",
+     "shirt",
+     "sleeve",
+     "strings",
+     "emblem",
+     "emblemCol",
+     "phones",
+     "pants",
+     "shoes",
+     "sole",
+     "shoeAccent",
+     "eyes",
+     "sleeves"
+    ]
+   },
+   "mina": {
+    "type": "object",
+    "keys": [
+     "name",
+     "role",
+     "tag",
+     "build",
+     "skin",
+     "skinSh",
+     "hair",
+     "hairCol",
+     "bobble",
+     "top",
+     "shirt",
+     "sleeve",
+     "strings",
+     "emblem",
+     "pants",
+     "shoes",
+     "sole",
+     "shoeAccent",
+     "eyes",
+     "lashes",
+     "freckles",
+     "sleeves"
+    ]
+   },
+   "mom": {
+    "type": "object",
+    "keys": [
+     "name",
+     "role",
+     "tag",
+     "build",
+     "skin",
+     "skinSh",
+     "hair",
+     "hairCol",
+     "scrunchie",
+     "top",
+     "shirt",
+     "sleeve",
+     "inner",
+     "locket",
+     "pants",
+     "shoes",
+     "sole",
+     "slippers",
+     "eyes",
+     "eyeK",
+     "lashes",
+     "lips",
+     "lipCol",
+     "sleeves",
+     "brow"
+    ]
+   },
+   "nana": {
+    "type": "object",
+    "keys": [
+     "name",
+     "role",
+     "tag",
+     "build",
+     "skin",
+     "skinSh",
+     "hair",
+     "hairCol",
+     "top",
+     "shirt",
+     "sleeve",
+     "inner",
+     "brooch",
+     "knit",
+     "pants",
+     "shoes",
+     "sole",
+     "glasses",
+     "eyes",
+     "eyeK",
+     "lashes",
+     "lips",
+     "lipCol",
+     "sleeves",
+     "brow",
+     "browCol",
+     "browOutline"
+    ]
+   },
+   "noob": {
+    "type": "object",
+    "keys": [
+     "name",
+     "role",
+     "tag",
+     "build",
+     "skin",
+     "skinSh",
+     "hair",
+     "top",
+     "shirt",
+     "sleeve",
+     "pants",
+     "shoes",
+     "eyes",
+     "eyeK",
+     "noob",
+     "sleeves"
+    ]
+   },
+   "pip": {
+    "type": "object",
+    "keys": [
+     "name",
+     "role",
+     "tag",
+     "build",
+     "skin",
+     "skinSh",
+     "hair",
+     "hairCol",
+     "cowlick",
+     "top",
+     "shirt",
+     "sleeve",
+     "strings",
+     "emblem",
+     "emblemCol",
+     "pants",
+     "shoes",
+     "sole",
+     "shoeAccent",
+     "eyes",
+     "sleeves",
+     "freckles",
+     "freckleAlpha"
+    ]
+   },
+   "pops": {
+    "type": "object",
+    "keys": [
+     "name",
+     "role",
+     "tag",
+     "build",
+     "skin",
+     "skinSh",
+     "hair",
+     "hairCol",
+     "cap",
+     "beard",
+     "top",
+     "shirt",
+     "sleeve",
+     "inner",
+     "bowtie",
+     "pants",
+     "shoes",
+     "sole",
+     "eyes",
+     "eyeK",
+     "sleeves",
+     "brow",
+     "browCol",
+     "browOutline"
+    ]
+   },
+   "zoe": {
+    "type": "object",
+    "keys": [
+     "name",
+     "role",
+     "tag",
+     "build",
+     "skin",
+     "skinSh",
+     "hair",
+     "hairCol",
+     "top",
+     "shirt",
+     "sleeve",
+     "inner",
+     "emblem",
+     "emblemCol",
+     "pants",
+     "shoes",
+     "sole",
+     "shoeAccent",
+     "eyes",
+     "lashes",
+     "lips",
+     "lipCol",
+     "sleeves",
+     "browCol"
+    ]
+   }
+  },
+  "FRAMING": {
+   "CU": {
+    "type": "object",
+    "keys": [
+     "head",
+     "eye",
+     "top"
+    ]
+   },
+   "ECU": {
+    "type": "object",
+    "keys": [
+     "head",
+     "eye",
+     "top"
+    ]
+   },
+   "EWS": {
+    "type": "object",
+    "keys": [
+     "head",
+     "eye",
+     "top",
+     "arms"
+    ]
+   },
+   "MCU": {
+    "type": "object",
+    "keys": [
+     "head",
+     "eye",
+     "top"
+    ]
+   },
+   "MS": {
+    "type": "object",
+    "keys": [
+     "head",
+     "eye",
+     "top",
+     "arms"
+    ]
+   },
+   "MWS": {
+    "type": "object",
+    "keys": [
+     "head",
+     "eye",
+     "top",
+     "arms"
+    ]
+   },
+   "WS": {
+    "type": "object",
+    "keys": [
+     "head",
+     "eye",
+     "top",
+     "arms"
+    ]
+   }
+  },
+  "EASE": {
+   "backIn": {
+    "type": "function",
+    "arity": 1,
+    "head": "(t, s = 1.7) => (s + 1) * t * t * t - s * t * t"
+   },
+   "backOut": {
+    "type": "function",
+    "arity": 1,
+    "head": "(t, s = 2.2) => { const c3 = s + 1; return 1 + c3 * Math.pow(t - 1, 3) + s * Math.pow(t - 1, 2); }"
+   },
+   "bounce": {
+    "type": "function",
+    "arity": 1,
+    "head": "t => { const n = 7.5625, d = 2.75; if (t < 1 / d) return n * t * t; if (t < 2 / d) return n * (t -= 1.5 / d) * t + .75; if (t < 2.5 / d) return n * (t -= 2.25 /"
+   },
+   "ease": {
+    "type": "function",
+    "arity": 1,
+    "head": "t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2"
+   },
+   "easeIn": {
+    "type": "function",
+    "arity": 1,
+    "head": "t => t * t * t"
+   },
+   "easeOut": {
+    "type": "function",
+    "arity": 1,
+    "head": "t => 1 - Math.pow(1 - t, 3)"
+   },
+   "easeOut5": {
+    "type": "function",
+    "arity": 1,
+    "head": "t => 1 - Math.pow(1 - t, 5)"
+   },
+   "elastic": {
+    "type": "function",
+    "arity": 1,
+    "head": "t => t <= 0 ? 0 : t >= 1 ? 1 : Math.pow(2, -10 * t) * Math.sin((t * 10 - .75) * TAU / 3) + 1"
+   },
+   "linear": {
+    "type": "function",
+    "arity": 1,
+    "head": "t => t"
+   },
+   "smooth": {
+    "type": "function",
+    "arity": 1,
+    "head": "t => t * t * (3 - 2 * t)"
+   }
+  }
+ },
+ "globals": {
+  "BLOCK": {
+   "type": "function",
+   "arity": 4,
+   "head": "function BLOCK(id, name, dur, build) {"
+  },
+  "SCENE": {
+   "type": "function",
+   "arity": 3,
+   "head": "function SCENE(ctx, lt, t, o = {}) {"
+  },
+  "OPENING": {
+   "type": "function",
+   "arity": 0,
+   "head": "function OPENING(spec = {}) {"
+  },
+  "DIRECT": {
+   "type": "function",
+   "arity": 1,
+   "head": "function DIRECT(beat, o = {}) {"
+  },
+  "beatShot": {
+   "type": "function",
+   "arity": 4,
+   "head": "function beatShot(beat, t0, t1, fn, so = {}) {"
+  },
+  "scene": {
+   "type": "function",
+   "arity": 1,
+   "head": "o => (ctx, lt, t, info = {}) => {"
+  },
+  "shot": {
+   "type": "function",
+   "arity": 3,
+   "head": "function shot(t0, t1, draw, o = {}) { return Object.assign({ start: t0, end: t1, draw }, o); }"
+  },
+  "WORD_IN": {
+   "type": "function",
+   "arity": 3,
+   "head": "(i, word, a) => { try { const w = _WORDS.find(w => w.line === i && w.w.replace(/[^A-Za-z]/g, '').toUpperCase() === word); if (w) return w.s - a; } catch (e) { }"
+  },
+  "FIT": {
+   "type": "undefined"
+  },
+  "LINE": {
+   "type": "function",
+   "arity": 1,
+   "head": "(i, which = 's') => { const ws = _WORDS.filter(w => w.line === i); if (!ws.length) throw new Error('no line ' + i); return which === 's' ? ws[0].s : ws[ws.lengt"
+  },
+  "at": {
+   "type": "function",
+   "arity": 1,
+   "head": "function at(word, n = 1, which = 's') {"
+  },
+  "applyCam": {
+   "type": "function",
+   "arity": 2,
+   "head": "function applyCam(ctx, cam, p = 1) {"
+  },
+  "toScreen": {
+   "type": "function",
+   "arity": 3,
+   "head": "function toScreen(cam, x, y, p = 1) {"
+  },
+  "toView": {
+   "type": "function",
+   "arity": 3,
+   "head": "(cam, x, y, p = 1) => { const [sx, sy] = toScreen(cam, x, y, p); return CAM.warpPt(cam, sx, sy); }"
+  },
+  "layer": {
+   "type": "function",
+   "arity": 3,
+   "head": "function layer(ctx, o, fn) {"
+  },
+  "panel": {
+   "type": "function",
+   "arity": 6,
+   "head": "function panel(ctx, x, y, w, h, col, o = {}) {"
+  },
+  "text": {
+   "type": "function",
+   "arity": 5,
+   "head": "function text(ctx, str, x, y, size, fill = '#fff', stroke = INK, sw = 0, font = FONT, weight = 800, align = 'center') {"
+  },
+  "kf": {
+   "type": "function",
+   "arity": 2,
+   "head": "function kf(t, keys, fn = ease) {"
+  },
+  "spring": {
+   "type": "function",
+   "arity": 2,
+   "head": "function spring(t, target, o = {}) {"
+  },
+  "jiggle": {
+   "type": "function",
+   "arity": 2,
+   "head": "(t, t0, f = 4, z = .25) => t < t0 ? 0 : Math.exp(-z * TAU * f * (t - t0)) * Math.cos(TAU * f * (t - t0))"
+  },
+  "rng": {
+   "type": "function",
+   "arity": 1,
+   "head": "function rng(seed) { let s = (Math.floor(seed * 2654435761) >>> 0) || 1; return () => { s ^= s << 13; s ^= s >>> 17; s ^= s << 5; return ((s >>> 0) % 100000) / "
+  },
+  "noise1": {
+   "type": "function",
+   "arity": 1,
+   "head": "function noise1(x, seed = 0) { const i = Math.floor(x), f = x - i, a = hash1(i + seed * 57), b = hash1(i + 1 + seed * 57); return (lerp(a, b, smooth(f)) - .5) *"
+  },
+  "fbm1": {
+   "type": "function",
+   "arity": 1,
+   "head": "(x, seed = 0) => noise1(x, seed) * .6 + noise1(x * 2.1, seed + 3) * .3 + noise1(x * 4.3, seed + 7) * .1"
+  },
+  "SPOTS": {
+   "type": "function",
+   "arity": 1,
+   "head": "function SPOTS(name, o = {}) {"
+  }
+ }
+}

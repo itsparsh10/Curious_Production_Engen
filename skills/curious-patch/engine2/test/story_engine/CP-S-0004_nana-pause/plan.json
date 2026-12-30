@@ -1,0 +1,792 @@
+{
+ "schema": "cp-plan/11",
+ "episode": {
+  "id": "nana_pause_short",
+  "title": "Nana's Controller Pauses Real Life",
+  "format": "short",
+  "profile": "profiles/SHORT.md",
+  "target_s": 55,
+  "look": "C",
+  "mode": "A",
+  "script_revision": "268000c39882111bf98e5b02093745627a6722d6db77887ef54ceeeeb7c1c2da",
+  "voice": {
+   "mode": "pending",
+   "revision": ""
+  }
+ },
+ "premise": "What if Nana's game controller could pause real life?",
+ "objective": "enjoy the rule, then learn its cost",
+ "stakes": "the rule turns on its owner",
+ "concept": {
+  "selected": "Day structure (V12 story template)",
+  "reasons": "story engine test, mistakes.txt Phase 5.5",
+  "visual_brief": {
+   "theme": "Nana's Controller Pauses Real Life",
+   "shape_language": "house Patchwork shapes, rounded R6 cast",
+   "color_progression": "warm day looks, a cooler bedtime for day 5, warm gold for the hug",
+   "motifs": "the pauses counter, one prop per day",
+   "camera_approach": "V12 energy: push, punches on key words, reframes",
+   "lighting_progression": "day 1-4 bright, day 5 evening, warm finish",
+   "final_impression": "the rule was fun, the family is better"
+  }
+ },
+ "rules": [
+  {
+   "rule": "What if Nana's game controller could pause real life?",
+   "established_in": "H",
+   "shown_by": "the first demonstration in the hook"
+  }
+ ],
+ "script": [
+  {
+   "line": 0,
+   "emotion": "curious",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 1,
+   "emotion": "proud, playful",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 2,
+   "emotion": "storyteller",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 3,
+   "emotion": "comic",
+   "kind": "nonverbal",
+   "caption": "PAUSE!",
+   "pause_after": 0.0
+  },
+  {
+   "line": 4,
+   "emotion": "amazed",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 5,
+   "emotion": "smug",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 6,
+   "emotion": "storyteller",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 7,
+   "emotion": "delight",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 8,
+   "emotion": "smug",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 9,
+   "emotion": "storyteller",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 10,
+   "emotion": "amazed, a little scared",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 11,
+   "emotion": "proud",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 12,
+   "emotion": "storyteller",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 13,
+   "emotion": "excited, greedy",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 14,
+   "emotion": "excited, to the camera",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 15,
+   "emotion": "storyteller, building",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 16,
+   "emotion": "comic",
+   "kind": "nonverbal",
+   "caption": "CLICK!",
+   "pause_after": 0.0
+  },
+  {
+   "line": 17,
+   "emotion": "panic",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 18,
+   "emotion": "worried",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 19,
+   "emotion": "worried, kind",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 20,
+   "emotion": "comic",
+   "kind": "nonverbal",
+   "caption": "BEEP BOOP!",
+   "pause_after": 0.0
+  },
+  {
+   "line": 21,
+   "emotion": "warm",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 22,
+   "emotion": "warm",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 23,
+   "emotion": "excited, to the camera",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 24,
+   "emotion": "comic",
+   "kind": "nonverbal",
+   "caption": "REWIND!",
+   "pause_after": 0.0
+  }
+ ],
+ "assets": [],
+ "environments": [],
+ "requirements": [
+  {
+   "id": "R1",
+   "event": "Hook",
+   "importance": "major",
+   "scene": "H",
+   "resolution": "existing",
+   "uses": [
+    "env.home_sets",
+    "char.gestures",
+    "fx.symbols_words"
+   ]
+  },
+  {
+   "id": "R2",
+   "event": "Day 1",
+   "importance": "major",
+   "scene": "D1",
+   "resolution": "existing",
+   "uses": [
+    "env.home_sets",
+    "char.gestures",
+    "fx.symbols_words"
+   ]
+  },
+  {
+   "id": "R3",
+   "event": "Day 2",
+   "importance": "major",
+   "scene": "D2",
+   "resolution": "existing",
+   "uses": [
+    "env.game_worlds",
+    "char.gestures",
+    "fx.symbols_words"
+   ]
+  },
+  {
+   "id": "R4",
+   "event": "Day 3",
+   "importance": "major",
+   "scene": "D3",
+   "resolution": "existing",
+   "uses": [
+    "env.home_sets",
+    "char.gestures",
+    "fx.symbols_words"
+   ]
+  },
+  {
+   "id": "R5",
+   "event": "Day 4",
+   "importance": "major",
+   "scene": "D4",
+   "resolution": "existing",
+   "uses": [
+    "env.home_sets",
+    "char.gestures",
+    "fx.symbols_words"
+   ]
+  },
+  {
+   "id": "R6",
+   "event": "Day 5",
+   "importance": "major",
+   "scene": "D5",
+   "resolution": "existing",
+   "uses": [
+    "env.home_sets",
+    "char.gestures",
+    "fx.symbols_words"
+   ]
+  },
+  {
+   "id": "R7",
+   "event": "Comment and button",
+   "importance": "major",
+   "scene": "E",
+   "resolution": "existing",
+   "uses": [
+    "env.home_sets",
+    "char.gestures",
+    "fx.symbols_words"
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "H",
+   "name": "Hook",
+   "dur": 6.03,
+   "location": "kitchen",
+   "characters": {
+    "nana": {
+     "wants": "to keep up with the rule"
+    },
+    "pip": {
+     "wants": "to see what the rule does next"
+    }
+   },
+   "beats": [
+    {
+     "id": "H.B1",
+     "t": 0,
+     "what": "What if Nana's game controller could pause real life?",
+     "line": 0,
+     "camera": {
+      "intent": "dialogue",
+      "why": "the line lands on the face that says it"
+     }
+    },
+    {
+     "id": "H.B2",
+     "t": 0,
+     "what": "Press start, sweetie. Grandma's got this one.",
+     "line": 1,
+     "camera": {
+      "intent": "dialogue",
+      "why": "the line lands on the face that says it"
+     }
+    }
+   ],
+   "continuity": {
+    "note": "Hook ends where the next scene starts"
+   },
+   "cause": "the rule, applied in hook",
+   "consequence": "the next use of the rule is bigger"
+  },
+  {
+   "id": "D1",
+   "name": "Day 1",
+   "dur": 6.97,
+   "location": "kitchen",
+   "characters": {
+    "nana": {
+     "wants": "to keep up with the rule"
+    },
+    "pip": {
+     "wants": "to see what the rule does next"
+    }
+   },
+   "beats": [
+    {
+     "id": "D1.B1",
+     "t": 0,
+     "what": "Day one. The kitchen.",
+     "line": 2,
+     "camera": {
+      "intent": "establish",
+      "why": "the day card names the new place"
+     }
+    },
+    {
+     "id": "D1.B2",
+     "t": 0,
+     "what": "(the milk freezes mid-spill, hanging in the air)",
+     "line": 3,
+     "camera": {
+      "intent": "reaction",
+      "why": "the sound is shown as it happens"
+     }
+    },
+    {
+     "id": "D1.B3",
+     "t": 0,
+     "what": "Nana! You paused the milk in the air!",
+     "line": 4,
+     "camera": {
+      "intent": "dialogue",
+      "why": "the line lands on the face that says it"
+     }
+    },
+    {
+     "id": "D1.B4",
+     "t": 0,
+     "what": "And saved the floor. Speedrun.",
+     "line": 5,
+     "camera": {
+      "intent": "comedy",
+      "why": "the gag needs the whole body and the room"
+     }
+    }
+   ],
+   "continuity": {
+    "note": "Day 1 ends where the next scene starts"
+   },
+   "cause": "the rule, applied in day 1",
+   "consequence": "the next use of the rule is bigger"
+  },
+  {
+   "id": "D2",
+   "name": "Day 2",
+   "dur": 6.78,
+   "location": "street",
+   "characters": {
+    "nana": {
+     "wants": "to keep up with the rule"
+    },
+    "pip": {
+     "wants": "to see what the rule does next"
+    }
+   },
+   "beats": [
+    {
+     "id": "D2.B1",
+     "t": 0,
+     "what": "Day two. The street. The rain.",
+     "line": 6,
+     "camera": {
+      "intent": "establish",
+      "why": "the day card names the new place"
+     }
+    },
+    {
+     "id": "D2.B2",
+     "t": 0,
+     "what": "The raindrops are just hanging there, like glitter!",
+     "line": 7,
+     "camera": {
+      "intent": "dialogue",
+      "why": "the line lands on the face that says it"
+     }
+    },
+    {
+     "id": "D2.B3",
+     "t": 0,
+     "what": "Umbrellas are for beginners.",
+     "line": 8,
+     "camera": {
+      "intent": "comedy",
+      "why": "the gag needs the whole body and the room"
+     }
+    }
+   ],
+   "continuity": {
+    "note": "Day 2 ends where the next scene starts"
+   },
+   "cause": "the rule, applied in day 2",
+   "consequence": "the next use of the rule is bigger"
+  },
+  {
+   "id": "D3",
+   "name": "Day 3",
+   "dur": 7.91,
+   "location": "backyard",
+   "characters": {
+    "mina": {
+     "wants": "to keep up with the rule"
+    },
+    "nana": {
+     "wants": "to keep up with the rule"
+    }
+   },
+   "beats": [
+    {
+     "id": "D3.B1",
+     "t": 0,
+     "what": "Day three. The backyard. Pause the bee.",
+     "line": 9,
+     "camera": {
+      "intent": "establish",
+      "why": "the day card names the new place"
+     }
+    },
+    {
+     "id": "D3.B2",
+     "t": 0,
+     "what": "The bee is stuck in the air! It's waving!",
+     "line": 10,
+     "camera": {
+      "intent": "dialogue",
+      "why": "the line lands on the face that says it"
+     }
+    },
+    {
+     "id": "D3.B3",
+     "t": 0,
+     "what": "Bees can wait. Lemonade can't.",
+     "line": 11,
+     "camera": {
+      "intent": "comedy",
+      "why": "the gag needs the whole body and the room"
+     }
+    }
+   ],
+   "continuity": {
+    "note": "Day 3 ends where the next scene starts"
+   },
+   "cause": "the rule, applied in day 3",
+   "consequence": "the next use of the rule is bigger"
+  },
+  {
+   "id": "D4",
+   "name": "Day 4",
+   "dur": 8.29,
+   "location": "classroom",
+   "characters": {
+    "pip": {
+     "wants": "to see what the rule does next"
+    }
+   },
+   "beats": [
+    {
+     "id": "D4.B1",
+     "t": 0,
+     "what": "Day four. Pip's class. Pop quiz.",
+     "line": 12,
+     "camera": {
+      "intent": "establish",
+      "why": "the day card names the new place"
+     }
+    },
+    {
+     "id": "D4.B2",
+     "t": 0,
+     "what": "Nana paused the quiz! I have forever to finish!",
+     "line": 13,
+     "camera": {
+      "intent": "dialogue",
+      "why": "the line lands on the face that says it"
+     }
+    },
+    {
+     "id": "D4.B3",
+     "t": 0,
+     "what": "Everyone who subscribes gets one free pause!",
+     "line": 14,
+     "camera": {
+      "intent": "insert",
+      "why": "the object proves the rule"
+     }
+    }
+   ],
+   "continuity": {
+    "note": "Day 4 ends where the next scene starts"
+   },
+   "cause": "the rule, applied in day 4",
+   "consequence": "the next use of the rule is bigger"
+  },
+  {
+   "id": "D5",
+   "name": "Day 5",
+   "dur": 15.82,
+   "location": "livingRoom",
+   "characters": {
+    "mina": {
+     "wants": "to keep up with the rule"
+    },
+    "mom": {
+     "wants": "to keep up with the rule"
+    },
+    "nana": {
+     "wants": "to keep up with the rule"
+    },
+    "pip": {
+     "wants": "to see what the rule does next"
+    }
+   },
+   "beats": [
+    {
+     "id": "D5.B1",
+     "t": 0,
+     "what": "Day five. Movie night. Bean finds the controller.",
+     "line": 15,
+     "camera": {
+      "intent": "establish",
+      "why": "the day card names the new place"
+     }
+    },
+    {
+     "id": "D5.B2",
+     "t": 0,
+     "what": "(a tiny click, and Nana freezes mid-dance)",
+     "line": 16,
+     "camera": {
+      "intent": "reaction",
+      "why": "the sound is shown as it happens"
+     }
+    },
+    {
+     "id": "D5.B3",
+     "t": 0,
+     "what": "Bean paused Nana! Mid-dance!",
+     "line": 17,
+     "camera": {
+      "intent": "insert",
+      "why": "the object proves the rule"
+     }
+    },
+    {
+     "id": "D5.B4",
+     "t": 0,
+     "what": "Bean, press it again! Gently, please!",
+     "line": 18,
+     "camera": {
+      "intent": "dialogue",
+      "why": "the line lands on the face that says it"
+     }
+    },
+    {
+     "id": "D5.B5",
+     "t": 0,
+     "what": "Nana, blink twice if you can hear us!",
+     "line": 19,
+     "camera": {
+      "intent": "dialogue",
+      "why": "the line lands on the face that says it"
+     }
+    },
+    {
+     "id": "D5.B6",
+     "t": 0,
+     "what": "(Bean presses every button at once)",
+     "line": 20,
+     "camera": {
+      "intent": "reaction",
+      "why": "the sound is shown as it happens"
+     }
+    },
+    {
+     "id": "D5.B7",
+     "t": 0,
+     "what": "Pause is fun. Hugs are better unpaused.",
+     "line": 21,
+     "camera": {
+      "intent": "emotion",
+      "why": "the feeling reads on the face"
+     }
+    },
+    {
+     "id": "D5.B8",
+     "t": 0,
+     "what": "Group hug, everybody. No pausing allowed.",
+     "line": 22,
+     "camera": {
+      "intent": "dialogue",
+      "why": "the line lands on the face that says it"
+     }
+    }
+   ],
+   "continuity": {
+    "note": "Day 5 ends where the next scene starts"
+   },
+   "cause": "the rule, applied in day 5",
+   "consequence": "the next use of the rule is bigger"
+  },
+  {
+   "id": "E",
+   "name": "Comment and button",
+   "dur": 3.2,
+   "location": "livingRoom",
+   "characters": {
+    "pip": {
+     "wants": "to see what the rule does next"
+    }
+   },
+   "beats": [
+    {
+     "id": "E.B1",
+     "t": 0,
+     "what": "Comment PAUSE if you'd pause your homework!",
+     "line": 23,
+     "camera": {
+      "intent": "insert",
+      "why": "the object proves the rule"
+     }
+    },
+    {
+     "id": "E.B2",
+     "t": 0,
+     "what": "(Bean presses rewind... and everyone walks backwards)",
+     "line": 24,
+     "camera": {
+      "intent": "reaction",
+      "why": "the sound is shown as it happens"
+     }
+    }
+   ],
+   "continuity": {
+    "note": "Comment and button ends where the next scene starts"
+   },
+   "cause": "the rule, applied in comment and button",
+   "consequence": "the next use of the rule is bigger"
+  }
+ ],
+ "story": {
+  "structure": "days",
+  "rule": {
+   "line": 0,
+   "text": "What if Nana's game controller could pause real life?"
+  },
+  "days": [
+   {
+    "day": 1,
+    "line": 2,
+    "location": "kitchen",
+    "gag": "the spilled milk hangs in the air",
+    "escalates": "first use"
+   },
+   {
+    "day": 2,
+    "line": 6,
+    "location": "street",
+    "gag": "the rain stops in mid-air",
+    "escalates": "the whole sky"
+   },
+   {
+    "day": 3,
+    "line": 9,
+    "location": "backyard",
+    "gag": "the bee is paused",
+    "escalates": "a living thing"
+   },
+   {
+    "day": 4,
+    "line": 12,
+    "location": "classroom",
+    "gag": "the quiz is paused",
+    "escalates": "time itself, for Pip"
+   },
+   {
+    "day": 5,
+    "line": 15,
+    "location": "livingRoom",
+    "gag": "Bean pauses Nana",
+    "escalates": "the pause power turns on the person who holds it"
+   }
+  ],
+  "kickers": [
+   5,
+   8,
+   11
+  ],
+  "midroll": {
+   "line": 14,
+   "reward": "Everyone who subscribes gets one free pause!"
+  },
+  "twist": {
+   "line": 17,
+   "reverses": "the pause power turns on Nana, its owner"
+  },
+  "warm": {
+   "line": 21
+  },
+  "cta": {
+   "line": 23,
+   "word": "PAUSE"
+  },
+  "button": {
+   "line": 24
+  },
+  "plants": [
+   {
+    "what": "Press start",
+    "line": 1,
+    "payoff_line": 24
+   }
+  ],
+  "catchphrase": "pause"
+ },
+ "dress": {
+  "counter": {
+   "label": "PAUSES",
+   "icon": "gem",
+   "from_line": 0,
+   "start": 0,
+   "steps": [
+    {
+     "line": 3,
+     "value": 1
+    },
+    {
+     "line": 6,
+     "value": 2
+    },
+    {
+     "line": 9,
+     "value": 3
+    },
+    {
+     "line": 12,
+     "value": 4
+    },
+    {
+     "line": 16,
+     "value": 5
+    }
+   ]
+  }
+ },
+ "verification": [
+  "plan_check: density + story engine PASS",
+  "gap_report.py after a render"
+ ]
+}

@@ -1,0 +1,7369 @@
+{
+ "members": {
+  "CP": {
+   "def": null,
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/color_lab/shots.js",
+    "test/env_gallery/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js",
+    "test/test_core.js",
+    "test/test_creatures.js",
+    "test/test_fx.js",
+    "test/test_light.js",
+    "test/test_motion.js",
+    "test/test_sets_home.js",
+    "test/test_sets_world.js",
+    "test/test_ui.js"
+   ],
+   "episodes_using": 71,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "CP.ARM": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.BUILD": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.C": {
+   "def": {
+    "file": "engine2/web/palette.js",
+    "line": 37,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.CAST": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.FACES": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.INK": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.INK_SOFT": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.POSES": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.block": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.body": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.dadVariants": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.deepen": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.draw": {
+   "def": null,
+   "tests": [
+    "test/test_core.js",
+    "test/test_creatures.js",
+    "test/test_fx.js",
+    "test/test_light.js",
+    "test/test_motion.js",
+    "test/test_sets_home.js",
+    "test/test_sets_world.js",
+    "test/test_ui.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.drawDog": {
+   "def": null,
+   "tests": [
+    "test/test_sets_home.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.ell": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.halfWidth": {
+   "def": null,
+   "tests": [
+    "test/test_light.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.headOffset": {
+   "def": null,
+   "tests": [
+    "test/test_light.js",
+    "test/test_sets_home.js",
+    "test/test_sets_world.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.heart": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 200,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.inkOf": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.light": {
+   "def": {
+    "file": "cast/cast.js",
+    "line": 48,
+    "doc": "family skin: the warm peach Sparsh picked"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.line": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 194,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.metrics": {
+   "def": null,
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/color_lab/shots.js",
+    "test/env_gallery/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js",
+    "test/test_motion.js"
+   ],
+   "episodes_using": 71,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "CP.mix": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.rgba": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.rr": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.rr4": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.rrPath": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.scaleOf": {
+   "def": null,
+   "tests": [
+    "test/test_sets_home.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.shade": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.shoulder": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.star": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 187,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.stitch": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.totalHeight": {
+   "def": null,
+   "tests": [
+    "test/test_fx.js",
+    "test/test_sets_home.js",
+    "test/test_ui.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "ACT": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 21,
+    "doc": "====================================================================================="
+   },
+   "tests": [
+    "test/acting_lab/shots.js",
+    "test/cinematic/shots.js",
+    "test/color_lab/shots.js",
+    "test/env_gallery/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js",
+    "test/test_core.js",
+    "test/test_light.js",
+    "test/test_motion.js",
+    "test/watch/shots.js"
+   ],
+   "episodes_using": 95,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "ACT.CLIPS": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 107,
+    "doc": ""
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js"
+   ],
+   "episodes_using": 69,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "ACT.EMOARMS": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 346,
+    "doc": "outline, so an emotion never puts an arm across the chest. tt = seconds since the face changed."
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "ACT.EMOTE": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 334,
+    "doc": "3. shock: hands fly to the face (cheeks) for ~1.4 s when an idle actor's face turns to shock."
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "ACT.GESTURES": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 358,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "ACT.MOUTHS": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 287,
+    "doc": "mouth sets per face: [closed, mid shapes, open shapes]; names are CP visemes or CP mouth names"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "ACT.PERSONA": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 27,
+    "doc": "---------- personality: how each cast member moves ----------"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "ACT.PHYS": {
+   "def": {
+    "file": "engine2/web/physics.js",
+    "line": 19,
+    "doc": "====================================================================================="
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "ACT.STANDING": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 625,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "ACT.STYLE": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 24,
+    "doc": "by lifting the whole arm and foreshortening it. 'soft' adds elbows and knees (bent IK reaches, running knees)."
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "ACT._beat": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 374,
+    "doc": "the sentence beat at episode time t: { id, tb (start), end, first } or null"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "ACT._ranges": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 276,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "ACT.anchor": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 45,
+    "doc": "ACT.anchor(id, x, y, s) -> { x, y (feet), headX, headY, headW, height }"
+   },
+   "tests": [
+    "test/test_motion.js"
+   ],
+   "episodes_using": 1,
+   "episode_examples": [
+    "reels/ep02_wide"
+   ]
+  },
+  "ACT.blink": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 256,
+    "doc": "---------- blinks: every 2.2-4.6 s, 3 frames (close, shut, open) ----------"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "ACT.clipStart": {
+   "def": {
+    "file": "engine2/web/physics.js",
+    "line": 568,
+    "doc": "the do-list entry of a clip (for props: grab: { by, clip } reads the contact time from here)"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "ACT.draw": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 627,
+    "doc": "draw an actor (+ its contact shadow and clip events like dust), return the anchor"
+   },
+   "tests": [
+    "test/test_motion.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "ACT.drawAll": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 650,
+    "doc": "draw several actors back to front (by feet y), each can look at the others by id"
+   },
+   "tests": [
+    "test/test_motion.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "ACT.eval": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 484,
+    "doc": "evaluate an actor at shot time lt -> { opts (for CP.draw), anchor, events }"
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js",
+    "test/test_motion.js"
+   ],
+   "episodes_using": 57,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "ACT.ik": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 55,
+    "doc": "out = 1 keeps the elbow out to the side (the readable cartoon choice), -1 tucks it in."
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "ACT.make": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 479,
+    "doc": "speaks, hold, flip, seed, persona })"
+   },
+   "tests": [
+    "test/acting_lab/shots.js",
+    "test/cinematic/shots.js",
+    "test/color_lab/shots.js",
+    "test/env_gallery/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js",
+    "test/test_core.js",
+    "test/test_light.js",
+    "test/test_motion.js",
+    "test/watch/shots.js"
+   ],
+   "episodes_using": 95,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "ACT.mouthAt": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 304,
+    "doc": ""
+   },
+   "tests": [
+    "test/test_motion.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "ACT.personaOf": {
+   "def": {
+    "file": "engine2/web/acting.js",
+    "line": 31,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "ACT.speaking": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 272,
+    "doc": "speaking ranges: spec.speaks = [[t0, t1], ...] in episode time, or 'auto' with EPISODE.speakers"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "ACT.stateAt": {
+   "def": {
+    "file": "engine2/web/physics.js",
+    "line": 540,
+    "doc": "the actor's clip state at shot time t: { st (the start state of the clip running at t), entry, local }"
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/motion_suite/shots.js"
+   ],
+   "episodes_using": 46,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "ACT.timeline": {
+   "def": {
+    "file": "engine2/web/physics.js",
+    "line": 554,
+    "doc": "ACT.timeline(spec) -> [[t, kind, x, y, clipName], ...]  used for sound cues, environment response and QA"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "ACT.CLIPS.adjustSpecs": {
+   "def": {
+    "file": "engine2/web/acting.js",
+    "line": 56,
+    "doc": "Dad's optional glasses beat. Use the outside temple, keep the centre of the eyes clear."
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "ACT.CLIPS.carry": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 216,
+    "doc": "carry / hold an object in front of the chest (use with the actor's { hold })"
+   },
+   "tests": [
+    "test/color_lab/shots.js"
+   ],
+   "episodes_using": 9,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    ".work/v10_2/build/color_long_A",
+    ".work/v10_2/build/color_long_B",
+    ".work/v10_2/build/color_long_C"
+   ]
+  },
+  "ACT.CLIPS.cheeks": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 188,
+    "doc": "both hands to the cheeks (the reference's scream / shock pose), elbows out"
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js",
+    "test/test_core.js",
+    "test/test_motion.js"
+   ],
+   "episodes_using": 50,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    ".work/v10_2/build/cine_long",
+    ".work/v10_2/build/cine_long_chk",
+    ".work/v10_2/build/cine_long_clean"
+   ]
+  },
+  "ACT.CLIPS.cheer": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 182,
+    "doc": ""
+   },
+   "tests": [
+    "test/motion_suite/shots.js",
+    "test/test_core.js",
+    "test/test_light.js",
+    "test/test_sets_world.js"
+   ],
+   "episodes_using": 15,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "ACT.CLIPS.cover": {
+   "def": {
+    "file": "engine2/web/acting.js",
+    "line": 118,
+    "doc": "cover { hand }: hides something behind the back with one arm, the other hand waves it off"
+   },
+   "tests": [
+    "test/acting_lab/shots.js"
+   ],
+   "episodes_using": 2,
+   "episode_examples": [
+    ".work/v10_2/build/acting_long",
+    ".work/v10_2/build/acting_short"
+   ]
+  },
+  "ACT.CLIPS.cross": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 206,
+    "doc": "R6 cannot fold its arms. 'cross' is the stubborn stance: arms stiff, a little out and back, chin up."
+   },
+   "tests": [
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js",
+    "test/test_light.js",
+    "test/test_motion.js",
+    "test/test_sets_world.js"
+   ],
+   "episodes_using": 26,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "ACT.CLIPS.cry": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 230,
+    "doc": "sob (two quick catches, then a breath); every ~1.6 s one hand comes up to wipe the eye's outer corner."
+   },
+   "tests": [
+    "test/test_sets_world.js"
+   ],
+   "episodes_using": 2,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    "reels/ep02_lava_room"
+   ]
+  },
+  "ACT.CLIPS.dance": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 245,
+    "doc": "dad's goofy dance: alternating arms, hip sway"
+   },
+   "tests": [],
+   "episodes_using": 3,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    "reels/ep02_lava_room",
+    "reels/ep02_wide"
+   ]
+  },
+  "ACT.CLIPS.deflate": {
+   "def": {
+    "file": "engine2/web/acting.js",
+    "line": 143,
+    "doc": "deflate: the pride goes out of him: arms drop, the head sinks, the body shortens a little"
+   },
+   "tests": [
+    "test/acting_lab/shots.js"
+   ],
+   "episodes_using": 2,
+   "episode_examples": [
+    ".work/v10_2/build/acting_long",
+    ".work/v10_2/build/acting_short"
+   ]
+  },
+  "ACT.CLIPS.doubleTake": {
+   "def": {
+    "file": "engine2/web/physics.js",
+    "line": 441,
+    "doc": "with a recoil; the new face holds (it is the actor's face from then on)"
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/motion_suite/shots.js"
+   ],
+   "episodes_using": 46,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "ACT.CLIPS.explain": {
+   "def": {
+    "file": "engine2/web/physics.js",
+    "line": 406,
+    "doc": "explain: palms open toward the listener, a small step back on the far foot, hands shake a little"
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/motion_suite/shots.js"
+   ],
+   "episodes_using": 46,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "ACT.CLIPS.facepalm": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 186,
+    "doc": "hand over the eyes, head drops"
+   },
+   "tests": [
+    "test/test_motion.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "ACT.CLIPS.fall": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 144,
+    "doc": "fall over / faint { dir }: tips over on the feet pivot, bounces once, lies flat"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "ACT.CLIPS.fist": {
+   "def": {
+    "file": "engine2/web/acting.js",
+    "line": 165,
+    "doc": "fist: a small victory pump on one side"
+   },
+   "tests": [
+    "test/acting_lab/shots.js",
+    "test/cinematic/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js"
+   ],
+   "episodes_using": 49,
+   "episode_examples": [
+    ".work/v10_2/build/acting_long",
+    ".work/v10_2/build/acting_short",
+    ".work/v10_2/build/cine_long",
+    ".work/v10_2/build/cine_long_chk"
+   ]
+  },
+  "ACT.CLIPS.gloat": {
+   "def": {
+    "file": "engine2/web/acting.js",
+    "line": 149,
+    "doc": "gloat: hands on hips, chest out, chin up (Dad's \"nothing to it\")"
+   },
+   "tests": [
+    "test/acting_lab/shots.js",
+    "test/cinematic/shots.js",
+    "test/story_long/shots.js"
+   ],
+   "episodes_using": 42,
+   "episode_examples": [
+    ".work/v10_2/build/acting_long",
+    ".work/v10_2/build/acting_short",
+    ".work/v10_2/build/cine_long",
+    ".work/v10_2/build/cine_long_chk"
+   ]
+  },
+  "ACT.CLIPS.hips": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 207,
+    "doc": ""
+   },
+   "tests": [
+    "test/acting_lab/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js",
+    "test/test_core.js",
+    "test/test_light.js",
+    "test/test_sets_world.js"
+   ],
+   "episodes_using": 18,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    ".work/v10_2/build/acting_long",
+    ".work/v10_2/build/acting_short",
+    ".work/v10_2/build/story_short_probe"
+   ]
+  },
+  "ACT.CLIPS.hold": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 252,
+    "doc": "custom pose that holds: { pose: {...}, lean, headTurn ... }"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "ACT.CLIPS.hop": {
+   "def": {
+    "file": "engine2/web/physics.js",
+    "line": 189,
+    "doc": "the other knee is tucked; the body shifts its weight over the hopping foot; arms out for balance"
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js"
+   ],
+   "episodes_using": 59,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "ACT.CLIPS.hug": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 227,
+    "doc": "R6 hug: both arms swing forward, open, around the other body. They never fold over the shirt."
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "ACT.CLIPS.idle": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 108,
+    "doc": ""
+   },
+   "tests": [
+    "test/acting_lab/shots.js",
+    "test/cinematic/shots.js",
+    "test/color_lab/shots.js",
+    "test/env_gallery/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js",
+    "test/test_core.js",
+    "test/test_creatures.js",
+    "test/test_light.js",
+    "test/test_motion.js",
+    "test/test_sets_world.js",
+    "test/watch/shots.js"
+   ],
+   "episodes_using": 95,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "ACT.CLIPS.innocent": {
+   "def": {
+    "file": "engine2/web/acting.js",
+    "line": 106,
+    "doc": "innocent: hands behind the back, rocks a little on the feet, eyes up and away; the picture of \"it wasn't me\""
+   },
+   "tests": [
+    "test/acting_lab/shots.js",
+    "test/cinematic/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js"
+   ],
+   "episodes_using": 49,
+   "episode_examples": [
+    ".work/v10_2/build/acting_long",
+    ".work/v10_2/build/acting_short",
+    ".work/v10_2/build/cine_long",
+    ".work/v10_2/build/cine_long_chk"
+   ]
+  },
+  "ACT.CLIPS.jump": {
+   "def": {
+    "file": "engine2/web/physics.js",
+    "line": 130,
+    "doc": "p.surf(lt) (optional): how far the take-off / landing surface is pushed down (a mattress), clip-local time"
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js",
+    "test/test_sets_world.js"
+   ],
+   "episodes_using": 62,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "ACT.CLIPS.lean": {
+   "def": {
+    "file": "engine2/web/acting.js",
+    "line": 131,
+    "doc": "lean { dir: world side, k, mouth: true (a hand at the mouth, a \"secret\" / taunt) }"
+   },
+   "tests": [
+    "test/acting_lab/shots.js",
+    "test/cinematic/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js"
+   ],
+   "episodes_using": 55,
+   "episode_examples": [
+    ".work/v10_2/build/acting_long",
+    ".work/v10_2/build/acting_short",
+    ".work/v10_2/build/cine_long",
+    ".work/v10_2/build/cine_long_chk"
+   ]
+  },
+  "ACT.CLIPS.lift": {
+   "def": {
+    "file": "engine2/web/physics.js",
+    "line": 325,
+    "doc": "pulls him back a step -> he catches it -> settles with the load"
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/motion_suite/shots.js"
+   ],
+   "episodes_using": 46,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "ACT.CLIPS.lookAround": {
+   "def": {
+    "file": "engine2/web/physics.js",
+    "line": 431,
+    "doc": "lookAround: suspicious scan; the eyes snap first, the head follows (gaze timing), shoulders hunch a little"
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/motion_suite/shots.js"
+   ],
+   "episodes_using": 46,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "ACT.CLIPS.nod": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 214,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "ACT.CLIPS.pickup": {
+   "def": {
+    "file": "engine2/web/physics.js",
+    "line": 273,
+    "doc": "(ease-in, it slows into the contact) -> 3 frames of grip -> rise -> bring it up and look at it."
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js"
+   ],
+   "episodes_using": 59,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "ACT.CLIPS.point": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 183,
+    "doc": ""
+   },
+   "tests": [
+    "test/color_lab/shots.js",
+    "test/motion_suite/shots.js",
+    "test/test_light.js",
+    "test/test_sets_world.js"
+   ],
+   "episodes_using": 21,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "ACT.CLIPS.pointAt": {
+   "def": {
+    "file": "engine2/web/acting.js",
+    "line": 76,
+    "doc": "the arm rises on the target's side and aims at it; a small jab forward on arrival; the head looks at it"
+   },
+   "tests": [
+    "test/acting_lab/shots.js",
+    "test/cinematic/shots.js",
+    "test/env_gallery/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js"
+   ],
+   "episodes_using": 55,
+   "episode_examples": [
+    ".work/v10_2/build/acting_long",
+    ".work/v10_2/build/acting_short",
+    ".work/v10_2/build/cine_long",
+    ".work/v10_2/build/cine_long_chk"
+   ]
+  },
+  "ACT.CLIPS.present": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 211,
+    "doc": "present { up }: holds the held prop up beside the face to show it (Mom holding the sock), arm straight"
+   },
+   "tests": [
+    "test/color_lab/shots.js"
+   ],
+   "episodes_using": 6,
+   "episode_examples": [
+    ".work/v10_2/build/color_long_A",
+    ".work/v10_2/build/color_long_B",
+    ".work/v10_2/build/color_long_C",
+    ".work/v10_2/build/color_short_A"
+   ]
+  },
+  "ACT.CLIPS.reach": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 218,
+    "doc": "reach a hand to a world point { target: [x, y], hand: 'R'|'L' } (hand-to-object: door, button, phone)"
+   },
+   "tests": [],
+   "episodes_using": 3,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    "reels/ep02_lava_room",
+    "reels/ep02_wide"
+   ]
+  },
+  "ACT.CLIPS.recoil": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 248,
+    "doc": "hit reaction / recoil { dir }: pushed back, overshoot, recover"
+   },
+   "tests": [],
+   "episodes_using": 3,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    "reels/ep02_lava_room",
+    "reels/ep02_wide"
+   ]
+  },
+  "ACT.CLIPS.run": {
+   "def": {
+    "file": "engine2/web/physics.js",
+    "line": 123,
+    "doc": ""
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/motion_suite/shots.js",
+    "test/test_core.js",
+    "test/test_sets_world.js"
+   ],
+   "episodes_using": 49,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "ACT.CLIPS.scared": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 243,
+    "doc": ""
+   },
+   "tests": [
+    "test/test_creatures.js",
+    "test/test_light.js"
+   ],
+   "episodes_using": 3,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    "reels/ep02_lava_room",
+    "reels/ep02_wide"
+   ]
+  },
+  "ACT.CLIPS.scratch": {
+   "def": {
+    "file": "engine2/web/physics.js",
+    "line": 419,
+    "doc": "scratch: Pip's nervous tell, the hand rubbing the SIDE of his hair (never over the eye), head tipped into it"
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/motion_suite/shots.js"
+   ],
+   "episodes_using": 46,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "ACT.CLIPS.shake": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 213,
+    "doc": "shake / nod: the head says no / yes"
+   },
+   "tests": [
+    "test/cinematic/shots.js"
+   ],
+   "episodes_using": 24,
+   "episode_examples": [
+    ".work/v10_5/initial-portrait",
+    ".work/v10_5/long",
+    ".work/v10_5/results/long",
+    ".work/v10_5/results/short"
+   ]
+  },
+  "ACT.CLIPS.shock": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 197,
+    "doc": "shock: a jolt, both hands fly to the face, the body stretches and rolls back the other way"
+   },
+   "tests": [
+    "test/acting_lab/shots.js",
+    "test/cinematic/shots.js",
+    "test/env_gallery/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js",
+    "test/test_creatures.js",
+    "test/test_fx.js",
+    "test/test_light.js",
+    "test/test_motion.js",
+    "test/test_sets_world.js"
+   ],
+   "episodes_using": 55,
+   "episode_examples": [
+    ".work/v10_2/build/acting_long",
+    ".work/v10_2/build/acting_short",
+    ".work/v10_2/build/cine_long",
+    ".work/v10_2/build/cine_long_chk"
+   ]
+  },
+  "ACT.CLIPS.shrug": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 184,
+    "doc": ""
+   },
+   "tests": [
+    "test/test_sets_world.js"
+   ],
+   "episodes_using": 3,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    "reels/ep02_lava_room",
+    "reels/ep02_wide"
+   ]
+  },
+  "ACT.CLIPS.shrugGrin": {
+   "def": {
+    "file": "engine2/web/acting.js",
+    "line": 159,
+    "doc": "shrugGrin: a sheepish shrug, shoulders up and palms out, the head tilts (the embarrassed recovery)"
+   },
+   "tests": [
+    "test/acting_lab/shots.js",
+    "test/cinematic/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js"
+   ],
+   "episodes_using": 49,
+   "episode_examples": [
+    ".work/v10_2/build/acting_long",
+    ".work/v10_2/build/acting_short",
+    ".work/v10_2/build/cine_long",
+    ".work/v10_2/build/cine_long_chk"
+   ]
+  },
+  "ACT.CLIPS.sit": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 155,
+    "doc": "sit { seat: [x, y] | y offset }: knees bend, body lowers, then the sit pose holds"
+   },
+   "tests": [
+    "test/test_sets_world.js"
+   ],
+   "episodes_using": 3,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    "reels/ep02_lava_room",
+    "reels/ep02_wide"
+   ]
+  },
+  "ACT.CLIPS.slip": {
+   "def": {
+    "file": "engine2/web/physics.js",
+    "line": 371,
+    "doc": "he catches himself in a wide stance. PHYS.slipObject(p, st, lt) gives the object's path (same numbers)."
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/motion_suite/shots.js"
+   ],
+   "episodes_using": 46,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "ACT.CLIPS.stand": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 167,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "ACT.CLIPS.stare": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 209,
+    "doc": "stare: Mom's silent look. Almost still on purpose, but never frozen: a slow lean in, a slow tilt, breath."
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js"
+   ],
+   "episodes_using": 59,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "ACT.CLIPS.stopPalm": {
+   "def": {
+    "file": "engine2/web/acting.js",
+    "line": 92,
+    "doc": "stopPalm { hand, k (palm size, .9) }: the hand comes straight at the camera, palm out (perspective: bigger)"
+   },
+   "tests": [
+    "test/acting_lab/shots.js"
+   ],
+   "episodes_using": 2,
+   "episode_examples": [
+    ".work/v10_2/build/acting_long",
+    ".work/v10_2/build/acting_short"
+   ]
+  },
+  "ACT.CLIPS.talk": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 175,
+    "doc": "else every p.phrase s (1.5). Breathing like idle underneath."
+   },
+   "tests": [
+    "test/test_motion.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "ACT.CLIPS.teeter": {
+   "def": {
+    "file": "engine2/web/physics.js",
+    "line": 244,
+    "doc": "further in, and the body settles over the stance. The outer foot never moves (it is planted on the edge)."
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js"
+   ],
+   "episodes_using": 52,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "ACT.CLIPS.think": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 204,
+    "doc": "R6 has no finger to the chin: thinking is a head scratch, hand up beside the hair, eyes and head tipped."
+   },
+   "tests": [
+    "test/test_motion.js",
+    "test/test_sets_world.js"
+   ],
+   "episodes_using": 3,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    "reels/ep02_lava_room",
+    "reels/ep02_wide"
+   ]
+  },
+  "ACT.CLIPS.toss": {
+   "def": {
+    "file": "engine2/web/physics.js",
+    "line": 303,
+    "doc": "away from it, swing across toward it (the torso turns into the throw), release, follow through, recover"
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js"
+   ],
+   "episodes_using": 52,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "ACT.CLIPS.tremble": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 250,
+    "doc": "tremble (fear / cold): stays where it is and shakes"
+   },
+   "tests": [],
+   "episodes_using": 3,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    "reels/ep02_lava_room",
+    "reels/ep02_wide"
+   ]
+  },
+  "ACT.CLIPS.turn": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 134,
+    "doc": "turn to face the other way: head leads, body flips at the middle with a small squash"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "ACT.CLIPS.typing": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 225,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 2,
+   "episode_examples": [
+    "reels/ep02_lava_room",
+    "reels/ep02_wide"
+   ]
+  },
+  "ACT.CLIPS.victory": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 246,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 3,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    "reels/ep02_lava_room",
+    "reels/ep02_wide"
+   ]
+  },
+  "ACT.CLIPS.walk": {
+   "def": {
+    "file": "engine2/web/physics.js",
+    "line": 118,
+    "doc": "walk { to: x | [x, y], speed | dur, stride, lift, turnHead }   run { same, contact }"
+   },
+   "tests": [
+    "test/acting_lab/shots.js",
+    "test/cinematic/shots.js",
+    "test/color_lab/shots.js",
+    "test/env_gallery/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js",
+    "test/test_creatures.js"
+   ],
+   "episodes_using": 74,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "ACT.CLIPS.wave": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 181,
+    "doc": "gestures (hold until the next action)"
+   },
+   "tests": [
+    "test/test_core.js",
+    "test/test_light.js",
+    "test/test_sets_world.js"
+   ],
+   "episodes_using": 3,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    "reels/ep02_lava_room",
+    "reels/ep02_wide"
+   ]
+  },
+  "PHYS": {
+   "def": {
+    "file": "engine2/web/physics.js",
+    "line": 19,
+    "doc": "====================================================================================="
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/env_gallery/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js"
+   ],
+   "episodes_using": 65,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "PHYS.GAZE": {
+   "def": {
+    "file": "engine2/web/physics.js",
+    "line": 35,
+    "doc": "gaze / reaction timing per character (s): eyes jump in `eye`, the head starts `head` later and takes `turn`"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "PHYS.WALKSTYLE": {
+   "def": {
+    "file": "engine2/web/acting.js",
+    "line": 12,
+    "doc": "====================================================================================="
+   },
+   "tests": [
+    "test/env_gallery/shots.js"
+   ],
+   "episodes_using": 6,
+   "episode_examples": [
+    ".work/v10_2/build/gallery_long_A",
+    ".work/v10_2/build/gallery_long_C",
+    ".work/v10_2/build/gallery_short_A",
+    ".work/v10_2/build/gallery_short_C"
+   ]
+  },
+  "PHYS.corner": {
+   "def": {
+    "file": "engine2/web/physics.js",
+    "line": 21,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "PHYS.dropFor": {
+   "def": {
+    "file": "engine2/web/physics.js",
+    "line": 23,
+    "doc": "hip drop (px, down +) when a straight leg reaches a planted foot `off` px to the side of its hip"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "PHYS.gait": {
+   "def": {
+    "file": "engine2/web/physics.js",
+    "line": 45,
+    "doc": "o.kind 'walk' | 'run', o.stride (x legH), o.lift (x), o.contact (run: share of a step on the ground)"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "PHYS.gaitDrop": {
+   "def": {
+    "file": "engine2/web/physics.js",
+    "line": 74,
+    "doc": "hip drop while no foot is planted (run flight): the drop the legs had at the last hand-off"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "PHYS.gazeOf": {
+   "def": {
+    "file": "engine2/web/physics.js",
+    "line": 37,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "PHYS.hopPlan": {
+   "def": {
+    "file": "engine2/web/physics.js",
+    "line": 107,
+    "doc": "{ path: [[x, y], ...] support points (the hopping foot lands on each), foot 'l' | 'r', hop (s per hop), h, crouch }"
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js"
+   ],
+   "episodes_using": 59,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "PHYS.hopSink": {
+   "def": {
+    "file": "engine2/web/physics.js",
+    "line": 532,
+    "doc": "Fast squash on landing, held while loaded, springs back (a little overshoot) after take-off. lt = clip time."
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js"
+   ],
+   "episodes_using": 59,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "PHYS.jumpEvents": {
+   "def": {
+    "file": "engine2/web/physics.js",
+    "line": 98,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "PHYS.jumpPlan": {
+   "def": {
+    "file": "engine2/web/physics.js",
+    "line": 80,
+    "doc": "rebound (share of the upward speed sent back down), settle (landing recovery) }"
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/motion_suite/shots.js"
+   ],
+   "episodes_using": 46,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "PHYS.legs": {
+   "def": {
+    "file": "engine2/web/physics.js",
+    "line": 20,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "PHYS.reach": {
+   "def": {
+    "file": "engine2/web/physics.js",
+    "line": 33,
+    "doc": "rigid arm reach to a body-frame point: { a, s } in the cast's pose convention for `side` (-1 L, +1 R)"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "PHYS.settle": {
+   "def": {
+    "file": "engine2/web/physics.js",
+    "line": 519,
+    "doc": "stance never snaps at a clip boundary. t = time into the standing clip."
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "PHYS.slipObject": {
+   "def": {
+    "file": "engine2/web/physics.js",
+    "line": 509,
+    "doc": "slows down. lt = clip time. Returns { x, y, v, rot } (rot: wheel / ball turn for a radius r)"
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/motion_suite/shots.js"
+   ],
+   "episodes_using": 46,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "PHYS.stand": {
+   "def": {
+    "file": "engine2/web/physics.js",
+    "line": 24,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "PHYS.styleSpeed": {
+   "def": {
+    "file": "engine2/web/acting.js",
+    "line": 53,
+    "doc": "travel dur for a style: the style's speed scales the default walking speed"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "PHYS.styleWalk": {
+   "def": {
+    "file": "engine2/web/acting.js",
+    "line": 33,
+    "doc": "apply a walk style to a travel frame (called by PHYS.travel). fl, fr: the feet, G: the gait plan, t: clip time"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "PHYS.toBody": {
+   "def": {
+    "file": "engine2/web/physics.js",
+    "line": 26,
+    "doc": "body frame point (CP's upper-body frame, feet origin, unmirrored) for a world point, given root, lean, drop"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "PHYS.travel": {
+   "def": {
+    "file": "engine2/web/physics.js",
+    "line": 453,
+    "doc": "travel: walk / run, sharing the gait planner"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CAM": {
+   "def": {
+    "file": "engine2/web/cam.js",
+    "line": 51,
+    "doc": ""
+   },
+   "tests": [
+    "test/acting_lab/shots.js",
+    "test/cinematic/shots.js",
+    "test/color_lab/shots.js",
+    "test/env_gallery/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js",
+    "test/test_core.js",
+    "test/test_creatures.js",
+    "test/test_light.js",
+    "test/test_motion.js",
+    "test/test_sets_home.js",
+    "test/test_sets_world.js",
+    "test/test_ui.js",
+    "test/watch/shots.js"
+   ],
+   "episodes_using": 95,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/smoke",
+    ".work/v10_1/build/suite_long"
+   ]
+  },
+  "CAM.angle": {
+   "def": {
+    "file": "engine2/web/cam.js",
+    "line": 115,
+    "doc": "camera this adds the tilt and keystone and widens the shot to keep the same apparent size."
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CAM.base": {
+   "def": {
+    "file": "engine2/web/cam.js",
+    "line": 52,
+    "doc": ""
+   },
+   "tests": [
+    "test/acting_lab/shots.js",
+    "test/cinematic/shots.js",
+    "test/color_lab/shots.js",
+    "test/motion_suite/shots.js",
+    "test/test_creatures.js",
+    "test/test_light.js",
+    "test/test_sets_home.js",
+    "test/test_sets_world.js",
+    "test/test_ui.js"
+   ],
+   "episodes_using": 55,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/smoke",
+    ".work/v10_1/build/suite_long"
+   ]
+  },
+  "CAM.blurAt": {
+   "def": {
+    "file": "engine2/web/cam.js",
+    "line": 174,
+    "doc": "---------- depth of field ----------"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CAM.dolly": {
+   "def": {
+    "file": "engine2/web/cam.js",
+    "line": 101,
+    "doc": "dolly between two cameras (any keys: x, y, z, r, tilt, key)"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CAM.float": {
+   "def": {
+    "file": "engine2/web/cam.js",
+    "line": 129,
+    "doc": "handheld float: tiny continuous drift, so held shots never freeze"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CAM.frame": {
+   "def": {
+    "file": "engine2/web/cam.js",
+    "line": 57,
+    "doc": "side: -1 / +1 puts the subject on the left / right third; angle: 'high' | 'low' (see ANGLES)"
+   },
+   "tests": [
+    "test/test_core.js",
+    "test/test_motion.js",
+    "test/test_sets_home.js"
+   ],
+   "episodes_using": 1,
+   "episode_examples": [
+    "reels/ep02_wide"
+   ]
+  },
+  "CAM.frame2": {
+   "def": {
+    "file": "engine2/web/cam.js",
+    "line": 66,
+    "doc": "(average), both bodies and arms inside 88 % of the width, the eye line of the size (two speakers default to this)"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CAM.horizon": {
+   "def": {
+    "file": "engine2/web/cam.js",
+    "line": 176,
+    "doc": "horizon line on screen (for sets that draw a floor plane): moves with tilt"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CAM.impact": {
+   "def": {
+    "file": "engine2/web/cam.js",
+    "line": 95,
+    "doc": "impact zoom: bigger punch that holds a little, for hits, reveals and screams"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CAM.keyMag": {
+   "def": {
+    "file": "engine2/web/cam.js",
+    "line": 145,
+    "doc": "keyMag(deg, y) -> horizontal magnification the keystone gives screen row y (CAM.frame divides it out)"
+   },
+   "tests": [
+    "test/test_core.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CAM.keys": {
+   "def": {
+    "file": "engine2/web/cam.js",
+    "line": 102,
+    "doc": ""
+   },
+   "tests": [
+    "test/test_core.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CAM.keystone": {
+   "def": {
+    "file": "engine2/web/cam.js",
+    "line": 149,
+    "doc": "edge shows, holding screen row ay fixed. ~480 strip drawImage calls, no per-pixel JS."
+   },
+   "tests": [
+    "test/test_core.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CAM.pull": {
+   "def": {
+    "file": "engine2/web/cam.js",
+    "line": 85,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CAM.punch": {
+   "def": {
+    "file": "engine2/web/cam.js",
+    "line": 89,
+    "doc": "punch-ins on beats: instant +mag, eases back with time constant tau (measured: back in ~4 frames)"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CAM.push": {
+   "def": {
+    "file": "engine2/web/cam.js",
+    "line": 84,
+    "doc": "the signature slow push-in under almost every shot; max caps the total zoom (a rush: push .6, max 1.9)"
+   },
+   "tests": [
+    "test/test_core.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CAM.rect": {
+   "def": {
+    "file": "engine2/web/cam.js",
+    "line": 77,
+    "doc": "establishing wide of a whole set: world rect -> camera"
+   },
+   "tests": [
+    "test/motion_suite/shots.js"
+   ],
+   "episodes_using": 15,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "CAM.roll": {
+   "def": {
+    "file": "engine2/web/cam.js",
+    "line": 111,
+    "doc": "roll / dutch angle that eases in (keep it for panic and chaos: 3-7 deg)"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CAM.settle": {
+   "def": {
+    "file": "engine2/web/cam.js",
+    "line": 87,
+    "doc": "shot opens zoomed in (or out) and settles to the framing"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CAM.shake": {
+   "def": {
+    "file": "engine2/web/cam.js",
+    "line": 123,
+    "doc": "camera shake: alternating jolts that decay. amp in screen px, f in Hz"
+   },
+   "tests": [],
+   "episodes_using": 3,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    "reels/ep02_lava_room",
+    "reels/ep02_wide"
+   ]
+  },
+  "CAM.style": {
+   "def": {
+    "file": "engine2/web/cam.js",
+    "line": 133,
+    "doc": "CAM.style(cam, lt, { punches: [t...], settle: true|amt, push: rate|false, pushMax, impact, impactMag, float: true })"
+   },
+   "tests": [
+    "test/test_sets_world.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CAM.track": {
+   "def": {
+    "file": "engine2/web/cam.js",
+    "line": 104,
+    "doc": "track a moving subject with a soft spring lag: target(lt) -> camera"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CAM.warp": {
+   "def": {
+    "file": "engine2/web/cam.js",
+    "line": 164,
+    "doc": "warp(ctx, cam): apply the camera's keystone (cam.key, cam.keyY) to everything drawn so far"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CAM.warpPt": {
+   "def": {
+    "file": "engine2/web/cam.js",
+    "line": 166,
+    "doc": "warpPt(cam, x, y) -> [x, y] where a pre-warp screen point lands after CAM.warp (for UI that must follow the picture)"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CAMDIR": {
+   "def": {
+    "file": "engine2/web/camdir.js",
+    "line": 17,
+    "doc": "====================================================================================="
+   },
+   "tests": [
+    "test/acting_lab/shots.js",
+    "test/cinematic/shots.js",
+    "test/env_gallery/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js",
+    "test/watch/shots.js"
+   ],
+   "episodes_using": 73,
+   "episode_examples": [
+    ".work/v10_2/build/acting_long",
+    ".work/v10_2/build/acting_short",
+    ".work/v10_2/build/cine_long",
+    ".work/v10_2/build/cine_long_chk"
+   ]
+  },
+  "CAMDIR.FLOOR": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CAMDIR.SIZE": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CAMDIR.bounds": {
+   "def": null,
+   "tests": [
+    "test/watch/shots.js"
+   ],
+   "episodes_using": 9,
+   "episode_examples": [
+    ".work/v10_4/fresh_long",
+    ".work/v10_4/fresh_short",
+    ".work/v10_4/pilot",
+    ".work/v10_4/toast"
+   ]
+  },
+  "CAMDIR.move": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CAMDIR.shake": {
+   "def": {
+    "file": "engine2/web/cam.js",
+    "line": 123,
+    "doc": "camera shake: alternating jolts that decay. amp in screen px, f in Hz"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CAMDIR.shot": {
+   "def": null,
+   "tests": [
+    "test/acting_lab/shots.js",
+    "test/watch/shots.js"
+   ],
+   "episodes_using": 20,
+   "episode_examples": [
+    ".work/v10_2/build/acting_long",
+    ".work/v10_2/build/acting_short",
+    ".work/v10_3/arc",
+    ".work/v10_3/pilot"
+   ]
+  },
+  "CAMDIR.track": {
+   "def": {
+    "file": "engine2/web/cam.js",
+    "line": 104,
+    "doc": "track a moving subject with a soft spring lag: target(lt) -> camera"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "LIGHT": {
+   "def": {
+    "file": "engine2/web/light.js",
+    "line": 28,
+    "doc": "====================================================================================="
+   },
+   "tests": [
+    "test/color_lab/shots.js",
+    "test/test_light.js"
+   ],
+   "episodes_using": 6,
+   "episode_examples": [
+    ".work/v10_2/build/color_long_A",
+    ".work/v10_2/build/color_long_B",
+    ".work/v10_2/build/color_long_C",
+    ".work/v10_2/build/color_short_A"
+   ]
+  },
+  "LIGHT.CAST": {
+   "def": {
+    "file": "engine2/web/light.js",
+    "line": 538,
+    "doc": "whole frame, then lays the cast back lit only by this (lava scenes light the cast warm, never red)."
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "LIGHT.LOOKS": {
+   "def": {
+    "file": "engine2/web/light.js",
+    "line": 149,
+    "doc": "LIGHT.LOOKS: look name -> parameters (any subset of _l_ID); add your own or pass a params object to grade()"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "LIGHT.backdrop": {
+   "def": {
+    "file": "engine2/web/light.js",
+    "line": 288,
+    "doc": "dims, desaturates and blurs it (and optionally grades it with o.look) so characters drawn after it pop"
+   },
+   "tests": [
+    "test/test_light.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "LIGHT.castLight": {
+   "def": {
+    "file": "engine2/web/light.js",
+    "line": 580,
+    "doc": "and a soft rim on the light side. Alpha is preserved."
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "LIGHT.castOf": {
+   "def": {
+    "file": "engine2/web/light.js",
+    "line": 566,
+    "doc": "combined cast light for a look at k plus a mood (LIGHT.emotion) at moodK: tint share capped at .15"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "LIGHT.castShadow": {
+   "def": {
+    "file": "engine2/web/light.js",
+    "line": 429,
+    "doc": "flattened, skewed silhouette shadow on the floor from the feet point. Draw before the character (or o.draw: true)."
+   },
+   "tests": [
+    "test/test_light.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "LIGHT.colorPulse": {
+   "def": {
+    "file": "engine2/web/light.js",
+    "line": 410,
+    "doc": "LIGHT.colorPulse(ctx, t, col = '#FF2A3A', rate = 1.5, k = 1) alarm / danger pulse: tinted edges and cast that beat at rate Hz"
+   },
+   "tests": [
+    "test/test_light.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "LIGHT.contact": {
+   "def": {
+    "file": "engine2/web/light.js",
+    "line": 420,
+    "doc": "LIGHT.contact(ctx, x, y, w, k = 1, o = {col '#3B2B45', sy .2}) soft contact shadow centred on the feet point; draw before the character"
+   },
+   "tests": [
+    "test/test_light.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "LIGHT.dayCycle": {
+   "def": {
+    "file": "engine2/web/light.js",
+    "line": 270,
+    "doc": "LIGHT.dayCycle(ctx, k, o = {}) one continuous morning (0) -> afternoon (.33) -> evening (.67) -> night (1) ramp"
+   },
+   "tests": [
+    "test/test_light.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "LIGHT.emotion": {
+   "def": {
+    "file": "engine2/web/light.js",
+    "line": 275,
+    "doc": "LIGHT.emotion(ctx, mood, k = 1, o = {t}) grade + vignette + glow preset: 'happy' 'sad' 'scared' 'angry' 'love' 'shock' 'triumph'"
+   },
+   "tests": [
+    "test/test_light.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "LIGHT.flicker": {
+   "def": {
+    "file": "engine2/web/light.js",
+    "line": 304,
+    "doc": "LIGHT.flicker(t, o = {kind 'lamp'|'candle'|'fire'|'tv'|'neon'|'alarm', rate, depth = 1, seed}) -> brightness multiplier around 1"
+   },
+   "tests": [
+    "test/test_light.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "LIGHT.godRays": {
+   "def": {
+    "file": "engine2/web/light.js",
+    "line": 364,
+    "doc": "window / sky light rays fanning out from (x, y); angle = mean direction (rad), sway slowly with t"
+   },
+   "tests": [
+    "test/test_light.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "LIGHT.grade": {
+   "def": {
+    "file": "engine2/web/light.js",
+    "line": 263,
+    "doc": "'sad' 'mystery' 'hype' (or a params object, see LIGHT.LOOKS). k 0 = untouched .. 1 = full. o.t makes 'danger' pulse."
+   },
+   "tests": [
+    "test/test_light.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "LIGHT.gradeMix": {
+   "def": {
+    "file": "engine2/web/light.js",
+    "line": 268,
+    "doc": "LIGHT.gradeMix(ctx, lookA, lookB, k, o = {t}) transition between two looks across a shot (k 0 = A .. 1 = B)"
+   },
+   "tests": [
+    "test/test_light.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "LIGHT.halo": {
+   "def": {
+    "file": "engine2/web/light.js",
+    "line": 482,
+    "doc": "soft coloured outer glow behind a character for hero separation (quarter-size buffer), then draws the character"
+   },
+   "tests": [
+    "test/test_light.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "LIGHT.lightning": {
+   "def": {
+    "file": "engine2/web/light.js",
+    "line": 400,
+    "doc": "Returns the flash level 0..1 so FX can sync a bolt."
+   },
+   "tests": [
+    "test/test_light.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "LIGHT.look": {
+   "def": {
+    "file": "engine2/web/light.js",
+    "line": 196,
+    "doc": "LIGHT.look(name | params) -> full parameter set (identity defaults filled in)"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "LIGHT.pool": {
+   "def": {
+    "file": "engine2/web/light.js",
+    "line": 320,
+    "doc": "(use sy ~.3 for a pool lying on the floor)"
+   },
+   "tests": [
+    "test/test_light.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "LIGHT.reflect": {
+   "def": {
+    "file": "engine2/web/light.js",
+    "line": 503,
+    "doc": "glossy floor or water, flipped at floorY and fading with distance. Draw before the character (or o.draw: true)."
+   },
+   "tests": [
+    "test/test_light.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "LIGHT.rim": {
+   "def": {
+    "file": "engine2/web/light.js",
+    "line": 462,
+    "doc": "inwards (silhouette minus a copy shifted away from the light, intersected with the silhouette)"
+   },
+   "tests": [
+    "test/test_light.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "LIGHT.screenGlow": {
+   "def": {
+    "file": "engine2/web/light.js",
+    "line": 382,
+    "doc": "0 = to the right, null = all round). o.face puts a soft key on a face; flicker 0 / false = steady."
+   },
+   "tests": [
+    "test/test_light.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "LIGHT.spot": {
+   "def": {
+    "file": "engine2/web/light.js",
+    "line": 339,
+    "doc": "With several spots give o.dark to the first one only."
+   },
+   "tests": [
+    "test/test_light.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "LIGHT.vignette": {
+   "def": {
+    "file": "engine2/web/light.js",
+    "line": 278,
+    "doc": "LIGHT.vignette(ctx, k = .4, col = '#24142A', o = {cx, cy, inner = .5, mode = 'multiply'}) darkens the frame edges towards col"
+   },
+   "tests": [
+    "test/test_light.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETS": {
+   "def": {
+    "file": "engine2/web/sets_base.js",
+    "line": 10,
+    "doc": "====================================================================================="
+   },
+   "tests": [
+    "test/test_core.js",
+    "test/test_sets_home.js",
+    "test/test_sets_world.js"
+   ],
+   "episodes_using": 1,
+   "episode_examples": [
+    ".work/v10_1/build/smoke"
+   ]
+  },
+  "SETS.backyard": {
+   "def": {
+    "file": "engine2/web/sets_home.js",
+    "line": 402,
+    "doc": "spots: center, left, right, door (on the back step), doghouse (dog), tree, swing, grill"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETS.bedroom": {
+   "def": {
+    "file": "engine2/web/sets_home.js",
+    "line": 293,
+    "doc": "desk, window, door, nightstand"
+   },
+   "tests": [
+    "test/acting_lab/shots.js",
+    "test/cinematic/shots.js",
+    "test/color_lab/shots.js",
+    "test/env_gallery/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js",
+    "test/test_light.js"
+   ],
+   "episodes_using": 77,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "SETS.classroom": {
+   "def": {
+    "file": "engine2/web/sets_home.js",
+    "line": 658,
+    "doc": "desk (a student seat: over('desks')), desks [[x, y] ...] (all seats), window"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETS.hallway": {
+   "def": {
+    "file": "engine2/web/sets_home.js",
+    "line": 714,
+    "doc": "spots: center, left, right, locker (in front of locker 5), door, fountain, window"
+   },
+   "tests": [
+    "test/acting_lab/shots.js",
+    "test/cinematic/shots.js",
+    "test/color_lab/shots.js",
+    "test/env_gallery/shots.js",
+    "test/motion_suite/shots.js"
+   ],
+   "episodes_using": 61,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "SETS.hatchArena": {
+   "def": {
+    "file": "engine2/web/sets_world.js",
+    "line": 1803,
+    "doc": "spots: c, l, r, ll, rr, egg (in front of the big egg)"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETS.kitchen": {
+   "def": {
+    "file": "engine2/web/sets_home.js",
+    "line": 213,
+    "doc": "spots: center, left, right, sink, stove, fridge, seatL, seatR (sitting behind the table: use over('table')), door"
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/color_lab/shots.js",
+    "test/motion_suite/shots.js"
+   ],
+   "episodes_using": 55,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "SETS.lava": {
+   "def": {
+    "file": "engine2/web/sets_world.js",
+    "line": 1604,
+    "doc": "spots: c, l, r (island top), high1, high2 (raised slabs)"
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/color_lab/shots.js",
+    "test/motion_suite/shots.js",
+    "test/test_light.js"
+   ],
+   "episodes_using": 55,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "SETS.livingRoom": {
+   "def": {
+    "file": "engine2/web/sets_home.js",
+    "line": 135,
+    "doc": "spots: sofa, sofaL, sofaR, center, left, right, door, tv, lamp, window"
+   },
+   "tests": [
+    "test/motion_suite/shots.js",
+    "test/test_core.js",
+    "test/test_light.js"
+   ],
+   "episodes_using": 15,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "SETS.obby": {
+   "def": {
+    "file": "engine2/web/sets_world.js",
+    "line": 1534,
+    "doc": "spots: start, c, l, r, ll, rr, win (on the far finish, not at q 1), each [x, y] on the platform tops at time t"
+   },
+   "tests": [
+    "test/test_core.js",
+    "test/test_sets_world.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETS.patchPark": {
+   "def": {
+    "file": "engine2/web/sets_world.js",
+    "line": 1189,
+    "doc": "spots: c (on the spawn pad), spawn, l, r, ll, rr, front"
+   },
+   "tests": [
+    "test/test_core.js",
+    "test/test_sets_world.js"
+   ],
+   "episodes_using": 3,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    "reels/ep02_lava_room",
+    "reels/ep02_wide"
+   ]
+  },
+  "SETS.schoolExterior": {
+   "def": {
+    "file": "engine2/web/sets_home.js",
+    "line": 557,
+    "doc": "spots: center, left, right, gate, steps, doors, bus, car"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETS.skyIsland": {
+   "def": {
+    "file": "engine2/web/sets_world.js",
+    "line": 1964,
+    "doc": "spots: c, l, r, ll, rr (island top), edge (front lip)"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETS.street": {
+   "def": {
+    "file": "engine2/web/sets_home.js",
+    "line": 487,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETS.tycoon": {
+   "def": {
+    "file": "engine2/web/sets_world.js",
+    "line": 1660,
+    "doc": "spots: c, l, r, ll, rr, btn0, btn1, btn2 (on the floor buttons), board (beside the cash board)"
+   },
+   "tests": [],
+   "episodes_using": 3,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    "reels/ep02_lava_room",
+    "reels/ep02_wide"
+   ]
+  },
+  "SETS.voidServer": {
+   "def": {
+    "file": "engine2/web/sets_world.js",
+    "line": 1930,
+    "doc": "glitch, break, sky, fg }   spots: c, l, r, ll, rr (on the baseplate)"
+   },
+   "tests": [
+    "test/test_sets_world.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT": {
+   "def": {
+    "file": "engine2/web/sets_base.js",
+    "line": 11,
+    "doc": ""
+   },
+   "tests": [
+    "test/test_sets_home.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.GOLD": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.LW": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.LW2": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.LW3": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.PW": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.THREAD": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT._exterior": {
+   "def": {
+    "file": "engine2/web/sets_home.js",
+    "line": 380,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT._interior": {
+   "def": {
+    "file": "engine2/web/sets_home.js",
+    "line": 62,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.alphabet": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.archPanel": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.archPath": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.armchair": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.at": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.band": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.bcol": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.beam": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 34,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.bed": {
+   "def": {
+    "file": "engine2/web/sets_home.js",
+    "line": 352,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.blob": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.board": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.bookcase": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.books": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.box": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.building": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.bunk": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.bunting": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.bus": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.bush": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.button": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.buttonTop": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.cabinets": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.car": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.chair": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.clock": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.cloud": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.constellations": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.corkboard": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.counter": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.crack": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.ctx": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.cube": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 182,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.curtains": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.damageFloor": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.damagePieces": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.damageWall": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.desk": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.digital": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.doghouse": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.door": {
+   "def": {
+    "file": "engine2/web/sets_home.js",
+    "line": 144,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.doorLight": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.fence": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.flag": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.floor": {
+   "def": {
+    "file": "engine2/web/sets_home.js",
+    "line": 149,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.floorTiles": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.frame": {
+   "def": {
+    "file": "engine2/web/cam.js",
+    "line": 57,
+    "doc": "side: -1 / +1 puts the subject on the left / right third; angle: 'high' | 'low' (see ANGLES)"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.fridge": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.fromHsl": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.gingham": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.glow": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.heartPath": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.hills": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.house": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.hsl": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.hydrant": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.item": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.lamp": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.lavaFloor": {
+   "def": {
+    "file": "engine2/web/sets_home.js",
+    "line": 66,
+    "doc": "deep channels, hot seams and bubbles. Furniture is drawn after it, so the bed, desk and rug-free props stay islands."
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.lockers": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.mailbox": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.mess": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.monitor": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.moon": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.morph": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.onF": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.patch": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.patchF": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.patchStar": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.patchworkRect": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.plane": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.plant": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.polka": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.polyF": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.poster": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.prim": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.quadF": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.quilt": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.rug": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.scallop": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.scenery": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.screen": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.shadow": {
+   "def": null,
+   "tests": [
+    "test/test_sets_home.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.shelf": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.sink": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.skyBodies": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.skyFill": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.sofa": {
+   "def": {
+    "file": "engine2/web/core.js",
+    "line": 106,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.sparkle": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.spool": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.starPath": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.stars": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.stitch": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.stitchRect": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.stove": {
+   "def": {
+    "file": "engine2/web/sets_home.js",
+    "line": 220,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.streetLamp": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.studentDesk": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.studs": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.studsTop": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.sun": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.table": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.teacherDesk": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.thread": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.threadLights": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.tiles": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.tiltOf": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.tod": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.toyChest": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.tree": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.treeLine": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.tv": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.uSpan": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.view": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.vis": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.wall": {
+   "def": {
+    "file": "engine2/web/sets_home.js",
+    "line": 148,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.win": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.window": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.windowLight": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.yarnBall": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SETKIT.zoomAt": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "WORLDKIT": {
+   "def": {
+    "file": "engine2/web/sets_world.js",
+    "line": 19,
+    "doc": ""
+   },
+   "tests": [
+    "test/test_sets_world.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "WORLDKIT.TYPES": {
+   "def": {
+    "file": "engine2/web/sets_world.js",
+    "line": 946,
+    "doc": "WORLDKIT.TYPES: the lobby portal/shop presets (colours, icon, kind) by sign name"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "WORLDKIT.Y0": {
+   "def": {
+    "file": "engine2/web/sets_world.js",
+    "line": 2014,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "WORLDKIT.ZF": {
+   "def": {
+    "file": "engine2/web/sets_world.js",
+    "line": 2014,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "WORLDKIT._": {
+   "def": {
+    "file": "engine2/web/sets_world.js",
+    "line": 2013,
+    "doc": "WORLDKIT._: the pseudo-3D internals (projection P, block, prism, building, tree ...) for advanced shots; Y0 = horizon, ZF = subject depth"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "WORLDKIT.block": {
+   "def": {
+    "file": "engine2/web/sets_world.js",
+    "line": 592,
+    "doc": "3/4 block in 2D: front face (x, y, w, h) (y = top), depth d, perspective toward o.vp = [vx, vy] (default world horizon centre)"
+   },
+   "tests": [
+    "test/test_sets_world.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "WORLDKIT.blockTree": {
+   "def": {
+    "file": "engine2/web/sets_world.js",
+    "line": 650,
+    "doc": "2D block tree: WORLDKIT.blockTree(ctx, x, y, s, seed, {kind, leaf, trunk, vp, t})"
+   },
+   "tests": [
+    "test/test_sets_world.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "WORLDKIT.building": {
+   "def": {
+    "file": "engine2/web/sets_world.js",
+    "line": 941,
+    "doc": "public building: x = front centre, y = ground line, w x h px, seed. o: as _w_building plus vp [vx, vy], d"
+   },
+   "tests": [
+    "test/test_sets_world.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "WORLDKIT.cloud": {
+   "def": {
+    "file": "engine2/web/sets_world.js",
+    "line": 554,
+    "doc": "blocky puff cloud, bottom-centre at (x, y), s = size. o: { col, sh, ink, lw, alpha }"
+   },
+   "tests": [
+    "test/test_sets_world.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "WORLDKIT.egg": {
+   "def": {
+    "file": "engine2/web/sets_world.js",
+    "line": 1925,
+    "doc": "WORLDKIT.egg(ctx, x, y, w, h, col, {t, seed, glow, wobble, crack, rays, lw}): patterned egg standing at (x, y)"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "WORLDKIT.groundY": {
+   "def": {
+    "file": "engine2/web/sets_world.js",
+    "line": 2016,
+    "doc": "WORLDKIT.groundY(p): layer y of the ground at parallax depth p (for placing 2D things on the world ground)"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "WORLDKIT.island": {
+   "def": {
+    "file": "engine2/web/sets_world.js",
+    "line": 739,
+    "doc": "WORLDKIT.island(ctx, x, y, w, seed, {vp, grass, dirt, stone, tree, t}): floating island, top centre at (x, y)"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "WORLDKIT.pad": {
+   "def": {
+    "file": "engine2/web/sets_world.js",
+    "line": 770,
+    "doc": "WORLDKIT.pad(ctx, x, y, w, t, {vp, ring, glow 0..1 beam, h}): spawn pad, front centre at (x, y); returns its height"
+   },
+   "tests": [
+    "test/test_sets_world.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "WORLDKIT.sky": {
+   "def": {
+    "file": "engine2/web/sets_world.js",
+    "line": 2018,
+    "doc": "WORLDKIT.sky(ctx, cam, t, o): just the outdoor sky of the world sets (gradient, sun/moon, stars, o.sky hook, clouds)"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "WORLDKIT.studs": {
+   "def": {
+    "file": "engine2/web/sets_world.js",
+    "line": 587,
+    "doc": "stud grid on a flat front-facing rect (for 2D blocks): WORLDKIT.studs(ctx, x, y, w, h, col, {n})"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "WORLDKIT.truss": {
+   "def": {
+    "file": "engine2/web/sets_world.js",
+    "line": 772,
+    "doc": "WORLDKIT.truss(ctx, x, y, w, h, {vp, col, orb, lit}): lattice tower standing at (x, y)"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CROWD": {
+   "def": {
+    "file": "engine2/web/sets_world.js",
+    "line": 18,
+    "doc": ""
+   },
+   "tests": [
+    "test/test_sets_world.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CROWD.avatar": {
+   "def": {
+    "file": "engine2/web/sets_world.js",
+    "line": 1129,
+    "doc": "CROWD.avatar(ctx, x, y, s, seed, o): one seeded mini avatar, feet at (x, y), s = head width. o: { mood, t, nameplate, arms, face, lw }"
+   },
+   "tests": [
+    "test/test_sets_world.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CROWD.draw": {
+   "def": {
+    "file": "engine2/web/sets_world.js",
+    "line": 1148,
+    "doc": "dir (-1|1 run direction), speed, p (parallax depth, default 1), nameplates (bool or 0..1 fraction), scale (front-row head = scale*S0, default .45), back (.55 back-row size) }"
+   },
+   "tests": [
+    "test/test_sets_world.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CROWD.name": {
+   "def": {
+    "file": "engine2/web/sets_world.js",
+    "line": 1131,
+    "doc": "CROWD.name(seed): the seeded username shown on that avatar's nameplate"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CROWD.world": {
+   "def": {
+    "file": "engine2/web/sets_world.js",
+    "line": 1178,
+    "doc": "CROWD.world(ctx, cam, t, {X0, X1, Z0, Z1, n, seed, mood, scale, nameplates, y}): crowd standing on the world ground plane (true perspective)"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "FX": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 27,
+    "doc": "====================================================================================="
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/env_gallery/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js",
+    "test/test_fx.js"
+   ],
+   "episodes_using": 68,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "FX.TIMING": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 31,
+    "doc": "FX.TIMING: the measured timings above in seconds (for shots, UI and comp.js to stay in sync)"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "FX.coins": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 749,
+    "doc": "o {t0, x, y, tx, ty, n, icon 'coin'|'hex'|'gem'|'cash'|'star'|'heart', size 26U, text '+1', col, stagger .05, flyDur .45, seed}"
+   },
+   "tests": [
+    "test/test_fx.js"
+   ],
+   "episodes_using": 3,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    "reels/ep02_lava_room",
+    "reels/ep02_wide"
+   ]
+  },
+  "FX.confetti": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 354,
+    "doc": "burst ~2 s, cannons from the two bottom corners, rain = continuous fall over the area x0..x1 from y0"
+   },
+   "tests": [
+    "test/test_fx.js"
+   ],
+   "episodes_using": 3,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    "reels/ep02_lava_room",
+    "reels/ep02_wide"
+   ]
+  },
+  "FX.dust": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 437,
+    "doc": "dur + rate (run/skid), path(ts) -> [x, y] (feet position for run/skid), col, size, seed}"
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js",
+    "test/test_fx.js"
+   ],
+   "episodes_using": 47,
+   "episode_examples": [
+    ".work/v10_2/build/cine_long",
+    ".work/v10_2/build/cine_long_chk",
+    ".work/v10_2/build/cine_long_clean",
+    ".work/v10_2/build/cine_short"
+   ]
+  },
+  "FX.emit": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 260,
+    "doc": "====================================================================================="
+   },
+   "tests": [
+    "test/test_fx.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "FX.explosion": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 698,
+    "doc": "o {t0, x, y, size 220U, squash 1 (ring), debris colours, flash true, smoke true, seed}"
+   },
+   "tests": [
+    "test/test_fx.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "FX.fire": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 462,
+    "doc": "wind (-1..1 lean), flicker 12 (Hz shape steps), embers true, glow true, cols [outer, mid, core], ink, seed}"
+   },
+   "tests": [
+    "test/test_fx.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "FX.glow": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 342,
+    "doc": "FX.glow(ctx, t, o): soft radial glow. o {x, y, r, col, alpha, pulse (Hz), comp}"
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/env_gallery/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js",
+    "test/test_fx.js"
+   ],
+   "episodes_using": 56,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    ".work/v10_2/build/cine_long",
+    ".work/v10_2/build/cine_long_chk",
+    ".work/v10_2/build/cine_long_clean"
+   ]
+  },
+  "FX.headOf": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 785,
+    "doc": "FX.headOf(id, x, y, s) -> {x, y (head top), cy (head centre), s (head width), h (head height)} for a CP character standing at (x, y)"
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/motion_suite/shots.js",
+    "test/test_fx.js"
+   ],
+   "episodes_using": 46,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "FX.ice": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 605,
+    "doc": "| 'block' (encase a region: x, y (bottom centre), w, h; crackT, breakT) | 'crack' (x, y, r, t0, dur) | 'crystals' (burst at x, y)"
+   },
+   "tests": [
+    "test/test_fx.js"
+   ],
+   "episodes_using": 3,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    "reels/ep02_lava_room",
+    "reels/ep02_wide"
+   ]
+  },
+  "FX.icon": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 168,
+    "doc": "FX.icon(ctx, kind, x, y, r, o): reward icons. kind 'coin'|'hex'|'gem'|'cash'|'star'|'heart'; r = radius; o {flip, col}"
+   },
+   "tests": [
+    "test/test_fx.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "FX.impactFrame": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 999,
+    "doc": "x, y (screen focus), col '#FF4D6A', col2 '#FF8A9B', draw (ctx => draws the subject with the caller's transform)}"
+   },
+   "tests": [
+    "test/test_fx.js"
+   ],
+   "episodes_using": 3,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    "reels/ep02_lava_room",
+    "reels/ep02_wide"
+   ]
+  },
+  "FX.impactStar": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 981,
+    "doc": "o {t0, x, y, r 120U, col '#FFF4C2', ink '#E0303A', rings true, squash .45, dur .5, seed}"
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/test_fx.js"
+   ],
+   "episodes_using": 34,
+   "episode_examples": [
+    ".work/v10_2/build/cine_long",
+    ".work/v10_2/build/cine_long_chk",
+    ".work/v10_2/build/cine_long_clean",
+    ".work/v10_2/build/cine_short"
+   ]
+  },
+  "FX.morph": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 1241,
+    "doc": "diagonal wave) | 'ripple' (B grows from a wavy ring at x, y); or an object {style, x, y, cell, dir 'up'|'down'}"
+   },
+   "tests": [
+    "test/test_fx.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "FX.poof": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 401,
+    "doc": "Swap the character underneath while the return value is 1."
+   },
+   "tests": [
+    "test/test_fx.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "FX.respawnBeam": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 1132,
+    "doc": "o {t0, x, y (feet), w (beam width 230U), h (beam height, default to the top of the frame), col '#8FF3FF', draw, dur .8, seed}"
+   },
+   "tests": [
+    "test/test_fx.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "FX.reward": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 729,
+    "doc": "o {t0, x, y, text '+100', icon 'coin'|'hex'|'gem'|'cash'|'star'|'heart'|fn|null, col '#2EE38B', size 66U, rise 60U, dur .9, font}"
+   },
+   "tests": [
+    "test/test_fx.js"
+   ],
+   "episodes_using": 3,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    "reels/ep02_lava_room",
+    "reels/ep02_wide"
+   ]
+  },
+  "FX.rewind": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 1172,
+    "doc": "o {label 'REWIND' | false, sat .55, split 6U}"
+   },
+   "tests": [
+    "test/test_fx.js"
+   ],
+   "episodes_using": 3,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    "reels/ep02_lava_room",
+    "reels/ep02_wide"
+   ]
+  },
+  "FX.rings": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 494,
+    "doc": "o {t0, x, y, r0 20U, r1 190U, n 1, gap .08, dur .5, col '#FFD23C', lw 9U, squash 1, sparkles true, ticks false, ink (outline), seed}"
+   },
+   "tests": [
+    "test/test_fx.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "FX.shatter": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 1088,
+    "doc": ""
+   },
+   "tests": [
+    "test/test_fx.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "FX.smoke": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 388,
+    "doc": "angle, spread, gravity (negative rises), outline, seed}. o.kind 'poof' -> FX.poof (cloud that hides a swap)"
+   },
+   "tests": [
+    "test/test_fx.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "FX.sparks": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 374,
+    "doc": "FX.sparks(ctx, t, o): hot streaks with glow. o {t0, x, y, n 18, angle, spread, speed, gravity, life, colors, glow, seed}"
+   },
+   "tests": [
+    "test/test_fx.js"
+   ],
+   "episodes_using": 3,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    "reels/ep02_lava_room",
+    "reels/ep02_wide"
+   ]
+  },
+  "FX.speedLines": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 938,
+    "doc": "bg (fill behind), angle (parallel direction, rad), speed (parallel scroll px/s), w (thickness), fps 15 (flicker), seed}"
+   },
+   "tests": [
+    "test/test_fx.js"
+   ],
+   "episodes_using": 3,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    "reels/ep02_lava_room",
+    "reels/ep02_wide"
+   ]
+  },
+  "FX.splitScreen": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 1209,
+    "doc": "drawLeft / drawRight draw full frames with the caller's transform; the clip is in screen space."
+   },
+   "tests": [
+    "test/test_fx.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "FX.sunburst": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 968,
+    "doc": "alpha, disc (centre glow colour), t0 (pops in from t0)}"
+   },
+   "tests": [
+    "test/test_fx.js"
+   ],
+   "episodes_using": 3,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    "reels/ep02_lava_room",
+    "reels/ep02_wide"
+   ]
+  },
+  "FX.symbol": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 798,
+    "doc": ""
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/env_gallery/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js",
+    "test/test_fx.js"
+   ],
+   "episodes_using": 68,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "FX.trail": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 1056,
+    "doc": "kind 'ghost'|'streak'|'lines'|'all', n 5 ghosts, gap .035 s, len .18 s (streak), w 60U, col '#FFFFFF', alpha .55, tint (ghost colour)}"
+   },
+   "tests": [
+    "test/test_fx.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "FX.water": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 520,
+    "doc": "o {t0, x, y (surface / source), size 140U, col, floor (y for drops), dur, rate, period (drip), angle (spray), seed}"
+   },
+   "tests": [
+    "test/test_fx.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "FX.word": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 1024,
+    "doc": ""
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js",
+    "test/test_fx.js"
+   ],
+   "episodes_using": 39,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    ".work/v10_2/episodes/V10_2_LONG_STORY_DEMO",
+    ".work/v10_2/episodes/V10_2_SHORT_STORY_DEMO",
+    ".work/v10_3/final_short"
+   ]
+  },
+  "TRANS": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 28,
+    "doc": ""
+   },
+   "tests": [
+    "test/env_gallery/shots.js",
+    "test/test_fx.js"
+   ],
+   "episodes_using": 6,
+   "episode_examples": [
+    ".work/v10_2/build/gallery_long_A",
+    ".work/v10_2/build/gallery_long_C",
+    ".work/v10_2/build/gallery_short_A",
+    ".work/v10_2/build/gallery_short_C"
+   ]
+  },
+  "TRANS.cut": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 1315,
+    "doc": "hard cut (A before k .5, B after)"
+   },
+   "tests": [
+    "test/color_lab/shots.js",
+    "test/env_gallery/shots.js",
+    "test/motion_suite/shots.js"
+   ],
+   "episodes_using": 38,
+   "episode_examples": [
+    ".work/v10_1/baseline/skill_curious-patch/episode_template",
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long"
+   ]
+  },
+  "TRANS.dip": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 1360,
+    "doc": "dip to colour"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "TRANS.flash": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 1358,
+    "doc": "blanks the frame: the picture always shows through (peak .7). o {col, peak .7}"
+   },
+   "tests": [],
+   "episodes_using": 1,
+   "episode_examples": [
+    "reels/ep02_wide"
+   ]
+  },
+  "TRANS.glitch": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 1414,
+    "doc": "glitch: displaced digital blocks mixing A and B + RGB split + noise bars, peaking at k .5"
+   },
+   "tests": [
+    "test/test_fx.js"
+   ],
+   "episodes_using": 1,
+   "episode_examples": [
+    "reels/ep02_wide"
+   ]
+  },
+  "TRANS.iris": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 1377,
+    "doc": "iris: circle closes on (x, y) of A, opens on B"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "TRANS.pixel": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 1429,
+    "doc": "pixel: A pixelates out, B pixelates in (block size peaks at k .5)"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "TRANS.poof": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 1466,
+    "doc": "changes. o {x, y (cloud centre, px), r (cloud radius, default 40 % of the short side), col, ink}"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "TRANS.push": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 1396,
+    "doc": "push: B slides in and pushes A out (with an ink seam and a little motion smear at peak speed)"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "TRANS.smear": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 1455,
+    "doc": "is covered at every angle by a zoomed copy of the same picture (no background colour). o {dir -1|1|'left'|'right', turns .5}"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "TRANS.smoke": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 1438,
+    "doc": "smoke: poof clouds bloom from (x, y) to cover the screen, swap at k .5, clear outward"
+   },
+   "tests": [
+    "test/test_fx.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "TRANS.spin": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 1405,
+    "doc": "spin: A spins away accelerating with a rotational blur and zoom, B spins in and settles"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "TRANS.starIris": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 1379,
+    "doc": "star iris: spinning star closes and opens"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "TRANS.stitch": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 1482,
+    "doc": "and our stitched patch badge rides the tape through the middle of the frame. o {dir, tilt .3, col}"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "TRANS.whip": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 1319,
+    "doc": "No gap, no white, no flash: every frame shows picture. o {dir 'left'|'right'|'up'|'down', streaks 26}"
+   },
+   "tests": [
+    "test/test_fx.js"
+   ],
+   "episodes_using": 5,
+   "episode_examples": [
+    ".work/v10_1/baseline/skill_curious-patch/episode_template",
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    ".work/v10_2/baseline/skill_curious-patch_v10_1/episode_template",
+    "reels/ep02_lava_room"
+   ]
+  },
+  "TRANS.wipe": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 1388,
+    "doc": "diagonal wipe with a zigzag edge (B is revealed behind the edge travelling along dir)"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "TRANS.zoomThrough": {
+   "def": {
+    "file": "engine2/web/fx.js",
+    "line": 1339,
+    "doc": "white pop; kept low so the frame never reads as a white flash)"
+   },
+   "tests": [],
+   "episodes_using": 1,
+   "episode_examples": [
+    "reels/ep02_wide"
+   ]
+  },
+  "PROPS": {
+   "def": {
+    "file": "engine2/web/stage.js",
+    "line": 50,
+    "doc": "back and front parts) or REST at `to`. Every state is a pure function of time."
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "PROPS.bbox": {
+   "def": {
+    "file": "engine2/web/stage.js",
+    "line": 61,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "PROPS.gripOf": {
+   "def": {
+    "file": "engine2/web/stage.js",
+    "line": 53,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "PROPS.gripsOf": {
+   "def": {
+    "file": "engine2/web/stage.js",
+    "line": 54,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "PROPS.inside": {
+   "def": {
+    "file": "engine2/web/stage.js",
+    "line": 56,
+    "doc": "the container's resting point for contents and its opening (world x range)"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "PROPS.opening": {
+   "def": {
+    "file": "engine2/web/stage.js",
+    "line": 57,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "PROP": {
+   "def": {
+    "file": "engine2/web/props.js",
+    "line": 6,
+    "doc": "====================================================================================="
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/color_lab/shots.js",
+    "test/env_gallery/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js",
+    "test/watch/props.js",
+    "test/watch/shots.js"
+   ],
+   "episodes_using": 78,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "PROP.ball": {
+   "def": {
+    "file": "engine2/web/props.js",
+    "line": 90,
+    "doc": "a loose toy marble / ball on the floor (a slip hazard that must be SEEN before the slip): o.col"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "PROP.basket": {
+   "def": {
+    "file": "engine2/web/props.js",
+    "line": 32,
+    "doc": "o.col, o.full (laundry heaped above the rim), o.fill (0..1 the laundry level inside, default .55)"
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/color_lab/shots.js",
+    "test/env_gallery/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js",
+    "test/watch/props.js",
+    "test/watch/shots.js"
+   ],
+   "episodes_using": 78,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "PROP.books": {
+   "def": {
+    "file": "engine2/web/props.js",
+    "line": 143,
+    "doc": "a stack of books (a staircase step)"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "PROP.coin": {
+   "def": {
+    "file": "engine2/web/props.js",
+    "line": 164,
+    "doc": "coin (a pickup that flies to the counter)"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "PROP.comic": {
+   "def": {
+    "file": "engine2/web/props.js",
+    "line": 132,
+    "doc": "a thin slab with a bright cover, a title band and a star burst; o.col. About w wide, w * .2 tall."
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/motion_suite/shots.js"
+   ],
+   "episodes_using": 46,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "PROP.goldSock": {
+   "def": {
+    "file": "engine2/web/props.js",
+    "line": 27,
+    "doc": ""
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/color_lab/shots.js",
+    "test/env_gallery/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js"
+   ],
+   "episodes_using": 71,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "PROP.patchPlatform": {
+   "def": {
+    "file": "engine2/web/props.js",
+    "line": 94,
+    "doc": "o.badge ('button' | 'star' | null), o.dent: [x (-1..1 across), depth px] a soft dip where feet press it"
+   },
+   "tests": [
+    "test/story_long/shots.js",
+    "test/story_short/shots.js"
+   ],
+   "episodes_using": 13,
+   "episode_examples": [
+    ".work/v10_2/build/story_short_probe",
+    ".work/v10_2/episodes/V10_2_LONG_STORY_DEMO",
+    ".work/v10_2/episodes/V10_2_SHORT_STORY_DEMO",
+    ".work/v10_3/final_short"
+   ]
+  },
+  "PROP.pillow": {
+   "def": {
+    "file": "engine2/web/props.js",
+    "line": 65,
+    "doc": "(flatter, wider, a dent where the foot is at o.dent: -1..1 across), o.col, o.pattern 'dots' | 'stripe'"
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/color_lab/shots.js",
+    "test/env_gallery/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js"
+   ],
+   "episodes_using": 71,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "PROP.shirt": {
+   "def": {
+    "file": "engine2/web/props.js",
+    "line": 145,
+    "doc": "t-shirt (laundry that flies out of the machine)"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "PROP.sock": {
+   "def": {
+    "file": "engine2/web/props.js",
+    "line": 12,
+    "doc": "sock: an L-shaped knit block with a cuff and two stripes; o.col, o.stripe"
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/color_lab/shots.js",
+    "test/env_gallery/shots.js",
+    "test/motion_suite/shots.js"
+   ],
+   "episodes_using": 58,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "PROP.starMobile": {
+   "def": {
+    "file": "engine2/web/props.js",
+    "line": 123,
+    "doc": "o.swing (radians), o.len (string length in px)"
+   },
+   "tests": [
+    "test/cinematic/shots.js"
+   ],
+   "episodes_using": 34,
+   "episode_examples": [
+    ".work/v10_2/build/cine_long",
+    ".work/v10_2/build/cine_long_chk",
+    ".work/v10_2/build/cine_long_clean",
+    ".work/v10_2/build/cine_short"
+   ]
+  },
+  "PROP.toyCar": {
+   "def": {
+    "file": "engine2/web/props.js",
+    "line": 141,
+    "doc": "a toy car (a slip hazard): o.col"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "PROP.wallClock": {
+   "def": {
+    "file": "engine2/web/props.js",
+    "line": 110,
+    "doc": "a round wall clock (for \"late\"): o.h, o.m (the time shown), o.col"
+   },
+   "tests": [
+    "test/cinematic/shots.js"
+   ],
+   "episodes_using": 34,
+   "episode_examples": [
+    ".work/v10_2/build/cine_long",
+    ".work/v10_2/build/cine_long_chk",
+    ".work/v10_2/build/cine_long_clean",
+    ".work/v10_2/build/cine_short"
+   ]
+  },
+  "PROP.washer": {
+   "def": {
+    "file": "engine2/web/props.js",
+    "line": 147,
+    "doc": "washing machine \"coin washer\": a front-load block with a round door, a coin slot glow and a counter"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CREATURE": {
+   "def": {
+    "file": "engine2/web/creatures.js",
+    "line": 20,
+    "doc": "====================================================================================="
+   },
+   "tests": [
+    "test/test_creatures.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CREATURE.TYPES": {
+   "def": null,
+   "tests": [
+    "test/test_creatures.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CREATURE.box": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CREATURE.draw": {
+   "def": null,
+   "tests": [
+    "test/test_creatures.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CREATURE.eval": {
+   "def": null,
+   "tests": [
+    "test/test_creatures.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CREATURE.make": {
+   "def": null,
+   "tests": [
+    "test/test_creatures.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CREATURE.outline": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CREATURE.stitch": {
+   "def": null,
+   "tests": [
+    "test/test_creatures.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CREATURE.swarm": {
+   "def": null,
+   "tests": [
+    "test/test_creatures.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CREATURE.TYPES.cracker": {
+   "def": {
+    "file": "engine2/web/creatures.js",
+    "line": 26,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CREATURE.TYPES.popcorn": {
+   "def": {
+    "file": "engine2/web/creatures.js",
+    "line": 27,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CREATURE.TYPES.sandwich": {
+   "def": {
+    "file": "engine2/web/creatures.js",
+    "line": 28,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CREATURE.TYPES.strawberry": {
+   "def": {
+    "file": "engine2/web/creatures.js",
+    "line": 29,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "UI": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 22,
+    "doc": "====================================================================================="
+   },
+   "tests": [
+    "test/acting_lab/shots.js",
+    "test/cinematic/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js",
+    "test/test_creatures.js",
+    "test/test_light.js",
+    "test/test_motion.js",
+    "test/test_sets_home.js",
+    "test/test_ui.js",
+    "test/watch/shots.js"
+   ],
+   "episodes_using": 84,
+   "episode_examples": [
+    ".work/v10_1/baseline/skill_curious-patch/episode_template",
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long"
+   ]
+  },
+  "UI.RARITY": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 36,
+    "doc": "UI.RARITY[name] = [fill, tag colour, trade points] for COMMON RARE EPIC LEGENDARY MYTHIC PRICELESS"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "UI.adminPanel": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 1451,
+    "doc": "hacker / admin console: neon-green terminal, typed command lines with a block cursor, a grid of command buttons"
+   },
+   "tests": [
+    "test/test_ui.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "UI.avatar": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 369,
+    "doc": "UI.avatar(ctx, x, y, r, castId | name, {face, bg, square, zoom}) round portrait (generic blocky head for non-cast names)"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "UI.banScreen": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 1565,
+    "doc": "UI.banScreen(ctx, lt, {title: 'BANNED!', reason: 'Too much fun', time: 'Ban length: 99 years', button: 'OK', dim: .65, out}) full-screen ban card, shakes on entry"
+   },
+   "tests": [
+    "test/test_ui.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "UI.button": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 153,
+    "doc": "UI.button(ctx, cx, cy, w, h, col, label, {press, icon, size, fg})"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "UI.captionBand": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 27,
+    "doc": "UI.captionBand = [y0, y1] screen band the compositor's captions use; default layouts keep it clear"
+   },
+   "tests": [
+    "test/test_ui.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "UI.chat": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 607,
+    "doc": "dark translucent log top-left; new lines slide up in 0.16 s; typing shows in the input row with a yellow block cursor"
+   },
+   "tests": [
+    "test/test_ui.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "UI.commentSheet": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 1237,
+    "doc": "slides up from the bottom (0.22 s); the keyword types into the box, send is tapped, the post pushes in under the pinned row"
+   },
+   "tests": [
+    "test/test_ui.js"
+   ],
+   "episodes_using": 2,
+   "episode_examples": [
+    "reels/ep02_lava_room",
+    "reels/ep02_wide"
+   ]
+  },
+  "UI.counter": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 673,
+    "doc": "turns gold with a ring + sparkles when it lands (gold: true) or passes a threshold (gold: number). big: the \"1,000,000\" card."
+   },
+   "tests": [
+    "test/test_ui.js"
+   ],
+   "episodes_using": 3,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    "reels/ep02_lava_room",
+    "reels/ep02_wide"
+   ]
+  },
+  "UI.cursor": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 299,
+    "doc": "UI.cursor(ctx, x, y, s, {kind: 'hand'|'arrow'|'pencil'|'block', rot, col, press}) cartoon pointer, tip at (x, y)"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "UI.dayCard": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 467,
+    "doc": "plate (long-form, L6): dark plate + medallion + ribbon sub + pips, ~2.5 s. Duration: UI.dayCardLen(o)."
+   },
+   "tests": [
+    "test/test_ui.js"
+   ],
+   "episodes_using": 1,
+   "episode_examples": [
+    "reels/ep02_wide"
+   ]
+  },
+  "UI.dayCardDur": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 426,
+    "doc": "---------- DAY card ----------"
+   },
+   "tests": [
+    "test/test_ui.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "UI.dayCardLen": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 462,
+    "doc": "UI.dayCardLen(o) -> seconds the card is on screen for these options (brush 1.1, plate 2.5)"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "UI.emoteWheel": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 1483,
+    "doc": "radial emote menu: opens with a spin-pop (0.25 s); the selected slot is ringed blue and named in the centre"
+   },
+   "tests": [
+    "test/test_ui.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "UI.error": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 1609,
+    "doc": "UI.error(ctx, lt, {title: 'Disconnected', text, code: 'Error Code: 42-OOF', button: 'Reconnect', button2: 'Leave', press: {i, t}, out}) grey connection-error dialog"
+   },
+   "tests": [
+    "test/test_ui.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "UI.face": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 393,
+    "doc": "UI.face(ctx, x, y, size, 'happy'|'sad'|...)"
+   },
+   "tests": [
+    "test/test_ui.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "UI.facecam": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 1179,
+    "doc": "streamer facecam: coloured rounded frame + white border, cast bust inside, name pill on the top edge"
+   },
+   "tests": [
+    "test/test_ui.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "UI.gameHud": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 1003,
+    "doc": "our own top-left client menu cluster that says \"we are inside the game\" (+ optional top-right players list)"
+   },
+   "tests": [
+    "test/test_ui.js"
+   ],
+   "episodes_using": 3,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    "reels/ep02_lava_room",
+    "reels/ep02_wide"
+   ]
+  },
+  "UI.hatchTimer": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 846,
+    "doc": "floating two-line timer pill above an object (x, y = point it hovers over, e.g. toScreen of the egg top); bobs gently"
+   },
+   "tests": [
+    "test/test_ui.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "UI.icon": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 263,
+    "doc": "UI.icon(ctx, kind, x, y, r, {col, lw})"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "UI.kfmt": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 84,
+    "doc": "UI.kfmt(n) -> '8,821' | '12.4K' | '4.2M' | '1B' (comment / follower style short numbers)"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "UI.label": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 1688,
+    "doc": "bold floating prop label (pops in 0.2 s, gentle bob, optional bouncing down-arrow to the prop)"
+   },
+   "tests": [
+    "test/test_ui.js"
+   ],
+   "episodes_using": 3,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    "reels/ep02_lava_room",
+    "reels/ep02_wide"
+   ]
+  },
+  "UI.levelPatch": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 431,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "UI.levelPatchDur": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 430,
+    "doc": "pins it, the number pops, a row of small patches shows progress. Sits above the face line, never on a face."
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "UI.loading": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 1587,
+    "doc": "full-screen game loading screen (spinning block logo, title, bar with %) or, with full: false, a small centred spinner card"
+   },
+   "tests": [
+    "test/test_ui.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "UI.meter": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 868,
+    "doc": "fill: [c0, c1], x, y0, y1, ease: 0.5, out}) right-edge track with landmarks, travelling head token and a pop badge per step"
+   },
+   "tests": [
+    "test/test_ui.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "UI.modal": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 1544,
+    "doc": "dark game dialog with glossy buttons; o.press clicks a button with the cursor (ring + squash)"
+   },
+   "tests": [
+    "test/test_ui.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "UI.monitor": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 1115,
+    "doc": "UI.monitor(ctx, lt, {x, y, w, h, tilt, col, bg, screen, out}) desktop monitor with stand"
+   },
+   "tests": [
+    "test/test_ui.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "UI.nameplate": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 767,
+    "doc": "(x, y) = bottom centre of the tag (put it just above the head: toScreen(cam, headX, headTop)). lt given -> pops in."
+   },
+   "tests": [
+    "test/test_ui.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "UI.notify": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 1526,
+    "doc": "('Welcome to school!', 'VOTE RECEIVED', red 'SERVER SHUTTING DOWN' pulses)"
+   },
+   "tests": [
+    "test/test_ui.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "UI.phone": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 1111,
+    "doc": "the screen callback draws in the device's local space (it may call UI.* functions: they will not reset the transform)"
+   },
+   "tests": [
+    "test/test_ui.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "UI.players": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 1022,
+    "doc": "top-right players / leaderboard list; when count drops, rows fade out and the panel shrinks (S6 24 -> 1)"
+   },
+   "tests": [
+    "test/test_ui.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "UI.progressDots": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 423,
+    "doc": "UI.progressDots(ctx, lt, {n: 5, today: 3, x, y, r, gap, capsule, shape:'pip'|'dot', stagger}) done = green, today = orange (pulses), rest grey"
+   },
+   "tests": [
+    "test/test_ui.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "UI.questTracker": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 973,
+    "doc": "top-left tracker \"QUEST \u00b7 Apples 3/10\" with a bar; bumps on each new item; green check + COMPLETE at need"
+   },
+   "tests": [
+    "test/test_ui.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "UI.ruleCard": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 958,
+    "doc": "UI.ruleCard(ctx, lt, {n: 1, title: 'RULE #1', text: 'THE TABLET HOLDER CONTROLS YOU', x, y, w, out}) big rule card with a gold number coin (L4 2:09)"
+   },
+   "tests": [
+    "test/test_ui.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "UI.rules": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 941,
+    "doc": "persistent top-left rules HUD: numbered gold coin + text per rule, staggered pops, the active rule glows gold and pulses"
+   },
+   "tests": [
+    "test/test_ui.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "UI.shopCard": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 1389,
+    "doc": "\"Buy Item\" store card: item tile, rarity line, price, Cancel / Buy; at o.buy a cursor presses Buy and \"Purchased!\" pops"
+   },
+   "tests": [
+    "test/test_ui.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "UI.speech": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 1646,
+    "doc": "white rounded speech bubble that pops from its tail tip (0.22 s backOut); dots: true = typing \"...\" bubble"
+   },
+   "tests": [
+    "test/test_ui.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "UI.speedCheck": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 1418,
+    "doc": "measured L3 0:57.6: panel fades in 0.2 s, NEED bar fills 0.3 s, YOU bar 0.3 s later, red TOO SLOW stamp slams (2.2x -> 1 in 0.12 s)"
+   },
+   "tests": [
+    "test/test_ui.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "UI.subscribeGag": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 1209,
+    "doc": "with a bell, gold bell badge rings ~0.5 s, burst + sparkles; cursor leaves 0.35 s after"
+   },
+   "tests": [
+    "test/test_ui.js"
+   ],
+   "episodes_using": 3,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    "reels/ep02_lava_room",
+    "reels/ep02_wide"
+   ]
+  },
+  "UI.tablet": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 1113,
+    "doc": "UI.tablet(ctx, lt, {x, y, w, h, tilt, col, bg, screen, out}) landscape tablet frame (default blue case)"
+   },
+   "tests": [
+    "test/test_ui.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "UI.thought": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 1665,
+    "doc": "UI.thought(ctx, lt, {x, y (point the bubbles trail to), text, side: 'left'|'right', w, size, out}) cloud thought bubble with trailing puffs"
+   },
+   "tests": [
+    "test/test_ui.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "UI.timer": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 807,
+    "doc": "style: 'pill'|'lcd'|'big', end: 'TIME!', col, out, scale}) countdown pill; urgent -> red, shakes, bumps every second"
+   },
+   "tests": [
+    "test/test_ui.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "UI.toast": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 1508,
+    "doc": "game notification card: slides in from the right in 0.2 s, stacks downward by i, slides out in 0.15 s"
+   },
+   "tests": [
+    "test/test_ui.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "UI.tradeWindow": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 1316,
+    "doc": "rarity tags COMMON/RARE/EPIC/LEGENDARY/MYTHIC/PRICELESS colour coded; cards fly in at item.t; ACCEPT pressed by a cursor"
+   },
+   "tests": [
+    "test/test_ui.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "UI.typewriter": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 601,
+    "doc": "UI.typewriter(ctx, lt, text, x, y, {cps: 18, t0, size, col, hl: '#FFD93B' for *marked* words, font, align, maxW, lh, cursor, cursorCol, sw}) -> {n, done, w, h}"
+   },
+   "tests": [
+    "test/test_ui.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "UI.videoPlayer": {
+   "def": {
+    "file": "engine2/web/ui.js",
+    "line": 1119,
+    "doc": "ribbon: 'Mommy tries an OBBY!', ribbonCol, screen: fn, tilt, out}) our own player / livestream frame with LIVE badge + rolling viewer count"
+   },
+   "tests": [
+    "test/test_ui.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "RECIPES": {
+   "def": {
+    "file": "engine2/web/recipes.js",
+    "line": 2,
+    "doc": "generated by tools/recipes_js.py from camera_recipes.json (bible/08_CAMERA.md) \u2014 do not edit by hand"
+   },
+   "tests": [
+    "test/test_fx.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "RECIPES.chase": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "RECIPES.cta": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "RECIPES.day_card": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "RECIPES.dialogue": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "RECIPES.escalation": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "RECIPES.hook": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "RECIPES.hook_face": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "RECIPES.hook_proof": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "RECIPES.hook_word": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "RECIPES.insert": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "RECIPES.joke": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "RECIPES.loop": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "RECIPES.power": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "RECIPES.premise_reveal": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "RECIPES.reaction": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "RECIPES.realization": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "RECIPES.rule_setup": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "RECIPES.sad": {
+   "def": {
+    "file": "engine2/web/light.js",
+    "line": 171,
+    "doc": "desaturated and cool, flat (S3 day 5)"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "RECIPES.shock": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 197,
+    "doc": "shock: a jolt, both hands fly to the face, the body stretches and rolls back the other way"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "RECIPES.threat": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "RECIPES.transformation": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "RECIPES.triumph": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "LOOK": {
+   "def": {
+    "file": "engine2/web/palette.js",
+    "line": 16,
+    "doc": "====================================================================================="
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/color_lab/shots.js",
+    "test/env_gallery/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js"
+   ],
+   "episodes_using": 61,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    ".work/v10_2/build/cine_long",
+    ".work/v10_2/build/cine_long_chk",
+    ".work/v10_2/build/cine_long_clean"
+   ]
+  },
+  "LOOK.CAST": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "LOOK.MEANING": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "LOOK.VARIANTS": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "LOOK._scene": {
+   "def": {
+    "file": "engine2/web/stage.js",
+    "line": 240,
+    "doc": "per-scene palette overrides (v10.2)"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "LOOK.backing": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "LOOK.c": {
+   "def": null,
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/color_lab/shots.js",
+    "test/env_gallery/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js"
+   ],
+   "episodes_using": 59,
+   "episode_examples": [
+    ".work/v10_2/build/cine_long",
+    ".work/v10_2/build/cine_long_chk",
+    ".work/v10_2/build/cine_long_clean",
+    ".work/v10_2/build/cine_short"
+   ]
+  },
+  "LOOK.envTreat": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "LOOK.keyLight": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "LOOK.name": {
+   "def": {
+    "file": "cast/cast.js",
+    "line": 159,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "LOOK.on": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "LOOK.propScale": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "LOOK.rim": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "LOOK.v": {
+   "def": null,
+   "tests": [
+    "test/color_lab/shots.js",
+    "test/env_gallery/shots.js"
+   ],
+   "episodes_using": 12,
+   "episode_examples": [
+    ".work/v10_2/build/color_long_A",
+    ".work/v10_2/build/color_long_B",
+    ".work/v10_2/build/color_long_C",
+    ".work/v10_2/build/color_short_A"
+   ]
+  },
+  "CP.POSES.cheer": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 182,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.POSES.cross": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 206,
+    "doc": "R6 cannot fold its arms. 'cross' is the stubborn stance: arms stiff, a little out and back, chin up."
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.POSES.hips": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 207,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.POSES.hug": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 227,
+    "doc": "R6 hug: both arms swing forward, open, around the other body. They never fold over the shirt."
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.POSES.idle": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 108,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.POSES.jump": {
+   "def": {
+    "file": "engine2/web/physics.js",
+    "line": 130,
+    "doc": "p.surf(lt) (optional): how far the take-off / landing surface is pushed down (a mattress), clip-local time"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.POSES.point": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 183,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.POSES.run": {
+   "def": {
+    "file": "engine2/web/physics.js",
+    "line": 123,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.POSES.shrug": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 184,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.POSES.sit": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 155,
+    "doc": "sit { seat: [x, y] | y offset }: knees bend, body lowers, then the sit pose holds"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.POSES.think": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 204,
+    "doc": "R6 has no finger to the chin: thinking is a head scratch, hand up beside the hair, eyes and head tipped."
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.POSES.wave": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 181,
+    "doc": "gestures (hold until the next action)"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.FACES.angry": {
+   "def": {
+    "file": "engine2/web/acting.js",
+    "line": 17,
+    "doc": ""
+   },
+   "tests": [
+    "test/acting_lab/shots.js",
+    "test/env_gallery/shots.js",
+    "test/test_fx.js",
+    "test/test_light.js",
+    "test/test_motion.js",
+    "test/test_sets_world.js"
+   ],
+   "episodes_using": 11,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    ".work/v10_2/build/acting_long",
+    ".work/v10_2/build/acting_short",
+    ".work/v10_2/build/gallery_long_A"
+   ]
+  },
+  "CP.FACES.blank": {
+   "def": {
+    "file": "cast/cast.js",
+    "line": 287,
+    "doc": ""
+   },
+   "tests": [
+    "test/acting_lab/shots.js",
+    "test/cinematic/shots.js",
+    "test/env_gallery/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js",
+    "test/test_sets_world.js"
+   ],
+   "episodes_using": 70,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "CP.FACES.confused": {
+   "def": {
+    "file": "cast/cast.js",
+    "line": 294,
+    "doc": ""
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/story_short/shots.js"
+   ],
+   "episodes_using": 36,
+   "episode_examples": [
+    ".work/v10_2/build/cine_long",
+    ".work/v10_2/build/cine_long_chk",
+    ".work/v10_2/build/cine_long_clean",
+    ".work/v10_2/build/cine_short"
+   ]
+  },
+  "CP.FACES.cry": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 230,
+    "doc": "sob (two quick catches, then a breath); every ~1.6 s one hand comes up to wipe the eye's outer corner."
+   },
+   "tests": [
+    "test/test_sets_home.js",
+    "test/test_sets_world.js"
+   ],
+   "episodes_using": 3,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    "reels/ep02_lava_room",
+    "reels/ep02_wide"
+   ]
+  },
+  "CP.FACES.curious": {
+   "def": {
+    "file": "cast/cast.js",
+    "line": 290,
+    "doc": "v10 acting library: each reads with the sound off (brows + lids carry it, the mouth follows)"
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/env_gallery/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js",
+    "test/test_creatures.js"
+   ],
+   "episodes_using": 65,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "CP.FACES.determined": {
+   "def": {
+    "file": "cast/cast.js",
+    "line": 292,
+    "doc": ""
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/color_lab/shots.js",
+    "test/env_gallery/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js"
+   ],
+   "episodes_using": 71,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "CP.FACES.disappointed": {
+   "def": {
+    "file": "cast/cast.js",
+    "line": 298,
+    "doc": ""
+   },
+   "tests": [
+    "test/acting_lab/shots.js",
+    "test/cinematic/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js"
+   ],
+   "episodes_using": 61,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "CP.FACES.dizzy": {
+   "def": {
+    "file": "cast/cast.js",
+    "line": 286,
+    "doc": ""
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/env_gallery/shots.js",
+    "test/test_fx.js",
+    "test/test_sets_world.js"
+   ],
+   "episodes_using": 43,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    ".work/v10_2/build/cine_long",
+    ".work/v10_2/build/cine_long_chk",
+    ".work/v10_2/build/cine_long_clean"
+   ]
+  },
+  "CP.FACES.embarrassed": {
+   "def": {
+    "file": "cast/cast.js",
+    "line": 299,
+    "doc": ""
+   },
+   "tests": [
+    "test/acting_lab/shots.js",
+    "test/cinematic/shots.js",
+    "test/motion_suite/shots.js"
+   ],
+   "episodes_using": 48,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "CP.FACES.greedy": {
+   "def": {
+    "file": "cast/cast.js",
+    "line": 300,
+    "doc": ""
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/color_lab/shots.js",
+    "test/env_gallery/shots.js",
+    "test/motion_suite/shots.js"
+   ],
+   "episodes_using": 58,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "CP.FACES.grin": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 348,
+    "doc": ""
+   },
+   "tests": [
+    "test/acting_lab/shots.js",
+    "test/cinematic/shots.js",
+    "test/env_gallery/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js",
+    "test/test_core.js",
+    "test/test_creatures.js",
+    "test/test_fx.js",
+    "test/test_light.js",
+    "test/test_motion.js",
+    "test/test_sets_home.js",
+    "test/test_sets_world.js",
+    "test/test_ui.js"
+   ],
+   "episodes_using": 70,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "CP.FACES.guilty": {
+   "def": {
+    "file": "cast/cast.js",
+    "line": 295,
+    "doc": ""
+   },
+   "tests": [
+    "test/acting_lab/shots.js",
+    "test/cinematic/shots.js",
+    "test/env_gallery/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js"
+   ],
+   "episodes_using": 67,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "CP.FACES.happy": {
+   "def": {
+    "file": "engine2/web/creatures.js",
+    "line": 190,
+    "doc": ""
+   },
+   "tests": [
+    "test/acting_lab/shots.js",
+    "test/cinematic/shots.js",
+    "test/color_lab/shots.js",
+    "test/env_gallery/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js",
+    "test/test_core.js",
+    "test/test_creatures.js",
+    "test/test_fx.js",
+    "test/test_light.js",
+    "test/test_motion.js",
+    "test/test_sets_home.js",
+    "test/test_sets_world.js",
+    "test/test_ui.js",
+    "test/watch/shots.js"
+   ],
+   "episodes_using": 96,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/smoke",
+    ".work/v10_1/build/suite_long"
+   ]
+  },
+  "CP.FACES.laugh": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 337,
+    "doc": ""
+   },
+   "tests": [
+    "test/test_fx.js",
+    "test/test_light.js",
+    "test/test_sets_home.js",
+    "test/test_sets_world.js"
+   ],
+   "episodes_using": 3,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    "reels/ep02_lava_room",
+    "reels/ep02_wide"
+   ]
+  },
+  "CP.FACES.love": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 351,
+    "doc": ""
+   },
+   "tests": [
+    "test/test_motion.js"
+   ],
+   "episodes_using": 3,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    "reels/ep02_lava_room",
+    "reels/ep02_wide"
+   ]
+  },
+  "CP.FACES.mischief": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 296,
+    "doc": ""
+   },
+   "tests": [
+    "test/acting_lab/shots.js",
+    "test/cinematic/shots.js",
+    "test/color_lab/shots.js",
+    "test/env_gallery/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js"
+   ],
+   "episodes_using": 74,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "CP.FACES.nervous": {
+   "def": {
+    "file": "engine2/web/acting.js",
+    "line": 14,
+    "doc": ""
+   },
+   "tests": [
+    "test/acting_lab/shots.js",
+    "test/cinematic/shots.js",
+    "test/color_lab/shots.js",
+    "test/env_gallery/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js"
+   ],
+   "episodes_using": 73,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "CP.FACES.overconfident": {
+   "def": {
+    "file": "cast/cast.js",
+    "line": 302,
+    "doc": ""
+   },
+   "tests": [
+    "test/acting_lab/shots.js",
+    "test/cinematic/shots.js",
+    "test/color_lab/shots.js"
+   ],
+   "episodes_using": 42,
+   "episode_examples": [
+    ".work/v10_2/build/acting_long",
+    ".work/v10_2/build/acting_short",
+    ".work/v10_2/build/cine_long",
+    ".work/v10_2/build/cine_long_chk"
+   ]
+  },
+  "CP.FACES.panic": {
+   "def": {
+    "file": "cast/cast.js",
+    "line": 297,
+    "doc": ""
+   },
+   "tests": [
+    "test/acting_lab/shots.js",
+    "test/cinematic/shots.js",
+    "test/env_gallery/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js",
+    "test/test_sets_world.js"
+   ],
+   "episodes_using": 55,
+   "episode_examples": [
+    ".work/v10_2/build/acting_long",
+    ".work/v10_2/build/acting_short",
+    ".work/v10_2/build/cine_long",
+    ".work/v10_2/build/cine_long_chk"
+   ]
+  },
+  "CP.FACES.relieved": {
+   "def": {
+    "file": "cast/cast.js",
+    "line": 293,
+    "doc": ""
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/env_gallery/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js"
+   ],
+   "episodes_using": 58,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "CP.FACES.sad": {
+   "def": {
+    "file": "engine2/web/light.js",
+    "line": 171,
+    "doc": "desaturated and cool, flat (S3 day 5)"
+   },
+   "tests": [
+    "test/color_lab/shots.js",
+    "test/env_gallery/shots.js",
+    "test/test_fx.js",
+    "test/test_light.js",
+    "test/test_sets_world.js"
+   ],
+   "episodes_using": 14,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    ".work/v10_2/build/color_long_A",
+    ".work/v10_2/build/color_long_B",
+    ".work/v10_2/build/color_long_C"
+   ]
+  },
+  "CP.FACES.scheme": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 355,
+    "doc": ""
+   },
+   "tests": [
+    "test/acting_lab/shots.js",
+    "test/cinematic/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js"
+   ],
+   "episodes_using": 52,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    ".work/v10_2/build/acting_long",
+    ".work/v10_2/build/acting_short",
+    ".work/v10_2/build/cine_long"
+   ]
+  },
+  "CP.FACES.shock": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 197,
+    "doc": "shock: a jolt, both hands fly to the face, the body stretches and rolls back the other way"
+   },
+   "tests": [
+    "test/acting_lab/shots.js",
+    "test/cinematic/shots.js",
+    "test/env_gallery/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js",
+    "test/test_core.js",
+    "test/test_creatures.js",
+    "test/test_fx.js",
+    "test/test_light.js",
+    "test/test_motion.js",
+    "test/test_sets_home.js",
+    "test/test_sets_world.js",
+    "test/test_ui.js"
+   ],
+   "episodes_using": 58,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    ".work/v10_2/build/acting_long",
+    ".work/v10_2/build/acting_short",
+    ".work/v10_2/build/cine_long"
+   ]
+  },
+  "CP.FACES.sleepy": {
+   "def": {
+    "file": "cast/cast.js",
+    "line": 282,
+    "doc": ""
+   },
+   "tests": [
+    "test/acting_lab/shots.js",
+    "test/env_gallery/shots.js",
+    "test/test_sets_home.js",
+    "test/test_sets_world.js"
+   ],
+   "episodes_using": 8,
+   "episode_examples": [
+    ".work/v10_2/build/acting_long",
+    ".work/v10_2/build/acting_short",
+    ".work/v10_2/build/gallery_long_A",
+    ".work/v10_2/build/gallery_long_C"
+   ]
+  },
+  "CP.FACES.smile": {
+   "def": {
+    "file": "cast/cast.js",
+    "line": 288,
+    "doc": ""
+   },
+   "tests": [
+    "test/acting_lab/shots.js",
+    "test/cinematic/shots.js",
+    "test/env_gallery/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js",
+    "test/test_sets_home.js",
+    "test/test_sets_world.js",
+    "test/test_ui.js"
+   ],
+   "episodes_using": 55,
+   "episode_examples": [
+    ".work/v10_2/build/acting_long",
+    ".work/v10_2/build/acting_short",
+    ".work/v10_2/build/cine_long",
+    ".work/v10_2/build/cine_long_chk"
+   ]
+  },
+  "CP.FACES.smug": {
+   "def": {
+    "file": "engine2/web/creatures.js",
+    "line": 191,
+    "doc": ""
+   },
+   "tests": [
+    "test/acting_lab/shots.js",
+    "test/cinematic/shots.js",
+    "test/env_gallery/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js",
+    "test/test_core.js",
+    "test/test_fx.js",
+    "test/test_light.js",
+    "test/test_sets_home.js",
+    "test/test_sets_world.js"
+   ],
+   "episodes_using": 70,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "CP.FACES.sob": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 292,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.FACES.starry": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 350,
+    "doc": ""
+   },
+   "tests": [
+    "test/test_core.js",
+    "test/test_fx.js",
+    "test/test_light.js",
+    "test/test_sets_home.js",
+    "test/test_sets_world.js",
+    "test/test_ui.js"
+   ],
+   "episodes_using": 3,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    "reels/ep02_lava_room",
+    "reels/ep02_wide"
+   ]
+  },
+  "CP.FACES.suspicious": {
+   "def": {
+    "file": "cast/cast.js",
+    "line": 291,
+    "doc": ""
+   },
+   "tests": [
+    "test/acting_lab/shots.js",
+    "test/cinematic/shots.js",
+    "test/color_lab/shots.js",
+    "test/env_gallery/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js"
+   ],
+   "episodes_using": 73,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "CP.FACES.wink": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 339,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 3,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    "reels/ep02_lava_room",
+    "reels/ep02_wide"
+   ]
+  },
+  "CP.FACES.worried": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 289,
+    "doc": ""
+   },
+   "tests": [
+    "test/test_fx.js",
+    "test/test_motion.js",
+    "test/test_sets_home.js",
+    "test/test_sets_world.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.FACES.yell": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 294,
+    "doc": ""
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js"
+   ],
+   "episodes_using": 59,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "CP.CAST.bean": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 30,
+    "doc": ""
+   },
+   "tests": [
+    "test/test_sets_home.js",
+    "test/test_ui.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.CAST.bloom": {
+   "def": {
+    "file": "engine2/web/light.js",
+    "line": 142,
+    "doc": "highlight bloom: threshold 0..1, radius px at U = 1"
+   },
+   "tests": [
+    "test/test_sets_home.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.CAST.dad": {
+   "def": {
+    "file": "engine2/web/acting.js",
+    "line": 27,
+    "doc": ""
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/color_lab/shots.js",
+    "test/motion_suite/shots.js",
+    "test/test_core.js",
+    "test/test_fx.js",
+    "test/test_sets_home.js",
+    "test/test_ui.js"
+   ],
+   "episodes_using": 55,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "CP.CAST.hollow": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 38,
+    "doc": ""
+   },
+   "tests": [
+    "test/test_ui.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.CAST.leo": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 35,
+    "doc": ""
+   },
+   "tests": [
+    "test/test_fx.js",
+    "test/test_sets_home.js",
+    "test/test_ui.js"
+   ],
+   "episodes_using": 3,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    "reels/ep02_lava_room",
+    "reels/ep02_wide"
+   ]
+  },
+  "CP.CAST.mina": {
+   "def": {
+    "file": "engine2/web/acting.js",
+    "line": 28,
+    "doc": ""
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/color_lab/shots.js",
+    "test/env_gallery/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js",
+    "test/test_light.js",
+    "test/test_sets_home.js",
+    "test/test_ui.js"
+   ],
+   "episodes_using": 75,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "CP.CAST.mom": {
+   "def": {
+    "file": "engine2/web/acting.js",
+    "line": 26,
+    "doc": ""
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/color_lab/shots.js",
+    "test/env_gallery/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js",
+    "test/test_core.js",
+    "test/test_fx.js",
+    "test/test_light.js",
+    "test/test_motion.js",
+    "test/test_sets_home.js",
+    "test/test_ui.js"
+   ],
+   "episodes_using": 74,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "CP.CAST.nana": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 33,
+    "doc": ""
+   },
+   "tests": [
+    "test/test_ui.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.CAST.noob": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 39,
+    "doc": ""
+   },
+   "tests": [
+    "test/test_ui.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.CAST.pip": {
+   "def": {
+    "file": "engine2/web/acting.js",
+    "line": 25,
+    "doc": ""
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/color_lab/shots.js",
+    "test/env_gallery/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js",
+    "test/test_core.js",
+    "test/test_creatures.js",
+    "test/test_fx.js",
+    "test/test_light.js",
+    "test/test_motion.js",
+    "test/test_sets_home.js",
+    "test/test_sets_world.js",
+    "test/test_ui.js"
+   ],
+   "episodes_using": 75,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "CP.CAST.pops": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 34,
+    "doc": ""
+   },
+   "tests": [
+    "test/test_ui.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CP.CAST.zoe": {
+   "def": {
+    "file": "engine2/web/motion.js",
+    "line": 37,
+    "doc": ""
+   },
+   "tests": [
+    "test/test_fx.js",
+    "test/test_sets_home.js",
+    "test/test_ui.js"
+   ],
+   "episodes_using": 3,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    "reels/ep02_lava_room",
+    "reels/ep02_wide"
+   ]
+  },
+  "FRAMING": {
+   "def": {
+    "file": "engine2/web/cam.js",
+    "line": 30,
+    "doc": "arms: keep the arms and hands of the framed subject inside the frame }. Measured, bible/09 section 3."
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "FRAMING.CU": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "FRAMING.ECU": {
+   "def": {
+    "file": "engine2/web/cam.js",
+    "line": 31,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "FRAMING.EWS": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "FRAMING.MCU": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "FRAMING.MS": {
+   "def": {
+    "file": "engine2/web/cam.js",
+    "line": 32,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "FRAMING.MWS": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "FRAMING.WS": {
+   "def": {
+    "file": "engine2/web/cam.js",
+    "line": 33,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "EASE": {
+   "def": {
+    "file": "engine2/web/core.js",
+    "line": 35,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "EASE.backIn": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "EASE.backOut": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "EASE.bounce": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "EASE.ease": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "EASE.easeIn": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "EASE.easeOut": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "EASE.easeOut5": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "EASE.elastic": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "EASE.linear": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "EASE.smooth": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "BLOCK": {
+   "def": {
+    "file": "engine2/web/camdir.js",
+    "line": 106,
+    "doc": ""
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js",
+    "test/watch/shots.js"
+   ],
+   "episodes_using": 55,
+   "episode_examples": [
+    ".work/v10_2/build/story_short_probe",
+    ".work/v10_2/episodes/V10_2_LONG_STORY_DEMO",
+    ".work/v10_2/episodes/V10_2_SHORT_STORY_DEMO",
+    ".work/v10_3/arc"
+   ]
+  },
+  "SCENE": {
+   "def": {
+    "file": "engine2/web/stage.js",
+    "line": 239,
+    "doc": "Anchors in A carry halfW (arm reach for the current pose) and the real hair-top height, and are corrected for sitting poses."
+   },
+   "tests": [
+    "test/test_core.js",
+    "test/test_light.js"
+   ],
+   "episodes_using": 10,
+   "episode_examples": [
+    ".work/v10_2/build/cine_long",
+    ".work/v10_2/build/cine_long_chk",
+    ".work/v10_2/build/cine_long_clean",
+    ".work/v10_2/build/cine_short"
+   ]
+  },
+  "OPENING": {
+   "def": {
+    "file": "engine2/web/direct.js",
+    "line": 103,
+    "doc": "====================================================================================="
+   },
+   "tests": [
+    "test/test_core.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "DIRECT": {
+   "def": {
+    "file": "engine2/web/direct.js",
+    "line": 24,
+    "doc": "DIRECT(beat, o) -> { cam, style, fx, tr, pov?, ots?, ui? } SCENE options for the beat in the episode's format"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "beatShot": {
+   "def": {
+    "file": "engine2/web/direct.js",
+    "line": 70,
+    "doc": "one shot with the beat's recipe; the options function returns the usual SCENE options (+ on, size...)"
+   },
+   "tests": [],
+   "episodes_using": 2,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    "reels/ep02_lava_room"
+   ]
+  },
+  "scene": {
+   "def": {
+    "file": "engine2/web/stage.js",
+    "line": 24,
+    "doc": ""
+   },
+   "tests": [
+    "test/acting_lab/shots.js",
+    "test/cinematic/shots.js",
+    "test/color_lab/shots.js",
+    "test/env_gallery/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js",
+    "test/test_light.js",
+    "test/watch/shots.js"
+   ],
+   "episodes_using": 95,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "shot": {
+   "def": {
+    "file": "engine2/web/stage.js",
+    "line": 11,
+    "doc": "shot(t0, t1, draw, { tr: transition into the NEXT shot (default 'cut'), trDur, trO, settle, push, punch })"
+   },
+   "tests": [
+    "test/acting_lab/shots.js",
+    "test/cinematic/shots.js",
+    "test/color_lab/shots.js",
+    "test/env_gallery/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js",
+    "test/test_core.js",
+    "test/test_sets_world.js",
+    "test/watch/shots.js"
+   ],
+   "episodes_using": 96,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/smoke",
+    ".work/v10_1/build/suite_long"
+   ]
+  },
+  "WORD_IN": {
+   "def": {
+    "file": "engine2/web/camdir.js",
+    "line": 147,
+    "doc": "a word's start in block time (null before the alignment exists)"
+   },
+   "tests": [
+    "test/story_long/shots.js",
+    "test/story_short/shots.js"
+   ],
+   "episodes_using": 21,
+   "episode_examples": [
+    ".work/v10_2/build/story_short_probe",
+    ".work/v10_2/episodes/V10_2_LONG_STORY_DEMO",
+    ".work/v10_2/episodes/V10_2_SHORT_STORY_DEMO",
+    ".work/v10_3/final_short"
+   ]
+  },
+  "LINE": {
+   "def": {
+    "file": "engine2/web/core.js",
+    "line": 174,
+    "doc": ""
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js",
+    "test/watch/shots.js"
+   ],
+   "episodes_using": 70,
+   "episode_examples": [
+    ".work/v10_1/baseline/skill_curious-patch/episode_template",
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    ".work/v10_2/baseline/skill_curious-patch_v10_1/episode_template",
+    ".work/v10_2/build/cine_long"
+   ]
+  },
+  "at": {
+   "def": {
+    "file": "engine2/web/core.js",
+    "line": 169,
+    "doc": ""
+   },
+   "tests": [
+    "test/acting_lab/shots.js",
+    "test/cinematic/shots.js",
+    "test/color_lab/shots.js",
+    "test/env_gallery/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js",
+    "test/test_core.js",
+    "test/test_creatures.js",
+    "test/test_fx.js",
+    "test/test_light.js",
+    "test/test_motion.js",
+    "test/test_sets_home.js",
+    "test/test_sets_world.js",
+    "test/test_ui.js",
+    "test/watch/props.js",
+    "test/watch/shots.js"
+   ],
+   "episodes_using": 96,
+   "episode_examples": [
+    ".work/v10_1/baseline/skill_curious-patch/episode_template",
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long"
+   ]
+  },
+  "applyCam": {
+   "def": {
+    "file": "engine2/web/cam.js",
+    "line": 245,
+    "doc": "apply a camera for a parallax depth p (call before drawing anything that lives in the world)"
+   },
+   "tests": [
+    "test/test_creatures.js",
+    "test/test_light.js",
+    "test/test_sets_home.js",
+    "test/test_sets_world.js"
+   ],
+   "episodes_using": 3,
+   "episode_examples": [
+    ".work/v10_1/baseline/skill_curious-patch/episode_template",
+    ".work/v10_1/build/smoke",
+    ".work/v10_2/baseline/skill_curious-patch_v10_1/episode_template"
+   ]
+  },
+  "toScreen": {
+   "def": {
+    "file": "engine2/web/cam.js",
+    "line": 257,
+    "doc": "world -> screen for a point on depth p, before the keystone (what SCENE's world / screen passes draw with)"
+   },
+   "tests": [
+    "test/test_ui.js"
+   ],
+   "episodes_using": 3,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    "reels/ep02_lava_room",
+    "reels/ep02_wide"
+   ]
+  },
+  "toView": {
+   "def": {
+    "file": "engine2/web/cam.js",
+    "line": 264,
+    "doc": "world -> final screen point, after the keystone (for UI drawn over the finished shot: name tags, speech)"
+   },
+   "tests": [
+    "test/test_core.js"
+   ],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "layer": {
+   "def": {
+    "file": "engine2/web/core.js",
+    "line": 148,
+    "doc": ""
+   },
+   "tests": [
+    "test/test_motion.js",
+    "test/test_ui.js"
+   ],
+   "episodes_using": 2,
+   "episode_examples": [
+    "reels/ep02_lava_room",
+    "reels/ep02_wide"
+   ]
+  },
+  "panel": {
+   "def": {
+    "file": "engine2/web/core.js",
+    "line": 123,
+    "doc": "flat cartoon panel with soft top light and ink outline (the competitor's set style)"
+   },
+   "tests": [
+    "test/test_core.js",
+    "test/test_fx.js",
+    "test/test_light.js",
+    "test/test_motion.js"
+   ],
+   "episodes_using": 3,
+   "episode_examples": [
+    ".work/v10_1/ep02_fix/ep02_lava_room",
+    "reels/ep02_lava_room",
+    "reels/ep02_wide"
+   ]
+  },
+  "text": {
+   "def": {
+    "file": "engine2/web/core.js",
+    "line": 132,
+    "doc": ""
+   },
+   "tests": [
+    "test/acting_lab/shots.js",
+    "test/cinematic/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js",
+    "test/test_core.js",
+    "test/test_creatures.js",
+    "test/test_fx.js",
+    "test/test_light.js",
+    "test/test_motion.js",
+    "test/test_sets_home.js",
+    "test/test_sets_world.js",
+    "test/test_ui.js",
+    "test/watch/props.js",
+    "test/watch/shots.js"
+   ],
+   "episodes_using": 71,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "kf": {
+   "def": {
+    "file": "engine2/web/core.js",
+    "line": 40,
+    "doc": "keyframes: kf(t, [[t0, v0], [t1, v1, easeFn?], ...]); values may be numbers, arrays or flat objects"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "spring": {
+   "def": {
+    "file": "engine2/web/core.js",
+    "line": 73,
+    "doc": "spring(t, x => target(x), {f: Hz, z: damping}) returns the lagging, overshooting value."
+   },
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/motion_suite/shots.js",
+    "test/watch/shots.js"
+   ],
+   "episodes_using": 61,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "jiggle": {
+   "def": {
+    "file": "engine2/web/core.js",
+    "line": 85,
+    "doc": "overshoot-and-settle after an event at t0 (amplitude 1 at t0, decays): for jiggles and recoils"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "rng": {
+   "def": {
+    "file": "engine2/web/core.js",
+    "line": 64,
+    "doc": "---------- deterministic randomness + noise ----------"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "noise1": {
+   "def": {
+    "file": "engine2/web/core.js",
+    "line": 67,
+    "doc": "smooth 1D value noise in [-1, 1]"
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "fbm1": {
+   "def": {
+    "file": "engine2/web/core.js",
+    "line": 68,
+    "doc": ""
+   },
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "SPOTS": {
+   "def": {
+    "file": "engine2/web/stage.js",
+    "line": 15,
+    "doc": ""
+   },
+   "tests": [
+    "test/acting_lab/shots.js",
+    "test/cinematic/shots.js",
+    "test/color_lab/shots.js",
+    "test/env_gallery/shots.js",
+    "test/motion_suite/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js",
+    "test/test_core.js",
+    "test/test_light.js",
+    "test/watch/shots.js"
+   ],
+   "episodes_using": 95,
+   "episode_examples": [
+    ".work/v10_1/build/clean_long",
+    ".work/v10_1/build/clean_short",
+    ".work/v10_1/build/suite_long",
+    ".work/v10_1/build/suite_short"
+   ]
+  },
+  "CAMDIR.SIZE.establish": {
+   "def": null,
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/env_gallery/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js"
+   ],
+   "episodes_using": 53,
+   "episode_examples": [
+    ".work/v10_2/build/cine_long",
+    ".work/v10_2/build/cine_long_chk",
+    ".work/v10_2/build/cine_long_clean",
+    ".work/v10_2/build/cine_short"
+   ]
+  },
+  "CAMDIR.SIZE.action": {
+   "def": null,
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/env_gallery/shots.js",
+    "test/story_short/shots.js"
+   ],
+   "episodes_using": 47,
+   "episode_examples": [
+    ".work/v10_2/build/cine_long",
+    ".work/v10_2/build/cine_long_chk",
+    ".work/v10_2/build/cine_long_clean",
+    ".work/v10_2/build/cine_short"
+   ]
+  },
+  "CAMDIR.SIZE.walk": {
+   "def": {
+    "file": "engine2/web/physics.js",
+    "line": 118,
+    "doc": "walk { to: x | [x, y], speed | dur, stride, lift, turnHead }   run { same, contact }"
+   },
+   "tests": [
+    "test/cinematic/shots.js"
+   ],
+   "episodes_using": 34,
+   "episode_examples": [
+    ".work/v10_2/build/cine_long",
+    ".work/v10_2/build/cine_long_chk",
+    ".work/v10_2/build/cine_long_clean",
+    ".work/v10_2/build/cine_short"
+   ]
+  },
+  "CAMDIR.SIZE.comedy": {
+   "def": null,
+   "tests": [],
+   "episodes_using": 0,
+   "episode_examples": []
+  },
+  "CAMDIR.SIZE.dialogue": {
+   "def": null,
+   "tests": [
+    "test/acting_lab/shots.js",
+    "test/cinematic/shots.js",
+    "test/env_gallery/shots.js",
+    "test/story_long/shots.js"
+   ],
+   "episodes_using": 49,
+   "episode_examples": [
+    ".work/v10_2/build/acting_long",
+    ".work/v10_2/build/acting_short",
+    ".work/v10_2/build/cine_long",
+    ".work/v10_2/build/cine_long_chk"
+   ]
+  },
+  "CAMDIR.SIZE.twoShot": {
+   "def": null,
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/env_gallery/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js"
+   ],
+   "episodes_using": 53,
+   "episode_examples": [
+    ".work/v10_2/build/cine_long",
+    ".work/v10_2/build/cine_long_chk",
+    ".work/v10_2/build/cine_long_clean",
+    ".work/v10_2/build/cine_short"
+   ]
+  },
+  "CAMDIR.SIZE.emotion": {
+   "def": null,
+   "tests": [
+    "test/cinematic/shots.js",
+    "test/env_gallery/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js"
+   ],
+   "episodes_using": 53,
+   "episode_examples": [
+    ".work/v10_2/build/cine_long",
+    ".work/v10_2/build/cine_long_chk",
+    ".work/v10_2/build/cine_long_clean",
+    ".work/v10_2/build/cine_short"
+   ]
+  },
+  "CAMDIR.SIZE.reaction": {
+   "def": null,
+   "tests": [
+    "test/env_gallery/shots.js",
+    "test/story_long/shots.js",
+    "test/story_short/shots.js"
+   ],
+   "episodes_using": 17,
+   "episode_examples": [
+    ".work/v10_2/build/gallery_long_A",
+    ".work/v10_2/build/gallery_long_C",
+    ".work/v10_2/build/gallery_short_A",
+    ".work/v10_2/build/gallery_short_C"
+   ]
+  }
+ },
+ "usage_roots": [
+  "reels/*/web/shots.js",
+  ".work/v10_*/*/web/shots.js",
+  ".work/v10_*/*/*/web/shots.js",
+  ".work/v10_*/*/*/*/web/shots.js",
+  ".work/v11/*/*/web/shots.js",
+  ".work/v11/*/*/*/web/shots.js"
+ ],
+ "episodes_scanned": 98
+}

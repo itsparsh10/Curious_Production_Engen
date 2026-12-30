@@ -1,0 +1,146 @@
+[
+ {
+  "id": "L001",
+  "who": "pip",
+  "text": "What if my shadow did everything one second before me?",
+  "emotion": "curious"
+ },
+ {
+  "id": "L002",
+  "who": "narrator",
+  "text": "(a whoosh: the shadow waves before Pip does)",
+  "emotion": "eerie, comic"
+ },
+ {
+  "id": "L003",
+  "who": "narrator",
+  "text": "Day one. The classroom.",
+  "emotion": "storyteller"
+ },
+ {
+  "id": "L004",
+  "who": "pip",
+  "text": "My shadow raised its hand before I did!",
+  "emotion": "amazed"
+ },
+ {
+  "id": "L005",
+  "who": "zoe",
+  "text": "Teacher picked your shadow, Pip.",
+  "emotion": "deadpan"
+ },
+ {
+  "id": "L006",
+  "who": "narrator",
+  "text": "Day two. The hallway. Two seconds ahead.",
+  "emotion": "storyteller"
+ },
+ {
+  "id": "L007",
+  "who": "pip",
+  "text": "It's dodging the dodgeball before it's thrown!",
+  "emotion": "excited"
+ },
+ {
+  "id": "L008",
+  "who": "zoe",
+  "text": "Then why did you get hit?",
+  "emotion": "smug"
+ },
+ {
+  "id": "L009",
+  "who": "narrator",
+  "text": "Day three. The park. Five seconds.",
+  "emotion": "storyteller"
+ },
+ {
+  "id": "L010",
+  "who": "pip",
+  "text": "My shadow is already down the big slide!",
+  "emotion": "excited, then worried"
+ },
+ {
+  "id": "L011",
+  "who": "mina",
+  "text": "Your shadow is winning tag, Pip.",
+  "emotion": "delight"
+ },
+ {
+  "id": "L012",
+  "who": "narrator",
+  "text": "Day four. The school gate. Ten seconds.",
+  "emotion": "storyteller"
+ },
+ {
+  "id": "L013",
+  "who": "pip",
+  "text": "My shadow got to school before I woke up!",
+  "emotion": "panic"
+ },
+ {
+  "id": "L014",
+  "who": "pip",
+  "text": "Everyone who subscribes gets a shadow that waits!",
+  "emotion": "excited, to the camera"
+ },
+ {
+  "id": "L015",
+  "who": "narrator",
+  "text": "Day five. Home. A whole minute ahead.",
+  "emotion": "storyteller, bigger"
+ },
+ {
+  "id": "L016",
+  "who": "mom",
+  "text": "Pip, your shadow already ate your dessert.",
+  "emotion": "deadpan"
+ },
+ {
+  "id": "L017",
+  "who": "pip",
+  "text": "Hey! That was my dessert!",
+  "emotion": "outrage"
+ },
+ {
+  "id": "L018",
+  "who": "narrator",
+  "text": "(the shadow pats its full shadow tummy)",
+  "emotion": "comic"
+ },
+ {
+  "id": "L019",
+  "who": "mina",
+  "text": "Now it's eating MY dessert!",
+  "emotion": "shock"
+ },
+ {
+  "id": "L020",
+  "who": "pip",
+  "text": "Shadow, please wait for me this time.",
+  "emotion": "humble, kind"
+ },
+ {
+  "id": "L021",
+  "who": "narrator",
+  "text": "(the shadow stops, and holds out half a cookie)",
+  "emotion": "tender"
+ },
+ {
+  "id": "L022",
+  "who": "pip",
+  "text": "We share, shadow. Same time. Together.",
+  "emotion": "warm"
+ },
+ {
+  "id": "L023",
+  "who": "pip",
+  "text": "Comment SHADOW if yours is slow too!",
+  "emotion": "excited, to the camera"
+ },
+ {
+  "id": "L024",
+  "who": "narrator",
+  "text": "(the shadow winks... one second early)",
+  "emotion": "comic"
+ }
+]

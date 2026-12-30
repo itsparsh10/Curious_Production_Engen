@@ -1,0 +1,770 @@
+{
+ "schema": "cp-plan/11",
+ "episode": {
+  "id": "early_shadow_short",
+  "title": "Pip's Shadow Is Always First",
+  "format": "short",
+  "profile": "profiles/SHORT.md",
+  "target_s": 55,
+  "look": "C",
+  "mode": "A",
+  "script_revision": "4f3e885a4eddfa57fdc7c3037d0facde79d3ccfd29a692fdf27707ee573a8fd3",
+  "voice": {
+   "mode": "pending",
+   "revision": ""
+  }
+ },
+ "premise": "What if my shadow did everything one second before me?",
+ "objective": "enjoy the rule, then learn its cost",
+ "stakes": "the rule turns on its owner",
+ "concept": {
+  "selected": "Day structure (V12 story template)",
+  "reasons": "story engine test, mistakes.txt Phase 5.5",
+  "visual_brief": {
+   "theme": "Pip's Shadow Is Always First",
+   "shape_language": "house Patchwork shapes, rounded R6 cast",
+   "color_progression": "warm day looks, a cooler bedtime for day 5, warm gold for the hug",
+   "motifs": "the seconds ahead counter, one prop per day",
+   "camera_approach": "V12 energy: push, punches on key words, reframes",
+   "lighting_progression": "day 1-4 bright, day 5 evening, warm finish",
+   "final_impression": "the rule was fun, the family is better"
+  }
+ },
+ "rules": [
+  {
+   "rule": "What if my shadow did everything one second before me?",
+   "established_in": "H",
+   "shown_by": "the first demonstration in the hook"
+  }
+ ],
+ "script": [
+  {
+   "line": 0,
+   "emotion": "curious",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 1,
+   "emotion": "eerie, comic",
+   "kind": "nonverbal",
+   "caption": "WHOOSH!",
+   "pause_after": 0.0
+  },
+  {
+   "line": 2,
+   "emotion": "storyteller",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 3,
+   "emotion": "amazed",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 4,
+   "emotion": "deadpan",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 5,
+   "emotion": "storyteller",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 6,
+   "emotion": "excited",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 7,
+   "emotion": "smug",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 8,
+   "emotion": "storyteller",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 9,
+   "emotion": "excited, then worried",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 10,
+   "emotion": "delight",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 11,
+   "emotion": "storyteller",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 12,
+   "emotion": "panic",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 13,
+   "emotion": "excited, to the camera",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 14,
+   "emotion": "storyteller, bigger",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 15,
+   "emotion": "deadpan",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 16,
+   "emotion": "outrage",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 17,
+   "emotion": "comic",
+   "kind": "nonverbal",
+   "caption": "BURP!",
+   "pause_after": 0.0
+  },
+  {
+   "line": 18,
+   "emotion": "shock",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 19,
+   "emotion": "humble, kind",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 20,
+   "emotion": "tender",
+   "kind": "nonverbal",
+   "caption": "AWW!",
+   "pause_after": 0.0
+  },
+  {
+   "line": 21,
+   "emotion": "warm",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 22,
+   "emotion": "excited, to the camera",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 23,
+   "emotion": "comic",
+   "kind": "nonverbal",
+   "caption": "WINK!",
+   "pause_after": 0.0
+  }
+ ],
+ "assets": [],
+ "environments": [],
+ "requirements": [
+  {
+   "id": "R1",
+   "event": "Hook",
+   "importance": "major",
+   "scene": "H",
+   "resolution": "existing",
+   "uses": [
+    "env.home_sets",
+    "char.gestures",
+    "fx.symbols_words"
+   ]
+  },
+  {
+   "id": "R2",
+   "event": "Day 1",
+   "importance": "major",
+   "scene": "D1",
+   "resolution": "existing",
+   "uses": [
+    "env.home_sets",
+    "char.gestures",
+    "fx.symbols_words"
+   ]
+  },
+  {
+   "id": "R3",
+   "event": "Day 2",
+   "importance": "major",
+   "scene": "D2",
+   "resolution": "existing",
+   "uses": [
+    "env.home_sets",
+    "char.gestures",
+    "fx.symbols_words"
+   ]
+  },
+  {
+   "id": "R4",
+   "event": "Day 3",
+   "importance": "major",
+   "scene": "D3",
+   "resolution": "existing",
+   "uses": [
+    "env.game_worlds",
+    "char.gestures",
+    "fx.symbols_words"
+   ]
+  },
+  {
+   "id": "R5",
+   "event": "Day 4",
+   "importance": "major",
+   "scene": "D4",
+   "resolution": "existing",
+   "uses": [
+    "env.game_worlds",
+    "char.gestures",
+    "fx.symbols_words"
+   ]
+  },
+  {
+   "id": "R6",
+   "event": "Day 5",
+   "importance": "major",
+   "scene": "D5",
+   "resolution": "existing",
+   "uses": [
+    "env.home_sets",
+    "char.gestures",
+    "fx.symbols_words"
+   ]
+  },
+  {
+   "id": "R7",
+   "event": "Comment and button",
+   "importance": "major",
+   "scene": "E",
+   "resolution": "existing",
+   "uses": [
+    "env.home_sets",
+    "char.gestures",
+    "fx.symbols_words"
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "H",
+   "name": "Hook",
+   "dur": 4.49,
+   "location": "classroom",
+   "characters": {
+    "pip": {
+     "wants": "to see what the rule does next"
+    }
+   },
+   "beats": [
+    {
+     "id": "H.B1",
+     "t": 0,
+     "what": "What if my shadow did everything one second before me?",
+     "line": 0,
+     "camera": {
+      "intent": "dialogue",
+      "why": "the line lands on the face that says it"
+     }
+    },
+    {
+     "id": "H.B2",
+     "t": 0,
+     "what": "(a whoosh: the shadow waves before Pip does)",
+     "line": 1,
+     "camera": {
+      "intent": "reaction",
+      "why": "the sound is shown as it happens"
+     }
+    }
+   ],
+   "continuity": {
+    "note": "Hook ends where the next scene starts"
+   },
+   "cause": "the rule, applied in hook",
+   "consequence": "the next use of the rule is bigger"
+  },
+  {
+   "id": "D1",
+   "name": "Day 1",
+   "dur": 6.63,
+   "location": "classroom",
+   "characters": {
+    "pip": {
+     "wants": "to see what the rule does next"
+    },
+    "zoe": {
+     "wants": "to keep up with the rule"
+    }
+   },
+   "beats": [
+    {
+     "id": "D1.B1",
+     "t": 0,
+     "what": "Day one. The classroom.",
+     "line": 2,
+     "camera": {
+      "intent": "establish",
+      "why": "the day card names the new place"
+     }
+    },
+    {
+     "id": "D1.B2",
+     "t": 0,
+     "what": "My shadow raised its hand before I did!",
+     "line": 3,
+     "camera": {
+      "intent": "dialogue",
+      "why": "the line lands on the face that says it"
+     }
+    },
+    {
+     "id": "D1.B3",
+     "t": 0,
+     "what": "Teacher picked your shadow, Pip.",
+     "line": 4,
+     "camera": {
+      "intent": "comedy",
+      "why": "the gag needs the whole body and the room"
+     }
+    }
+   ],
+   "continuity": {
+    "note": "Day 1 ends where the next scene starts"
+   },
+   "cause": "the rule, applied in day 1",
+   "consequence": "the next use of the rule is bigger"
+  },
+  {
+   "id": "D2",
+   "name": "Day 2",
+   "dur": 7.8,
+   "location": "hallway",
+   "characters": {
+    "pip": {
+     "wants": "to see what the rule does next"
+    },
+    "zoe": {
+     "wants": "to keep up with the rule"
+    }
+   },
+   "beats": [
+    {
+     "id": "D2.B1",
+     "t": 0,
+     "what": "Day two. The hallway. Two seconds ahead.",
+     "line": 5,
+     "camera": {
+      "intent": "establish",
+      "why": "the day card names the new place"
+     }
+    },
+    {
+     "id": "D2.B2",
+     "t": 0,
+     "what": "It's dodging the dodgeball before it's thrown!",
+     "line": 6,
+     "camera": {
+      "intent": "dialogue",
+      "why": "the line lands on the face that says it"
+     }
+    },
+    {
+     "id": "D2.B3",
+     "t": 0,
+     "what": "Then why did you get hit?",
+     "line": 7,
+     "camera": {
+      "intent": "comedy",
+      "why": "the gag needs the whole body and the room"
+     }
+    }
+   ],
+   "continuity": {
+    "note": "Day 2 ends where the next scene starts"
+   },
+   "cause": "the rule, applied in day 2",
+   "consequence": "the next use of the rule is bigger"
+  },
+  {
+   "id": "D3",
+   "name": "Day 3",
+   "dur": 7.8,
+   "location": "patchPark",
+   "characters": {
+    "mina": {
+     "wants": "to keep up with the rule"
+    },
+    "pip": {
+     "wants": "to see what the rule does next"
+    }
+   },
+   "beats": [
+    {
+     "id": "D3.B1",
+     "t": 0,
+     "what": "Day three. The park. Five seconds.",
+     "line": 8,
+     "camera": {
+      "intent": "establish",
+      "why": "the day card names the new place"
+     }
+    },
+    {
+     "id": "D3.B2",
+     "t": 0,
+     "what": "My shadow is already down the big slide!",
+     "line": 9,
+     "camera": {
+      "intent": "dialogue",
+      "why": "the line lands on the face that says it"
+     }
+    },
+    {
+     "id": "D3.B3",
+     "t": 0,
+     "what": "Your shadow is winning tag, Pip.",
+     "line": 10,
+     "camera": {
+      "intent": "comedy",
+      "why": "the gag needs the whole body and the room"
+     }
+    }
+   ],
+   "continuity": {
+    "note": "Day 3 ends where the next scene starts"
+   },
+   "cause": "the rule, applied in day 3",
+   "consequence": "the next use of the rule is bigger"
+  },
+  {
+   "id": "D4",
+   "name": "Day 4",
+   "dur": 9.36,
+   "location": "schoolExterior",
+   "characters": {
+    "pip": {
+     "wants": "to see what the rule does next"
+    }
+   },
+   "beats": [
+    {
+     "id": "D4.B1",
+     "t": 0,
+     "what": "Day four. The school gate. Ten seconds.",
+     "line": 11,
+     "camera": {
+      "intent": "establish",
+      "why": "the day card names the new place"
+     }
+    },
+    {
+     "id": "D4.B2",
+     "t": 0,
+     "what": "My shadow got to school before I woke up!",
+     "line": 12,
+     "camera": {
+      "intent": "dialogue",
+      "why": "the line lands on the face that says it"
+     }
+    },
+    {
+     "id": "D4.B3",
+     "t": 0,
+     "what": "Everyone who subscribes gets a shadow that waits!",
+     "line": 13,
+     "camera": {
+      "intent": "dialogue",
+      "why": "the line lands on the face that says it"
+     }
+    }
+   ],
+   "continuity": {
+    "note": "Day 4 ends where the next scene starts"
+   },
+   "cause": "the rule, applied in day 4",
+   "consequence": "the next use of the rule is bigger"
+  },
+  {
+   "id": "D5",
+   "name": "Day 5",
+   "dur": 15.6,
+   "location": "livingRoom",
+   "characters": {
+    "mina": {
+     "wants": "to keep up with the rule"
+    },
+    "mom": {
+     "wants": "to keep up with the rule"
+    },
+    "pip": {
+     "wants": "to see what the rule does next"
+    }
+   },
+   "beats": [
+    {
+     "id": "D5.B1",
+     "t": 0,
+     "what": "Day five. Home. A whole minute ahead.",
+     "line": 14,
+     "camera": {
+      "intent": "establish",
+      "why": "the day card names the new place"
+     }
+    },
+    {
+     "id": "D5.B2",
+     "t": 0,
+     "what": "Pip, your shadow already ate your dessert.",
+     "line": 15,
+     "camera": {
+      "intent": "dialogue",
+      "why": "the line lands on the face that says it"
+     }
+    },
+    {
+     "id": "D5.B3",
+     "t": 0,
+     "what": "Hey! That was my dessert!",
+     "line": 16,
+     "camera": {
+      "intent": "dialogue",
+      "why": "the line lands on the face that says it"
+     }
+    },
+    {
+     "id": "D5.B4",
+     "t": 0,
+     "what": "(the shadow pats its full shadow tummy)",
+     "line": 17,
+     "camera": {
+      "intent": "reaction",
+      "why": "the sound is shown as it happens"
+     }
+    },
+    {
+     "id": "D5.B5",
+     "t": 0,
+     "what": "Now it's eating MY dessert!",
+     "line": 18,
+     "camera": {
+      "intent": "dialogue",
+      "why": "the line lands on the face that says it"
+     }
+    },
+    {
+     "id": "D5.B6",
+     "t": 0,
+     "what": "Shadow, please wait for me this time.",
+     "line": 19,
+     "camera": {
+      "intent": "dialogue",
+      "why": "the line lands on the face that says it"
+     }
+    },
+    {
+     "id": "D5.B7",
+     "t": 0,
+     "what": "(the shadow stops, and holds out half a cookie)",
+     "line": 20,
+     "camera": {
+      "intent": "reaction",
+      "why": "the sound is shown as it happens"
+     }
+    },
+    {
+     "id": "D5.B8",
+     "t": 0,
+     "what": "We share, shadow. Same time. Together.",
+     "line": 21,
+     "camera": {
+      "intent": "emotion",
+      "why": "the feeling reads on the face"
+     }
+    }
+   ],
+   "continuity": {
+    "note": "Day 5 ends where the next scene starts"
+   },
+   "cause": "the rule, applied in day 5",
+   "consequence": "the next use of the rule is bigger"
+  },
+  {
+   "id": "E",
+   "name": "Comment and button",
+   "dur": 3.32,
+   "location": "livingRoom",
+   "characters": {
+    "pip": {
+     "wants": "to see what the rule does next"
+    }
+   },
+   "beats": [
+    {
+     "id": "E.B1",
+     "t": 0,
+     "what": "Comment SHADOW if yours is slow too!",
+     "line": 22,
+     "camera": {
+      "intent": "dialogue",
+      "why": "the line lands on the face that says it"
+     }
+    },
+    {
+     "id": "E.B2",
+     "t": 0,
+     "what": "(the shadow winks... one second early)",
+     "line": 23,
+     "camera": {
+      "intent": "reaction",
+      "why": "the sound is shown as it happens"
+     }
+    }
+   ],
+   "continuity": {
+    "note": "Comment and button ends where the next scene starts"
+   },
+   "cause": "the rule, applied in comment and button",
+   "consequence": "the next use of the rule is bigger"
+  }
+ ],
+ "story": {
+  "structure": "days",
+  "rule": {
+   "line": 0,
+   "text": "What if my shadow did everything one second before me?"
+  },
+  "days": [
+   {
+    "day": 1,
+    "line": 2,
+    "location": "classroom",
+    "gag": "the shadow answers first",
+    "escalates": "first use"
+   },
+   {
+    "day": 2,
+    "line": 5,
+    "location": "hallway",
+    "gag": "the shadow dodges early",
+    "escalates": "a whole game"
+   },
+   {
+    "day": 3,
+    "line": 8,
+    "location": "patchPark",
+    "gag": "the shadow wins tag",
+    "escalates": "the playground"
+   },
+   {
+    "day": 4,
+    "line": 11,
+    "location": "schoolExterior",
+    "gag": "the shadow arrives first",
+    "escalates": "the whole morning"
+   },
+   {
+    "day": 5,
+    "line": 14,
+    "location": "livingRoom",
+    "gag": "the shadow eats the desserts",
+    "escalates": "the head start takes his things first"
+   }
+  ],
+  "kickers": [
+   4,
+   7,
+   10
+  ],
+  "midroll": {
+   "line": 13,
+   "reward": "Everyone who subscribes gets a shadow that waits!"
+  },
+  "twist": {
+   "line": 18,
+   "reverses": "the head start that won every game now takes everything first, even from Mina"
+  },
+  "warm": {
+   "line": 21
+  },
+  "cta": {
+   "line": 22,
+   "word": "SHADOW"
+  },
+  "button": {
+   "line": 23
+  },
+  "plants": [
+   {
+    "what": "the shadow waves first",
+    "line": 1,
+    "payoff_line": 23
+   }
+  ],
+  "catchphrase": "My shadow"
+ },
+ "dress": {
+  "counter": {
+   "label": "SECONDS AHEAD",
+   "icon": "heart",
+   "from_line": 0,
+   "start": 0,
+   "steps": [
+    {
+     "line": 0,
+     "value": 1
+    },
+    {
+     "line": 5,
+     "value": 2
+    },
+    {
+     "line": 8,
+     "value": 5
+    },
+    {
+     "line": 11,
+     "value": 10
+    },
+    {
+     "line": 14,
+     "value": 60
+    }
+   ]
+  }
+ },
+ "verification": [
+  "plan_check: density + story engine PASS",
+  "gap_report.py after a render"
+ ]
+}

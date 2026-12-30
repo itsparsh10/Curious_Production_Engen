@@ -1,0 +1,2342 @@
+{
+ "short": "S5",
+ "shots": [
+  {
+   "i": 0,
+   "t0": 0.0,
+   "dur": 0.767,
+   "template": "ms",
+   "angle": "high",
+   "subject": "hero kid",
+   "action": "taps tablet, tongue-out grin",
+   "hero_object": "tablet",
+   "place": "bedroom",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": "bed blanket edge",
+    "palette": [
+     "peach",
+     "teal",
+     "purple"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "+1 pops beside WIN!, slow steady push-in",
+   "graphic": [
+    "comic_word",
+    "counter"
+   ],
+   "vfx": [
+    "sparkles"
+   ],
+   "purpose": "hook",
+   "note": "Premise question over a busy, readable bed MS; constant push keeps it alive"
+  },
+  {
+   "i": 1,
+   "t0": 0.767,
+   "dur": 0.367,
+   "template": "giant_face",
+   "angle": "eye",
+   "subject": "hero kid eyes",
+   "action": "none, stares with tongue out",
+   "hero_object": "game reflected in pupils",
+   "place": "bedroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "solid_gradient",
+    "detail": "low",
+    "depth_layers": 1,
+    "foreground_object": null,
+    "palette": [
+     "cream",
+     "black",
+     "coral"
+    ]
+   },
+   "character_scale": "huge",
+   "change": "almost none, face eases back from too-large start",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "hook",
+   "note": "Smash to ECU on 'NEVER'; game reflected in pupils sells obsession"
+  },
+  {
+   "i": 2,
+   "t0": 1.133,
+   "dur": 1.433,
+   "template": "pov_hands",
+   "angle": "pov",
+   "subject": "tablet game",
+   "action": "block hands grip and tap tablet",
+   "hero_object": "tablet screen",
+   "place": "bedroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "blurred",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": "tablet and orange block hands",
+    "palette": [
+     "green",
+     "teal",
+     "brown"
+    ]
+   },
+   "character_scale": "none",
+   "change": "whip lands on tablet, WIN! bursts with confetti",
+   "graphic": [
+    "comic_word",
+    "counter",
+    "ui_panel"
+   ],
+   "vfx": [
+    "speed_lines",
+    "rings",
+    "confetti",
+    "sunburst"
+   ],
+   "purpose": "hook",
+   "note": "Speed-line whip into POV makes viewer the player; WIN fires on 'Roblox?'"
+  },
+  {
+   "i": 3,
+   "t0": 2.567,
+   "dur": 1.0,
+   "template": "ms",
+   "angle": "high",
+   "subject": "hero kid",
+   "action": "keeps playing, blocks mom's plate",
+   "hero_object": "dinner plate",
+   "place": "bedroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "pink oval rug",
+    "palette": [
+     "peach",
+     "orange",
+     "teal"
+    ]
+   },
+   "character_scale": "small",
+   "change": "mom's arm slides plate in from left, kid ignores it",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "premise",
+   "note": "Plate rejection reads instantly; identical framing reused for the time cut"
+  },
+  {
+   "i": 4,
+   "t0": 3.567,
+   "dur": 0.667,
+   "template": "ms",
+   "angle": "high",
+   "subject": "hero kid",
+   "action": "keeps playing as pillow hits head",
+   "hero_object": "pillow",
+   "place": "bedroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "bed blanket",
+    "palette": [
+     "navy",
+     "purple",
+     "teal"
+    ]
+   },
+   "character_scale": "small",
+   "change": "pillow flies in and lands on his head",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "speed_lines"
+   ],
+   "purpose": "premise",
+   "note": "Palette swap plus moon and 3:00 clock shows time passing wordlessly"
+  },
+  {
+   "i": 5,
+   "t0": 4.233,
+   "dur": 0.767,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "holds tablet overhead, wide grin",
+   "hero_object": "tablet",
+   "place": "abstract",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "abstract_burst",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "blue",
+     "white",
+     "red"
+    ]
+   },
+   "character_scale": "large",
+   "change": "burst lines pulse behind a held hero pose",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "speed_lines"
+   ],
+   "purpose": "premise",
+   "note": "Hero pose on blue radial lines turns 'NEVER' into a declaration"
+  },
+  {
+   "i": 6,
+   "t0": 5.0,
+   "dur": 1.4,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "mom",
+   "action": "stands in doorway, walks in and points",
+   "hero_object": null,
+   "place": "bedroom",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "navy",
+     "yellow",
+     "purple"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "mom in lit doorway, then inside room pointing",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "sparkles",
+    "motion_blur"
+   ],
+   "purpose": "setup",
+   "note": "Warm doorway glow frames mom; punches land on 'Sweetie' and 'stop'"
+  },
+  {
+   "i": 7,
+   "t0": 6.4,
+   "dur": 0.567,
+   "template": "ms",
+   "angle": "high",
+   "subject": "hero kid",
+   "action": "keeps tapping, ignores mom",
+   "hero_object": "tablet",
+   "place": "bedroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": "bed blanket",
+    "palette": [
+     "navy",
+     "teal",
+     "red"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "slight push-in; he keeps tapping",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "setup",
+   "note": "Fixed tongue-grin while mom's line plays shows he isn't listening"
+  },
+  {
+   "i": 8,
+   "t0": 6.967,
+   "dur": 0.733,
+   "template": "face_cu",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "raises arm, smug refusal",
+   "hero_object": "tablet",
+   "place": "bedroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": "tablet",
+    "palette": [
+     "navy",
+     "red",
+     "blue"
+    ]
+   },
+   "character_scale": "large",
+   "change": "push-in on raised arm and smug brows",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "setup",
+   "note": "Tight push on 'Can't.' with smug brows sells defiance"
+  },
+  {
+   "i": 9,
+   "t0": 7.7,
+   "dur": 0.8,
+   "template": "screen_ui",
+   "angle": "eye",
+   "subject": "game avatar",
+   "action": "runs and jumps on obby",
+   "hero_object": "win streak counter",
+   "place": "game_obby",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "sky blue",
+     "green",
+     "orange"
+    ]
+   },
+   "character_scale": "tiny",
+   "change": "avatar jumps, streak counter ticks 72 to 88",
+   "graphic": [
+    "counter",
+    "ui_panel",
+    "nameplate"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "setup",
+   "note": "In-game HUD ticking up is proof of the streak"
+  },
+  {
+   "i": 10,
+   "t0": 8.5,
+   "dur": 0.367,
+   "template": "screen_ui",
+   "angle": "eye",
+   "subject": "win streak badge",
+   "action": "avatar lands under badge",
+   "hero_object": "WIN STREAK 100 badge",
+   "place": "game_obby",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "orange",
+     "yellow",
+     "navy"
+    ]
+   },
+   "character_scale": "tiny",
+   "change": "99 flips to 100, flame badge slams in with rays",
+   "graphic": [
+    "counter",
+    "ui_panel"
+   ],
+   "vfx": [
+    "sunburst",
+    "rings",
+    "glow",
+    "fire"
+   ],
+   "purpose": "setup",
+   "note": "Milestone 99 to 100 slam rewards the line 'win streak'"
+  },
+  {
+   "i": 11,
+   "t0": 8.867,
+   "dur": 0.333,
+   "template": "giant_face",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "star-eyed grin",
+   "hero_object": null,
+   "place": "bedroom",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": "tablet",
+    "palette": [
+     "navy",
+     "red",
+     "yellow"
+    ]
+   },
+   "character_scale": "large",
+   "change": "star eyes sparkle, slight drift",
+   "graphic": [
+    "counter",
+    "ui_panel"
+   ],
+   "vfx": [
+    "sparkles"
+   ],
+   "purpose": "reaction",
+   "note": "Star eyes plus HUD badge give emotion and stakes in one frame"
+  },
+  {
+   "i": 12,
+   "t0": 9.2,
+   "dur": 1.5,
+   "template": "two_shot",
+   "angle": "eye",
+   "subject": "mom and hero kid",
+   "action": "mom serves, kid plays at table",
+   "hero_object": "DAY 1 card",
+   "place": "dinner_kitchen",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "orange gingham tablecloth",
+    "palette": [
+     "orange",
+     "peach",
+     "purple"
+    ]
+   },
+   "character_scale": "small",
+   "change": "DAY 1 writes on, ring pulse, underline draws",
+   "graphic": [
+    "day_card"
+   ],
+   "vfx": [
+    "rings"
+   ],
+   "purpose": "escalation",
+   "note": "DAY card write-on over establishing two-shot starts the day formula"
+  },
+  {
+   "i": 13,
+   "t0": 10.7,
+   "dur": 0.867,
+   "template": "insert_object",
+   "angle": "high",
+   "subject": "spaghetti",
+   "action": "block hand twirls fork",
+   "hero_object": "spaghetti on fork",
+   "place": "dinner_kitchen",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "peach",
+     "orange",
+     "white"
+    ]
+   },
+   "character_scale": "none",
+   "change": "fork twirls spaghetti on the plate",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "smoke"
+   ],
+   "purpose": "escalation",
+   "note": "Absurd prop insert sets up the one-hand gag"
+  },
+  {
+   "i": 14,
+   "t0": 11.567,
+   "dur": 1.5,
+   "template": "two_shot",
+   "angle": "eye",
+   "subject": "hero kid and mom",
+   "action": "plays one-handed, sauce splats mom",
+   "hero_object": "tablet",
+   "place": "dinner_kitchen",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "orange gingham tablecloth",
+    "palette": [
+     "orange",
+     "peach",
+     "red"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "punch-in to WIN! tablet, then SPLAT! on mom",
+   "graphic": [
+    "comic_word"
+   ],
+   "vfx": [
+    "shake"
+   ],
+   "purpose": "joke",
+   "note": "In-shot punch to WIN, then SPLAT on mom pays off the gag"
+  },
+  {
+   "i": 15,
+   "t0": 13.067,
+   "dur": 1.333,
+   "template": "two_shot",
+   "angle": "eye",
+   "subject": "mom and hero kid",
+   "action": "mom glares, then snatches tablet",
+   "hero_object": "DAY 2 card",
+   "place": "kitchen",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "blue gingham tablecloth",
+    "palette": [
+     "mint",
+     "blue",
+     "white"
+    ]
+   },
+   "character_scale": "small",
+   "change": "DAY 2 card, then whip to mom grabbing tablet",
+   "graphic": [
+    "day_card"
+   ],
+   "vfx": [
+    "rings",
+    "motion_blur"
+   ],
+   "purpose": "escalation",
+   "note": "Whip pan into the grab moves story on without a hard cut"
+  },
+  {
+   "i": 16,
+   "t0": 14.4,
+   "dur": 0.767,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "mom",
+   "action": "lifts tablet onto high shelf, smug",
+   "hero_object": "tablet on high shelf",
+   "place": "kitchen",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "blue gingham tablecloth",
+    "palette": [
+     "mint",
+     "yellow",
+     "purple"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "tablet set on shelf by cookie jar, sparkle, smug look",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "sparkles"
+   ],
+   "purpose": "escalation",
+   "note": "Smug wink plus sparkle make mom a playful antagonist"
+  },
+  {
+   "i": 17,
+   "t0": 15.167,
+   "dur": 0.4,
+   "template": "face_cu",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "gasps, then idea grin",
+   "hero_object": "microwave",
+   "place": "kitchen",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "blue gingham tablecloth",
+    "palette": [
+     "mint",
+     "blue",
+     "red"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "shocked face turns to grin with idea glint",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "sparkles"
+   ],
+   "purpose": "reaction",
+   "note": "Idea glint shows the plan before we see it"
+  },
+  {
+   "i": 18,
+   "t0": 15.567,
+   "dur": 0.6,
+   "template": "insert_object",
+   "angle": "eye",
+   "subject": "microwave",
+   "action": "arm taps game on microwave door",
+   "hero_object": "microwave",
+   "place": "kitchen",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": "kid's orange block arm",
+    "palette": [
+     "blue",
+     "mint",
+     "red"
+    ]
+   },
+   "character_scale": "none",
+   "change": "microwave door becomes game screen, timer 1:00 to 1:30",
+   "graphic": [
+    "counter",
+    "ui_panel"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "joke",
+   "note": "Microwave door as game screen is the visual joke"
+  },
+  {
+   "i": 19,
+   "t0": 16.167,
+   "dur": 1.2,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "plays microwave, star eyes; mom gasps",
+   "hero_object": "microwave",
+   "place": "kitchen",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "blue gingham tablecloth",
+    "palette": [
+     "mint",
+     "blue",
+     "red"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "DING! pops, star eyes, mom pops in shocked",
+   "graphic": [
+    "comic_word",
+    "emotion_symbol",
+    "counter"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "joke",
+   "note": "DING! lands on 'microwave'; mom's shocked pop-in is the button"
+  },
+  {
+   "i": 20,
+   "t0": 17.367,
+   "dur": 2.433,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "arms up in shower, shampoo hair",
+   "hero_object": "bagged tablet",
+   "place": "bathroom",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "pink shower curtain",
+    "palette": [
+     "pink",
+     "mint",
+     "red"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "curtain parts, DAY 3, WIN!, jump to SPLASH! CU",
+   "graphic": [
+    "day_card",
+    "comic_word"
+   ],
+   "vfx": [
+    "rings",
+    "speed_lines"
+   ],
+   "purpose": "escalation",
+   "note": "Curtain wipe opens the set; 31% in-shot jump lands the SPLASH CU"
+  },
+  {
+   "i": 21,
+   "t0": 19.8,
+   "dur": 0.7,
+   "template": "pov_hands",
+   "angle": "pov",
+   "subject": "bagged tablet",
+   "action": "hands tap tablet in plastic bag",
+   "hero_object": "bagged tablet",
+   "place": "bathroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": "bagged tablet and block hands",
+    "palette": [
+     "mint",
+     "green",
+     "red"
+    ]
+   },
+   "character_scale": "none",
+   "change": "taps on bagged tablet under water spray",
+   "graphic": [
+    "ui_panel"
+   ],
+   "vfx": [
+    "rings"
+   ],
+   "purpose": "joke",
+   "note": "POV through the plastic bag makes the absurd setup tactile"
+  },
+  {
+   "i": 22,
+   "t0": 20.5,
+   "dur": 0.6,
+   "template": "insert_object",
+   "angle": "eye",
+   "subject": "rubber duck",
+   "action": "duck's eyes widen",
+   "hero_object": "rubber duck",
+   "place": "bathroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": "shampoo bottles",
+    "palette": [
+     "mint",
+     "yellow",
+     "pink"
+    ]
+   },
+   "character_scale": "none",
+   "change": "duck's eyes widen and ?! pops",
+   "graphic": [
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "reaction",
+   "note": "Cutaway to a reacting duck gives the bystander laugh"
+  },
+  {
+   "i": 23,
+   "t0": 21.1,
+   "dur": 4.2,
+   "template": "mcu",
+   "angle": "high",
+   "subject": "hero kid",
+   "action": "falls asleep, thumbs keep tapping",
+   "hero_object": "tablet",
+   "place": "bedroom",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "bed blanket and tablet",
+    "palette": [
+     "navy",
+     "purple",
+     "red"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "DAY 4 card on bed MS, jumps to sleeping face",
+   "graphic": [
+    "day_card",
+    "emotion_symbol",
+    "comic_word"
+   ],
+   "vfx": [
+    "rings"
+   ],
+   "purpose": "escalation",
+   "note": "Zs, snot bubble, thought bubble show sleep while thumbs keep winning"
+  },
+  {
+   "i": 24,
+   "t0": 25.3,
+   "dur": 1.467,
+   "template": "ms",
+   "angle": "high",
+   "subject": "hero kid",
+   "action": "tired stare, keeps playing",
+   "hero_object": "PLAYTIME timer",
+   "place": "bedroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "bed blanket",
+    "palette": [
+     "navy",
+     "purple",
+     "teal"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "timer races 73 to 94 hours, slight pull-out",
+   "graphic": [
+    "counter",
+    "ui_panel"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "escalation",
+   "note": "Racing LCD timer turns elapsed time into a climbing number"
+  },
+  {
+   "i": 25,
+   "t0": 26.767,
+   "dur": 2.033,
+   "template": "ms",
+   "angle": "high",
+   "subject": "hero kid",
+   "action": "tired grin as record pops",
+   "hero_object": "trophy and record ribbon",
+   "place": "bedroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "bed blanket",
+    "palette": [
+     "navy",
+     "purple",
+     "gold"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "timer hits 96:00:00 gold, ribbon and trophy pop",
+   "graphic": [
+    "counter",
+    "label_tag"
+   ],
+   "vfx": [
+    "sparkles",
+    "glow",
+    "confetti"
+   ],
+   "purpose": "payoff",
+   "note": "Gold flash at target plus ribbon and trophy reward the climb"
+  },
+  {
+   "i": 26,
+   "t0": 28.8,
+   "dur": 3.533,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "viewer avatar",
+   "action": "presses subscribe, cheers on sofa",
+   "hero_object": "SCREEN TIME pill",
+   "place": "cta_room",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "pink rug",
+    "palette": [
+     "light blue",
+     "purple",
+     "yellow"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "SUBSCRIBED pressed, screen time bar becomes UNLIMITED, hearts",
+   "graphic": [
+    "ui_panel",
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "confetti",
+    "sparkles"
+   ],
+   "purpose": "cta",
+   "note": "Subscribe pill animation ties the CTA to the premise reward"
+  },
+  {
+   "i": 27,
+   "t0": 32.333,
+   "dur": 1.833,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "mom",
+   "action": "crab-walks right toward power box",
+   "hero_object": "MAIN POWER box",
+   "place": "hallway",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "red runner carpet",
+    "palette": [
+     "cream",
+     "blue",
+     "red"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "DAY 5 writes on as mom walks right",
+   "graphic": [
+    "day_card"
+   ],
+   "vfx": [
+    "rings"
+   ],
+   "purpose": "escalation",
+   "note": "Front-facing crab walk under DAY 5 card with the goal on screen"
+  },
+  {
+   "i": 28,
+   "t0": 34.167,
+   "dur": 0.533,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "mom",
+   "action": "grits teeth, grabs lever",
+   "hero_object": "power lever",
+   "place": "hallway",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "cream",
+     "blue",
+     "purple"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "angry face, arm reaches lever, sweat drop",
+   "graphic": [
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "escalation",
+   "note": "Determined face and reach build anticipation for the lever"
+  },
+  {
+   "i": 29,
+   "t0": 34.7,
+   "dur": 0.267,
+   "template": "insert_object",
+   "angle": "eye",
+   "subject": "power box",
+   "action": "arm holds lever",
+   "hero_object": "MAIN POWER box",
+   "place": "hallway",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "grey",
+     "cream",
+     "red"
+    ]
+   },
+   "character_scale": "none",
+   "change": "near static hold on the box",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "escalation",
+   "note": "Short insert of the MAIN POWER label makes the stakes readable"
+  },
+  {
+   "i": 30,
+   "t0": 34.967,
+   "dur": 0.667,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "mom",
+   "action": "pulls lever, stands in dark",
+   "hero_object": "power box sparks",
+   "place": "hallway",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "blue",
+     "violet",
+     "yellow"
+    ]
+   },
+   "character_scale": "small",
+   "change": "CLUNK! sparks, hallway turns dark blue with light shafts",
+   "graphic": [
+    "comic_word"
+   ],
+   "vfx": [
+    "sparkles",
+    "glow"
+   ],
+   "purpose": "escalation",
+   "note": "CLUNK! plus palette drop to blue sells the blackout instantly"
+  },
+  {
+   "i": 31,
+   "t0": 35.633,
+   "dur": 1.833,
+   "template": "wide_establish",
+   "angle": "eye",
+   "subject": "house",
+   "action": "none",
+   "hero_object": "lit windows",
+   "place": "house_exterior",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "outdoor",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "white picket fence",
+    "palette": [
+     "navy",
+     "red",
+     "green"
+    ]
+   },
+   "character_scale": "none",
+   "change": "windows go dark one by one, push to door",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "reveal",
+   "note": "Windows switching off one by one stage the 'whole house' line"
+  },
+  {
+   "i": 32,
+   "t0": 37.467,
+   "dur": 0.133,
+   "template": "mcu",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "hunched in fort, smug tired stare",
+   "hero_object": null,
+   "place": "blanket_fort",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "blanket fort arch",
+    "palette": [
+     "teal",
+     "navy",
+     "orange"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "none, 4-frame flash",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "glow"
+   ],
+   "purpose": "transition",
+   "note": "4-frame flash previews the fort before the push"
+  },
+  {
+   "i": 33,
+   "t0": 37.6,
+   "dur": 0.567,
+   "template": "face_cu",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "smug tired grin",
+   "hero_object": null,
+   "place": "blanket_fort",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "blanket fort arch",
+    "palette": [
+     "teal",
+     "navy",
+     "orange"
+    ]
+   },
+   "character_scale": "large",
+   "change": "fast push-in on smug, screen-lit face",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "glow"
+   ],
+   "purpose": "escalation",
+   "note": "Screen-lit smug grin shows he has a backup plan"
+  },
+  {
+   "i": 34,
+   "t0": 38.167,
+   "dur": 0.6,
+   "template": "pov_hands",
+   "angle": "pov",
+   "subject": "phone",
+   "action": "hands hold phone",
+   "hero_object": "phone loading screen",
+   "place": "blanket_fort",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "blurred",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": "phone and block hands",
+    "palette": [
+     "navy",
+     "black",
+     "orange"
+    ]
+   },
+   "character_scale": "none",
+   "change": "loading spinner turns",
+   "graphic": [
+    "ui_panel"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "escalation",
+   "note": "Loading spinner adds a beat of suspense"
+  },
+  {
+   "i": 35,
+   "t0": 38.767,
+   "dur": 0.467,
+   "template": "pov_hands",
+   "angle": "pov",
+   "subject": "phone game",
+   "action": "hands hold phone",
+   "hero_object": "phone game",
+   "place": "blanket_fort",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "ui_screen",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": "block hands",
+    "palette": [
+     "orange",
+     "green",
+     "sky blue"
+    ]
+   },
+   "character_scale": "none",
+   "change": "game resumes on phone, static hold",
+   "graphic": [
+    "ui_panel",
+    "counter",
+    "nameplate"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "escalation",
+   "note": "Win streak 1,000 shows the streak kept growing"
+  },
+  {
+   "i": 36,
+   "t0": 39.233,
+   "dur": 0.5,
+   "template": "screen_ui",
+   "angle": "pov",
+   "subject": "battery warning",
+   "action": "none",
+   "hero_object": "1% battery icon",
+   "place": "blanket_fort",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "ui_screen",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "navy",
+     "red",
+     "black"
+    ]
+   },
+   "character_scale": "none",
+   "change": "red 1% icon flashes, Battery 1% toast slides in",
+   "graphic": [
+    "ui_panel",
+    "counter"
+   ],
+   "vfx": [
+    "glow",
+    "speed_lines"
+   ],
+   "purpose": "joke",
+   "note": "Red 1% icon with burst lines reads as alarm at a glance"
+  },
+  {
+   "i": 37,
+   "t0": 39.733,
+   "dur": 0.833,
+   "template": "giant_face",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "exhausted stare, tongue out, sweating",
+   "hero_object": null,
+   "place": "blanket_fort",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": "phone",
+    "palette": [
+     "teal",
+     "red",
+     "navy"
+    ]
+   },
+   "character_scale": "huge",
+   "change": "sweat drops fly, slight push-in",
+   "graphic": [
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "glow"
+   ],
+   "purpose": "reaction",
+   "note": "Sweat drops and eye bags show exhaustion setting in"
+  },
+  {
+   "i": 38,
+   "t0": 40.567,
+   "dur": 0.1,
+   "template": "pov_hands",
+   "angle": "pov",
+   "subject": "phone",
+   "action": "hands hold phone",
+   "hero_object": "system message modal",
+   "place": "blanket_fort",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "ui_screen",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": "block hands",
+    "palette": [
+     "green",
+     "orange",
+     "navy"
+    ]
+   },
+   "character_scale": "none",
+   "change": "game screen dissolves into system modal",
+   "graphic": [
+    "ui_panel"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "reveal",
+   "note": "Modal dissolving over gameplay turns the game into a character"
+  },
+  {
+   "i": 39,
+   "t0": 40.667,
+   "dur": 1.133,
+   "template": "screen_ui",
+   "angle": "pov",
+   "subject": "system message",
+   "action": "none",
+   "hero_object": "system message modal",
+   "place": "blanket_fort",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "ui_screen",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "navy",
+     "white",
+     "blue"
+    ]
+   },
+   "character_scale": "none",
+   "change": "'Please...' types on, push-in",
+   "graphic": [
+    "ui_panel"
+   ],
+   "vfx": [
+    "rings"
+   ],
+   "purpose": "reveal",
+   "note": "Typewriter text paced to VO; sad robot icon personifies the game"
+  },
+  {
+   "i": 40,
+   "t0": 41.8,
+   "dur": 0.267,
+   "template": "giant_face",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "exhausted stare",
+   "hero_object": null,
+   "place": "blanket_fort",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": "phone",
+    "palette": [
+     "teal",
+     "red",
+     "navy"
+    ]
+   },
+   "character_scale": "huge",
+   "change": "almost none, brief settle",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "glow"
+   ],
+   "purpose": "reaction",
+   "note": "Held exhausted stare gives the plea time to land"
+  },
+  {
+   "i": 41,
+   "t0": 42.067,
+   "dur": 0.333,
+   "template": "screen_ui",
+   "angle": "pov",
+   "subject": "system message",
+   "action": "none",
+   "hero_object": "system message modal",
+   "place": "blanket_fort",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "ui_screen",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "navy",
+     "white",
+     "blue"
+    ]
+   },
+   "character_scale": "none",
+   "change": "'take a break.' finishes typing",
+   "graphic": [
+    "ui_panel"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "reveal",
+   "note": "Completed message holds as the twist's punchline"
+  },
+  {
+   "i": 42,
+   "t0": 42.4,
+   "dur": 0.8,
+   "template": "group",
+   "angle": "eye",
+   "subject": "servers",
+   "action": "sleepy servers droop and sweat",
+   "hero_object": "SRV-01 server",
+   "place": "server_room",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": null,
+    "palette": [
+     "navy",
+     "blue",
+     "cyan"
+    ]
+   },
+   "character_scale": "large",
+   "change": "rows of sleepy servers, then closer on sweating SRV-01",
+   "graphic": [
+    "emotion_symbol",
+    "label_tag"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "joke",
+   "note": "Personified sleepy servers push the tiredness gag to absurd scale"
+  },
+  {
+   "i": 43,
+   "t0": 43.2,
+   "dur": 1.2,
+   "template": "group",
+   "angle": "eye",
+   "subject": "servers",
+   "action": "racks lean over and snore",
+   "hero_object": null,
+   "place": "server_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": null,
+    "palette": [
+     "navy",
+     "blue",
+     "yellow"
+    ]
+   },
+   "character_scale": "large",
+   "change": "racks lean, Zs rise, steam puffs, light shake",
+   "graphic": [
+    "emotion_symbol",
+    "label_tag"
+   ],
+   "vfx": [
+    "smoke",
+    "shake"
+   ],
+   "purpose": "joke",
+   "note": "Leaning, snoring racks with steam puffs and light shake add life"
+  },
+  {
+   "i": 44,
+   "t0": 44.4,
+   "dur": 0.933,
+   "template": "ms",
+   "angle": "high",
+   "subject": "hero kid",
+   "action": "yawns holding phone",
+   "hero_object": "phone",
+   "place": "bedroom",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": "bed blanket",
+    "palette": [
+     "navy",
+     "purple",
+     "teal"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "yawn cloud puffs out",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "smoke"
+   ],
+   "purpose": "reaction",
+   "note": "Yawn cloud shows he is finally done"
+  },
+  {
+   "i": 45,
+   "t0": 45.333,
+   "dur": 1.3,
+   "template": "ms",
+   "angle": "high",
+   "subject": "hero kid",
+   "action": "lowers arm, lies down",
+   "hero_object": null,
+   "place": "bedroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": "bed blanket",
+    "palette": [
+     "navy",
+     "purple",
+     "teal"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "pan follows him from sitting to lying down",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "payoff",
+   "note": "Pan follows him lying down on 'Fine. I'll stop.'"
+  },
+  {
+   "i": 46,
+   "t0": 46.633,
+   "dur": 0.367,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "mom",
+   "action": "closed-eye smile at doorway",
+   "hero_object": null,
+   "place": "bedroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "navy",
+     "lilac",
+     "brown"
+    ]
+   },
+   "character_scale": "large",
+   "change": "heart pops above mom",
+   "graphic": [
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "payoff",
+   "note": "Closed-eye smile and heart give an emotional resolution"
+  },
+  {
+   "i": 47,
+   "t0": 47.0,
+   "dur": 0.3,
+   "template": "ms",
+   "angle": "high",
+   "subject": "hero kid",
+   "action": "sleeps peacefully",
+   "hero_object": null,
+   "place": "bedroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": "bed blanket",
+    "palette": [
+     "navy",
+     "teal",
+     "purple"
+    ]
+   },
+   "character_scale": "small",
+   "change": "almost none",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "payoff",
+   "note": "Calm sleeping shot sets up the false ending"
+  },
+  {
+   "i": 48,
+   "t0": 47.3,
+   "dur": 2.367,
+   "template": "screen_ui",
+   "angle": "eye",
+   "subject": "comments",
+   "action": "none",
+   "hero_object": "comments panel",
+   "place": "bedroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "blurred",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "white",
+     "yellow",
+     "teal"
+    ]
+   },
+   "character_scale": "none",
+   "change": "ONE MORE typed, sent, rows push in, count rises",
+   "graphic": [
+    "chat",
+    "ui_panel",
+    "counter"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "cta",
+   "note": "Live-typing comments panel models the exact comment to leave"
+  },
+  {
+   "i": 49,
+   "t0": 49.667,
+   "dur": 0.133,
+   "template": "ms",
+   "angle": "high",
+   "subject": "hero kid",
+   "action": "sleeps",
+   "hero_object": null,
+   "place": "bedroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": "bed blanket",
+    "palette": [
+     "navy",
+     "teal",
+     "purple"
+    ]
+   },
+   "character_scale": "small",
+   "change": "none, 4-frame shot",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "setup",
+   "note": "Brief return to the sleeping kid resets before the relapse"
+  },
+  {
+   "i": 50,
+   "t0": 49.8,
+   "dur": 0.7,
+   "template": "giant_face",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "opens one eye, sly grin",
+   "hero_object": null,
+   "place": "bedroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": "blanket",
+    "palette": [
+     "teal",
+     "brown",
+     "navy"
+    ]
+   },
+   "character_scale": "huge",
+   "change": "one eye opens into a sly side-eye grin",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "joke",
+   "note": "Side-eye on '...Okay.' signals the relapse"
+  },
+  {
+   "i": 51,
+   "t0": 50.5,
+   "dur": 0.467,
+   "template": "ms",
+   "angle": "high",
+   "subject": "hero kid",
+   "action": "arm sneaks out toward nightstand",
+   "hero_object": "phone on nightstand",
+   "place": "bedroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": "bed blanket",
+    "palette": [
+     "navy",
+     "purple",
+     "teal"
+    ]
+   },
+   "character_scale": "small",
+   "change": "arm stretches right, camera follows",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "joke",
+   "note": "Follow pan along the sneaking arm makes the reach comic"
+  },
+  {
+   "i": 52,
+   "t0": 50.967,
+   "dur": 0.133,
+   "template": "insert_object",
+   "angle": "eye",
+   "subject": "phone",
+   "action": "arm grabs phone",
+   "hero_object": "phone",
+   "place": "bedroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": "blanket",
+    "palette": [
+     "navy",
+     "teal",
+     "orange"
+    ]
+   },
+   "character_scale": "none",
+   "change": "arm reaches the phone",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "joke",
+   "note": "4-frame insert of the grab keeps the sneak fast"
+  },
+  {
+   "i": 53,
+   "t0": 51.1,
+   "dur": 0.9,
+   "template": "giant_face",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "grips phone, glowing-eyed grin",
+   "hero_object": "phone",
+   "place": "under_blanket",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": "blanket tent edges",
+    "palette": [
+     "teal",
+     "red",
+     "yellow"
+    ]
+   },
+   "character_scale": "huge",
+   "change": "glowing grin held, punch-ins on 'ONE more'",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "glow"
+   ],
+   "purpose": "joke",
+   "note": "Underlit glowing eyes inside the blanket tent sell the relapse"
+  },
+  {
+   "i": 54,
+   "t0": 52.0,
+   "dur": 0.3,
+   "template": "pov_hands",
+   "angle": "pov",
+   "subject": "PLAY AGAIN card",
+   "action": "finger presses PLAY",
+   "hero_object": "PLAY button",
+   "place": "under_blanket",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "ui_screen",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": "pointing block hand",
+    "palette": [
+     "green",
+     "orange",
+     "navy"
+    ]
+   },
+   "character_scale": "none",
+   "change": "finger presses PLAY, button flashes",
+   "graphic": [
+    "ui_panel"
+   ],
+   "vfx": [
+    "glow"
+   ],
+   "purpose": "payoff",
+   "note": "Pressing PLAY AGAIN echoes the 'one more' CTA word"
+  },
+  {
+   "i": 55,
+   "t0": 52.3,
+   "dur": 0.2,
+   "template": "pov_hands",
+   "angle": "pov",
+   "subject": "phone game",
+   "action": "finger on screen",
+   "hero_object": "PLAY button",
+   "place": "under_blanket",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "ui_screen",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": "pointing block hand",
+    "palette": [
+     "green",
+     "sky blue",
+     "orange"
+    ]
+   },
+   "character_scale": "none",
+   "change": "PLAY AGAIN fades, game resumes",
+   "graphic": [
+    "ui_panel",
+    "counter"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "loop",
+   "note": "Game restarting hands off to the rewind loop"
+  },
+  {
+   "i": 56,
+   "t0": 52.5,
+   "dur": 0.1,
+   "template": "montage_grid",
+   "angle": "eye",
+   "subject": "recap shots",
+   "action": "none",
+   "hero_object": null,
+   "place": "rewind_montage",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "blurred",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "grey",
+     "navy",
+     "muted orange"
+    ]
+   },
+   "character_scale": "large",
+   "change": "flips relapse CU, comments, bed shot backwards",
+   "graphic": [
+    "label_tag"
+   ],
+   "vfx": [
+    "trail"
+   ],
+   "purpose": "loop",
+   "note": "Single-frame VHS rewind flips, not a grid; reads as rewinding"
+  },
+  {
+   "i": 57,
+   "t0": 52.6,
+   "dur": 0.1,
+   "template": "montage_grid",
+   "angle": "pov",
+   "subject": "recap shots",
+   "action": "none",
+   "hero_object": null,
+   "place": "rewind_montage",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "blurred",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "navy",
+     "grey",
+     "muted orange"
+    ]
+   },
+   "character_scale": "none",
+   "change": "flips servers, system modal, phone game",
+   "graphic": [
+    "label_tag"
+   ],
+   "vfx": [
+    "trail"
+   ],
+   "purpose": "loop",
+   "note": "Rewind passes key beats in reverse order, one frame each"
+  },
+  {
+   "i": 58,
+   "t0": 52.7,
+   "dur": 0.133,
+   "template": "montage_grid",
+   "angle": "eye",
+   "subject": "recap shots",
+   "action": "none",
+   "hero_object": null,
+   "place": "rewind_montage",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "blurred",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "muted blue",
+     "grey",
+     "purple"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "flips CTA sofa, record, sleeping kid",
+   "graphic": [
+    "label_tag"
+   ],
+   "vfx": [
+    "trail"
+   ],
+   "purpose": "loop",
+   "note": "Each payoff frame recurs for one frame under REWIND label"
+  },
+  {
+   "i": 59,
+   "t0": 52.833,
+   "dur": 0.1,
+   "template": "montage_grid",
+   "angle": "eye",
+   "subject": "recap shots",
+   "action": "none",
+   "hero_object": null,
+   "place": "rewind_montage",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "blurred",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "muted mint",
+     "peach",
+     "grey"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "flips shower tablet, microwave kid, dinner mom",
+   "graphic": [
+    "label_tag"
+   ],
+   "vfx": [
+    "trail"
+   ],
+   "purpose": "loop",
+   "note": "Earlier sets flash by desaturated with scan lines and ghosting"
+  },
+  {
+   "i": 60,
+   "t0": 52.933,
+   "dur": 0.133,
+   "template": "montage_grid",
+   "angle": "eye",
+   "subject": "recap shots",
+   "action": "none",
+   "hero_object": null,
+   "place": "rewind_montage",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "blurred",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "muted purple",
+     "teal",
+     "grey"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "flips mom doorway, WIN tablet, game tablet",
+   "graphic": [
+    "label_tag"
+   ],
+   "vfx": [
+    "trail"
+   ],
+   "purpose": "loop",
+   "note": "Rewind reaches the opening shots in reverse"
+  },
+  {
+   "i": 61,
+   "t0": 53.067,
+   "dur": 0.3,
+   "template": "ms",
+   "angle": "high",
+   "subject": "hero kid",
+   "action": "taps tablet",
+   "hero_object": "tablet",
+   "place": "bedroom",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": "bed blanket edge",
+    "palette": [
+     "muted peach",
+     "teal",
+     "grey"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "rewind tint over the opening framing",
+   "graphic": [
+    "label_tag",
+    "comic_word"
+   ],
+   "vfx": [
+    "trail"
+   ],
+   "purpose": "loop",
+   "note": "Tinted opening frame bridges the rewind back to the start"
+  },
+  {
+   "i": 62,
+   "t0": 53.367,
+   "dur": 0.1,
+   "template": "ms",
+   "angle": "high",
+   "subject": "hero kid",
+   "action": "taps tablet, tongue-out grin",
+   "hero_object": "tablet",
+   "place": "bedroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": "bed blanket edge",
+    "palette": [
+     "peach",
+     "teal",
+     "purple"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "clean colour restored, REWIND label fades",
+   "graphic": [
+    "comic_word",
+    "label_tag"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "loop",
+   "note": "Exact match to frame 1 makes the loop seamless"
+  }
+ ],
+ "places": [
+  {
+   "slug": "bedroom",
+   "shots": 23,
+   "layers_back_to_front": "night sky window with moon/stars (or purple-orange dusk) > wall with OBBY RUSH poster, teal curtains, door > headboard, nightstand with digital clock and lamp > kid in bed > teal blanket edge and pink oval rug",
+   "key_objects": [
+    "bed",
+    "tablet/phone",
+    "OBBY RUSH poster",
+    "window with moon",
+    "nightstand clock",
+    "doorway"
+   ],
+   "palette": "evening: peach walls, purple-orange sky; night: navy/violet walls, teal blanket, red shirt",
+   "lighting": "flat palette swap for time of day; warm yellow doorway glow behind mom; screen glow on kid's face",
+   "foreground": "teal blanket edge and pink rug fill bottom 20-30%",
+   "character_placement": "kid centered sitting in bed, head at ~35-45% height; mom enters full body from left doorway",
+   "camera_treatment": "front-on, mildly high; slow push-ins with word punches; identical framing reused for evening-to-night time cut"
+  },
+  {
+   "slug": "abstract",
+   "shots": 1,
+   "layers_back_to_front": "blue radial speed-line burst > kid holding tablet overhead",
+   "key_objects": [
+    "tablet",
+    "radial speed lines"
+   ],
+   "palette": "electric blue, white, red",
+   "lighting": "flat, bright, no source",
+   "foreground": "none",
+   "character_placement": "kid centered, tablet above head, torso to frame bottom",
+   "camera_treatment": "settle-in then slow push"
+  },
+  {
+   "slug": "game_obby",
+   "shots": 2,
+   "layers_back_to_front": "sky with sun and clouds > green hills > floating coloured slabs > avatar > HUD pills",
+   "key_objects": [
+    "avatar BaconHair",
+    "win streak pill",
+    "coin counter",
+    "WIN STREAK badge"
+   ],
+   "palette": "sky blue, green, orange",
+   "lighting": "flat game lighting; gold rays on milestone",
+   "foreground": "none",
+   "character_placement": "avatar small at frame centre on platform",
+   "camera_treatment": "camera follows jump with push and slight roll"
+  },
+  {
+   "slug": "dinner_kitchen",
+   "shots": 3,
+   "layers_back_to_front": "sunset window with awning, wall clock at 6 > warm wall > mom and kid at table > gingham tablecloth",
+   "key_objects": [
+    "spaghetti plate",
+    "fork",
+    "tablet",
+    "wall clock"
+   ],
+   "palette": "orange, peach, warm purple sky",
+   "lighting": "warm sunset tint, no shadows beyond contact",
+   "foreground": "orange gingham tablecloth band",
+   "character_placement": "mom left, kid right, both behind table, heads ~40% height",
+   "camera_treatment": "settle-in under DAY card, insert on plate, in-shot punch to tablet"
+  },
+  {
+   "slug": "kitchen",
+   "shots": 5,
+   "layers_back_to_front": "sunny window with yellow awning, wall clock > mint wall, high shelf with cookie jar, microwave > characters > blue gingham tablecloth",
+   "key_objects": [
+    "microwave",
+    "cookie jar",
+    "high shelf",
+    "wall clock",
+    "tablet"
+   ],
+   "palette": "mint, sky blue, white",
+   "lighting": "bright daytime, sun in window",
+   "foreground": "blue gingham tablecloth band",
+   "character_placement": "two-shot at table; mom alone at shelf; kid CU in front of microwave",
+   "camera_treatment": "whip pan to the grab, inserts on microwave door, punch on 'microwave'"
+  },
+  {
+   "slug": "bathroom",
+   "shots": 3,
+   "layers_back_to_front": "mint tiles with shower head > shelf with shampoos and rubber duck > kid in shower > pink curtain parting into arch",
+   "key_objects": [
+    "shower head",
+    "pink curtain",
+    "rubber duck",
+    "shampoo bottles",
+    "bagged tablet"
+   ],
+   "palette": "mint, pink, white",
+   "lighting": "bright flat; water spray streaks",
+   "foreground": "pink shower curtain frame / shampoo bottles",
+   "character_placement": "kid centred inside curtain arch, arms up",
+   "camera_treatment": "curtain reveal, 31% in-shot jump to SPLASH CU, POV and duck cutaway"
+  },
+  {
+   "slug": "cta_room",
+   "shots": 1,
+   "layers_back_to_front": "light-blue sunburst wall with framed star and plant shelf > purple sofa and side table clock > viewer avatar > pink rug",
+   "key_objects": [
+    "purple sofa",
+    "SUBSCRIBE pill",
+    "SCREEN TIME bar",
+    "alarm clock"
+   ],
+   "palette": "light blue, purple, yellow, pink",
+   "lighting": "bright, cheerful, flat",
+   "foreground": "pink rug",
+   "character_placement": "viewer avatar centred on sofa, waist up",
+   "camera_treatment": "pan and punch as UI pills animate in"
+  },
+  {
+   "slug": "hallway",
+   "shots": 4,
+   "layers_back_to_front": "night window and family photo > striped cream wallpaper, blue wainscot, MAIN POWER box > mom > red runner carpet",
+   "key_objects": [
+    "MAIN POWER box",
+    "lever",
+    "family photo",
+    "ceiling lamp"
+   ],
+   "palette": "cream, blue, red; blue-violet after blackout",
+   "lighting": "flat interior; after CLUNK blue tint with white light shafts",
+   "foreground": "red runner carpet band",
+   "character_placement": "mom full body left/centre, power box right",
+   "camera_treatment": "pan with crab walk, insert on box, palette drop on cut"
+  },
+  {
+   "slug": "house_exterior",
+   "shots": 1,
+   "layers_back_to_front": "night sky with full moon > two-storey red-roof house > hedges > white picket fence and path",
+   "key_objects": [
+    "house",
+    "lit windows",
+    "moon",
+    "picket fence"
+   ],
+   "palette": "navy, red, green",
+   "lighting": "windows lit warm then switch off one by one",
+   "foreground": "white picket fence",
+   "character_placement": "no characters",
+   "camera_treatment": "push-in to 2.29x toward front door"
+  },
+  {
+   "slug": "blanket_fort",
+   "shots": 10,
+   "layers_back_to_front": "bedroom poster and night window > teal blanket arch > kid lit by screen > phone",
+   "key_objects": [
+    "blanket arch",
+    "phone",
+    "system message modal",
+    "1% battery icon"
+   ],
+   "palette": "teal, navy, orange, cyan screen light",
+   "lighting": "dark room; pale cyan screen glow on face",
+   "foreground": "blanket fort edges, phone",
+   "character_placement": "kid centred in arch; giant face CUs",
+   "camera_treatment": "fast push-ins, POV phone inserts with dissolve to modal"
+  },
+  {
+   "slug": "server_room",
+   "shots": 2,
+   "layers_back_to_front": "hanging cables from ceiling > receding rows of server racks > hero rack SRV-01 > blue grid floor",
+   "key_objects": [
+    "server racks with faces",
+    "SRV-01 label",
+    "cables"
+   ],
+   "palette": "navy, blue, cyan, yellow cables",
+   "lighting": "dim blue, cyan face glows",
+   "foreground": "none",
+   "character_placement": "racks as characters filling frame",
+   "camera_treatment": "push to hero rack, light shake on snoring"
+  },
+  {
+   "slug": "under_blanket",
+   "shots": 3,
+   "layers_back_to_front": "night window strip > teal blanket triangle tent > underlit kid face > phone",
+   "key_objects": [
+    "phone",
+    "blanket tent",
+    "PLAY AGAIN card"
+   ],
+   "palette": "teal, red, yellow",
+   "lighting": "lit from below by phone, glowing eyes",
+   "foreground": "blanket tent edges",
+   "character_placement": "giant face centred, phone bottom centre",
+   "camera_treatment": "settle-out then punch-ins on 'ONE more'"
+  },
+  {
+   "slug": "rewind_montage",
+   "shots": 5,
+   "layers_back_to_front": "one recalled earlier shot per frame under scan lines and ghosting",
+   "key_objects": [
+    "REWIND label",
+    "earlier sets"
+   ],
+   "palette": "desaturated versions of earlier palettes",
+   "lighting": "dimmed VHS look",
+   "foreground": "varies",
+   "character_placement": "varies by recalled shot",
+   "camera_treatment": "static, one frame per recalled shot"
+  }
+ ],
+ "summary": [
+  "The camera almost never locks off: 50 of 63 shots carry a measured move and 22 contain punch-ins; every 'static' shot is 0.1-0.5 s. Big in-shot zooms replace cuts: shot 20 (z2.08, shower to SPLASH CU), shot 23 (z1.77, bed MS to sleeping face), shot 31 (z2.29, house push).",
+  "Angles stay eye level or mildly high on the bed set. POV appears only through a device, with orange block hands at the bottom corners (shots 2, 21, 34, 35, 38, 54, 55). There are no OTS, no low-angle and no true dutch shots; the rotate moves are small rolls.",
+  "Each day gets a new flat, front-on set of 3-4 layers with a patterned foreground band in the bottom 20-30%: blanket, orange or blue gingham tablecloth, pink shower curtain, red runner carpet. The bedroom is the hub (shots 0-8, 23-25, 44-52) and time of day is a palette swap at identical framing (shot 3 evening to shot 4 night).",
+  "Characters act through face swaps and symbols, not body: rigid block limbs, front-facing poses (mom crab-walks sideways while facing camera, shot 27), tongue grin, star eyes (11, 19), eye bags from Day 4 on (24, 37, 40), side-eye relapse (50).",
+  "Graphics carry the information beats: the DAY card write-on with ring pulse opens every day (12, 15, 20, 23, 27). Rising counters prove escalation: streak 72 to 88 and 99 to 100 (9, 10), PLAYTIME 73 to 96 h (24, 25), comments count rising (48), and the 1% battery alarm (36).",
+  "Comic words land on the stressed word: SPLAT! (14), DING! (19), SPLASH! (20), CLUNK! (30). Cutaway inserts carry the jokes: spaghetti fork (13), microwave door as game screen (18), reacting rubber duck (22), personified sleeping servers (42, 43).",
+  "VFX are light and readable: sparkles, tap rings, confetti, glow, small steam puffs. There are no flash frames and almost no shake; only the SPLAT (14) and the snoring servers (43) carry shake. Transitions are speed-line whips (2, 15), a modal dissolve (38) and a VHS rewind of 1-frame flips (56-61) that lands on the exact opening frame (62)."
+ ]
+}

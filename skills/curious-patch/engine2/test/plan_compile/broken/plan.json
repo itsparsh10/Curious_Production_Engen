@@ -1,0 +1,301 @@
+{
+ "schema": "cp-plan/11",
+ "episode": {
+  "id": "plan_compile_fixture",
+  "title": "Three Minutes",
+  "format": "short",
+  "profile": "profiles/SHORT.md",
+  "target_s": 12,
+  "look": "C",
+  "script_revision": "1a273cb0fea891a14935e4f7a7c5ef01877a7fa31793e2bb4f5ff3cc044a54f2",
+  "voice": {
+   "mode": "kokoro"
+  }
+ },
+ "premise": "Pip tries to steal one cookie in the three minutes before dinner.",
+ "objective": "Pip wants the cookie without Dad seeing.",
+ "stakes": "Caught means no dessert.",
+ "concept": {
+  "selected": "a heist told with the wall clock",
+  "reasons": "the clock is a real kitchen object, so the deadline reads without a caption",
+  "alternatives": [
+   {
+    "name": "chase",
+    "summary": "Dad chases Pip",
+    "why_not": "the story is about stealth, not speed"
+   }
+  ],
+  "visual_brief": {
+   "theme": "kitchen heist",
+   "shape_language": "round cookie jar vs square cast",
+   "color_progression": "warm -> cool suspense -> warm",
+   "motifs": [
+    "the wall clock"
+   ],
+   "camera_approach": "low and close while sneaking",
+   "lighting_progression": "afternoon throughout",
+   "final_impression": "caught, but proud"
+  },
+  "recurring_motifs": [
+   "Patch Lane kitchen geography"
+  ]
+ },
+ "rules": [
+  {
+   "rule": "dinner in three minutes",
+   "established_in": "S1",
+   "shown_by": "Dad taps his watch, insert on the wall clock"
+  }
+ ],
+ "characters": {
+  "pip": {
+   "objective": "one cookie",
+   "arc": "confident -> caught"
+  },
+  "dad": {
+   "objective": "dinner on time",
+   "arc": "relaxed -> amused"
+  }
+ },
+ "script": [
+  {
+   "line": 0,
+   "emotion": "scheme"
+  },
+  {
+   "line": 1,
+   "emotion": "proud",
+   "action": "checks his watch"
+  },
+  {
+   "line": 2,
+   "emotion": "overconfident"
+  }
+ ],
+ "props": [
+  {
+   "id": "jar",
+   "draw": "ASSET.cookieJar",
+   "owner": "counter",
+   "meaning": "the goal"
+  }
+ ],
+ "assets": [
+  {
+   "id": "cookieJar",
+   "kind": "prop",
+   "purpose": "the goal object",
+   "file": "assets/cookieJar.js",
+   "status": "planned"
+  }
+ ],
+ "environments": [
+  {
+   "id": "kitchen",
+   "set": "kitchen",
+   "geography": "counter right, door left, clock on the back wall",
+   "states": [
+    "NORMAL"
+   ]
+  }
+ ],
+ "requirements": [
+  {
+   "id": "R1",
+   "event": "Pip sneaks to the counter",
+   "importance": "major",
+   "scene": "S1",
+   "resolution": "existing",
+   "uses": [
+    "char.walk",
+    "env.home_sets"
+   ]
+  },
+  {
+   "id": "R2",
+   "event": "Dad checks his watch",
+   "importance": "major",
+   "scene": "S1",
+   "resolution": "existing",
+   "uses": [
+    "char.dad_glasses_watch"
+   ]
+  },
+  {
+   "id": "R3",
+   "event": "the cookie jar",
+   "importance": "major",
+   "scene": "S1",
+   "resolution": "episode_asset",
+   "uses": [
+    "prop.custom"
+   ],
+   "asset": "cookieJar",
+   "deliverable": "assets/cookieJar.js, pasted into shots.js ASSETS"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "S1",
+   "name": "The deadline",
+   "dur": 5.0,
+   "location": "kitchen",
+   "cast": {
+    "pip": {
+     "at": "spot:left"
+    },
+    "dad": {
+     "at": "spot:stove",
+     "flip": true
+    }
+   },
+   "characters": {
+    "pip": {
+     "wants": "the cookie"
+    },
+    "dad": {
+     "wants": "dinner on time"
+    }
+   },
+   "beats": [
+    {
+     "id": "S1.B1",
+     "t": 0,
+     "what": "Pip eyes the jar",
+     "line": 0,
+     "faces": {
+      "pip": "ecstatic",
+      "dad": "happy"
+     },
+     "look": {
+      "pip": "spot:sink",
+      "dad": "pip"
+     },
+     "camera": {
+      "intent": "emotion",
+      "on": [
+       "pip"
+      ],
+      "lead": 1,
+      "why": "his plan is on his face"
+     }
+    },
+    {
+     "id": "S1.B2",
+     "t": 1.8,
+     "what": "Dad checks his watch",
+     "line": 1,
+     "do": [
+      {
+       "actor": "dad",
+       "clip": "moonwalk"
+      }
+     ],
+     "faces": {
+      "dad": "grin"
+     },
+     "camera": {
+      "intent": "dialogue",
+      "on": [
+       "dad"
+      ],
+      "why": "the deadline"
+     }
+    },
+    {
+     "id": "S1.B3",
+     "t": 3.6,
+     "what": "Pip sneaks toward the sink",
+     "line": 2,
+     "do": [
+      {
+       "actor": "pip",
+       "clip": "walk",
+       "to": "spot:sink",
+       "style": "sneak"
+      }
+     ],
+     "faces": {
+      "pip": "mischief"
+     },
+     "camera": {
+      "intent": "action",
+      "on": [
+       "pip",
+       "dad"
+      ],
+      "why": "we see the gap close"
+     },
+     "sound": [
+      [
+       0.1,
+       "whoosh",
+       0.3
+      ]
+     ]
+    }
+   ],
+   "continuity": {
+    "pip": "kitchen"
+   },
+   "cause": "dinner",
+   "consequence": "the clock runs"
+  },
+  {
+   "id": "S2",
+   "name": "The sneak",
+   "dur": 3.0,
+   "location": "kitchen",
+   "cast": {
+    "pip": {
+     "at": "spot:garage"
+    }
+   },
+   "characters": {
+    "pip": {
+     "wants": "the cookie"
+    }
+   },
+   "beats": [
+    {
+     "id": "S2.B1",
+     "t": 0,
+     "what": "Pip reaches up",
+     "do": [
+      {
+       "actor": "pip",
+       "clip": "pointAt",
+       "target": [
+        700,
+        1200
+       ]
+      }
+     ],
+     "faces": {
+      "pip": "grin"
+     },
+     "camera": {
+      "intent": "comedy",
+      "on": [
+       "pip"
+      ],
+      "why": "the payoff gesture"
+     }
+    },
+    {
+     "id": "S2.B2",
+     "t": 1.5,
+     "what": "a free-text beat nobody structured yet"
+    }
+   ],
+   "continuity": {
+    "pip": "kitchen"
+   },
+   "cause": "the deadline",
+   "consequence": "reach"
+  }
+ ],
+ "verification": [
+  "the wall clock is readable in the insert"
+ ]
+}

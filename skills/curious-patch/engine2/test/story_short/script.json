@@ -1,0 +1,13 @@
+[
+ {"who": "mina", "text": "Hey, Pip. What if the floor was lava?"},
+ {"who": "pip", "text": "It's just a floor, Mina."},
+ {"who": "mina", "text": "The floor is LAVA!"},
+ {"who": "pip", "text": "Whoa! It's actually lava!"},
+ {"who": "mina", "text": "Only the golden sock can touch it."},
+ {"who": "pip", "text": "Golden sock... on!"},
+ {"who": "pip", "text": "Hot, hot, hot!"},
+ {"who": "pip", "text": "Checkpoint!"},
+ {"who": "mom", "text": "Pip. Why are you wearing one gold sock?"},
+ {"who": "pip", "text": "...Science?"},
+ {"who": "mina", "text": "The floor is lava."}
+]

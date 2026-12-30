@@ -1,0 +1,2408 @@
+{
+ "short": "S7",
+ "shots": [
+  {
+   "i": 0,
+   "t0": 0.0,
+   "dur": 0.333,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "mom",
+   "action": "slides in from right edge, smiling",
+   "hero_object": "ring light",
+   "place": "mom_filming_corner",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "lavender",
+     "pink",
+     "brown"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "mom slides in from the right, 'What if' caption pops",
+   "graphic": [
+    "ui_panel"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "hook",
+   "note": "REC viewfinder frames the hook as mom's own footage from frame one"
+  },
+  {
+   "i": 1,
+   "t0": 0.333,
+   "dur": 1.4,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "mom",
+   "action": "jumps arms up, then rushes the lens",
+   "hero_object": "mom's face",
+   "place": "mom_filming_corner",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "lavender",
+     "purple",
+     "green"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "ta-da jump into burst, then 2.5x rush to her face",
+   "graphic": [
+    "ui_panel"
+   ],
+   "vfx": [
+    "sparkles",
+    "rings",
+    "speed_lines",
+    "shake"
+   ],
+   "purpose": "hook",
+   "note": "Jump burst plus 2.5x rush push and roll sell influencer energy"
+  },
+  {
+   "i": 2,
+   "t0": 1.733,
+   "dur": 1.067,
+   "template": "wide_establish",
+   "angle": "high",
+   "subject": "mom's avatar",
+   "action": "stands on platform, waves",
+   "hero_object": "LAVA OBBY sign",
+   "place": "lava_obby",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "game_world",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": "grey stone platform",
+    "palette": [
+     "orange",
+     "blue",
+     "grey"
+    ]
+   },
+   "character_scale": "small",
+   "change": "SUBSCRIBE pill pops beside facecam, caption swaps",
+   "graphic": [
+    "ui_panel",
+    "nameplate"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "premise",
+   "note": "Facecam, nameplate and SUBSCRIBE pill say 'her stream' instantly"
+  },
+  {
+   "i": 3,
+   "t0": 2.8,
+   "dur": 1.333,
+   "template": "face_cu",
+   "angle": "eye",
+   "subject": "mom (facecam)",
+   "action": "waves both hands, laughing",
+   "hero_object": "facecam frame",
+   "place": "lava_obby",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "pink",
+     "orange",
+     "lavender"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "hearts pop around facecam, caption Hiii to Mom Squad",
+   "graphic": [
+    "ui_panel",
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "sparkles"
+   ],
+   "purpose": "setup",
+   "note": "Push into the facecam; lip-synced 'Hiii, Mom Squad!' parodies YouTubers"
+  },
+  {
+   "i": 4,
+   "t0": 4.133,
+   "dur": 0.333,
+   "template": "wide_establish",
+   "angle": "high",
+   "subject": "mom's avatar",
+   "action": "stands facing the course, back to camera",
+   "hero_object": "checkpoint flag",
+   "place": "lava_obby",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": "grey stone platform",
+    "palette": [
+     "orange",
+     "grey",
+     "blue"
+    ]
+   },
+   "character_scale": "small",
+   "change": "checkpoint flag pops in beside the platform",
+   "graphic": [
+    "ui_panel",
+    "nameplate"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "setup",
+   "note": "Back view toward the course shows the challenge before the attempt"
+  },
+  {
+   "i": 5,
+   "t0": 4.467,
+   "dur": 0.467,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "mom's avatar",
+   "action": "gulps nervously at platform edge",
+   "hero_object": "sweat drop",
+   "place": "lava_obby",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "stone platform edge",
+    "palette": [
+     "blue",
+     "orange",
+     "purple"
+    ]
+   },
+   "character_scale": "small",
+   "change": "GULP! and a big sweat drop pop in",
+   "graphic": [
+    "comic_word",
+    "emotion_symbol",
+    "nameplate",
+    "ui_panel"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "setup",
+   "note": "GULP! plus giant sweat drop telegraphs the coming fail"
+  },
+  {
+   "i": 6,
+   "t0": 4.933,
+   "dur": 0.367,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "mom's avatar",
+   "action": "trembles with scared eyes",
+   "hero_object": "sweat drop",
+   "place": "lava_obby",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": "stone platform",
+    "palette": [
+     "blue",
+     "purple",
+     "grey"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "punch-in on scared face, pose holds",
+   "graphic": [
+    "emotion_symbol",
+    "nameplate",
+    "ui_panel"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "setup",
+   "note": "Punch on the fear face holds the beat before the jump"
+  },
+  {
+   "i": 7,
+   "t0": 5.3,
+   "dur": 0.467,
+   "template": "high_overview",
+   "angle": "high",
+   "subject": "obby course",
+   "action": "none",
+   "hero_object": "stream title ribbon",
+   "place": "lava_obby",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "stone slab",
+    "palette": [
+     "orange",
+     "blue",
+     "yellow"
+    ]
+   },
+   "character_scale": "tiny",
+   "change": "pink 'Mommy tries an OBBY!' ribbon slides in at top",
+   "graphic": [
+    "ui_panel"
+   ],
+   "vfx": [
+    "motion_blur"
+   ],
+   "purpose": "setup",
+   "note": "Whip lands on a course overview; title ribbon parodies stream intros"
+  },
+  {
+   "i": 8,
+   "t0": 5.767,
+   "dur": 0.367,
+   "template": "wide_establish",
+   "angle": "eye",
+   "subject": "mom's avatar",
+   "action": "raises arms, readies jump",
+   "hero_object": "next platform",
+   "place": "lava_obby",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "stone platform",
+    "palette": [
+     "orange",
+     "blue",
+     "grey"
+    ]
+   },
+   "character_scale": "small",
+   "change": "avatar lifts arms to jump",
+   "graphic": [
+    "ui_panel",
+    "nameplate"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "setup",
+   "note": "Short wide resets geography right before the fall"
+  },
+  {
+   "i": 9,
+   "t0": 6.133,
+   "dur": 1.267,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "mom's avatar",
+   "action": "flails, falls, breaks into blocks in lava",
+   "hero_object": "x1 FAILS counter",
+   "place": "lava_obby",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "orange",
+     "blue",
+     "red"
+    ]
+   },
+   "character_scale": "small",
+   "change": "jump, fall, body blocks splash, x1 FAILS appears",
+   "graphic": [
+    "counter",
+    "ui_panel",
+    "nameplate"
+   ],
+   "vfx": [
+    "speed_lines",
+    "fire"
+   ],
+   "purpose": "joke",
+   "note": "Block break-apart and flame splash keep the fail cartoony"
+  },
+  {
+   "i": 10,
+   "t0": 7.4,
+   "dur": 0.367,
+   "template": "montage_grid",
+   "angle": "eye",
+   "subject": "mom's avatar fails",
+   "action": "falls repeatedly in each cell",
+   "hero_object": "xN FAILS counter",
+   "place": "abstract",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "solid_gradient",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": "filmstrip bar",
+    "palette": [
+     "purple",
+     "orange",
+     "red"
+    ]
+   },
+   "character_scale": "tiny",
+   "change": "counter climbs x2 to x26 as 2x2 cells refill",
+   "graphic": [
+    "counter"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "escalation",
+   "note": "Fail grid plus rolling counter turns one joke into forty"
+  },
+  {
+   "i": 11,
+   "t0": 7.767,
+   "dur": 0.733,
+   "template": "montage_grid",
+   "angle": "eye",
+   "subject": "mom's avatar fails",
+   "action": "falls repeatedly in each cell",
+   "hero_object": "x40 FAILS counter",
+   "place": "abstract",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "solid_gradient",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": "filmstrip bar",
+    "palette": [
+     "purple",
+     "orange",
+     "gold"
+    ]
+   },
+   "character_scale": "tiny",
+   "change": "grid grows to 3x4, gold ring bursts around x40",
+   "graphic": [
+    "counter"
+   ],
+   "vfx": [
+    "rings"
+   ],
+   "purpose": "escalation",
+   "note": "Ring burst on x40 lands the number on 'Forty times'"
+  },
+  {
+   "i": 12,
+   "t0": 8.5,
+   "dur": 0.733,
+   "template": "showcase",
+   "angle": "eye",
+   "subject": "mom's fail video card",
+   "action": "none",
+   "hero_object": "views counter pill",
+   "place": "abstract",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "abstract_burst",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "magenta",
+     "purple",
+     "white"
+    ]
+   },
+   "character_scale": "tiny",
+   "change": "views digits roll from 243k toward 925k",
+   "graphic": [
+    "counter",
+    "ui_panel"
+   ],
+   "vfx": [
+    "sunburst",
+    "motion_blur"
+   ],
+   "purpose": "escalation",
+   "note": "Slot-machine roll on the views pill builds to the million"
+  },
+  {
+   "i": 13,
+   "t0": 9.233,
+   "dur": 0.467,
+   "template": "showcase",
+   "angle": "eye",
+   "subject": "mom's fail video card",
+   "action": "none",
+   "hero_object": "1,000,000 views pill",
+   "place": "abstract",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "abstract_burst",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "magenta",
+     "gold",
+     "purple"
+    ]
+   },
+   "character_scale": "tiny",
+   "change": "pill turns gold at 1,000,000 inside a ring burst",
+   "graphic": [
+    "counter",
+    "ui_panel"
+   ],
+   "vfx": [
+    "rings",
+    "sparkles",
+    "sunburst"
+   ],
+   "purpose": "payoff",
+   "note": "Gold pill and ring pay off the cold-open mini-story"
+  },
+  {
+   "i": 14,
+   "t0": 9.7,
+   "dur": 1.333,
+   "template": "title_card",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "eats cereal, deadpan",
+   "hero_object": "DAY 1 card",
+   "place": "kitchen",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": "breakfast table",
+    "palette": [
+     "cream",
+     "green",
+     "red"
+    ]
+   },
+   "character_scale": "small",
+   "change": "DAY 1 writes on, clears, push in on kid",
+   "graphic": [
+    "day_card",
+    "ui_panel"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "setup",
+   "note": "DAY card inside the REC viewfinder: mom is filming breakfast"
+  },
+  {
+   "i": 15,
+   "t0": 11.033,
+   "dur": 0.267,
+   "template": "insert_object",
+   "angle": "top_down",
+   "subject": "homework",
+   "action": "none",
+   "hero_object": "math homework sheet",
+   "place": "kitchen",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 1,
+    "foreground_object": "pencil",
+    "palette": [
+     "cream",
+     "tan",
+     "pink"
+    ]
+   },
+   "character_scale": "none",
+   "change": "almost none, slight push",
+   "graphic": [
+    "ui_panel"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "escalation",
+   "note": "0.25 s viewfinder insert shows she films literally everything"
+  },
+  {
+   "i": 16,
+   "t0": 11.3,
+   "dur": 0.233,
+   "template": "insert_object",
+   "angle": "top_down",
+   "subject": "cereal bowl",
+   "action": "none",
+   "hero_object": "CHOCO BLOX cereal bowl",
+   "place": "kitchen",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": "CHOCO BLOX box",
+    "palette": [
+     "pink",
+     "brown",
+     "blue"
+    ]
+   },
+   "character_scale": "none",
+   "change": "slide wipe brings the bowl in over homework",
+   "graphic": [
+    "ui_panel"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "escalation",
+   "note": "Second rapid insert keeps the 'everything' list rhythm"
+  },
+  {
+   "i": 17,
+   "t0": 11.533,
+   "dur": 0.267,
+   "template": "face_cu",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "chews cereal, half-lidded glare",
+   "hero_object": "cereal bowl",
+   "place": "kitchen",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "cereal bowl",
+    "palette": [
+     "orange",
+     "cream",
+     "blue"
+    ]
+   },
+   "character_scale": "large",
+   "change": "wipe resolves to kid's unimpressed face",
+   "graphic": [
+    "ui_panel"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "joke",
+   "note": "Deadpan stare into her lens is the third, funniest 'everything'"
+  },
+  {
+   "i": 18,
+   "t0": 11.8,
+   "dur": 3.033,
+   "template": "full_body",
+   "angle": "dutch",
+   "subject": "hero kid",
+   "action": "sweats in dino PJs, yells, lunges at mom's phone",
+   "hero_object": "mom's phone",
+   "place": "living_room",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": "mom's phone",
+    "palette": [
+     "green",
+     "red",
+     "teal"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "PJ reveal, rolled MOM! yell, pull out to lunge",
+   "graphic": [
+    "emotion_symbol",
+    "ui_panel"
+   ],
+   "vfx": [
+    "shake"
+   ],
+   "purpose": "joke",
+   "note": "One 3 s shot covers reveal, outburst and chase with a 10 degree roll"
+  },
+  {
+   "i": 19,
+   "t0": 14.833,
+   "dur": 0.7,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "mom",
+   "action": "giggles while typing at keyboard",
+   "hero_object": "keyboard",
+   "place": "mom_desk",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "desk front with heart logo",
+    "palette": [
+     "pink",
+     "lavender",
+     "purple"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "almost none, HEE HEE laugh holds",
+   "graphic": [
+    "comic_word"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "reaction",
+   "note": "Giggling mom in bunny chair shows she enjoys his embarrassment"
+  },
+  {
+   "i": 20,
+   "t0": 15.533,
+   "dur": 2.0,
+   "template": "screen_ui",
+   "angle": "eye",
+   "subject": "mom's channel page",
+   "action": "none",
+   "hero_object": "kid-face thumbnails",
+   "place": "youtube_ui",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "ui_screen",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "black",
+     "pink",
+     "red"
+    ]
+   },
+   "character_scale": "none",
+   "change": "DAY 2 over desk, pan to channel page filling",
+   "graphic": [
+    "day_card",
+    "ui_panel"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "escalation",
+   "note": "Upload, PUBLISHED, then thumbnails pop in one by one"
+  },
+  {
+   "i": 21,
+   "t0": 17.533,
+   "dur": 0.1,
+   "template": "screen_ui",
+   "angle": "eye",
+   "subject": "mom's channel page",
+   "action": "none",
+   "hero_object": "kid-face thumbnails",
+   "place": "youtube_ui",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "ui_screen",
+    "detail": "med",
+    "depth_layers": 1,
+    "foreground_object": null,
+    "palette": [
+     "black",
+     "pink",
+     "orange"
+    ]
+   },
+   "character_scale": "none",
+   "change": "almost none, 0.1 s hold",
+   "graphic": [
+    "ui_panel"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "escalation",
+   "note": "Every thumbnail is the kid's shocked face, readable at a glance"
+  },
+  {
+   "i": 22,
+   "t0": 17.633,
+   "dur": 0.5,
+   "template": "screen_ui",
+   "angle": "eye",
+   "subject": "mom's channel page",
+   "action": "none",
+   "hero_object": "MY SON LOST TO A NOOB thumbnail",
+   "place": "youtube_ui",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "ui_screen",
+    "detail": "med",
+    "depth_layers": 1,
+    "foreground_object": null,
+    "palette": [
+     "black",
+     "pink",
+     "red"
+    ]
+   },
+   "character_scale": "none",
+   "change": "1.87x punch into the top-left thumbnail",
+   "graphic": [
+    "ui_panel"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "escalation",
+   "note": "Punch picks the thumbnail the next shot reads aloud"
+  },
+  {
+   "i": 23,
+   "t0": 18.133,
+   "dur": 1.1,
+   "template": "showcase",
+   "angle": "eye",
+   "subject": "clickbait thumbnail",
+   "action": "none",
+   "hero_object": "MY SON LOST TO A NOOB thumbnail",
+   "place": "abstract",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "abstract_burst",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "red",
+     "orange",
+     "yellow"
+    ]
+   },
+   "character_scale": "tiny",
+   "change": "title text writes on word by word",
+   "graphic": [
+    "ui_panel"
+   ],
+   "vfx": [
+    "sunburst"
+   ],
+   "purpose": "joke",
+   "note": "Clickbait title types on in sync with the quoted VO"
+  },
+  {
+   "i": 24,
+   "t0": 19.233,
+   "dur": 0.367,
+   "template": "face_cu",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "screams in shock",
+   "hero_object": "sweat drop",
+   "place": "living_room",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "orange",
+     "teal",
+     "cream"
+    ]
+   },
+   "character_scale": "large",
+   "change": "sweat drop pops on his forehead",
+   "graphic": [
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "reaction",
+   "note": "Cut from thumbnail to the real scream face mirrors it"
+  },
+  {
+   "i": 25,
+   "t0": 19.6,
+   "dur": 2.433,
+   "template": "two_shot",
+   "angle": "eye",
+   "subject": "mom and hero kid",
+   "action": "mom lifts play-button plaque, cries happy tears",
+   "hero_object": "YouTube play-button plaque",
+   "place": "porch",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "outdoor",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": "FRAGILE parcel",
+    "palette": [
+     "light blue",
+     "red",
+     "purple"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "DAY 3, subs roll to 10,000,000, kid appears behind",
+   "graphic": [
+    "day_card",
+    "counter",
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "sunburst",
+    "sparkles"
+   ],
+   "purpose": "escalation",
+   "note": "Plaque unboxing turns a sub count into a physical trophy"
+  },
+  {
+   "i": 26,
+   "t0": 22.033,
+   "dur": 0.467,
+   "template": "ms",
+   "angle": "low",
+   "subject": "hero kid",
+   "action": "pushes shopping cart toward camera",
+   "hero_object": "shopping cart",
+   "place": "supermarket",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "shopping cart",
+    "palette": [
+     "white",
+     "blue",
+     "red"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "shoppers appear in the aisle behind him",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "setup",
+   "note": "One-point aisle aims every shelf line at the kid"
+  },
+  {
+   "i": 27,
+   "t0": 22.5,
+   "dur": 0.467,
+   "template": "two_shot",
+   "angle": "eye",
+   "subject": "strangers",
+   "action": "hold phones up, star-eyed",
+   "hero_object": "fans' phones",
+   "place": "supermarket",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "white",
+     "purple",
+     "yellow"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "almost none, sparkles twinkle",
+   "graphic": [
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "sparkles"
+   ],
+   "purpose": "escalation",
+   "note": "Star-eyed fans filming him make the fame contagious"
+  },
+  {
+   "i": 28,
+   "t0": 22.967,
+   "dur": 1.0,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "hero kid and fans",
+   "action": "freezes wide-eyed as crowd closes in",
+   "hero_object": "THUMBNAIL KID! speech bubbles",
+   "place": "supermarket",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "shopping cart",
+    "palette": [
+     "white",
+     "red",
+     "blue"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "push in, crowd fills aisle, bubbles pile up",
+   "graphic": [
+    "speech_bubble"
+   ],
+   "vfx": [
+    "shake"
+   ],
+   "purpose": "joke",
+   "note": "Speech bubbles pile up as the push traps him in the crowd"
+  },
+  {
+   "i": 29,
+   "t0": 23.967,
+   "dur": 0.8,
+   "template": "title_card",
+   "angle": "eye",
+   "subject": "mom",
+   "action": "cheers at desk, star eyes",
+   "hero_object": "DAY 4 card",
+   "place": "mom_desk",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": "desk with pink drawers",
+    "palette": [
+     "lavender",
+     "purple",
+     "pink"
+    ]
+   },
+   "character_scale": "small",
+   "change": "giant 4 lands, settles into DAY 4 with underline",
+   "graphic": [
+    "day_card",
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "escalation",
+   "note": "Oversized numeral overshoot makes each day feel like a level-up"
+  },
+  {
+   "i": 30,
+   "t0": 24.767,
+   "dur": 2.733,
+   "template": "screen_ui",
+   "angle": "eye",
+   "subject": "Roblox Studio editor",
+   "action": "giant pencil places obby props",
+   "hero_object": "giant pencil",
+   "place": "roblox_studio",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "ui_screen",
+    "detail": "high",
+    "depth_layers": 2,
+    "foreground_object": "giant pencil",
+    "palette": [
+     "navy",
+     "white",
+     "pink"
+    ]
+   },
+   "character_scale": "none",
+   "change": "build, name typed, pan to Discover page tile",
+   "graphic": [
+    "ui_panel"
+   ],
+   "vfx": [
+    "shake"
+   ],
+   "purpose": "escalation",
+   "note": "Studio pastiche shows the game made and published in 3 s"
+  },
+  {
+   "i": 31,
+   "t0": 27.5,
+   "dur": 2.367,
+   "template": "montage_grid",
+   "angle": "eye",
+   "subject": "kids cleaning rooms",
+   "action": "fold clothes and tidy happily",
+   "hero_object": "playing counter",
+   "place": "abstract",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "abstract_burst",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "purple",
+     "pink",
+     "green"
+    ]
+   },
+   "character_scale": "tiny",
+   "change": "grid fills to 2x2, playing count climbs to 9.7M",
+   "graphic": [
+    "counter"
+   ],
+   "vfx": [
+    "sparkles"
+   ],
+   "purpose": "escalation",
+   "note": "Climbing 'playing' count proves the game went viral"
+  },
+  {
+   "i": 32,
+   "t0": 29.867,
+   "dur": 0.8,
+   "template": "wide_establish",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "sits sulking in his messy room",
+   "hero_object": "pile of socks and toys",
+   "place": "kid_messy_room",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": "socks and basketball",
+    "palette": [
+     "grey",
+     "blue",
+     "red"
+    ]
+   },
+   "character_scale": "small",
+   "change": "push and pan toward the kid, CHIRP pops",
+   "graphic": [
+    "comic_word"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "joke",
+   "note": "Cricket CHIRP over untouched mess lands 'Except you'"
+  },
+  {
+   "i": 33,
+   "t0": 30.667,
+   "dur": 2.733,
+   "template": "screen_ui",
+   "angle": "eye",
+   "subject": "mom's shout-out card",
+   "action": "stylus taps SUBSCRIBE, mom cheers",
+   "hero_object": "SUBSCRIBE button",
+   "place": "youtube_ui",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "solid_gradient",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": "teal stylus",
+    "palette": [
+     "pink",
+     "purple",
+     "white"
+    ]
+   },
+   "character_scale": "small",
+   "change": "stylus taps subscribe, SHOUT-OUT tag, message types",
+   "graphic": [
+    "ui_panel",
+    "label_tag",
+    "chat",
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "rings"
+   ],
+   "purpose": "cta",
+   "note": "Mid CTA rewards subscribing with a premise joke: mom's shout-out"
+  },
+  {
+   "i": 34,
+   "t0": 33.4,
+   "dur": 1.0,
+   "template": "title_card",
+   "angle": "eye",
+   "subject": "streaming room",
+   "action": "none",
+   "hero_object": "DAY 5 card",
+   "place": "streaming_room",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "streaming desk",
+    "palette": [
+     "purple",
+     "pink",
+     "gold"
+    ]
+   },
+   "character_scale": "tiny",
+   "change": "DAY 5 writes on over the wide streaming room",
+   "graphic": [
+    "day_card"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "escalation",
+   "note": "Wide night set with neon and ON AIR raises the stakes"
+  },
+  {
+   "i": 35,
+   "t0": 34.4,
+   "dur": 2.4,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "mom",
+   "action": "streams live with star eyes",
+   "hero_object": "LIVE 100,000,000 watching counter",
+   "place": "streaming_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "phone on tripod",
+    "palette": [
+     "purple",
+     "pink",
+     "red"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "watch count rolls up, pull out through the phone",
+   "graphic": [
+    "counter",
+    "chat",
+    "ui_panel",
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "escalation",
+   "note": "Pull-out through the phone reveals the room and the kid's corner"
+  },
+  {
+   "i": 36,
+   "t0": 36.8,
+   "dur": 0.8,
+   "template": "face_cu",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "cries on blue bean bag",
+   "hero_object": "tears",
+   "place": "streaming_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "blurred",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "navy",
+     "blue",
+     "grey"
+    ]
+   },
+   "character_scale": "large",
+   "change": "almost none, tears well up",
+   "graphic": [
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "reaction",
+   "note": "Dark, cool, blurred corner isolates him from mom's neon"
+  },
+  {
+   "i": 37,
+   "t0": 37.6,
+   "dur": 2.367,
+   "template": "ots",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "holds tablet playing an obby",
+   "hero_object": "tablet",
+   "place": "streaming_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "blurred",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "back of kid's head",
+    "palette": [
+     "navy",
+     "purple",
+     "orange"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "rack focus from tablet to mom and thumbnail",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "reaction",
+   "note": "Focus pull links his game skill to the thumbnail that defines him"
+  },
+  {
+   "i": 38,
+   "t0": 39.967,
+   "dur": 0.8,
+   "template": "face_cu",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "cries, tears stream",
+   "hero_object": "tears",
+   "place": "streaming_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "blurred",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "navy",
+     "blue",
+     "red"
+    ]
+   },
+   "character_scale": "large",
+   "change": "tear streak runs down his cheek",
+   "graphic": [
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "reaction",
+   "note": "One of the only true CUs carries the emotional low"
+  },
+  {
+   "i": 39,
+   "t0": 40.767,
+   "dur": 1.033,
+   "template": "mcu",
+   "angle": "eye",
+   "subject": "mom",
+   "action": "smile fades to tears, raises phone",
+   "hero_object": "mom's phone",
+   "place": "streaming_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": "desk",
+    "palette": [
+     "lavender",
+     "pink",
+     "purple"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "laugh turns teary, whip pan smears right",
+   "graphic": [
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "motion_blur"
+   ],
+   "purpose": "reveal",
+   "note": "Face change plus whip pan stand in for 'turns the camera'"
+  },
+  {
+   "i": 40,
+   "t0": 41.8,
+   "dur": 2.267,
+   "template": "two_shot",
+   "angle": "eye",
+   "subject": "mom and hero kid",
+   "action": "mom leans in behind the stunned kid",
+   "hero_object": "live stream facecam",
+   "place": "streaming_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "blue bean bag",
+    "palette": [
+     "navy",
+     "purple",
+     "red"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "facecam zooms through into live two-shot",
+   "graphic": [
+    "counter",
+    "chat",
+    "ui_panel",
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "reveal",
+   "note": "Zoom through the facecam flips who is on stream: now the kid"
+  },
+  {
+   "i": 41,
+   "t0": 44.067,
+   "dur": 1.1,
+   "template": "two_shot",
+   "angle": "eye",
+   "subject": "mom and hero kid",
+   "action": "mom sweeps arm up presenting kid",
+   "hero_object": null,
+   "place": "streaming_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "blue bean bag",
+    "palette": [
+     "navy",
+     "purple",
+     "red"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "mom's arm sweeps up with sparkles",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "sparkles"
+   ],
+   "purpose": "reveal",
+   "note": "Mom presents him like a product: 'THIS is the real pro'"
+  },
+  {
+   "i": 42,
+   "t0": 45.167,
+   "dur": 1.9,
+   "template": "two_shot",
+   "angle": "eye",
+   "subject": "mom and hero kid",
+   "action": "kid's blank stare melts into a grin",
+   "hero_object": "live chat",
+   "place": "streaming_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "blue bean bag",
+    "palette": [
+     "navy",
+     "purple",
+     "red"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "kid starts smiling, hearts float up",
+   "graphic": [
+    "chat",
+    "counter",
+    "ui_panel",
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "sparkles"
+   ],
+   "purpose": "payoff",
+   "note": "1.9 s static hold lets the smile land while chat asks WHO IS HE"
+  },
+  {
+   "i": 43,
+   "t0": 47.067,
+   "dur": 0.567,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "kid's avatar",
+   "action": "hops across lava jump pads",
+   "hero_object": "pink jump pad",
+   "place": "lava_obby",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "game_world",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": "jump pad",
+    "palette": [
+     "orange",
+     "red",
+     "blue"
+    ]
+   },
+   "character_scale": "small",
+   "change": "avatar lands, ring pulses on pad",
+   "graphic": [
+    "chat",
+    "counter",
+    "ui_panel",
+    "nameplate"
+   ],
+   "vfx": [
+    "rings"
+   ],
+   "purpose": "payoff",
+   "note": "Same lava obby mom failed, now beaten live by the kid"
+  },
+  {
+   "i": 44,
+   "t0": 47.633,
+   "dur": 0.3,
+   "template": "low_angle",
+   "angle": "low",
+   "subject": "kid's avatar",
+   "action": "wall-hops up a tall pillar",
+   "hero_object": "WALL HOP pillar",
+   "place": "lava_obby",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "blue",
+     "purple",
+     "yellow"
+    ]
+   },
+   "character_scale": "small",
+   "change": "avatar climbs pillar, sparkle at foothold",
+   "graphic": [
+    "chat",
+    "counter",
+    "ui_panel",
+    "nameplate"
+   ],
+   "vfx": [
+    "speed_lines",
+    "sparkles"
+   ],
+   "purpose": "payoff",
+   "note": "Low angle up the pillar makes the hardest obby feel tall"
+  },
+  {
+   "i": 45,
+   "t0": 47.933,
+   "dur": 0.3,
+   "template": "full_body",
+   "angle": "high",
+   "subject": "kid's avatar",
+   "action": "leaps across spinning platforms",
+   "hero_object": "spinning platforms",
+   "place": "lava_obby",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": "purple slab",
+    "palette": [
+     "orange",
+     "teal",
+     "pink"
+    ]
+   },
+   "character_scale": "small",
+   "change": "avatar jumps between spinners",
+   "graphic": [
+    "chat",
+    "counter",
+    "ui_panel",
+    "nameplate"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "payoff",
+   "note": "0.3 s obstacle cuts turn the run into a montage"
+  },
+  {
+   "i": 46,
+   "t0": 48.233,
+   "dur": 0.367,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "kid's avatar",
+   "action": "jumps the gap between pillars",
+   "hero_object": "pillars",
+   "place": "lava_obby",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "blue",
+     "grey",
+     "orange"
+    ]
+   },
+   "character_scale": "small",
+   "change": "avatar arcs over the gap",
+   "graphic": [
+    "chat",
+    "counter",
+    "ui_panel",
+    "nameplate"
+   ],
+   "vfx": [
+    "speed_lines"
+   ],
+   "purpose": "payoff",
+   "note": "Speed-line sky keeps momentum between obstacles"
+  },
+  {
+   "i": 47,
+   "t0": 48.6,
+   "dur": 0.5,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "kid's avatar",
+   "action": "arms up at the finish",
+   "hero_object": "WIN! arch",
+   "place": "lava_obby",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": "finish platform",
+    "palette": [
+     "blue",
+     "green",
+     "red"
+    ]
+   },
+   "character_scale": "small",
+   "change": "chat floods with GOAT, avatar cheers",
+   "graphic": [
+    "chat",
+    "counter",
+    "ui_panel",
+    "nameplate"
+   ],
+   "vfx": [
+    "speed_lines"
+   ],
+   "purpose": "payoff",
+   "note": "WIN! arch under the 'LIVE.' caption closes the run"
+  },
+  {
+   "i": 48,
+   "t0": 49.1,
+   "dur": 0.4,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "kid's avatar",
+   "action": "arms up cheer",
+   "hero_object": "LAVA: 0 badge",
+   "place": "lava_obby",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": "finish platform",
+    "palette": [
+     "blue",
+     "green",
+     "red"
+    ]
+   },
+   "character_scale": "small",
+   "change": "orbit ring and sparkles spin round LAVA: 0",
+   "graphic": [
+    "chat",
+    "counter",
+    "ui_panel",
+    "nameplate"
+   ],
+   "vfx": [
+    "rings",
+    "sparkles"
+   ],
+   "purpose": "payoff",
+   "note": "LAVA: 0 answers mom's x40 fails from the cold open"
+  },
+  {
+   "i": 49,
+   "t0": 49.5,
+   "dur": 0.567,
+   "template": "two_shot",
+   "angle": "eye",
+   "subject": "mom and hero kid",
+   "action": "mom hugs kid, both beaming",
+   "hero_object": null,
+   "place": "streaming_room",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "blue bean bag",
+    "palette": [
+     "navy",
+     "purple",
+     "pink"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "almost none, hearts float above",
+   "graphic": [
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "payoff",
+   "note": "Hug in the same dark corner, now warmed by hearts"
+  },
+  {
+   "i": 50,
+   "t0": 50.067,
+   "dur": 2.233,
+   "template": "screen_ui",
+   "angle": "eye",
+   "subject": "comments panel",
+   "action": "none",
+   "hero_object": "MOM comment",
+   "place": "youtube_ui",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "ui_screen",
+    "detail": "med",
+    "depth_layers": 1,
+    "foreground_object": null,
+    "palette": [
+     "white",
+     "pink",
+     "purple"
+    ]
+   },
+   "character_scale": "none",
+   "change": "MOM typed and posted, new comments slide in",
+   "graphic": [
+    "ui_panel",
+    "chat"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "cta",
+   "note": "Comments panel demos the exact comment the CTA asks for"
+  },
+  {
+   "i": 51,
+   "t0": 52.3,
+   "dur": 0.567,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "grins, raises phone to film mom",
+   "hero_object": "kid's phone",
+   "place": "streaming_room",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "red",
+     "pink",
+     "purple"
+    ]
+   },
+   "character_scale": "large",
+   "change": "almost none, punch on 'Smile'",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "joke",
+   "note": "Kid in mom's chair spot with the phone: roles flip"
+  },
+  {
+   "i": 52,
+   "t0": 52.867,
+   "dur": 1.1,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "mom",
+   "action": "poses, grin turns to shock",
+   "hero_object": "kid's phone",
+   "place": "mom_filming_corner",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": "kid's arm holding phone",
+    "palette": [
+     "lavender",
+     "pink",
+     "purple"
+    ]
+   },
+   "character_scale": "large",
+   "change": "mom's grin turns to wide-eyed shock",
+   "graphic": [
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "joke",
+   "note": "Kid's phone in foreground mirrors the opening: now he films her"
+  },
+  {
+   "i": 53,
+   "t0": 53.967,
+   "dur": 1.433,
+   "template": "showcase",
+   "angle": "eye",
+   "subject": "mom's thumbnail",
+   "action": "none",
+   "hero_object": "MY MOM SAID BEDTIME?! thumbnail",
+   "place": "abstract",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "abstract_burst",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "cyan",
+     "white",
+     "red"
+    ]
+   },
+   "character_scale": "tiny",
+   "change": "photo slides in, becomes thumbnail, red circle draws on",
+   "graphic": [
+    "ui_panel"
+   ],
+   "vfx": [
+    "sunburst"
+   ],
+   "purpose": "joke",
+   "note": "Mom gets the kid's treatment: shock-face thumbnail, red circle"
+  },
+  {
+   "i": 54,
+   "t0": 55.4,
+   "dur": 0.967,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "mom",
+   "action": "gasps, then hides face with hand",
+   "hero_object": null,
+   "place": "mom_filming_corner",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "pink drawers",
+    "palette": [
+     "lavender",
+     "purple",
+     "yellow"
+    ]
+   },
+   "character_scale": "large",
+   "change": "shock face, then hand covers blushing face",
+   "graphic": [
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "joke",
+   "note": "Shock lines then a shy cover sell 'Not my BAD side!'"
+  },
+  {
+   "i": 55,
+   "t0": 56.367,
+   "dur": 0.633,
+   "template": "two_shot",
+   "angle": "eye",
+   "subject": "hero kid and mom",
+   "action": "kid laughs filming, mom covers face",
+   "hero_object": "kid's phone",
+   "place": "mom_filming_corner",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "orange",
+     "lavender",
+     "brown"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "almost none, punchline held",
+   "graphic": [
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "payoff",
+   "note": "Two-shot holds the role reversal before the rewind"
+  },
+  {
+   "i": 56,
+   "t0": 57.0,
+   "dur": 0.1,
+   "template": "montage_grid",
+   "angle": "eye",
+   "subject": "flashback frames",
+   "action": "none",
+   "hero_object": "REWIND label",
+   "place": "rewind_montage",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "blurred",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "grey",
+     "purple",
+     "cyan"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "flips mom's face, bedtime thumbnail, comments backwards",
+   "graphic": [
+    "label_tag",
+    "ui_panel"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "loop",
+   "note": "Single-frame VHS flips replay the film backwards under REWIND"
+  },
+  {
+   "i": 57,
+   "t0": 57.1,
+   "dur": 0.133,
+   "template": "montage_grid",
+   "angle": "eye",
+   "subject": "flashback frames",
+   "action": "none",
+   "hero_object": "REWIND label",
+   "place": "rewind_montage",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "blurred",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "grey",
+     "navy",
+     "orange"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "flips live run, crying kid, hug backwards",
+   "graphic": [
+    "label_tag",
+    "ui_panel"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "loop",
+   "note": "Payoff beats rewind first so the twist is reread in passing"
+  },
+  {
+   "i": 58,
+   "t0": 57.233,
+   "dur": 0.133,
+   "template": "montage_grid",
+   "angle": "eye",
+   "subject": "flashback frames",
+   "action": "none",
+   "hero_object": "REWIND label",
+   "place": "rewind_montage",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "blurred",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "grey",
+     "purple",
+     "pink"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "flips noob monitor, OTS tablet, live mom",
+   "graphic": [
+    "label_tag",
+    "ui_panel"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "loop",
+   "note": "Day 5 beats pass in reverse, one frame each"
+  },
+  {
+   "i": 59,
+   "t0": 57.367,
+   "dur": 0.1,
+   "template": "montage_grid",
+   "angle": "eye",
+   "subject": "flashback frames",
+   "action": "none",
+   "hero_object": "REWIND label",
+   "place": "rewind_montage",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "blurred",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "pink",
+     "purple",
+     "grey"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "flips shout-out card, then cleaning grid",
+   "graphic": [
+    "label_tag",
+    "ui_panel"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "loop",
+   "note": "CTA card recurs for a frame inside the loop"
+  },
+  {
+   "i": 60,
+   "t0": 57.467,
+   "dur": 0.1,
+   "template": "montage_grid",
+   "angle": "eye",
+   "subject": "flashback frames",
+   "action": "none",
+   "hero_object": "REWIND label",
+   "place": "rewind_montage",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "blurred",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "navy",
+     "white",
+     "red"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "flips Studio editor, supermarket, plaque porch",
+   "graphic": [
+    "label_tag",
+    "ui_panel"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "loop",
+   "note": "Day 4 to Day 3 beats rewind in order"
+  },
+  {
+   "i": 61,
+   "t0": 57.567,
+   "dur": 0.1,
+   "template": "montage_grid",
+   "angle": "eye",
+   "subject": "flashback frames",
+   "action": "none",
+   "hero_object": "REWIND label",
+   "place": "rewind_montage",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "blurred",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "red",
+     "black",
+     "green"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "flips noob thumbnail, channel page, dino PJs",
+   "graphic": [
+    "label_tag",
+    "ui_panel"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "loop",
+   "note": "Day 2 to Day 1 beats rewind toward the opening"
+  },
+  {
+   "i": 62,
+   "t0": 57.667,
+   "dur": 0.167,
+   "template": "montage_grid",
+   "angle": "eye",
+   "subject": "flashback frames",
+   "action": "none",
+   "hero_object": "REWIND label",
+   "place": "rewind_montage",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "blurred",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "orange",
+     "lavender",
+     "grey"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "flips x1 fail, mom's rush, hook jump",
+   "graphic": [
+    "label_tag",
+    "ui_panel"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "loop",
+   "note": "Rewind reaches the hook shots in reverse"
+  },
+  {
+   "i": 63,
+   "t0": 57.833,
+   "dur": 0.167,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "mom",
+   "action": "peeks in from right edge",
+   "hero_object": "ring light",
+   "place": "mom_filming_corner",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "lavender",
+     "pink",
+     "brown"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "REWIND tint fades to the clean opening frame",
+   "graphic": [
+    "label_tag",
+    "ui_panel"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "loop",
+   "note": "Ends on the REC 00:00 opening frame for a seamless loop"
+  }
+ ],
+ "places": [
+  {
+   "slug": "mom_filming_corner",
+   "shots": 6,
+   "layers_back_to_front": "lavender wall with hexagon panels and pink heart art > white ring light on tripod, pink drawer unit with mic > monstera plants in white pots > wooden floor",
+   "key_objects": [
+    "ring light on tripod",
+    "pink drawers",
+    "heart wall art",
+    "monstera pots",
+    "REC viewfinder overlay"
+   ],
+   "palette": "lavender and pink with purple outfit, green plants, warm brown floor",
+   "lighting": "bright warm key from the ring light, soft contact shadow",
+   "foreground": "REC brackets/timecode overlay in hook and loop; kid's arm and phone in the button (shot 52)",
+   "character_placement": "mom enters from right edge in hook; centered full body for the button; kid frame-left in the two-shot",
+   "camera_treatment": "eye level, front-on; rush push 2.5x with roll in shot 1; static or punch-only holds in the ending"
+  },
+  {
+   "slug": "lava_obby",
+   "shots": 14,
+   "layers_back_to_front": "blue sky band > dark pillars and colored slabs on horizon > orange lava sea with yellow flecks > grey stone platform in foreground",
+   "key_objects": [
+    "LAVA OBBY sign",
+    "stone platforms",
+    "checkpoint flag",
+    "jump pads",
+    "WIN! arch",
+    "facecam frame"
+   ],
+   "palette": "saturated orange lava, sky blue, grey stone, purple/red avatars",
+   "lighting": "flat bright game light, warmest scenes in the film",
+   "foreground": "stone platform edge or jump pad bottom of frame; facecam bottom-left, live chat right in the kid's run",
+   "character_placement": "avatar centered and small on a platform at mid-frame",
+   "camera_treatment": "eye level or mildly high; one high overview (7) and one low angle (44); 0.3-0.6 s cuts during the kid's run"
+  },
+  {
+   "slug": "abstract",
+   "shots": 7,
+   "layers_back_to_front": "radial sunburst or purple gradient > UI card, thumbnail or montage grid",
+   "key_objects": [
+    "fail grid",
+    "views pill",
+    "thumbnails",
+    "playing counter"
+   ],
+   "palette": "magenta, red, cyan or purple bursts per beat; gold for milestones",
+   "lighting": "flat graphic, centre glow behind the card",
+   "foreground": "filmstrip bar under the fail grid",
+   "character_placement": "characters only inside cards or grid cells",
+   "camera_treatment": "front-on, punches and ring bursts on numbers; counters roll"
+  },
+  {
+   "slug": "kitchen",
+   "shots": 4,
+   "layers_back_to_front": "garden window and cream cabinets > red kettle, CHOCO BLOX box > wooden breakfast table",
+   "key_objects": [
+    "CHOCO BLOX box",
+    "cereal bowl",
+    "math homework",
+    "REC viewfinder"
+   ],
+   "palette": "cream, green window, red and brown accents",
+   "lighting": "bright daylight, flat",
+   "foreground": "table top and cereal bowl",
+   "character_placement": "kid centered behind the table",
+   "camera_treatment": "everything seen through mom's REC viewfinder; top-down inserts at 0.25 s"
+  },
+  {
+   "slug": "living_room",
+   "shots": 2,
+   "layers_back_to_front": "cream wall with framed pictures and window > white door, floor lamp, teal sofa > red rug",
+   "key_objects": [
+    "teal sofa",
+    "red rug",
+    "mom's phone on selfie stick",
+    "window"
+   ],
+   "palette": "cream walls, teal sofa, red rug, green dino PJs",
+   "lighting": "flat warm daylight",
+   "foreground": "mom's phone in frame-left at start of shot 18",
+   "character_placement": "kid centered, mom frame-right in the pull-out",
+   "camera_treatment": "10 degree roll and shake on MOM!, pull-out to a wide for the chase"
+  },
+  {
+   "slug": "mom_desk",
+   "shots": 2,
+   "layers_back_to_front": "lavender wall with hexagon panels and bookshelf > monitors > pink bunny-ear gaming chair > desk with heart logo and keyboard",
+   "key_objects": [
+    "bunny-ear chair",
+    "keyboard",
+    "monitors",
+    "heart-logo desk"
+   ],
+   "palette": "lavender, pink, purple",
+   "lighting": "soft bright daytime",
+   "foreground": "desk front with heart logo",
+   "character_placement": "mom centered behind the desk, chest up",
+   "camera_treatment": "front-on eye level; DAY card overshoot over it"
+  },
+  {
+   "slug": "youtube_ui",
+   "shots": 5,
+   "layers_back_to_front": "dark or pink UI page > cards, thumbnails, comment rows",
+   "key_objects": [
+    "channel page",
+    "thumbnails",
+    "SUBSCRIBE button",
+    "comments panel",
+    "stylus"
+   ],
+   "palette": "dark mode black with pink header; white comments panel on purple",
+   "lighting": "flat screen",
+   "foreground": "teal stylus tapping UI",
+   "character_placement": "faces only inside thumbnails and facecams",
+   "camera_treatment": "pans and punches into one card; items pop in one at a time"
+  },
+  {
+   "slug": "porch",
+   "shots": 1,
+   "layers_back_to_front": "light-blue siding with red door and number 13 > flower box > doormat and FRAGILE parcel",
+   "key_objects": [
+    "play-button plaque",
+    "FRAGILE parcel",
+    "subscriber pill"
+   ],
+   "palette": "light blue, red door, purple mom, gold counter",
+   "lighting": "bright exterior, sunburst behind plaque",
+   "foreground": "FRAGILE parcel",
+   "character_placement": "mom centre-left, kid enters frame-right behind",
+   "camera_treatment": "push with roll; DAY card then counter roll"
+  },
+  {
+   "slug": "supermarket",
+   "shots": 3,
+   "layers_back_to_front": "'7 CEREAL' sign > one-point aisle of saturated shelves > shoppers > shopping cart",
+   "key_objects": [
+    "shopping cart",
+    "cereal shelves",
+    "phones held up",
+    "speech bubbles"
+   ],
+   "palette": "white floor and ceiling, rainbow shelves, red shirt",
+   "lighting": "bright shadowless overhead white",
+   "foreground": "shopping cart",
+   "character_placement": "kid centered at vanishing point, crowd behind",
+   "camera_treatment": "slightly low one-point view; push-in plus shake as the crowd closes"
+  },
+  {
+   "slug": "roblox_studio",
+   "shots": 1,
+   "layers_back_to_front": "dark editor chrome with Explorer and Toolbox > 3D viewport room > giant pencil",
+   "key_objects": [
+    "giant pencil",
+    "Name field",
+    "PUBLISH button",
+    "Discover tile"
+   ],
+   "palette": "navy UI, white text, pink/blue viewport",
+   "lighting": "flat screen",
+   "foreground": "giant pencil",
+   "character_placement": "no characters",
+   "camera_treatment": "push and pan across panels, ends on Discover page"
+  },
+  {
+   "slug": "kid_messy_room",
+   "shots": 1,
+   "layers_back_to_front": "grey wall with window and OBBY LEGENDS poster > bean bag and teddy bear > socks, basketball, clutter on floor",
+   "key_objects": [
+    "OBBY LEGENDS poster",
+    "teddy bear",
+    "basketball",
+    "socks"
+   ],
+   "palette": "grey-blue walls, red shirt, warm clutter",
+   "lighting": "flat, dimmer than the cleaning grid",
+   "foreground": "socks and basketball",
+   "character_placement": "kid small, centered on the bean bag",
+   "camera_treatment": "push and horizontal pan toward him"
+  },
+  {
+   "slug": "streaming_room",
+   "shots": 11,
+   "layers_back_to_front": "purple wall with pink 'Mom Squad' neon, ON AIR light, string lights > two monitors and ring lights > desk; dark corner with night window and blue bean bag",
+   "key_objects": [
+    "Mom Squad neon",
+    "monitors",
+    "bunny-ear chair",
+    "phone on tripod",
+    "blue bean bag",
+    "tablet"
+   ],
+   "palette": "purple and pink neon for mom; navy and cool blue for kid's corner",
+   "lighting": "mom lit by neon and screens; kid's corner dark and cool, background blurred",
+   "foreground": "phone frame in pull-out; back of kid's head in OTS; bean bag in two-shots",
+   "character_placement": "mom centered at desk; kid low and centered on bean bag; mom behind him in two-shots",
+   "camera_treatment": "pull-out through phone (35), rack focus OTS (37), whip pan (39), static holds on the reveal two-shots"
+  },
+  {
+   "slug": "rewind_montage",
+   "shots": 7,
+   "layers_back_to_front": "tinted earlier frames with scanlines > REWIND label top-left",
+   "key_objects": [
+    "REWIND label",
+    "scanlines"
+   ],
+   "palette": "desaturated, cool grey cast over each source frame",
+   "lighting": "dimmed tint",
+   "foreground": "none",
+   "character_placement": "as in the source shots",
+   "camera_treatment": "0.1-0.2 s static flips, several source frames per detected shot"
+  }
+ ],
+ "summary": [
+  "Camera within the camera drives the film: the REC viewfinder frames the hook, Day 1 and the loop (0-1, 14-17, 63); the facecam frames both lava runs (2-9, 40-48); zoom-throughs change worlds (1 into 2, 3 into the facecam, 40 through the facecam into the room), and the phone pull-out (35) and the kid's phone in foreground (52) close the idea.",
+  "Movement is almost constant: 51 of 64 shots carry a measured move. Big in-shot zooms replace cuts: shot 1 (z2.49 rush to mom's face), 34 (z2.47 into Day 5), 37 (z2.03 OTS rack), 30 (z2.02 across Studio), 32 (z1.89), 22 (z1.87). Pull-outs reveal: 18 (z0.65 to the chase wide) and 35 (through the phone to the kid's corner).",
+  "Angles stay eye level in 55 of 64 shots. Exceptions are purposeful: mildly high views over the lava course (2, 4, 45) and one true high overview (7), top-down inserts of homework and cereal (15, 16), a slightly low one-point supermarket aisle (26), one low angle up the WALL HOP pillar (44), and one visible dutch roll on the kid's MOM! yell (18). The only OTS is the rack-focus tablet shot (37).",
+  "Graphic frames carry the information beats: 6 screen_ui, 4 showcase and 3 story montage_grid shots, plus 3 title_card DAY shots. Counters prove each escalation: x1 to x40 fails (9-11), views to 1,000,000 (12-13), subs to 10,000,000 (25), playing to 9.7M (31), LIVE 100,000,000 (35), then LAVA: 0 as the answer (48). Milestones get a gold or white ring burst (11, 13, 48).",
+  "Light and palette separate the two characters at the low point: the kid's corner is navy and blurred (36-38) against mom's pink neon (39). The reveal two-shots (40-42, 49) put mom behind him in that same corner; shot 42 is the longest static hold in the film at 1.9 s.",
+  "Acting is mostly face swaps on rigid blocky rigs: mom's laugh, HEE HEE, happy tears, star eyes, tears welling, shock and face-cover; the kid's deadpan, scream, crying and slow grin. Body action is limited to big readable verbs: ta-da jump (1), fall into blocks (9), lunge at the phone (18), cart push (26), wall hop and finish cheer (44-48).",
+  "VFX stay light: rings, sparkles, sunbursts and speed lines; fire only in the lava splash (9), shake only on 1, 18, 28 and 30, and no full-frame flash. Graphics carry the jokes: GULP!, HEE HEE, CHIRP, THUMBNAIL KID! speech bubbles, live chat columns, a typed comment CTA (50) and a stylus-tap SUBSCRIBE (33).",
+  "The outro is a 7-shot VHS REWIND (56-62) where each 0.1-0.2 s detected shot flips through 2-3 earlier beats in reverse, landing on the tinted REC 00:00 opening frame (63) so the loop is seamless."
+ ]
+}

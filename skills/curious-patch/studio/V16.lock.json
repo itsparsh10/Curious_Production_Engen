@@ -1,0 +1,11 @@
+{
+  "version": 16,
+  "sha256": {
+    "engine2/web/sets_v16_acting.js": "7b88c1f2db2121ce5a8681a6fbc7210cf32b77bc1db35e00cc20b765afa76535",
+    "engine2/web/sets_v16_studio.js": "7023cbb1365733509d1950b36285cb635bf90243a663e6b76ebfd2f1e1e85144",
+    "engine2/tools/frames16.js": "ca3a47bb5252e62dd8c4ff3eeff92982cf8adac30ff0d4adad626a3b457d2168",
+    "engine2/tools/trace16.js": "c7da101e4a0fcc4812745708ef26cf32d677f75719b36b6aad77101e3819cbd1",
+    "studio/tools/check_v16.py": "942822f5ba901d5ffa55a21630348ab8f8cf8e20a897c662ea1d3e7c929fd950",
+    "studio/tools/acting_qa.py": "0138f8b1d684dad40f7545964c97da9e50b90aad6f3bd7109bc31acd38fc83e1"
+  }
+}

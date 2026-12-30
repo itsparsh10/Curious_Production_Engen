@@ -1,0 +1,16 @@
+PASS -n
+PASS disabled layer, extreme faces, reframes, day placement, unavoidable overlap, expiry and bad intervals panels.js
+13 of 13 plan_check tests passed run_tests.py
+13 of 13 story_check tests passed run_tests.py
+4 of 4 direction_pass tests passed run_tests.py
+plan_check: 0 errors, 0 warnings plan_check.py
+PASS rejected story: plan.story missing
+plan_check: 0 errors, 1 warnings plan_check.py
+PASS rejected invalid story or timing data
+direction pass: reframes on, rewind on, 0 day cards, subscribe off, cta off; 13 emotion symbols, 4 big-beat faces, life on, counter off, 3 SFX words from the delivery sheet, auto SFX words from line events and hit cues -> web/dress_data.js (no LINE_EVENTS in web/words.js (no ingested voice yet): timed from the provisional line timing) direction_pass.py
+direction pass: reframes on, rewind off, 5 day cards, subscribe on, cta on; 13 emotion symbols, 4 big-beat faces, life on, counter off, 3 SFX words from the delivery sheet, auto SFX words from line events and hit cues -> web/dress_data.js (no LINE_EVENTS in web/words.js (no ingested voice yet): timed from the provisional line timing) direction_pass.py
+PASS rejected finite positive number
+stopped after stage prepare (PREPARED) make.sh
+PASS rejected no script.json
+PASS clean engine copy and rejection of missing input
+PASS rejected no audio/validated.json

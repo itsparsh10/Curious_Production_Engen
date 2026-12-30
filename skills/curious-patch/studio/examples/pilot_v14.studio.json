@@ -1,0 +1,1098 @@
+{
+ "schema": "cp-studio/1",
+ "episode": "pilot_v14",
+ "note": "EP03 Days 2-3 (lines 7-11) rebuilt from cards: new places, front pieces, inserts, giant faces on backdrops.",
+ "caption": {
+  "maxWords": 2,
+  "maxChars": 11,
+  "size": 120,
+  "colors": {
+   "egg": "#FFD23F",
+   "epic": "#C58BFF",
+   "legendary": "#FFB627",
+   "laser": "#FF6B8A",
+   "speed": "#FFB627",
+   "upgraded": "#4CEB7A",
+   "never": "#FF4D4D"
+  },
+  "upper": [
+   "egg",
+   "epic",
+   "legendary",
+   "upgraded",
+   "never"
+  ]
+ },
+ "counter": {
+  "label": "EGGS STOLEN",
+  "icon": "egg",
+  "start": 1,
+  "from": 0,
+  "gold": 4,
+  "values": [
+   [
+    {
+     "line": 0,
+     "word": 4
+    },
+    2
+   ],
+   [
+    {
+     "line": 3,
+     "word": 4
+    },
+    3
+   ]
+  ]
+ },
+ "music": [
+  [
+   0,
+   "happy"
+  ]
+ ],
+ "scenes": [
+  {
+   "id": "mom_bakery",
+   "kind": "room",
+   "wall": {
+    "color": "#FFB8A8",
+    "pattern": "gingham",
+    "accent": "#FF9C88",
+    "trim": "#FFF6E0",
+    "skirt": "#C8576A"
+   },
+   "floor": {
+    "kind": "checker",
+    "color": "#FFF6E6",
+    "color2": "#F7C3CC"
+   },
+   "back": [
+    {
+     "part": "window",
+     "x": -300,
+     "y": 470,
+     "w": 330,
+     "h": 380,
+     "view": "city",
+     "curtain": "#5CC8FF"
+    },
+    {
+     "part": "sign",
+     "x": 150,
+     "y": 800,
+     "w": 460,
+     "h": 96,
+     "text": "MOM'S KITCHEN",
+     "color": "#FF5E7E"
+    },
+    {
+     "part": "shelf",
+     "x": 260,
+     "y": 470,
+     "w": 320,
+     "items": [
+      "jar",
+      "plant",
+      "jar"
+     ]
+    },
+    {
+     "part": "clock",
+     "x": -300,
+     "y": 790,
+     "w": 56,
+     "hours": 15.5
+    },
+    {
+     "part": "frame",
+     "x": 270,
+     "y": 640,
+     "w": 150,
+     "h": 110,
+     "kind": "family"
+    }
+   ],
+   "mid": [
+    {
+     "part": "fridge",
+     "x": -560,
+     "z": 0.1,
+     "w": 230,
+     "h": 520
+    },
+    {
+     "part": "stove",
+     "x": 360,
+     "z": 0.12,
+     "w": 240,
+     "h": 240,
+     "on": true
+    }
+   ],
+   "front": [
+    {
+     "part": "counter",
+     "x": 0,
+     "w": 1000,
+     "h": 480,
+     "dy": 380,
+     "color": "#3E7FB0",
+     "top": "#FFF3DD"
+    }
+   ],
+   "foreground": [
+    {
+     "part": "plant",
+     "x": -500,
+     "w": 330,
+     "p": 1.5,
+     "kind": "monstera"
+    }
+   ],
+   "spots": {
+    "egg_spot": [
+     150
+    ]
+   },
+   "env": {
+    "sat": 1.02,
+    "contrast": 1.04,
+    "bright": 1
+   }
+  },
+  {
+   "id": "backdrop_laser",
+   "kind": "backdrop",
+   "style": "swirl",
+   "colors": [
+    "#B06BFF",
+    "#3B1CA8"
+   ]
+  },
+  {
+   "id": "school_gym",
+   "kind": "room",
+   "wall": {
+    "color": "#F3C98B",
+    "pattern": "stripes",
+    "accent": "#EDBE7C",
+    "trim": "#FFFFFF",
+    "skirt": "#3E6FD8"
+   },
+   "floor": {
+    "kind": "herringbone",
+    "color": "#E2A55C",
+    "color2": "#C98A45"
+   },
+   "back": [
+    {
+     "part": "scoreboard",
+     "x": 200,
+     "y": 830,
+     "w": 380,
+     "h": 190,
+     "label": "PATCH GYM",
+     "left": 0,
+     "right": 99
+    },
+    {
+     "part": "sign",
+     "x": 300,
+     "y": 400,
+     "w": 300,
+     "h": 84,
+     "text": "GO TEAM!",
+     "color": "#3E8BFF"
+    },
+    {
+     "part": "poster",
+     "x": 360,
+     "y": 600,
+     "w": 150,
+     "h": 200,
+     "kind": "star",
+     "title": "MVP"
+    },
+    {
+     "part": "bunting",
+     "x": 0,
+     "y": 960,
+     "w": 1100
+    }
+   ],
+   "mid": [
+    {
+     "part": "bleachers",
+     "x": 0,
+     "z": 0.05,
+     "w": 1150,
+     "h": 330,
+     "rows": 4,
+     "crowd": true,
+     "color": "#5CA8FF"
+    }
+   ],
+   "front": [
+    {
+     "part": "table",
+     "x": 40,
+     "w": 1100,
+     "h": 330,
+     "dy": 220,
+     "color": "#C18F49",
+     "cloth": "gingham",
+     "clothColor": "#FFFFFF",
+     "check": "#FF5E7E"
+    }
+   ],
+   "env": {
+    "sat": 1.04,
+    "contrast": 1.04,
+    "bright": 1
+   }
+  },
+  {
+   "id": "school_yard",
+   "kind": "base",
+   "base": "schoolExterior",
+   "options": {
+    "time": "morning"
+   }
+  },
+  {
+   "id": "backdrop_speed",
+   "kind": "backdrop",
+   "style": "rays",
+   "colors": [
+    "#FFA43C",
+    "#E2503E"
+   ],
+   "icons": [
+    "bolt"
+   ],
+   "iconCount": 8
+  },
+  {
+   "id": "backdrop_smug",
+   "kind": "backdrop",
+   "style": "dots",
+   "colors": [
+    "#FFC93C",
+    "#E8812A"
+   ],
+   "icons": [
+    "coin"
+   ],
+   "iconCount": 14
+  }
+ ],
+ "cards": [
+  {
+   "id": "c01",
+   "start": {
+    "line": 0,
+    "word": 0
+   },
+   "template": "ms",
+   "place": "mom_bakery",
+   "purpose": "escalation",
+   "day": 2,
+   "picture": "Mom behind her own TV-kitchen counter, tongs up, the stove steaming",
+   "change": "DAY 2 writes on while Mom twirls her tongs",
+   "cast": [
+    {
+     "id": "mom",
+     "at": "hero",
+     "face": "happy",
+     "clip": "present",
+     "look": [
+      0,
+      0
+     ],
+     "params": {
+      "up": true
+     }
+    }
+   ],
+   "object": {
+    "prop": "tongs",
+    "at": "hand",
+    "holder": "mom",
+    "w": 120
+   },
+   "vfx": [
+    {
+     "type": "motes",
+     "kind": "dot",
+     "color": "#FFE2B0"
+    }
+   ],
+   "camera": {
+    "dy": -140
+   },
+   "scene": {
+    "z": 1.12
+   }
+  },
+  {
+   "id": "c02",
+   "start": {
+    "line": 0,
+    "word": 2
+   },
+   "template": "insert_object",
+   "place": "mom_bakery",
+   "purpose": "reveal",
+   "picture": "the purple EPIC egg glowing on the counter top",
+   "change": "egg wobbles and the EPIC badge slams in",
+   "object": {
+    "prop": "egg",
+    "at": "egg_spot",
+    "w": 110,
+    "dy": 150,
+    "opts": {
+     "col": "#A864F0",
+     "rarity": "EPIC",
+     "glow": 1.0,
+     "wobble": 0.4
+    },
+    "frame": 0.42
+   },
+   "graphics": [
+    {
+     "type": "tag",
+     "rarity": "EPIC",
+     "sub": "MOM'S EGG",
+     "y": 0.18,
+     "at": 0.05
+    }
+   ],
+   "vfx": [
+    {
+     "type": "sparks",
+     "onObject": true,
+     "at": 0.05
+    },
+    {
+     "type": "rings",
+     "onObject": true,
+     "at": 0.05,
+     "color": "#C58BFF"
+    }
+   ]
+  },
+  {
+   "id": "c03",
+   "start": {
+    "line": 0,
+    "word": 4
+   },
+   "template": "transformation",
+   "place": "mom_bakery",
+   "purpose": "escalation",
+   "picture": "Pip pops up behind the counter and the egg is already in his hand",
+   "change": "a poof, then Pip grins holding the stolen egg",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "left",
+     "face": "greedy",
+     "clip": "present",
+     "params": {
+      "up": true
+     }
+    }
+   ],
+   "object": {
+    "prop": "egg",
+    "at": "hand",
+    "holder": "pip",
+    "w": 100,
+    "opts": {
+     "col": "#A864F0",
+     "rarity": "EPIC",
+     "glow": 0.6
+    }
+   },
+   "graphics": [
+    {
+     "type": "word",
+     "text": "YOINK!",
+     "at": 0.12,
+     "style": "orange",
+     "y": 0.17
+    }
+   ],
+   "vfx": [
+    {
+     "type": "poof",
+     "at": 0,
+     "k": 0.4,
+     "r": 170
+    }
+   ],
+   "sfx": [
+    [
+     "poof",
+     0.02,
+     0.7
+    ],
+    [
+     "coin",
+     0.12,
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "c04",
+   "start": {
+    "line": 0,
+    "word": 6
+   },
+   "template": "giant_face",
+   "place": "mom_bakery",
+   "purpose": "power",
+   "picture": "Pip's face fills the frame behind the counter, eyes ignite violet",
+   "change": "eyes go violet and fire two beams out of frame",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "hero",
+     "face": "rage",
+     "look": [
+      600,
+      -400
+     ]
+    }
+   ],
+   "graphics": [
+    {
+     "type": "word",
+     "text": "ZZZAP!",
+     "at": 0.35,
+     "style": "pink",
+     "y": 0.2,
+     "dx": 120
+    }
+   ],
+   "vfx": [
+    {
+     "type": "beam",
+     "at": 0.12,
+     "color": "#C58BFF",
+     "tx": 1.08,
+     "dy": 0.1,
+     "w": 34
+    },
+    {
+     "type": "glow",
+     "color": "#C58BFF",
+     "k": 0.05,
+     "r": 200
+    },
+    {
+     "type": "sparks",
+     "k": 0.05,
+     "at": 0.12,
+     "colors": [
+      "#C58BFF",
+      "#FFFFFF"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "thwip",
+     0.12,
+     0.7
+    ],
+    [
+     "overload",
+     0.2,
+     0.4
+    ]
+   ]
+  },
+  {
+   "id": "c05",
+   "start": {
+    "line": 1,
+    "word": 0
+   },
+   "template": "low_angle",
+   "place": "mom_bakery",
+   "purpose": "threat",
+   "picture": "Mom towers over the counter, tongs pointed, one eyebrow down",
+   "change": "an anger vein pops as the camera tilts up",
+   "cast": [
+    {
+     "id": "mom",
+     "at": "hero",
+     "face": "suspicious",
+     "clip": "present",
+     "params": {
+      "up": true
+     }
+    }
+   ],
+   "object": {
+    "prop": "tongs",
+    "at": "hand",
+    "holder": "mom",
+    "w": 120
+   },
+   "graphics": [
+    {
+     "type": "symbol",
+     "kind": "anger",
+     "at": 0.05
+    }
+   ],
+   "vfx": [
+    {
+     "type": "shake",
+     "at": 0.05,
+     "amp": 8,
+     "dur": 0.25
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.05,
+     0.5
+    ]
+   ],
+   "scene": {
+    "angleK": 1.6,
+    "z": 1.25
+   },
+   "camera": {
+    "dy": -260
+   }
+  },
+  {
+   "id": "c06",
+   "start": {
+    "line": 1,
+    "word": 1
+   },
+   "template": "mcu",
+   "place": "mom_bakery",
+   "purpose": "joke",
+   "picture": "Pip behind the counter, pinching Mom's egg in HER tongs",
+   "change": "he waggles the tongs, the egg sparkles",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "left",
+     "face": "mischief",
+     "clip": "present"
+    }
+   ],
+   "object": {
+    "prop": "tongs",
+    "at": "hand",
+    "holder": "pip",
+    "w": 130,
+    "opts": {
+     "eggOpts": {
+      "col": "#A864F0",
+      "rarity": "EPIC",
+      "glow": 0.6
+     }
+    }
+   },
+   "graphics": [
+    {
+     "type": "symbol",
+     "kind": "music",
+     "at": 0.1
+    }
+   ],
+   "vfx": [
+    {
+     "type": "sparks",
+     "x": 0.78,
+     "y": 0.33,
+     "at": 0.1
+    }
+   ],
+   "camera": {
+    "dx": 70
+   },
+   "scene": {
+    "z": 1.12
+   }
+  },
+  {
+   "id": "c07",
+   "start": {
+    "line": 2,
+    "word": 0
+   },
+   "template": "giant_face",
+   "place": "backdrop_smug",
+   "purpose": "reaction",
+   "picture": "smug-to-the-max face filling the frame on a gold dot field",
+   "change": "lids drop to half, one brow lifts",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "left",
+     "face": "smugmax"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "symbol",
+     "kind": "sparkles",
+     "at": 0.25
+    }
+   ],
+   "vfx": [
+    {
+     "type": "glow",
+     "color": "#FFE9A8",
+     "r": 420
+    }
+   ]
+  },
+  {
+   "id": "c08",
+   "start": {
+    "line": 2,
+    "word": 1
+   },
+   "template": "two_shot",
+   "place": "mom_bakery",
+   "purpose": "payoff",
+   "picture": "Pip's laser sweeps over Mom's head and blows up the kitchen sign",
+   "change": "beams fire, the sign bursts, Mom ducks",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "left",
+     "dx": 110,
+     "face": "laugh",
+     "clip": "victory"
+    },
+    {
+     "id": "mom",
+     "at": "right",
+     "dx": -110,
+     "face": "scream",
+     "clip": "scared",
+     "flip": true
+    }
+   ],
+   "graphics": [
+    {
+     "type": "word",
+     "text": "ZAP!",
+     "at": 0.12,
+     "style": "pink",
+     "y": 0.22,
+     "dx": -40
+    }
+   ],
+   "vfx": [
+    {
+     "type": "beam",
+     "at": 0.08,
+     "who": "pip",
+     "color": "#FF6B8A",
+     "tx": 0.62,
+     "dy": -0.35,
+     "w": 34
+    },
+    {
+     "type": "explosion",
+     "x": 0.62,
+     "y": 0.08,
+     "at": 0.25,
+     "r": 170
+    },
+    {
+     "type": "shake",
+     "at": 0.25,
+     "amp": 12,
+     "dur": 0.3
+    }
+   ],
+   "sfx": [
+    [
+     "thwip",
+     0.08,
+     0.6
+    ],
+    [
+     "explosion",
+     0.25,
+     0.6
+    ]
+   ],
+   "scene": {
+    "z": 1.12
+   }
+  },
+  {
+   "id": "c09",
+   "start": {
+    "line": 3,
+    "word": 0
+   },
+   "template": "wide_establish",
+   "place": "school_gym",
+   "purpose": "escalation",
+   "day": 3,
+   "picture": "the school gym: bleachers full, scoreboard lit, Leo in front with a golden egg",
+   "change": "DAY 3 writes on, the crowd bobs",
+   "cast": [
+    {
+     "id": "leo",
+     "at": "hero",
+     "face": "happy",
+     "clip": "present",
+     "params": {
+      "up": true
+     }
+    }
+   ],
+   "object": {
+    "prop": "egg",
+    "at": "hand",
+    "holder": "leo",
+    "w": 110,
+    "opts": {
+     "col": "#FFB627",
+     "rarity": "LEGENDARY",
+     "glow": 0.7
+    }
+   },
+   "vfx": [
+    {
+     "type": "motes",
+     "kind": "dot",
+     "color": "#FFF4C2"
+    }
+   ],
+   "sfx": [
+    [
+     "cheer",
+     0.2,
+     0.35
+    ]
+   ],
+   "camera": {
+    "dy": -150
+   }
+  },
+  {
+   "id": "c10",
+   "start": {
+    "line": 3,
+    "word": 2
+   },
+   "template": "mcu",
+   "place": "school_gym",
+   "purpose": "reveal",
+   "picture": "Leo proudly lifts the gold egg next to his face",
+   "change": "LEGENDARY badge slams, the egg shimmers",
+   "cast": [
+    {
+     "id": "leo",
+     "at": "hero",
+     "face": "grin",
+     "clip": "present",
+     "params": {
+      "up": true
+     }
+    }
+   ],
+   "object": {
+    "prop": "egg",
+    "at": "hand",
+    "holder": "leo",
+    "w": 110,
+    "opts": {
+     "col": "#FFB627",
+     "rarity": "LEGENDARY",
+     "glow": 0.8
+    }
+   },
+   "graphics": [
+    {
+     "type": "tag",
+     "rarity": "LEGENDARY",
+     "sub": "LEO'S EGG",
+     "y": 0.16,
+     "at": 0.03
+    }
+   ],
+   "vfx": [
+    {
+     "type": "sparks",
+     "x": 0.75,
+     "y": 0.38,
+     "at": 0.05
+    }
+   ],
+   "camera": {
+    "dx": 60
+   }
+  },
+  {
+   "id": "c11",
+   "start": {
+    "line": 3,
+    "word": 4
+   },
+   "template": "transformation",
+   "place": "school_gym",
+   "purpose": "escalation",
+   "picture": "a blue blur rips the egg out of Leo's hand",
+   "change": "egg vanishes in a poof, Leo spins in shock",
+   "cast": [
+    {
+     "id": "leo",
+     "at": "hero",
+     "face": "happy",
+     "faces": [
+      [
+       0.1,
+       "jawdrop"
+      ]
+     ],
+     "do": [
+      [
+       0,
+       "present",
+       {
+        "up": true
+       }
+      ],
+      [
+       0.12,
+       "recoil"
+      ]
+     ]
+    }
+   ],
+   "object": {
+    "prop": "egg",
+    "at": "hand",
+    "holder": "leo",
+    "w": 110,
+    "until": 0.08,
+    "opts": {
+     "col": "#FFB627",
+     "rarity": "LEGENDARY",
+     "glow": 0.8
+    }
+   },
+   "graphics": [
+    {
+     "type": "word",
+     "text": "SWOOSH!",
+     "at": 0.08,
+     "style": "blue",
+     "y": 0.17
+    }
+   ],
+   "vfx": [
+    {
+     "type": "poof",
+     "at": 0.02,
+     "x": 0.8,
+     "y": 0.4,
+     "r": 130
+    },
+    {
+     "type": "speedLines",
+     "kind": "parallel",
+     "at": 0.04,
+     "alpha": 0.6
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.02,
+     0.8
+    ],
+    [
+     "coin",
+     0.1,
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "c12",
+   "start": {
+    "line": 3,
+    "word": 5
+   },
+   "template": "chase_track",
+   "place": "school_yard",
+   "purpose": "chase",
+   "picture": "Pip blasts across the schoolyard, egg under his arm, afterimages behind",
+   "change": "he crosses the whole yard in one second",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "left",
+     "dx": -700,
+     "face": "laugh",
+     "clip": "run",
+     "params": {
+      "toDx": 2600,
+      "dur": 1.8
+     }
+    }
+   ],
+   "object": {
+    "prop": "egg",
+    "at": "hand",
+    "holder": "pip",
+    "hand": "R",
+    "w": 100,
+    "opts": {
+     "col": "#FFB627",
+     "rarity": "LEGENDARY",
+     "glow": 0.6
+    }
+   },
+   "graphics": [
+    {
+     "type": "word",
+     "text": "ZOOM!",
+     "at": 0.2,
+     "style": "orange",
+     "y": 0.18
+    }
+   ],
+   "vfx": [
+    {
+     "type": "speedLines",
+     "kind": "parallel",
+     "alpha": 0.85
+    },
+    {
+     "type": "afterimage"
+    },
+    {
+     "type": "poof",
+     "at": 0,
+     "x": 0.15,
+     "y": 0.8,
+     "r": 110
+    }
+   ],
+   "sfx": [
+    [
+     "whooshUp",
+     0.05,
+     0.6
+    ]
+   ]
+  },
+  {
+   "id": "c13",
+   "start": {
+    "line": 4,
+    "word": 0
+   },
+   "template": "giant_face",
+   "place": "school_yard",
+   "purpose": "joke",
+   "picture": "Pip's laughing face fills the frame as he races across the yard",
+   "change": "speed lines rush past his laughing face",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "hero",
+     "face": "laugh"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "symbol",
+     "kind": "sparkles",
+     "at": 0.4
+    }
+   ],
+   "vfx": [
+    {
+     "type": "speedLines",
+     "kind": "radial",
+     "alpha": 0.3
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "start": {
+    "line": 4,
+    "word": 1
+   },
+   "template": "mcu",
+   "place": "school_gym",
+   "purpose": "reaction",
+   "picture": "Leo, dizzy, as the speed check stamps TOO FAST",
+   "change": "stamp slams while Leo's eyes spin",
+   "cast": [
+    {
+     "id": "leo",
+     "at": "hero",
+     "face": "dizzy",
+     "clip": "idle"
+    }
+   ],
+   "camera": {
+    "dutch": -5,
+    "dy": -90
+   },
+   "graphics": [
+    {
+     "type": "speedCheck",
+     "y": 0.2,
+     "at": 0,
+     "opts": {
+      "label": "SPEED CHECK",
+      "need": 40,
+      "you": 999,
+      "needLabel": "LIMIT",
+      "youLabel": "PIP",
+      "stamp": 0.3,
+      "stampText": "TOO FAST!"
+     }
+    },
+    {
+     "type": "symbol",
+     "kind": "dizzy",
+     "at": 0.05
+    }
+   ],
+   "vfx": [
+    {
+     "type": "shake",
+     "at": 0.3,
+     "amp": 8,
+     "dur": 0.2
+    }
+   ],
+   "sfx": [
+    [
+     "stamp",
+     0.3,
+     0.7
+    ]
+   ]
+  }
+ ]
+}

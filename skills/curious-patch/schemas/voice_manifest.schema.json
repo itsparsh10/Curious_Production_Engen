@@ -1,0 +1,113 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "External voice manifest (cp-voice/1)",
+ "type": "object",
+ "required": [
+  "schema",
+  "mode"
+ ],
+ "properties": {
+  "schema": {
+   "const": "cp-voice/1"
+  },
+  "mode": {
+   "enum": [
+    "lines",
+    "master"
+   ]
+  },
+  "source": {
+   "type": "string"
+  },
+  "language": {
+   "type": "string"
+  },
+  "script_sha256": {
+   "type": "string"
+  },
+  "gap": {
+   "type": "number"
+  },
+  "trim": {
+   "type": "boolean"
+  },
+  "speakers": {
+   "type": "object"
+  },
+  "lines": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "line",
+     "file"
+    ],
+    "properties": {
+     "line": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "id": {
+      "type": "string"
+     },
+     "file": {
+      "type": "string"
+     },
+     "speaker": {
+      "type": "string"
+     },
+     "kind": {
+      "enum": [
+       "speech",
+       "narration",
+       "nonverbal",
+       "creature",
+       "sfx"
+      ]
+     },
+     "event": {
+      "type": "string"
+     },
+     "pause_after": {
+      "type": "number"
+     },
+     "overlap": {
+      "type": "number",
+      "minimum": 0
+     },
+     "trim": {
+      "type": "boolean"
+     }
+    }
+   }
+  },
+  "master": {
+   "type": "object",
+   "required": [
+    "file"
+   ],
+   "properties": {
+    "file": {
+     "type": "string"
+    },
+    "speaker_manifest": {
+     "type": "string"
+    },
+    "cues": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "line",
+       "start",
+       "end"
+      ]
+     }
+    }
+   }
+  },
+  "tracks": {
+   "type": "object"
+  }
+ }
+}

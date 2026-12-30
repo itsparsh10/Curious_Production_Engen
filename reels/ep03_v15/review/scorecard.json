@@ -1,0 +1,86 @@
+{
+ "score": 10,
+ "of": 10,
+ "rows": [
+  {
+   "n": 1,
+   "name": "Camera angle (flat)",
+   "pass": true,
+   "measured": "0 tilted frames, 0 tilted cards",
+   "target": "0 / 0",
+   "fix": ""
+  },
+  {
+   "n": 2,
+   "name": "Camera motion",
+   "pass": true,
+   "measured": "push 59 %, settle 0 %, shake 8 %",
+   "target": "push 50-78, settle <= 15, shake <= 12",
+   "fix": ""
+  },
+  {
+   "n": 3,
+   "name": "Overlap (OpenCV)",
+   "pass": true,
+   "measured": "0 FAIL, 8 touching",
+   "target": "0 FAIL, touching <= 15 %",
+   "fix": ""
+  },
+  {
+   "n": 4,
+   "name": "Faces clear",
+   "pass": true,
+   "measured": "0 faces hidden or cut",
+   "target": "0",
+   "fix": ""
+  },
+  {
+   "n": 5,
+   "name": "Text + graphics",
+   "pass": true,
+   "measured": "0 text FAIL, graphics 84 %, vfx 73 %",
+   "target": "0, >= 75 %, >= 45 %",
+   "fix": ""
+  },
+  {
+   "n": 6,
+   "name": "Depth (front piece)",
+   "pass": true,
+   "measured": "100 % of 38 room shots",
+   "target": ">= 45 %",
+   "fix": ""
+  },
+  {
+   "n": 7,
+   "name": "Colour",
+   "pass": true,
+   "measured": "sat 109, bright 201, loud 17%",
+   "target": "sat 98-126, bright 172-214, loud 10-32 %, no clash",
+   "fix": ""
+  },
+  {
+   "n": 8,
+   "name": "Background detail",
+   "pass": true,
+   "measured": "edge 0.060; thin rooms none; flat walls none",
+   "target": "edge .04-.09 (whole frame), 3+ wall objects + furniture, pattern or band",
+   "fix": ""
+  },
+  {
+   "n": 9,
+   "name": "Editing rhythm",
+   "pass": true,
+   "measured": "median 0.75 s, 0 long, 4 cuts in 3 s, 11 % under .5 s",
+   "target": ".55-1.15 s, <= 10 %, >= 3, >= 10 %",
+   "fix": ""
+  },
+  {
+   "n": 10,
+   "name": "Variety",
+   "pass": true,
+   "measured": "16 templates, 0 runs of 3, top place pip_bedroom 15 %, 0 alike neighbours",
+   "target": ">= 11, 0, <= 45 %, 0",
+   "fix": ""
+  }
+ ]
+}

@@ -1,0 +1,1405 @@
+{
+ "short": "S2",
+ "shots": [
+  {
+   "i": 0,
+   "t0": 0.0,
+   "dur": 1.167,
+   "template": "crowd_ews",
+   "angle": "high",
+   "subject": "player crowd in spawn plaza",
+   "action": "players run toward camera, one wipes past lens",
+   "hero_object": "QUEST stall",
+   "place": "game_plaza",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "game_world",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "blue spawn pad",
+    "palette": [
+     "sky blue",
+     "cream",
+     "pink"
+    ]
+   },
+   "character_scale": "small",
+   "change": "pushes from crowded plaza to QUEST stall; runner wipes lens",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "speed_lines"
+   ],
+   "purpose": "hook",
+   "note": "2.2x push through a running crowd finds the hero's stall in one second"
+  },
+  {
+   "i": 1,
+   "t0": 1.167,
+   "dur": 1.333,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "hero kid (NPC)",
+   "action": "stands behind counter, blinks and grins",
+   "hero_object": "name tag above head",
+   "place": "quest_stall",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 4,
+    "foreground_object": "wooden counter with apple basket and bell",
+    "palette": [
+     "pink",
+     "red",
+     "sky blue"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "username tag flips to gold NPC tag with ring burst",
+   "graphic": [
+    "nameplate",
+    "label_tag"
+   ],
+   "vfx": [
+    "rings",
+    "sparkles"
+   ],
+   "purpose": "hook",
+   "note": "Title lands as UI: his username tag turns into an NPC tag"
+  },
+  {
+   "i": 2,
+   "t0": 2.5,
+   "dur": 0.133,
+   "template": "face_cu",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "eyes shut, blank sleeping face",
+   "hero_object": null,
+   "place": "quest_stall",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "low",
+    "depth_layers": 3,
+    "foreground_object": "counter edge with scroll",
+    "palette": [
+     "red",
+     "pink",
+     "brown"
+    ]
+   },
+   "character_scale": "large",
+   "change": "none; 4-frame hold on blank closed-eye face",
+   "graphic": [
+    "label_tag"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "setup",
+   "note": "Four-frame blank face primes the eyes-open snap on 'wake up'"
+  },
+  {
+   "i": 3,
+   "t0": 2.633,
+   "dur": 0.9,
+   "template": "face_cu",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "eyes snap open, then dart side to side",
+   "hero_object": null,
+   "place": "quest_stall",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "counter edge with scroll",
+    "palette": [
+     "red",
+     "pink",
+     "sky blue"
+    ]
+   },
+   "character_scale": "large",
+   "change": "eyes snap open with shock lines; players pass behind",
+   "graphic": [
+    "emotion_symbol",
+    "label_tag"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "setup",
+   "note": "Shock lines and darting eyes play 'you wake up' without moving the body"
+  },
+  {
+   "i": 4,
+   "t0": 3.533,
+   "dur": 0.833,
+   "template": "wide_establish",
+   "angle": "high",
+   "subject": "spawn village",
+   "action": "players mill around the plaza",
+   "hero_object": "QUEST stall",
+   "place": "game_plaza",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "game_world",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "blue spawn pad",
+    "palette": [
+     "sky blue",
+     "cream",
+     "pink"
+    ]
+   },
+   "character_scale": "tiny",
+   "change": "snaps wide to the village, then whips back toward stall",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "speed_lines"
+   ],
+   "purpose": "setup",
+   "note": "Settle-in snap wide answers 'where?' before returning to the stall"
+  },
+  {
+   "i": 5,
+   "t0": 4.367,
+   "dur": 2.467,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "looks up at marker, raises a hand, then sweats",
+   "hero_object": "! quest marker",
+   "place": "quest_stall",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 4,
+    "foreground_object": "wooden counter with apple basket and bell",
+    "palette": [
+     "pink",
+     "red",
+     "sky blue"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "! marker pops above head; face shifts to sweaty worry",
+   "graphic": [
+    "speech_bubble",
+    "label_tag",
+    "emotion_symbol",
+    "ui_panel"
+   ],
+   "vfx": [
+    "rings",
+    "sparkles"
+   ],
+   "purpose": "setup",
+   "note": "Eye-only look up at the new marker keeps the stall frame locked"
+  },
+  {
+   "i": 6,
+   "t0": 6.833,
+   "dur": 0.333,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "frozen, worried stare",
+   "hero_object": "LINES 1/1 counter",
+   "place": "quest_stall",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 4,
+    "foreground_object": "wooden counter with apple basket and bell",
+    "palette": [
+     "pink",
+     "red",
+     "sky blue"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "LINES 1/1 badge holds at top; slight push-in",
+   "graphic": [
+    "counter",
+    "speech_bubble",
+    "label_tag"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "premise",
+   "note": "A game-style LINES 1/1 badge turns 'one line' into a visible rule"
+  },
+  {
+   "i": 7,
+   "t0": 7.167,
+   "dur": 0.7,
+   "template": "mcu",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "sweaty worry, then face resets to blank stare",
+   "hero_object": "! quest marker",
+   "place": "quest_stall",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "counter edge with scroll",
+    "palette": [
+     "pink",
+     "red",
+     "sky blue"
+    ]
+   },
+   "character_scale": "large",
+   "change": "sweaty wavy-mouth worry snaps to a blank NPC stare",
+   "graphic": [
+    "speech_bubble",
+    "label_tag",
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "setup",
+   "note": "Instant face reset with no in-betweens shows NPC mode switching on"
+  },
+  {
+   "i": 8,
+   "t0": 7.867,
+   "dur": 0.633,
+   "template": "ots",
+   "angle": "eye",
+   "subject": "blond player meeting the NPC",
+   "action": "player walks up and turns to counter; NPC grins",
+   "hero_object": "NPC dialogue box",
+   "place": "quest_stall",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 4,
+    "foreground_object": "player's back and shoulder",
+    "palette": [
+     "teal",
+     "pink",
+     "green"
+    ]
+   },
+   "character_scale": "small",
+   "change": "player arrives and turns away; dialogue box types 'Welcome,'",
+   "graphic": [
+    "ui_panel",
+    "speech_bubble",
+    "label_tag"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "setup",
+   "note": "Typewriter dialogue box synced to VO presents the line as game text"
+  },
+  {
+   "i": 9,
+   "t0": 8.5,
+   "dur": 1.633,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "spreads arms wide, then throws both arms up on TEN",
+   "hero_object": "NPC dialogue box",
+   "place": "quest_stall",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 4,
+    "foreground_object": "wooden counter with apple basket and bell",
+    "palette": [
+     "pink",
+     "red",
+     "honey"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "arms spread to arms-up; apple progress bar appears and fills",
+   "graphic": [
+    "ui_panel",
+    "counter",
+    "speech_bubble",
+    "label_tag"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "setup",
+   "note": "Fixed grin with big stock gestures; text and apple bar type with VO"
+  },
+  {
+   "i": 10,
+   "t0": 10.133,
+   "dur": 0.9,
+   "template": "ots",
+   "angle": "eye",
+   "subject": "blond player taking the quest",
+   "action": "player clicks Okay, spins and runs off right",
+   "hero_object": "Okay! button and mouse cursor",
+   "place": "quest_stall",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 4,
+    "foreground_object": "player's back and blond hair",
+    "palette": [
+     "green",
+     "teal",
+     "pink"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "cursor clicks Okay!; player spins and runs out of frame",
+   "graphic": [
+    "ui_panel",
+    "counter",
+    "speech_bubble",
+    "label_tag"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "setup",
+   "note": "Mouse cursor puts the viewer in the player's seat for the click"
+  },
+  {
+   "i": 11,
+   "t0": 11.033,
+   "dur": 0.867,
+   "template": "title_card",
+   "angle": "eye",
+   "subject": "DAY 1 title over the stall",
+   "action": "player runs off as the next one arrives",
+   "hero_object": "DAY 1 numeral",
+   "place": "quest_stall",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": null,
+    "palette": [
+     "sky blue",
+     "teal",
+     "yellow"
+    ]
+   },
+   "character_scale": "small",
+   "change": "DAY 1 numeral overshoots, settles, fades; players swap at counter",
+   "graphic": [
+    "day_card",
+    "speech_bubble",
+    "label_tag"
+   ],
+   "vfx": [
+    "rings"
+   ],
+   "purpose": "transition",
+   "note": "Day card sits over live action, so the story keeps moving under it"
+  },
+  {
+   "i": 12,
+   "t0": 11.9,
+   "dur": 3.067,
+   "template": "ots",
+   "angle": "eye",
+   "subject": "players cycling through the quest",
+   "action": "each player presses E, takes quest, walks off",
+   "hero_object": "E Talk prompt and quest tracker",
+   "place": "quest_stall",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 4,
+    "foreground_object": "visiting player's back",
+    "palette": [
+     "teal",
+     "pink",
+     "yellow"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "three players cycle through; tracker appears; pulls out wide",
+   "graphic": [
+    "ui_panel",
+    "counter",
+    "speech_bubble",
+    "label_tag"
+   ],
+   "vfx": [
+    "poof"
+   ],
+   "purpose": "escalation",
+   "note": "One held frame with entrances and exits carries three repetitions without cuts"
+  },
+  {
+   "i": 13,
+   "t0": 14.967,
+   "dur": 1.3,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "hero kid alone at stall",
+   "action": "stands still with fixed grin",
+   "hero_object": "empty counter",
+   "place": "quest_stall",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 4,
+    "foreground_object": "wooden counter with apple basket and bell",
+    "palette": [
+     "pink",
+     "red",
+     "sky blue"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "push in on the lonely NPC; zoom punch on 'back'",
+   "graphic": [
+    "counter",
+    "ui_panel",
+    "speech_bubble",
+    "label_tag"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "joke",
+   "note": "Push into an empty stall lands 'never comes back' as the Day 1 punchline"
+  },
+  {
+   "i": 14,
+   "t0": 16.267,
+   "dur": 0.8,
+   "template": "title_card",
+   "angle": "eye",
+   "subject": "DAY 2 title; hero on the path",
+   "action": "stands stiffly on arrow tiles",
+   "hero_object": "DAY 2 numeral",
+   "place": "npc_path",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "game_world",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "stall post and counter at left",
+    "palette": [
+     "sky blue",
+     "yellow",
+     "lavender"
+    ]
+   },
+   "character_scale": "tiny",
+   "change": "DAY 2 numeral lands oversized and settles",
+   "graphic": [
+    "day_card",
+    "counter",
+    "ui_panel",
+    "speech_bubble",
+    "label_tag"
+   ],
+   "vfx": [
+    "rings"
+   ],
+   "purpose": "transition",
+   "note": "The wide under the day card previews the tile path he is stuck on"
+  },
+  {
+   "i": 15,
+   "t0": 17.067,
+   "dur": 1.8,
+   "template": "full_body",
+   "angle": "dutch",
+   "subject": "hero kid",
+   "action": "leans into a run, arms flailing, feet stuck on tiles",
+   "hero_object": "arrow tiles under feet",
+   "place": "npc_path",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 4,
+    "foreground_object": "stall counter at left edge",
+    "palette": [
+     "sky blue",
+     "pink",
+     "teal"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "frantic run lean straightens to a shocked upright stance",
+   "graphic": [
+    "counter",
+    "ui_panel",
+    "speech_bubble",
+    "label_tag",
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "escalation",
+   "note": "Body leans hard while feet stay planted, showing the trap physically"
+  },
+  {
+   "i": 16,
+   "t0": 18.867,
+   "dur": 0.5,
+   "template": "insert_object",
+   "angle": "low",
+   "subject": "hero's feet",
+   "action": "one stiff step onto an arrow tile",
+   "hero_object": "yellow arrow tile",
+   "place": "npc_path",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "red",
+     "yellow",
+     "cream"
+    ]
+   },
+   "character_scale": "huge",
+   "change": "foot lands on arrow tile; gold ring pulses around it",
+   "graphic": [
+    "counter",
+    "ui_panel"
+   ],
+   "vfx": [
+    "rings"
+   ],
+   "purpose": "escalation",
+   "note": "Feet insert makes 'only walk your NPC path' readable in half a second"
+  },
+  {
+   "i": 17,
+   "t0": 19.367,
+   "dur": 0.9,
+   "template": "wide_establish",
+   "angle": "eye",
+   "subject": "hero on the NPC path",
+   "action": "flinches, then stands stiff",
+   "hero_object": "arrow-tile path to purple wall",
+   "place": "npc_path",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": null,
+    "palette": [
+     "sky blue",
+     "lavender",
+     "yellow"
+    ]
+   },
+   "character_scale": "small",
+   "change": "settles out wide to show tiles leading to the wall",
+   "graphic": [
+    "counter",
+    "ui_panel",
+    "speech_bubble",
+    "label_tag"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "escalation",
+   "note": "Snap-wide maps the path and the wall before the walking gag"
+  },
+  {
+   "i": 18,
+   "t0": 20.267,
+   "dur": 2.933,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "one stiff step per word, bonks wall, dizzy",
+   "hero_object": "purple wall",
+   "place": "npc_path",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "flower bed at right",
+    "palette": [
+     "sky blue",
+     "lavender",
+     "orange"
+    ]
+   },
+   "character_scale": "small",
+   "change": "three stiff steps right, wall bonk, dizzy stars and birds",
+   "graphic": [
+    "comic_word",
+    "emotion_symbol",
+    "counter",
+    "ui_panel",
+    "speech_bubble",
+    "label_tag"
+   ],
+   "vfx": [
+    "rings",
+    "poof",
+    "impact_frame"
+   ],
+   "purpose": "joke",
+   "note": "One footstep per spoken word, then the bonk lands exactly on 'wall'"
+  },
+  {
+   "i": 19,
+   "t0": 23.2,
+   "dur": 1.7,
+   "template": "ots",
+   "angle": "eye",
+   "subject": "queue of players at the counter",
+   "action": "front player waits, then hops aside",
+   "hero_object": "red SKIPS counter",
+   "place": "quest_stall",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 4,
+    "foreground_object": "back of hero's head and stall roof beam",
+    "palette": [
+     "red",
+     "green",
+     "sky blue"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "DAY 3 lands; SKIPS counter pops in and starts rolling",
+   "graphic": [
+    "day_card",
+    "counter",
+    "ui_panel",
+    "speech_bubble",
+    "label_tag"
+   ],
+   "vfx": [
+    "rings"
+   ],
+   "purpose": "escalation",
+   "note": "Reverse angle over the NPC's head shows the endless queue he faces"
+  },
+  {
+   "i": 20,
+   "t0": 24.9,
+   "dur": 3.167,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "frozen grin, starts sweating",
+   "hero_object": "SKIPS counter and mouse cursor",
+   "place": "quest_stall",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 4,
+    "foreground_object": "wooden counter with apple basket and bell",
+    "palette": [
+     "pink",
+     "red",
+     "green"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "SKIPS rolls 1,240 to 10,000; cursor clicks; sweat appears",
+   "graphic": [
+    "counter",
+    "ui_panel",
+    "speech_bubble",
+    "label_tag",
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "motion_blur",
+    "rings",
+    "sparkles"
+   ],
+   "purpose": "escalation",
+   "note": "Rolling counter and click rings measure the abuse while the face stays frozen"
+  },
+  {
+   "i": 21,
+   "t0": 28.067,
+   "dur": 2.1,
+   "template": "giant_face",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "gritted forced grin, one eye twitches",
+   "hero_object": "anger-vein mark",
+   "place": "quest_stall",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "blurred",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "pink",
+     "red",
+     "brown"
+    ]
+   },
+   "character_scale": "huge",
+   "change": "anger vein and sweat drops pop on; one eye twitches",
+   "graphic": [
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "joke",
+   "note": "Tightest, warmest frame for the strained catchphrase through gritted teeth"
+  },
+  {
+   "i": 22,
+   "t0": 30.167,
+   "dur": 3.533,
+   "template": "group",
+   "angle": "eye",
+   "subject": "players using the hero as a step",
+   "action": "player stands on hero's head, jumps to platform",
+   "hero_object": "floating stage-10 platform",
+   "place": "obby_course",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "game_world",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "stall post at right edge",
+    "palette": [
+     "sky blue",
+     "green",
+     "purple"
+    ]
+   },
+   "character_scale": "small",
+   "change": "DAY 4 lands; players hop off his squashed head upward",
+   "graphic": [
+    "day_card",
+    "counter",
+    "ui_panel",
+    "speech_bubble",
+    "label_tag",
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "rings",
+    "sparkles"
+   ],
+   "purpose": "escalation",
+   "note": "Camera tilts up with each jump arc while the hero stays squashed below"
+  },
+  {
+   "i": 23,
+   "t0": 33.7,
+   "dur": 3.3,
+   "template": "wide_establish",
+   "angle": "eye",
+   "subject": "in-game subscribe CTA",
+   "action": "hero stands at the stall",
+   "hero_object": "SUBSCRIBE button and apple basket",
+   "place": "quest_stall",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "game_world",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": null,
+    "palette": [
+     "sky blue",
+     "pink",
+     "green"
+    ]
+   },
+   "character_scale": "tiny",
+   "change": "SUBSCRIBE pressed to SUBSCRIBED; apple basket drops in with +10",
+   "graphic": [
+    "ui_panel",
+    "counter",
+    "label_tag"
+   ],
+   "vfx": [
+    "sunburst",
+    "rings",
+    "sparkles"
+   ],
+   "purpose": "cta",
+   "note": "Subscribe CTA plays inside the game scene with an apple reward"
+  },
+  {
+   "i": 24,
+   "t0": 37.0,
+   "dur": 2.0,
+   "template": "wide_establish",
+   "angle": "high",
+   "subject": "little sister spawning in",
+   "action": "sister spawns on pad, smiles and waves",
+   "hero_object": "blue spawn pad",
+   "place": "game_plaza",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "game_world",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "blue spawn pad",
+    "palette": [
+     "sky blue",
+     "cream",
+     "pink"
+    ]
+   },
+   "character_scale": "small",
+   "change": "DAY 5 card; pans across plaza to sister spawning on pad",
+   "graphic": [
+    "day_card",
+    "nameplate",
+    "counter",
+    "ui_panel"
+   ],
+   "vfx": [
+    "glow",
+    "sparkles",
+    "rings"
+   ],
+   "purpose": "reveal",
+   "note": "Spawn beam plus nameplate introduce the sister as another player"
+  },
+  {
+   "i": 25,
+   "t0": 39.0,
+   "dur": 1.8,
+   "template": "two_shot",
+   "angle": "eye",
+   "subject": "sister and hero",
+   "action": "sister skips in, presses E, reads",
+   "hero_object": "E Talk prompt",
+   "place": "quest_stall",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 4,
+    "foreground_object": "stall post and counter at left",
+    "palette": [
+     "pink",
+     "white",
+     "sky blue"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "sister skips in and presses E; push in to her reading",
+   "graphic": [
+    "nameplate",
+    "ui_panel",
+    "counter",
+    "speech_bubble",
+    "label_tag"
+   ],
+   "vfx": [
+    "rings"
+   ],
+   "purpose": "setup",
+   "note": "First player who stops to read; the push-in rewards her attention"
+  },
+  {
+   "i": 26,
+   "t0": 40.8,
+   "dur": 0.467,
+   "template": "face_cu",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "eyes well with tears, small smile",
+   "hero_object": "teary eyes",
+   "place": "quest_stall",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "brass bell on counter",
+    "palette": [
+     "pink",
+     "red",
+     "green"
+    ]
+   },
+   "character_scale": "huge",
+   "change": "eyes fill with tears as dialogue words highlight",
+   "graphic": [
+    "ui_panel",
+    "speech_bubble",
+    "label_tag"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "reaction",
+   "note": "Half-second teary close-up on 'EVERY' gives the emotional turn its beat"
+  },
+  {
+   "i": 27,
+   "t0": 41.267,
+   "dur": 4.067,
+   "template": "two_shot",
+   "angle": "eye",
+   "subject": "sister and crying hero",
+   "action": "sister speaks, runs off, returns hugging apples",
+   "hero_object": "armful of apples",
+   "place": "quest_stall",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 4,
+    "foreground_object": "stall post and counter at left",
+    "palette": [
+     "pink",
+     "white",
+     "sky blue"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "sister exits and returns with apples; tracker goes 0 to 3/10",
+   "graphic": [
+    "nameplate",
+    "ui_panel",
+    "counter",
+    "speech_bubble",
+    "label_tag"
+   ],
+   "vfx": [
+    "poof"
+   ],
+   "purpose": "payoff",
+   "note": "Held two-shot lets the sister exit and re-enter instead of cutting away"
+  },
+  {
+   "i": 28,
+   "t0": 45.333,
+   "dur": 5.7,
+   "template": "two_shot",
+   "angle": "eye",
+   "subject": "hero and sister",
+   "action": "hero cries, leaps out free, hugs sister",
+   "hero_object": "QUEST COMPLETE banner",
+   "place": "quest_stall",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "wooden counter with apple pile",
+    "palette": [
+     "pink",
+     "yellow",
+     "red"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "10/10 apples, QUEST COMPLETE, tag reverts, hug, comment sheet drops",
+   "graphic": [
+    "counter",
+    "ui_panel",
+    "label_tag",
+    "nameplate",
+    "chat",
+    "speech_bubble"
+   ],
+   "vfx": [
+    "confetti",
+    "sparkles",
+    "sunburst",
+    "poof",
+    "shake"
+   ],
+   "purpose": "payoff",
+   "note": "Celebration and comment CTA share one held frame; NPC tag reverts to username"
+  },
+  {
+   "i": 29,
+   "t0": 51.033,
+   "dur": 0.7,
+   "template": "two_shot",
+   "angle": "eye",
+   "subject": "mom and hero at home",
+   "action": "mom leans into the doorway waving",
+   "hero_object": null,
+   "place": "living_room",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "coffee table with papers",
+    "palette": [
+     "peach",
+     "purple",
+     "teal"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "mom pops into doorway waving; pink heart pops",
+   "graphic": [
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "setup",
+   "note": "Real-world living room cleanly marks 'after the game' for the stinger"
+  },
+  {
+   "i": 30,
+   "t0": 51.733,
+   "dur": 0.667,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "mom",
+   "action": "waves and calls 'Sweetie!'",
+   "hero_object": null,
+   "place": "living_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "purple couch arm",
+    "palette": [
+     "lavender",
+     "peach",
+     "teal"
+    ]
+   },
+   "character_scale": "large",
+   "change": "open-mouth shout settles into a closed smile",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "setup",
+   "note": "Full-height mom fills the door frame; curlers and bunny slippers read instantly"
+  },
+  {
+   "i": 31,
+   "t0": 52.4,
+   "dur": 2.3,
+   "template": "mcu",
+   "angle": "eye",
+   "subject": "hero kid on the couch",
+   "action": "sits; face snaps to fixed NPC grin",
+   "hero_object": "NPC grin",
+   "place": "living_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "purple",
+     "teal",
+     "peach"
+    ]
+   },
+   "character_scale": "large",
+   "change": "normal face snaps to the fixed NPC grin on 'Welcome'",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "joke",
+   "note": "Catchphrase relapse after the CTA; caption types out with a block cursor"
+  },
+  {
+   "i": 32,
+   "t0": 54.7,
+   "dur": 0.467,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "mom",
+   "action": "smile drops to a worried squint",
+   "hero_object": null,
+   "place": "living_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "purple couch arm",
+    "palette": [
+     "lavender",
+     "peach",
+     "teal"
+    ]
+   },
+   "character_scale": "large",
+   "change": "smile falls to a worried wavy-mouth squint with sweat drop",
+   "graphic": [
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "reaction",
+   "note": "Mom's worried face confirms the NPC habit followed him home"
+  },
+  {
+   "i": 33,
+   "t0": 55.167,
+   "dur": 0.5,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "rewind through Day 5",
+   "action": "hug, apples and sister replay in reverse",
+   "hero_object": "REWIND label",
+   "place": "vhs_rewind",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 4,
+    "foreground_object": null,
+    "palette": [
+     "grey blue",
+     "faded pink",
+     "dull red"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "VHS rewind runs back from the hug to sister's spawn",
+   "graphic": [
+    "label_tag",
+    "chat",
+    "counter",
+    "ui_panel"
+   ],
+   "vfx": [
+    "motion_blur"
+   ],
+   "purpose": "loop",
+   "note": "Desaturated VHS rewind with scanlines rolls the story back toward the start"
+  },
+  {
+   "i": 34,
+   "t0": 55.667,
+   "dur": 0.333,
+   "template": "ots",
+   "angle": "eye",
+   "subject": "rewind through Days 2 to 1",
+   "action": "path walk, dialogue and plaza replay in reverse",
+   "hero_object": "REWIND label",
+   "place": "vhs_rewind",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 4,
+    "foreground_object": null,
+    "palette": [
+     "grey blue",
+     "faded pink",
+     "dull red"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "rewind runs back through path and counter to the plaza",
+   "graphic": [
+    "label_tag",
+    "ui_panel",
+    "counter",
+    "speech_bubble"
+   ],
+   "vfx": [
+    "motion_blur"
+   ],
+   "purpose": "loop",
+   "note": "Rewind lands on the opening dialogue and plaza so the gag restarts"
+  },
+  {
+   "i": 35,
+   "t0": 56.0,
+   "dur": 0.067,
+   "template": "crowd_ews",
+   "angle": "high",
+   "subject": "player crowd in spawn plaza",
+   "action": "players run toward camera",
+   "hero_object": "QUEST stall",
+   "place": "game_plaza",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "game_world",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "blue spawn pad",
+    "palette": [
+     "sky blue",
+     "cream",
+     "pink"
+    ]
+   },
+   "character_scale": "small",
+   "change": "REWIND overlay clears to the clean opening plaza",
+   "graphic": [
+    "label_tag"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "loop",
+   "note": "Final frames match frame one, so the loop restarts seamlessly"
+  }
+ ],
+ "places": [
+  {
+   "slug": "quest_stall",
+   "shots": 20,
+   "layers_back_to_front": "blue sky with clouds > round green trees and a pink-and-cream village house with windows > pink stall roof, teal/white scalloped awning, QUEST sign, wooden posts > hero behind the counter > wooden counter front with apple basket, brass bell and scroll",
+   "key_objects": [
+    "QUEST sign",
+    "pink stall roof",
+    "teal-and-white scalloped awning",
+    "wooden counter",
+    "apple basket",
+    "brass bell",
+    "quest scroll",
+    "NPC tag and ! marker"
+   ],
+   "palette": "candy pink roof, tomato-red hero, honey wood, sky blue, leaf green, teal awning",
+   "lighting": "flat sunny daylight, cel shading, soft contact shadows; identical on all five days",
+   "foreground": "counter front cuts the hero at the waist; visiting players' backs fill frame right in OTS setups",
+   "character_placement": "hero centred behind the counter, head at about 35-45% of frame height with UI stacked above; visitors enter and exit frame right",
+   "camera_treatment": "locked eye-level MS with slow push-ins and zoom punches on key words; OTS from players; one reverse over the hero's head; one giant-face CU"
+  },
+  {
+   "slug": "game_plaza",
+   "shots": 4,
+   "layers_back_to_front": "sky and clouds > green hills > coloured SHOP buildings, flags and trees > QUEST stall mid-ground > crowd of players > cream ground with blue spawn pad",
+   "key_objects": [
+    "blue spawn pad",
+    "QUEST stall",
+    "green checkpoint flags",
+    "SHOP buildings",
+    "round trees"
+   ],
+   "palette": "sky blue, cream ground, pink and orange roofs, bright player shirts",
+   "lighting": "flat sunny daylight, no time-of-day change",
+   "foreground": "blue spawn pad bottom-left; runners crossing close to the lens",
+   "character_placement": "crowd spread over the lower half running toward camera; stall centred in the upper third; sister centred on the pad in Day 5",
+   "camera_treatment": "slightly high wide with fast push-ins toward the stall, snap-wide settle-ins, a pan to the spawn pad"
+  },
+  {
+   "slug": "npc_path",
+   "shots": 5,
+   "layers_back_to_front": "sky > orange-roofed SHOP fronts and trees > lavender wall panels at right > yellow arrow tiles on cream ground > hero",
+   "key_objects": [
+    "yellow arrow tiles",
+    "lavender/purple wall",
+    "flower beds",
+    "SHOP fronts",
+    "stall corner"
+   ],
+   "palette": "sky blue, lavender, warm yellow, orange roofs, cream ground",
+   "lighting": "flat sunny daylight with a visible sun disc top-right in the run shot",
+   "foreground": "stall post or counter edge at left; flower bed at right near the wall",
+   "character_placement": "hero centred full body on the tiles, walking screen-right toward the wall",
+   "camera_treatment": "eye-level full body with a lateral follow pan, Dutch roll on the panic run, a feet insert and a settle-out wide"
+  },
+  {
+   "slug": "obby_course",
+   "shots": 1,
+   "layers_back_to_front": "sky > floating coloured blocks and a stage-10 pad with green checkpoint flag > village buildings > crowd of players and hero > cream ground",
+   "key_objects": [
+    "floating obby platform",
+    "green checkpoint flag",
+    "stage-10 pad",
+    "coloured blocks",
+    "+1 STAGE badge"
+   ],
+   "palette": "sky blue, grass green, purple, yellow, red",
+   "lighting": "flat sunny daylight",
+   "foreground": "stall post at right edge",
+   "character_placement": "hero at frame right, crowd to his left, jumpers arcing up from his head into the upper half",
+   "camera_treatment": "eye-level group shot that tilts up to follow each jump, zoom punches on landings"
+  },
+  {
+   "slug": "living_room",
+   "shots": 4,
+   "layers_back_to_front": "window with garden fence and curtains > peach wall with family photos > doorway with mom > purple couch with hero > teal rug and coffee table",
+   "key_objects": [
+    "purple couch",
+    "coffee table",
+    "family photos",
+    "doorway",
+    "window with curtains",
+    "potted plant"
+   ],
+   "palette": "peach walls, purple couch, teal rug, lavender cardigan",
+   "lighting": "even warm interior light, flat cel shading",
+   "foreground": "coffee table in the wide; couch arm in the mom singles",
+   "character_placement": "mom standing in the doorway at left, hero seated on the couch centre-right; singles isolate each",
+   "camera_treatment": "eye-level, cuts between full-height mom singles and a hero MCU, small push-ins"
+  },
+  {
+   "slug": "vhs_rewind",
+   "shots": 2,
+   "layers_back_to_front": "earlier game-world shots (stall, spawn pad, path, plaza) under scanlines and RGB split, REWIND label on top",
+   "key_objects": [
+    "REWIND label",
+    "scanlines",
+    "earlier HUD and dialogue box"
+   ],
+   "palette": "desaturated grey-blue with faded pink and dull red",
+   "lighting": "same daylight as source shots, washed out",
+   "foreground": "none; overlay graphics only",
+   "character_placement": "inherited from the rewound shots",
+   "camera_treatment": "reverse playback of earlier shots in about 0.8 s, landing on the opening plaza"
+  }
+ ],
+ "summary": [
+  "The frame is locked to the premise: 20 of 36 shots sit at the quest stall, mostly eye-level MS and OTS, because the NPC cannot leave it.",
+  "Camera motion is push-in and zoom punch rather than handheld: 25 of 36 shots push in, 20 carry a zoom punch, and the only measured shake is the 5.7 s QUEST COMPLETE shot.",
+  "Held shots replace cuts: characters enter and exit a fixed frame for repetition and resolution (3.1 s with three players at 11.9 s, 4.1 s sister exit and return at 41.3 s, 5.7 s celebration plus comment CTA at 45.3 s).",
+  "Game UI does the storytelling on almost every game shot: username-to-NPC tag, ! marker, typewriter dialogue box, LINES 1/1, quest tracker 0/10 to 10/10, rolling SKIPS counter, mouse cursor clicks and the comment sheet.",
+  "One sunny set covers all five days; days change only through DAY cards laid over live game shots (none on an abstract card), each with an oversized numeral that settles and a gold ring.",
+  "Acting is mostly face swaps with no in-betweens (blank NPC grin to shock, sweat, anger vein or tears), plus one rhythmic body gag: one stiff step per spoken word ending in a bonk on 'wall'.",
+  "VFX are restrained: gold rings and sparkles mark each new UI element, and the full stack (confetti, sunburst, stars, shake) is saved for QUEST COMPLETE.",
+  "The ending changes set and palette (peach living room) for a post-CTA catchphrase relapse, then a desaturated VHS rewind lands on a frame matching shot 0 for the loop."
+ ]
+}

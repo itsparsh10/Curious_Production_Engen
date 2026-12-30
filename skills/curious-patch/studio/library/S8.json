@@ -1,0 +1,1610 @@
+{
+ "short": "S8",
+ "shots": [
+  {
+   "i": 0,
+   "t0": 0.0,
+   "dur": 2.267,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "teacher",
+   "action": "hunches behind desk, secretly taps tablet",
+   "hero_object": "tablet",
+   "place": "classroom",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "teacher's desk with gold star",
+    "palette": [
+     "green",
+     "teal",
+     "orange"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "push-in and pan; tablet rises, sweat drop, game in glasses",
+   "graphic": [
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "hook",
+   "note": "NO ROBLOX board above a teacher secretly gaming states the irony instantly"
+  },
+  {
+   "i": 1,
+   "t0": 2.267,
+   "dur": 0.267,
+   "template": "mcu",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "hides tablet behind MATH book while teacher points",
+   "hero_object": "tablet behind MATH book",
+   "place": "classroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "kid's blue desk",
+    "palette": [
+     "orange",
+     "blue",
+     "purple"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "teacher's pointing arm in; book drops to reveal tablet, sweat drop",
+   "graphic": [
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "setup",
+   "note": "Teacher's arm entering from off-frame implies her presence without a cut"
+  },
+  {
+   "i": 2,
+   "t0": 2.533,
+   "dur": 2.533,
+   "template": "mcu",
+   "angle": "pov",
+   "subject": "teacher",
+   "action": "arms crossed, then open palm thrust toward lens",
+   "hero_object": "kid's tablet",
+   "place": "classroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "kid's tablet in red block hands",
+    "palette": [
+     "green",
+     "teal",
+     "red"
+    ]
+   },
+   "character_scale": "large",
+   "change": "crossed arms open into 'hand it over' palm toward camera",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "setup",
+   "note": "Kid's tablet in the foreground keeps the contested object in every frame"
+  },
+  {
+   "i": 3,
+   "t0": 5.067,
+   "dur": 0.833,
+   "template": "giant_face",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "hugs tablet with crossed arms, wails",
+   "hero_object": "waterfall tears",
+   "place": "classroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "blue desk",
+    "palette": [
+     "orange",
+     "blue",
+     "peach"
+    ]
+   },
+   "character_scale": "large",
+   "change": "blue tear streams arc out of both eyes",
+   "graphic": [
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "speed_lines"
+   ],
+   "purpose": "reaction",
+   "note": "Waterfall tears plus shock lines turn the 'Noooo!' into a gag"
+  },
+  {
+   "i": 4,
+   "t0": 5.9,
+   "dur": 1.167,
+   "template": "pov_hands",
+   "angle": "pov",
+   "subject": "game on kid's tablet",
+   "action": "none",
+   "hero_object": "tablet showing STAGE 99/100 last jump",
+   "place": "desk_top",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "kid's red block hands, pencil",
+    "palette": [
+     "tan",
+     "orange",
+     "blue"
+    ]
+   },
+   "character_scale": "tiny",
+   "change": "pull-out with roll; '1' marker and arrow pop over gap",
+   "graphic": [
+    "ui_panel",
+    "counter",
+    "label_tag"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "setup",
+   "note": "HUD reading STAGE 99/100 and LAST JUMP makes the stakes literal"
+  },
+  {
+   "i": 5,
+   "t0": 7.067,
+   "dur": 1.2,
+   "template": "mcu",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "tablet yanked from his hands, shocked stare",
+   "hero_object": "tablet",
+   "place": "classroom",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "blue desk",
+    "palette": [
+     "orange",
+     "blue",
+     "purple"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "teacher's hand enters left and pulls tablet out of frame",
+   "graphic": [
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "speed_lines"
+   ],
+   "purpose": "setup",
+   "note": "Snatch happens in-shot from an off-frame hand, keeping the kid's face central"
+  },
+  {
+   "i": 6,
+   "t0": 8.267,
+   "dur": 2.133,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "teacher",
+   "action": "picks up confiscated tablet at desk",
+   "hero_object": "tablet",
+   "place": "classroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "teacher's desk with gold star",
+    "palette": [
+     "green",
+     "cream",
+     "teal"
+    ]
+   },
+   "character_scale": "small",
+   "change": "DAY 1 writes on and clears; pan right; tablet raised",
+   "graphic": [
+    "day_card"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "escalation",
+   "note": "Day card written over the hub set resets the story without a title cut"
+  },
+  {
+   "i": 7,
+   "t0": 10.4,
+   "dur": 0.2,
+   "template": "pov_hands",
+   "angle": "pov",
+   "subject": "game on tablet",
+   "action": "none",
+   "hero_object": "tablet obby",
+   "place": "desk_top",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "teacher's teal hands",
+    "palette": [
+     "tan",
+     "blue",
+     "red"
+    ]
+   },
+   "character_scale": "tiny",
+   "change": "almost none, avatar mid-run on obby",
+   "graphic": [
+    "ui_panel"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "escalation",
+   "note": "Teal sleeves at the corners say the teacher is now the player"
+  },
+  {
+   "i": 8,
+   "t0": 10.6,
+   "dur": 0.167,
+   "template": "giant_face",
+   "angle": "eye",
+   "subject": "teacher",
+   "action": "holds tablet up, glasses glint",
+   "hero_object": "glasses glint",
+   "place": "classroom",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "tablet back with lightning logo",
+    "palette": [
+     "green",
+     "teal",
+     "red"
+    ]
+   },
+   "character_scale": "large",
+   "change": "both lenses flash white with a sliding sparkle",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "sparkles"
+   ],
+   "purpose": "escalation",
+   "note": "Signature glasses glint signals she is about to dominate"
+  },
+  {
+   "i": 9,
+   "t0": 10.767,
+   "dur": 1.567,
+   "template": "pov_hands",
+   "angle": "pov",
+   "subject": "game on tablet",
+   "action": "none",
+   "hero_object": "WINNER! banner and 1 TRY! stamp",
+   "place": "desk_top",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "teacher's teal hands, apple",
+    "palette": [
+     "tan",
+     "red",
+     "yellow"
+    ]
+   },
+   "character_scale": "tiny",
+   "change": "avatar finishes, WINNER! confetti, red 1 TRY! stamp slams in",
+   "graphic": [
+    "ui_panel",
+    "comic_word"
+   ],
+   "vfx": [
+    "confetti",
+    "sparkles"
+   ],
+   "purpose": "joke",
+   "note": "Oversized stamp slam lands the verdict and doubles as the cut point"
+  },
+  {
+   "i": 10,
+   "t0": 12.333,
+   "dur": 0.533,
+   "template": "two_shot",
+   "angle": "eye",
+   "subject": "hero kid and teacher",
+   "action": "kid's jaw drops past chin; teacher smirks",
+   "hero_object": "kid's giant open mouth",
+   "place": "classroom",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "kid's head in left foreground",
+    "palette": [
+     "green",
+     "orange",
+     "teal"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "almost none; small punch-in on the gaping mouth",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "reaction",
+   "note": "Stretched jaw in foreground against a calm teacher doubles the joke"
+  },
+  {
+   "i": 11,
+   "t0": 12.867,
+   "dur": 3.8,
+   "template": "wide_establish",
+   "angle": "eye",
+   "subject": "teacher",
+   "action": "writes homework on chalkboard in small strokes",
+   "hero_object": "chalkboard HOMEWORK text",
+   "place": "classroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "backs of students' heads",
+    "palette": [
+     "green",
+     "cream",
+     "teal"
+    ]
+   },
+   "character_scale": "small",
+   "change": "long push from class wide to teacher MS; text writes on",
+   "graphic": [
+    "day_card"
+   ],
+   "vfx": [
+    "smoke",
+    "shake"
+   ],
+   "purpose": "escalation",
+   "note": "Behind-the-students framing plus a 1.44x push turns a lecture into a reveal"
+  },
+  {
+   "i": 12,
+   "t0": 16.667,
+   "dur": 0.467,
+   "template": "group",
+   "angle": "eye",
+   "subject": "hero kid and class",
+   "action": "arms up cheer, star eyes",
+   "hero_object": "flying papers",
+   "place": "classroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "blue desks",
+    "palette": [
+     "orange",
+     "blue",
+     "purple"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "slight pull-out; papers fly over cheering class",
+   "graphic": [
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "joke",
+   "note": "A class cheering for homework inverts the expected reaction"
+  },
+  {
+   "i": 13,
+   "t0": 17.133,
+   "dur": 1.467,
+   "template": "wide_establish",
+   "angle": "eye",
+   "subject": "school bus",
+   "action": "none",
+   "hero_object": "yellow school bus",
+   "place": "school_exterior",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "outdoor",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "white picket fence",
+    "palette": [
+     "yellow",
+     "red",
+     "green"
+    ]
+   },
+   "character_scale": "tiny",
+   "change": "DAY 3 writes on; bus drives off revealing school path",
+   "graphic": [
+    "day_card"
+   ],
+   "vfx": [
+    "rings"
+   ],
+   "purpose": "escalation",
+   "note": "Kids' faces in the bus windows make the vehicle carry the cast"
+  },
+  {
+   "i": 14,
+   "t0": 18.6,
+   "dur": 3.867,
+   "template": "wide_establish",
+   "angle": "high",
+   "subject": "class on field trip",
+   "action": "kids spawn on pillar, then oof into lava",
+   "hero_object": "tablet portal and OOFS counter",
+   "place": "lava_obby",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "game_world",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "eraser platforms",
+    "palette": [
+     "orange",
+     "blue",
+     "yellow"
+    ]
+   },
+   "character_scale": "tiny",
+   "change": "push through tablet portal into lava obby crowded with kids",
+   "graphic": [
+    "counter"
+   ],
+   "vfx": [
+    "rings",
+    "sparkles"
+   ],
+   "purpose": "joke",
+   "note": "A 2.5x push through a screen portal replaces the cut into the game"
+  },
+  {
+   "i": 15,
+   "t0": 22.467,
+   "dur": 3.533,
+   "template": "wide_establish",
+   "angle": "eye",
+   "subject": "world leaderboard",
+   "action": "crowd watches from behind",
+   "hero_object": "WORLD LEADERBOARD jumbotron",
+   "place": "leaderboard_plaza",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "game_world",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "crowd of avatars seen from behind",
+    "palette": [
+     "purple",
+     "navy",
+     "gold"
+    ]
+   },
+   "character_scale": "tiny",
+   "change": "DAY 4 clears; push into board as #1 score rolls up",
+   "graphic": [
+    "day_card",
+    "ui_panel",
+    "counter",
+    "label_tag"
+   ],
+   "vfx": [
+    "sparkles",
+    "glow"
+   ],
+   "purpose": "escalation",
+   "note": "Crowd backs in the foreground give the scoreboard scale and an audience"
+  },
+  {
+   "i": 16,
+   "t0": 26.0,
+   "dur": 1.733,
+   "template": "full_body",
+   "angle": "dutch",
+   "subject": "teacher and pro gamers",
+   "action": "teacher strolls in; pros duck behind desk",
+   "hero_object": "pros peeking with !!",
+   "place": "pro_arena",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "purple",
+     "cyan",
+     "teal"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "pull-out with -12.6 degree roll; pros sink, '!!' pops",
+   "graphic": [
+    "emotion_symbol",
+    "label_tag"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "joke",
+   "note": "Big teacher in front, tiny hiding pros behind: the power gap in one frame"
+  },
+  {
+   "i": 17,
+   "t0": 27.733,
+   "dur": 2.533,
+   "template": "insert_object",
+   "angle": "high",
+   "subject": "report card",
+   "action": "teacher stamps the card behind it",
+   "hero_object": "REPORT CARD with SUBSCRIBE button",
+   "place": "classroom",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 4,
+    "foreground_object": "A+ paper and #1 TEACHER mug",
+    "palette": [
+     "green",
+     "cream",
+     "red"
+    ]
+   },
+   "character_scale": "small",
+   "change": "pencil cursor presses SUBSCRIBE to SUBSCRIBED; A+ stamp slams",
+   "graphic": [
+    "ui_panel",
+    "label_tag"
+   ],
+   "vfx": [
+    "impact_frame",
+    "sparkles"
+   ],
+   "purpose": "cta",
+   "note": "Subscribe button lives on a story prop, so the CTA stays diegetic"
+  },
+  {
+   "i": 18,
+   "t0": 30.267,
+   "dur": 0.7,
+   "template": "giant_face",
+   "angle": "eye",
+   "subject": "teacher",
+   "action": "winks, holds A+ paper up",
+   "hero_object": "A+ paper",
+   "place": "classroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "green",
+     "teal",
+     "red"
+    ]
+   },
+   "character_scale": "large",
+   "change": "glasses glint flashes and fades",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "sparkles"
+   ],
+   "purpose": "cta",
+   "note": "Wink plus A+ held to camera sells the subscribe reward"
+  },
+  {
+   "i": 19,
+   "t0": 30.967,
+   "dur": 1.433,
+   "template": "two_shot",
+   "angle": "eye",
+   "subject": "hero kid and teacher",
+   "action": "glare at each other across desks",
+   "hero_object": "spark line between their eyes",
+   "place": "exam_arena",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 4,
+    "foreground_object": "dark audience heads",
+    "palette": [
+     "navy",
+     "orange",
+     "teal"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "DAY 5 writes on; electric line links their eyes",
+   "graphic": [
+    "day_card"
+   ],
+   "vfx": [
+    "glow",
+    "rings"
+   ],
+   "purpose": "escalation",
+   "note": "Spotlit rivals side by side set up the 1v1 duel"
+  },
+  {
+   "i": 20,
+   "t0": 32.4,
+   "dur": 1.2,
+   "template": "pov_hands",
+   "angle": "pov",
+   "subject": "teacher",
+   "action": "slides FINAL EXAM paper across desk at lens",
+   "hero_object": "FINAL EXAM 1v1 paper",
+   "place": "exam_arena",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "kid's red block hands",
+    "palette": [
+     "cream",
+     "teal",
+     "red"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "pull-out and roll from her smirk to paper at lens",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "rings",
+    "shake"
+   ],
+   "purpose": "setup",
+   "note": "Paper pushed straight at the lens makes the challenge personal"
+  },
+  {
+   "i": 21,
+   "t0": 33.6,
+   "dur": 0.133,
+   "template": "split_screen",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "stands nervous with sweat drop",
+   "hero_object": "YOU panel",
+   "place": "vs_split",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "abstract_burst",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "blue",
+     "navy",
+     "orange"
+    ]
+   },
+   "character_scale": "large",
+   "change": "almost none; jagged divider holds, right panel dark",
+   "graphic": [
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "sunburst"
+   ],
+   "purpose": "escalation",
+   "note": "Kid's panel lands first, alone against an empty dark half"
+  },
+  {
+   "i": 22,
+   "t0": 33.733,
+   "dur": 1.133,
+   "template": "split_screen",
+   "angle": "eye",
+   "subject": "hero kid vs teacher silhouette",
+   "action": "kid grimaces; silhouette shows glowing red eyes",
+   "hero_object": "VS letters",
+   "place": "vs_split",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "abstract_burst",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": "VS letters",
+    "palette": [
+     "blue",
+     "maroon",
+     "gold"
+    ]
+   },
+   "character_scale": "large",
+   "change": "YOU tag and one star appear; VS slams with ring flare",
+   "graphic": [
+    "nameplate",
+    "label_tag"
+   ],
+   "vfx": [
+    "rings",
+    "glow",
+    "shake"
+   ],
+   "purpose": "escalation",
+   "note": "Red-eyed silhouette delays the teacher's reveal and makes her a boss"
+  },
+  {
+   "i": 23,
+   "t0": 34.867,
+   "dur": 0.433,
+   "template": "split_screen",
+   "angle": "eye",
+   "subject": "teacher",
+   "action": "revealed standing confident in red panel",
+   "hero_object": "TEACHER nameplate with 5 stars",
+   "place": "vs_split",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "abstract_burst",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": "VS letters",
+    "palette": [
+     "blue",
+     "red",
+     "gold"
+    ]
+   },
+   "character_scale": "large",
+   "change": "TEACHER tag drops in; star rating fills to five",
+   "graphic": [
+    "nameplate",
+    "counter"
+   ],
+   "vfx": [
+    "sunburst",
+    "shake"
+   ],
+   "purpose": "reveal",
+   "note": "Fighting-game star ratings quantify the mismatch at a glance"
+  },
+  {
+   "i": 24,
+   "t0": 35.3,
+   "dur": 2.8,
+   "template": "giant_face",
+   "angle": "dutch",
+   "subject": "teacher",
+   "action": "leans on desk with menacing grin",
+   "hero_object": "x2 badge and homework towers",
+   "place": "classroom",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": "desk with flying papers",
+    "palette": [
+     "teal",
+     "purple",
+     "white"
+    ]
+   },
+   "character_scale": "large",
+   "change": "classroom darkens to purple homework towers; x2 badge, papers erupt",
+   "graphic": [
+    "label_tag"
+   ],
+   "vfx": [
+    "sparkles",
+    "glow"
+   ],
+   "purpose": "escalation",
+   "note": "Background drops to dark purple on her threat: light follows power"
+  },
+  {
+   "i": 25,
+   "t0": 38.1,
+   "dur": 2.333,
+   "template": "giant_face",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "smug grin, leans in",
+   "hero_object": "kid's smug face",
+   "place": "classroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "blue desk",
+    "palette": [
+     "yellow",
+     "orange",
+     "blue"
+    ]
+   },
+   "character_scale": "large",
+   "change": "classroom wall flips to yellow sunburst with gold stars",
+   "graphic": [
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "sunburst",
+    "sparkles"
+   ],
+   "purpose": "escalation",
+   "note": "Bright sunburst answers her dark threat, handing the light to the kid"
+  },
+  {
+   "i": 26,
+   "t0": 40.433,
+   "dur": 0.8,
+   "template": "mcu",
+   "angle": "eye",
+   "subject": "hero kid with classmates",
+   "action": "arms up cheer",
+   "hero_object": null,
+   "place": "classroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "abstract_burst",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "blue desk",
+    "palette": [
+     "yellow",
+     "orange",
+     "pink"
+    ]
+   },
+   "character_scale": "large",
+   "change": "slight push; papers fly around the cheering kid",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "sparkles"
+   ],
+   "purpose": "escalation",
+   "note": "Classmates flanking him make the 'forever' wager the whole class's stakes"
+  },
+  {
+   "i": 27,
+   "t0": 41.233,
+   "dur": 0.4,
+   "template": "chase_track",
+   "angle": "high",
+   "subject": "kid and teacher avatars",
+   "action": "race across pencil platforms",
+   "hero_object": "FINAL EXAM 1v1 progress bar",
+   "place": "lava_obby",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "game_world",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "LAST JUMP! tag",
+    "palette": [
+     "orange",
+     "navy",
+     "yellow"
+    ]
+   },
+   "character_scale": "small",
+   "change": "almost none; punch-in on the race",
+   "graphic": [
+    "ui_panel",
+    "label_tag",
+    "nameplate"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "escalation",
+   "note": "Race HUD with two avatar markers shows who leads without words"
+  },
+  {
+   "i": 28,
+   "t0": 41.633,
+   "dur": 0.767,
+   "template": "low_angle",
+   "angle": "low",
+   "subject": "hero kid avatar",
+   "action": "leaps toward lens in rigid pose",
+   "hero_object": "kid avatar",
+   "place": "lava_obby",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "LAST JUMP! tag",
+    "palette": [
+     "blue",
+     "red",
+     "yellow"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "push-in with roll as the kid jumps at camera",
+   "graphic": [
+    "label_tag",
+    "nameplate"
+   ],
+   "vfx": [
+    "speed_lines"
+   ],
+   "purpose": "escalation",
+   "note": "Low angle against open sky makes the final jump heroic"
+  },
+  {
+   "i": 29,
+   "t0": 42.4,
+   "dur": 0.9,
+   "template": "two_shot",
+   "angle": "eye",
+   "subject": "kid and teacher avatars",
+   "action": "land side by side, sweating",
+   "hero_object": "race HUD",
+   "place": "lava_obby",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "giant pencil tips",
+    "palette": [
+     "orange",
+     "blue",
+     "teal"
+    ]
+   },
+   "character_scale": "small",
+   "change": "slow push; both hold level, neck and neck",
+   "graphic": [
+    "ui_panel",
+    "nameplate",
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "escalation",
+   "note": "Symmetric framing pictures 'neck and neck' literally"
+  },
+  {
+   "i": 30,
+   "t0": 43.3,
+   "dur": 1.033,
+   "template": "two_shot",
+   "angle": "eye",
+   "subject": "hero kid and teacher",
+   "action": "kid raises hand with a sly look",
+   "hero_object": "raised hand",
+   "place": "classroom_starwall",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "blue desks",
+    "palette": [
+     "cream",
+     "orange",
+     "teal"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "kid's hand shoots up; '!' pops over his head",
+   "graphic": [
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "setup",
+   "note": "Teacher busy on her tablet beside him sets up the reflex twist"
+  },
+  {
+   "i": 31,
+   "t0": 44.333,
+   "dur": 0.933,
+   "template": "split_screen",
+   "angle": "eye",
+   "subject": "teacher",
+   "action": "turns to answer sweetly in class and in game",
+   "hero_object": "REAL LIFE | IN GAME labels",
+   "place": "split_real_vs_game",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "blue",
+     "teal",
+     "orange"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "pink hearts float up on both halves",
+   "graphic": [
+    "label_tag",
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "reveal",
+   "note": "Split shows cause and effect together: answer in class, avatar walks"
+  },
+  {
+   "i": 32,
+   "t0": 45.267,
+   "dur": 1.7,
+   "template": "full_body",
+   "angle": "high",
+   "subject": "teacher avatar",
+   "action": "walks off edge, drops into lava arms up",
+   "hero_object": "lava",
+   "place": "lava_obby",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "orange",
+     "yellow",
+     "teal"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "walks forward, drops into lava; SPLOOSH! pops",
+   "graphic": [
+    "comic_word",
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "shake"
+   ],
+   "purpose": "payoff",
+   "note": "Calm front-facing walk then sudden drop makes the fall funny"
+  },
+  {
+   "i": 33,
+   "t0": 46.967,
+   "dur": 0.5,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "hero kid avatar",
+   "action": "arms up cheer at finish",
+   "hero_object": "WINNER! banner",
+   "place": "lava_obby",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "orange",
+     "navy",
+     "yellow"
+    ]
+   },
+   "character_scale": "small",
+   "change": "WINNER! banner drops in; confetti bursts",
+   "graphic": [
+    "ui_panel"
+   ],
+   "vfx": [
+    "confetti",
+    "glow"
+   ],
+   "purpose": "payoff",
+   "note": "Mirrors the teacher's Day 1 WINNER! to complete the reversal"
+  },
+  {
+   "i": 34,
+   "t0": 47.467,
+   "dur": 2.267,
+   "template": "group",
+   "angle": "eye",
+   "subject": "hero kid and class",
+   "action": "arms up cheer",
+   "hero_object": "comments panel",
+   "place": "classroom_starwall",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "cheering classmates",
+    "palette": [
+     "cream",
+     "red",
+     "gold"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "comments scroll in panel; GG typed and sent",
+   "graphic": [
+    "chat"
+   ],
+   "vfx": [
+    "confetti"
+   ],
+   "purpose": "cta",
+   "note": "Fake comments model the exact GG reply the CTA asks for"
+  },
+  {
+   "i": 35,
+   "t0": 49.733,
+   "dur": 0.833,
+   "template": "mcu",
+   "angle": "eye",
+   "subject": "teacher",
+   "action": "glasses glint, then narrowed smug stare",
+   "hero_object": "her 'GG. Rematch.' comment",
+   "place": "classroom_starwall",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "cream",
+     "teal",
+     "red"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "glint fades; her own 'GG. Rematch.' comment appears",
+   "graphic": [
+    "chat"
+   ],
+   "vfx": [
+    "sparkles"
+   ],
+   "purpose": "cta",
+   "note": "Teacher replying in the comments extends the character into the CTA"
+  },
+  {
+   "i": 36,
+   "t0": 50.567,
+   "dur": 0.867,
+   "template": "giant_face",
+   "angle": "eye",
+   "subject": "teacher",
+   "action": "facepalm",
+   "hero_object": "glasses glint",
+   "place": "classroom",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": "her hand",
+    "palette": [
+     "teal",
+     "lilac",
+     "red"
+    ]
+   },
+   "character_scale": "huge",
+   "change": "hand rises over face; glint flashes on lens",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "sparkles"
+   ],
+   "purpose": "reaction",
+   "note": "Facepalm then glint flips shame into resolve in under a second"
+  },
+  {
+   "i": 37,
+   "t0": 51.433,
+   "dur": 2.033,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "teacher",
+   "action": "holds tablet, then fist pump",
+   "hero_object": "REMATCH button on tablet",
+   "place": "classroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "teacher's desk with gold star",
+    "palette": [
+     "lilac",
+     "orange",
+     "green"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "fist rises on 'TOP'",
+   "graphic": [
+    "ui_panel"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "payoff",
+   "note": "Rematch button restarts the premise and sets up the loop"
+  },
+  {
+   "i": 38,
+   "t0": 53.467,
+   "dur": 0.2,
+   "template": "montage_grid",
+   "angle": "eye",
+   "subject": "rewind of earlier shots",
+   "action": "none",
+   "hero_object": "REWIND label",
+   "place": "rewind_montage",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "blurred",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "grey",
+     "teal",
+     "orange"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "comments, split and race shots flip backwards",
+   "graphic": [
+    "label_tag"
+   ],
+   "vfx": [
+    "motion_blur"
+   ],
+   "purpose": "transition",
+   "note": "VHS rewind flips replay the story backwards toward frame one"
+  },
+  {
+   "i": 39,
+   "t0": 53.667,
+   "dur": 0.1,
+   "template": "montage_grid",
+   "angle": "eye",
+   "subject": "rewind of earlier shots",
+   "action": "none",
+   "hero_object": "REWIND label",
+   "place": "rewind_montage",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "blurred",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "grey",
+     "red",
+     "blue"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "homework threat, VS card and report card flip backwards",
+   "graphic": [
+    "label_tag"
+   ],
+   "vfx": [
+    "motion_blur"
+   ],
+   "purpose": "transition",
+   "note": "Each 1-3 frame flip recalls a whole beat in reverse order"
+  },
+  {
+   "i": 40,
+   "t0": 53.767,
+   "dur": 0.533,
+   "template": "montage_grid",
+   "angle": "eye",
+   "subject": "rewind of earlier shots",
+   "action": "none",
+   "hero_object": "REWIND label",
+   "place": "rewind_montage",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "blurred",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "grey",
+     "green",
+     "orange"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "tablet WINNER flips back to the opening desk shot",
+   "graphic": [
+    "label_tag"
+   ],
+   "vfx": [
+    "motion_blur"
+   ],
+   "purpose": "transition",
+   "note": "Rewind slows on the opening composition to hand off cleanly"
+  },
+  {
+   "i": 41,
+   "t0": 54.3,
+   "dur": 0.133,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "teacher",
+   "action": "taps tablet behind desk",
+   "hero_object": "tablet",
+   "place": "classroom",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "teacher's desk with gold star",
+    "palette": [
+     "green",
+     "teal",
+     "orange"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "none; matches the opening frame",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "loop",
+   "note": "Lands on the exact opening composition so the Short loops seamlessly"
+  }
+ ],
+ "places": [
+  {
+   "slug": "classroom",
+   "shots": 18,
+   "layers_back_to_front": "window with red-white awning and tree > green chalkboard (NO ROBLOX IN CLASS!, later HOMEWORK / GRADES / FINAL EXAM 1v1) under alphabet banner and wall clock > teacher's wooden desk with gold star, apple, book stacks, pencil cup > blue student desks with lightning stickers and purple/orange chairs",
+   "key_objects": [
+    "green chalkboard",
+    "alphabet banner",
+    "teacher's desk with gold star",
+    "apple",
+    "tablet",
+    "blue student desks",
+    "pendant lamps"
+   ],
+   "palette": "chalk green, cream walls, warm wood, teal cardigan, red glasses, blue desks",
+   "lighting": "flat warm daylight; wall swapped for mood: dark purple homework towers on the threat (24), yellow sunburst on the counter-offer (25-26), lilac for the facepalm and rematch (36-37)",
+   "foreground": "desk front fills the bottom 25-35% (teacher's star desk or a blue student desk); backs of students' heads in the Day 2 view (11)",
+   "character_placement": "teacher centered behind her desk, head at 30-40% height; kid centered at his desk with classmates in the back row; jaw-drop kid in left foreground (10)",
+   "camera_treatment": "front-on, eye level; slow push-ins with word punches; one 1.44x push from behind the students (11); +6 degree roll on the threat (24)"
+  },
+  {
+   "slug": "desk_top",
+   "shots": 3,
+   "layers_back_to_front": "wooden desk top > MATH book or GRADES folder, A+ paper, apple, pencil > tablet with obby HUD > block hands at the bottom corners",
+   "key_objects": [
+    "tablet",
+    "MATH book",
+    "GRADES folder",
+    "A+ paper",
+    "apple",
+    "pencil"
+   ],
+   "palette": "tan wood, blue tablet frame, red and yellow props, orange lava on screen",
+   "lighting": "flat, even; the screen is the brightest area",
+   "foreground": "hands at the bottom corners: kid's red (4) or teacher's teal (7, 9) tell whose POV it is",
+   "character_placement": "only the tiny avatar on screen, centered",
+   "camera_treatment": "POV looking down at the desk; small roll and pull-out (4); static hold for the WINNER and stamp (9)"
+  },
+  {
+   "slug": "school_exterior",
+   "shots": 1,
+   "layers_back_to_front": "red brick facade with blue double doors > bushes and tulips > yellow school bus with kids' faces in the windows > white picket fence",
+   "key_objects": [
+    "school bus",
+    "blue double doors",
+    "picket fence"
+   ],
+   "palette": "school-bus yellow, brick red, grass green, white",
+   "lighting": "bright flat daylight",
+   "foreground": "white picket fence along the bottom edge",
+   "character_placement": "kids as tiny faces in the bus windows across mid-frame",
+   "camera_treatment": "eye level, horizontal pan as the bus drives off"
+  },
+  {
+   "slug": "lava_obby",
+   "shots": 6,
+   "layers_back_to_front": "orange lava sea with dark rocks > giant pencil and eraser pillars, blue spawn pad, FINISH arch > avatars on platforms > HUD (OOFS pill or FINAL EXAM 1v1 progress bar) and LAST JUMP! tag",
+   "key_objects": [
+    "giant pencils",
+    "eraser platforms",
+    "blue spawn pad",
+    "FINISH arch",
+    "OOFS counter",
+    "race progress bar"
+   ],
+   "palette": "lava orange, navy pillars, yellow pencils, teal and red avatars",
+   "lighting": "warmest set in the Short; glow from below off the lava; open blue sky for the low-angle jump",
+   "foreground": "pencil tips or eraser blocks at the bottom edge; HUD tags",
+   "character_placement": "avatars small to medium, center or paired side by side for the race",
+   "camera_treatment": "mostly high angle looking down at platforms; one low angle at the jump (28); 2.54x push through a tablet portal into the set (14)"
+  },
+  {
+   "slug": "leaderboard_plaza",
+   "shots": 1,
+   "layers_back_to_front": "purple night city with moon > WORLD LEADERBOARD jumbotron > crowd of avatars seen from behind",
+   "key_objects": [
+    "WORLD LEADERBOARD panel",
+    "#1 MrsGoldStar row",
+    "LEGEND tag",
+    "BaconHair 320 row"
+   ],
+   "palette": "night purple, navy panel, gold #1 row",
+   "lighting": "neon night, low luma, cool; gold glow on the #1 row",
+   "foreground": "backs of the crowd fill the bottom 25%",
+   "character_placement": "crowd tiny at the bottom; the board is the subject",
+   "camera_treatment": "eye level, 1.37x push into the board while the score rolls up"
+  },
+  {
+   "slug": "pro_arena",
+   "shots": 1,
+   "layers_back_to_front": "purple LED wall with PRO ARENA sign > cyan gaming desk with lightning logo > pro gamers in headsets peeking > teacher walking in foreground",
+   "key_objects": [
+    "PRO ARENA sign",
+    "cyan desk",
+    "headsets",
+    "trophy"
+   ],
+   "palette": "purple, cyan, teal",
+   "lighting": "cool neon night",
+   "foreground": "teacher full body bottom-left",
+   "character_placement": "teacher large lower-left, pros small behind the desk mid-frame",
+   "camera_treatment": "pull-out with a -12.6 degree roll and pan"
+  },
+  {
+   "slug": "exam_arena",
+   "shots": 2,
+   "layers_back_to_front": "dark back wall with alphabet cards and pendant lamps > ceiling spotlight cones > rivals at desks > dark audience heads",
+   "key_objects": [
+    "exam desks",
+    "spotlights",
+    "FINAL EXAM 1v1 paper"
+   ],
+   "palette": "navy dark, warm desk orange, teal",
+   "lighting": "spotlight cones over the desks against a dark room",
+   "foreground": "silhouetted audience heads (19) or the kid's red hands (20)",
+   "character_placement": "kid left, teacher right, side by side at mid-height; teacher behind the paper in POV",
+   "camera_treatment": "eye level push (19); POV pull-out with roll and shake on the paper (20)"
+  },
+  {
+   "slug": "vs_split",
+   "shots": 3,
+   "layers_back_to_front": "radial burst panels (blue left, dark then red right) > jagged lightning divider > characters > YOU / TEACHER nameplates and star ratings > metallic VS",
+   "key_objects": [
+    "VS letters",
+    "YOU nameplate",
+    "TEACHER nameplate",
+    "star ratings"
+   ],
+   "palette": "electric blue vs maroon/red, gold VS",
+   "lighting": "graphic; the teacher's side starts dark with glowing red eyes, then lights red",
+   "foreground": "VS letters centered over the divider",
+   "character_placement": "kid in left half, teacher in right half, both large and front-facing",
+   "camera_treatment": "locked framing with shake on the VS slam"
+  },
+  {
+   "slug": "classroom_starwall",
+   "shots": 3,
+   "layers_back_to_front": "window with trees > GOLD STARS chart, READ banner, bunting (celebration) > classmates > kid and teacher at blue desks",
+   "key_objects": [
+    "GOLD STARS chart",
+    "bunting",
+    "blue desks",
+    "comments panel overlay"
+   ],
+   "palette": "cream walls, red and teal outfits, gold stars",
+   "lighting": "warm flat daylight",
+   "foreground": "blue desks (30) or cheering classmates (34)",
+   "character_placement": "kid left and teacher right (30); kid centered above classmates (34); teacher centered under the comments panel (35)",
+   "camera_treatment": "eye level, gentle pushes; comments panel overlaid in the top third"
+  },
+  {
+   "slug": "split_real_vs_game",
+   "shots": 1,
+   "layers_back_to_front": "left: classroom star wall and classmates; right: blue sky over lava; jagged white divider; REAL LIFE and IN GAME pills on top",
+   "key_objects": [
+    "REAL LIFE pill",
+    "IN GAME pill",
+    "hearts"
+   ],
+   "palette": "cream and teal left, blue and orange right",
+   "lighting": "flat on both halves",
+   "foreground": "none",
+   "character_placement": "teacher at her desk on the left, her avatar on the right, mirrored at the same height",
+   "camera_treatment": "settle then gentle push with a punch"
+  },
+  {
+   "slug": "rewind_montage",
+   "shots": 3,
+   "layers_back_to_front": "ghosted earlier frames played backwards > scanlines > REWIND label top-left",
+   "key_objects": [
+    "REWIND label"
+   ],
+   "palette": "desaturated versions of earlier sets",
+   "lighting": "dimmed, VHS-style",
+   "foreground": "none",
+   "character_placement": "as in the original shots",
+   "camera_treatment": "static; 1-3 frame flips back to the opening composition"
+  }
+ ],
+ "summary": [
+  "Angles stay eye level and front-on for most of the Short. POV is used four times, always looking down at a desk with block hands at the bottom corners: red for the kid (4, 20) and teal for the teacher (7, 9). The only low angle is the kid's final jump (28); high angles are reserved for the lava obby (14, 27, 32) and the report-card insert (17).",
+  "Camera motion is gentle: 27 of 42 shots carry a measured push or pull, 20 punches in total, and no flash frames. Long pushes replace cuts as reveals: Day 2 from behind the students to the teacher (11, 1.44x over 3.8 s), the road into a tablet portal and through to the lava obby (14, 2.54x over 3.9 s), and the leaderboard (15, 1.37x). Strong rolls are rare: -12.6 degrees on the PRO ARENA pull-out (16) and +6.1 degrees on the threat (24).",
+  "The classroom is the hub, with 18 of 42 shots. Its back wall is swapped to signal who holds power: dark purple homework towers when the teacher threatens double homework (24), a yellow sunburst for the kid's counter-offer (25-26), and lilac for the facepalm and rematch (36-37). The night-purple esports sets (15-16) and orange lava obby (14, 27-33) separate the game world by colour alone.",
+  "DAY cards are handwritten yellow 'DAY N' write-ons with a ring, drawn over the live scene (6, 11, 13, 15, 19) instead of separate title cards, so no shot is spent on a title.",
+  "Characters act through the face and symbols while bodies stay rigid: waterfall tears (3), a jaw stretched past the chin (10), star eyes (12), sweat drops, and the teacher's signature glasses glint on her power beats (8, 18, 24, 35, 36). Body acting is limited to arms: crossed arms into an open palm (2), the snatch by an off-frame hand (5), the facepalm (36) and the fist pump (37).",
+  "Information is carried by in-world UI rather than captions: the STAGE 99/100 HUD (4), the OOFS counter (14), the leaderboard (15), the SUBSCRIBE button on the report card (17), the FINAL EXAM paper (20), VS star ratings (22-23), the race progress bar (27-29) and the comments panel, including the teacher's own 'GG. Rematch.' (34-35).",
+  "Split screens are used twice: for the confrontation (VS card, 21-23, with the teacher first shown as a red-eyed silhouette) and for cause and effect (REAL LIFE | IN GAME, 31). Mirrored beats close the arc: the teacher's Day 1 WINNER! and stamp (9) are answered by the kid's WINNER! (33).",
+  "VFX are sparse and tied to verdicts: confetti only on the two WINNER! beats (9, 33), stamps with star kick-out (9, 17), shake on the chalk writing, VS slam and lava fall (11, 22-23, 32). The ending is a 3-shot VHS rewind (38-40) that lands on the exact opening composition (41) for the loop."
+ ]
+}

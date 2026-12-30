@@ -1,0 +1,29 @@
+{
+ "episode": "ep03_v15",
+ "stages": {
+  "approve_script": {
+   "status": "done",
+   "time": "2026-12-29 14:06:54",
+   "note": "legacy: the person recorded this script for EP03 before V15 (no new approval was given in V15)"
+  },
+  "check": {
+   "status": "done",
+   "time": "2026-12-29 21:02:50",
+   "note": ""
+  }
+ },
+ "log": [
+  [
+   "2026-12-29 14:07:12",
+   "check",
+   "done",
+   ""
+  ],
+  [
+   "2026-12-29 21:02:50",
+   "check",
+   "done",
+   ""
+  ]
+ ]
+}

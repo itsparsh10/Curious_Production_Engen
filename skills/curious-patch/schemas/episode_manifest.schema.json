@@ -1,0 +1,36 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Production folder manifest (cp-episode/11)",
+ "type": "object",
+ "required": [
+  "schema",
+  "id",
+  "format",
+  "paths"
+ ],
+ "properties": {
+  "schema": {
+   "const": "cp-episode/11"
+  },
+  "id": {
+   "type": "string",
+   "pattern": "^CP-[SL]-[0-9]{4}_[a-z0-9]+(-[a-z0-9]+)*$"
+  },
+  "format": {
+   "enum": [
+    "short",
+    "long"
+   ]
+  },
+  "revision": {
+   "type": "integer",
+   "minimum": 1
+  },
+  "purpose": {
+   "type": "string"
+  },
+  "paths": {
+   "type": "object"
+  }
+ }
+}

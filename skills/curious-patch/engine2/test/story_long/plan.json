@@ -1,0 +1,23 @@
+{
+  "episode": { "title": "Mina's Rule (long-form)", "format": "long", "profile": "profiles/LONG.md", "target_s": 70, "look": "C" },
+  "premise": "Pip is building a pillow bridge; Mina decides an obby needs lava, and the bedroom becomes one.",
+  "objective": "Cross to the checkpoint on the golden-sock foot.",
+  "stakes": "Lava ends the run; Mom is coming.",
+  "direction": "Landscape: a real conversation (singles + two-shots with reaction holds), the transformation in one wide, the crossing as one long take with a setback, Mom's scene with a quiet hold. Not the short's cut.",
+  "rules": [ { "rule": "the floor is lava", "established_in": "L3" }, { "rule": "only the golden sock can touch it", "established_in": "L4" }, { "rule": "the checkpoint makes the room safe", "established_in": "L6" } ],
+  "speakers": { "pip": "curious, proud of his build, impulsive", "mina": "observant, deliberate, innocent after", "mom": "observant, restrained" },
+  "props": [ { "id": "pad2", "owner": "pip (carried in, tossed into place)", "meaning": "the last piece of the bridge" }, { "id": "gold", "owner": "bed -> pip -> foot" }, { "id": "checkpoint" }, { "id": "basket" } ],
+  "environments": [ { "set": "bedroom", "states": ["NORMAL", "LAVA TRANSFORMATION", "RESTORED", "LOOP CRACKS"], "geography": "as the short, wider: bed left, bridge centre, checkpoint + basket right, door left" } ],
+  "scenes": [
+    { "id": "L1", "name": "Cold open: the pillow bridge", "dur": 5.2, "beats": [ { "t": 0, "what": "Pip walks in (excited walk) with the last cushion, tosses it into place", "camera": "establishing wide, slow push" } ], "contacts": [ { "actor": "pip", "event": "carry + toss pad2 to its place" } ], "cause": "Pip's project", "consequence": "Mina gets curious" },
+    { "id": "L2", "name": "The conversation", "dur": 11.4, "beats": [ { "t": 0, "what": "what is it for?", "camera": "single Mina" }, { "t": 2.35, "what": "an obby, obviously", "camera": "single Pip" }, { "t": 4.55, "what": "the idea (eyes to the floor, lean)", "camera": "single Mina" }, { "t": 6.9, "what": "no lava in a bedroom; Pip hops onto the bed", "camera": "two-shot hold" } ], "cause": "Pip's boast", "consequence": "Mina's challenge" },
+    { "id": "L3", "name": "The floor changes", "dur": 8.4, "beats": [ { "t": 0, "what": "the command", "camera": "single Mina" }, { "t": "word LAVA", "what": "the whole room turns", "camera": "establishing wide" }, { "t": "+2.4", "what": "it is real", "camera": "single Pip" } ], "environment_state": { "lava": "0 -> 1 over 2.2 s" } },
+    { "id": "L4", "name": "The golden sock", "dur": 8.6, "beats": [ { "t": 0, "what": "rules are rules", "camera": "two-shot" }, { "t": 3.5, "what": "he takes the sock", "camera": "dialogue" }, { "t": "word ON", "what": "gold foot", "camera": "foot insert" } ] },
+    { "id": "L5", "name": "The crossing (one take)", "dur": "hop + 3.0", "beats": [ { "what": "hops, pad2 sinks (setback), lands on the checkpoint edge and teeters", "camera": "one tracking take" } ], "contacts": [ { "actor": "pip", "event": "hop supports + edge teeter" } ] },
+    { "id": "L6", "name": "Checkpoint", "dur": 3.0, "environment_state": { "lava": "1 -> 0", "checkpoint": "green" } },
+    { "id": "L7", "name": "Mom", "dur": 12.6, "beats": [ { "t": 0, "what": "Mom walks in", "camera": "wide (all three)" }, { "t": 2.25, "what": "question and answer", "camera": "two-shot Mom + Pip" }, { "t": 6.05, "what": "quiet hold, then: Mina?", "camera": "single Mom" }, { "t": 8.35, "what": "I didn't do anything", "camera": "single Mina" } ] },
+    { "id": "L8", "name": "Loop", "dur": 6.4, "environment_state": { "lava": "0 -> 0.3 cracks" } }
+  ],
+  "audio": { "voice": "kokoro at 0.97 (~130 wpm), placed by scene", "music": "happy, low", "sfx": "physical events + cues" },
+  "render": { "engine": "engine2", "fps": 30, "size": "1920x1080" }
+}

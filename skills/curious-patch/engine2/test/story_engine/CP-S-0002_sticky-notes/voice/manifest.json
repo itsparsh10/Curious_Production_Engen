@@ -1,0 +1,244 @@
+{
+ "schema": "cp-voice/1",
+ "source": "ElevenLabs",
+ "mode": "lines",
+ "language": "en",
+ "script_sha256": "09188ee6226a4cb59abf204d43eee5d957d2ea97269074637c2bd2aee53eaf4d",
+ "speakers": {
+  "dad": {
+   "voice": ""
+  },
+  "mina": {
+   "voice": ""
+  },
+  "mom": {
+   "voice": ""
+  },
+  "narrator": {
+   "voice": ""
+  },
+  "pip": {
+   "voice": ""
+  }
+ },
+ "gap": 0.05,
+ "trim": true,
+ "lines": [
+  {
+   "line": 0,
+   "id": "L001",
+   "file": "L001_pip.wav",
+   "speaker": "pip",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 1,
+   "id": "L002",
+   "file": "L002_dad.wav",
+   "speaker": "dad",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 2,
+   "id": "L003",
+   "file": "L003_narrator.wav",
+   "speaker": "narrator",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 3,
+   "id": "L004",
+   "file": "L004_narrator.wav",
+   "speaker": "narrator",
+   "kind": "nonverbal",
+   "pause_after": 0.0
+  },
+  {
+   "line": 4,
+   "id": "L005",
+   "file": "L005_pip.wav",
+   "speaker": "pip",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 5,
+   "id": "L006",
+   "file": "L006_dad.wav",
+   "speaker": "dad",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 6,
+   "id": "L007",
+   "file": "L007_narrator.wav",
+   "speaker": "narrator",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 7,
+   "id": "L008",
+   "file": "L008_dad.wav",
+   "speaker": "dad",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 8,
+   "id": "L009",
+   "file": "L009_pip.wav",
+   "speaker": "pip",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 9,
+   "id": "L010",
+   "file": "L010_narrator.wav",
+   "speaker": "narrator",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 10,
+   "id": "L011",
+   "file": "L011_dad.wav",
+   "speaker": "dad",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 11,
+   "id": "L012",
+   "file": "L012_mina.wav",
+   "speaker": "mina",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 12,
+   "id": "L013",
+   "file": "L013_dad.wav",
+   "speaker": "dad",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 13,
+   "id": "L014",
+   "file": "L014_narrator.wav",
+   "speaker": "narrator",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 14,
+   "id": "L015",
+   "file": "L015_dad.wav",
+   "speaker": "dad",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 15,
+   "id": "L016",
+   "file": "L016_pip.wav",
+   "speaker": "pip",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 16,
+   "id": "L017",
+   "file": "L017_narrator.wav",
+   "speaker": "narrator",
+   "kind": "nonverbal",
+   "pause_after": 0.0
+  },
+  {
+   "line": 17,
+   "id": "L018",
+   "file": "L018_narrator.wav",
+   "speaker": "narrator",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 18,
+   "id": "L019",
+   "file": "L019_mom.wav",
+   "speaker": "mom",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 19,
+   "id": "L020",
+   "file": "L020_pip.wav",
+   "speaker": "pip",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 20,
+   "id": "L021",
+   "file": "L021_dad.wav",
+   "speaker": "dad",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 21,
+   "id": "L022",
+   "file": "L022_mina.wav",
+   "speaker": "mina",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 22,
+   "id": "L023",
+   "file": "L023_narrator.wav",
+   "speaker": "narrator",
+   "kind": "nonverbal",
+   "pause_after": 0.0
+  },
+  {
+   "line": 23,
+   "id": "L024",
+   "file": "L024_mom.wav",
+   "speaker": "mom",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 24,
+   "id": "L025",
+   "file": "L025_dad.wav",
+   "speaker": "dad",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 25,
+   "id": "L026",
+   "file": "L026_pip.wav",
+   "speaker": "pip",
+   "kind": "speech",
+   "pause_after": 0.0
+  },
+  {
+   "line": 26,
+   "id": "L027",
+   "file": "L027_pip.wav",
+   "speaker": "pip",
+   "kind": "speech",
+   "pause_after": 0.0
+  }
+ ]
+}

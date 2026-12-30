@@ -1,0 +1,6 @@
+{
+  "what": "Body proportions read off reference frames with a pixel grid (.work/v9/m1.png, S4 @27.03 full body; S6 @33.21 partial). Unit = torso width. Hand-read, so about +/-5 percent. Two characters is a small sample.",
+  "reference": { "head_width": 0.93, "torso_height": 0.98, "arm_width": 0.48, "arm_length_over_torso_height": 1.01, "leg_width": 0.49, "leg_height_over_torso_height": 0.95, "shoe_height": 0.18, "head_width_second_character": 0.92 },
+  "ours_kid_build": { "head_width": 0.94, "torso_height": 0.94, "arm_width": 0.50, "arm_length_over_torso_height": 1.06, "leg_width": 0.50, "leg_height_over_torso_height": 0.94 },
+  "change_made": "arm extra 0.10u -> 0.06u (arm_length_over_torso_height 1.10 -> 1.06)"
+}

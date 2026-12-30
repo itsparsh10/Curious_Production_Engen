@@ -1,0 +1,41 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Delivery manifest (written only after a human approval)",
+ "type": "object",
+ "required": [
+  "production_id",
+  "sha256",
+  "approval"
+ ],
+ "properties": {
+  "production_id": {
+   "type": "string"
+  },
+  "sha256": {
+   "type": "string",
+   "pattern": "^[0-9a-f]{64}$"
+  },
+  "approval": {
+   "type": "object",
+   "required": [
+    "reviewer",
+    "role",
+    "decision"
+   ],
+   "properties": {
+    "role": {
+     "const": "human"
+    },
+    "decision": {
+     "const": "APPROVED"
+    }
+   }
+  },
+  "captions": {
+   "type": "string"
+  },
+  "thumbnail": {
+   "type": "string"
+  }
+ }
+}

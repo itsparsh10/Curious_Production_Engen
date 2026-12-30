@@ -1,0 +1,1648 @@
+{
+ "short": "S1",
+ "shots": [
+  {
+   "i": 0,
+   "t0": 0.0,
+   "dur": 0.867,
+   "template": "showcase",
+   "angle": "eye",
+   "subject": "respawn button",
+   "action": "none",
+   "hero_object": "red RESPAWN button",
+   "place": "abstract",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "abstract_burst",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "red",
+     "cream",
+     "gold"
+    ]
+   },
+   "character_scale": "none",
+   "change": "button flies in tilted 18 degrees, settles level, gold ring fades",
+   "graphic": [
+    "ui_panel"
+   ],
+   "vfx": [
+    "sunburst",
+    "rings",
+    "sparkles"
+   ],
+   "purpose": "hook",
+   "note": "Premise object lands on a sunburst at frame 0 while the title is spoken."
+  },
+  {
+   "i": 1,
+   "t0": 0.867,
+   "dur": 0.433,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "stands stiff wide-eyed, then grins",
+   "hero_object": null,
+   "place": "bedroom",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "red",
+     "sky blue",
+     "orange"
+    ]
+   },
+   "character_scale": "large",
+   "change": "shocked 'o' mouth flips to starry-eyed grin with sparkles",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "sparkles"
+   ],
+   "purpose": "hook",
+   "note": "Shock-to-delight flip in 0.4 s sells wanting the button."
+  },
+  {
+   "i": 2,
+   "t0": 1.3,
+   "dur": 0.333,
+   "template": "insert_object",
+   "angle": "eye",
+   "subject": "hero's block arm and button",
+   "action": "block arm swings in and presses button",
+   "hero_object": "RESPAWN button",
+   "place": "abstract",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "abstract_burst",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "red",
+     "cream",
+     "gold"
+    ]
+   },
+   "character_scale": "huge",
+   "change": "arm enters bottom-left, presses button, gold burst at contact",
+   "graphic": [
+    "ui_panel"
+   ],
+   "vfx": [
+    "sunburst",
+    "rings",
+    "sparkles"
+   ],
+   "purpose": "hook",
+   "note": "Hand-press insert shows the trigger before any rules are explained."
+  },
+  {
+   "i": 3,
+   "t0": 1.633,
+   "dur": 5.033,
+   "template": "mcu",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "rebuilds on pad, then yawns, stretches, stares at button",
+   "hero_object": "floating RESPAWN button",
+   "place": "bedroom",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "red lightning-bolt bedspread",
+    "palette": [
+     "red",
+     "tan wood",
+     "sky blue"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "undetected cut from respawn demo to bed; slow creep to MCU",
+   "graphic": [
+    "emotion_symbol",
+    "ui_panel"
+   ],
+   "vfx": [
+    "glow",
+    "sparkles"
+   ],
+   "purpose": "setup",
+   "note": "First 1 s ends the hook demo; then a 1.98x creep punched on keywords."
+  },
+  {
+   "i": 4,
+   "t0": 6.667,
+   "dur": 4.267,
+   "template": "transformation",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "taps YES, falls apart into blocks, rebuilds, cheers",
+   "hero_object": "spawn pad",
+   "place": "bedroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "teddy-bear toy chest",
+    "palette": [
+     "red",
+     "tan wood",
+     "sky blue"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "intact in bed, then scattered blocks, then rebuilt in bubble on pad",
+   "graphic": [
+    "ui_panel",
+    "emotion_symbol",
+    "counter"
+   ],
+   "vfx": [
+    "rings",
+    "sparkles",
+    "motion_blur",
+    "glow"
+   ],
+   "purpose": "setup",
+   "note": "First full demo: dialog, break, head roll, whip pan, beam, ghost, shield."
+  },
+  {
+   "i": 5,
+   "t0": 10.933,
+   "dur": 2.3,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "licks cone, drops scoop on shirt, smirks, hits button",
+   "hero_object": "ice cream cone",
+   "place": "kitchen",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": null,
+    "palette": [
+     "grass green",
+     "blue",
+     "coral pink"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "DAY 1 writes on; scoop splats; tilt to floor; breaks apart",
+   "graphic": [
+    "day_card",
+    "emotion_symbol",
+    "ui_panel"
+   ],
+   "vfx": [
+    "rings",
+    "motion_blur",
+    "shake",
+    "sparkles"
+   ],
+   "purpose": "escalation",
+   "note": "Blurred follow tilt chases the falling scoop; 12.7 punch on the drop."
+  },
+  {
+   "i": 6,
+   "t0": 13.233,
+   "dur": 0.8,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "materialises on pad, arms out, shield closes",
+   "hero_object": "spawn pad",
+   "place": "bedroom",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "teddy-bear toy chest",
+    "palette": [
+     "sky blue",
+     "tan wood",
+     "red"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "hero solidifies on pad; bubble shield and RESPAWNS 1 counter appear",
+   "graphic": [
+    "counter"
+   ],
+   "vfx": [
+    "glow",
+    "sparkles",
+    "rings"
+   ],
+   "purpose": "payoff",
+   "note": "Locked-off frame makes the clean-shirt respawn read as instant relief."
+  },
+  {
+   "i": 7,
+   "t0": 14.033,
+   "dur": 2.933,
+   "template": "insert_object",
+   "angle": "high",
+   "subject": "melted ice cream and dog",
+   "action": "dog walks in and licks the puddle",
+   "hero_object": "ice cream puddle and cone",
+   "place": "kitchen",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "red dog bowl",
+    "palette": [
+     "tan",
+     "pink",
+     "blue"
+    ]
+   },
+   "character_scale": "small",
+   "change": "puddle alone on floor; dog enters and licks it",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "joke",
+   "note": "Dry cutaway kicker: the dog wins, undercutting the hero's clean shirt."
+  },
+  {
+   "i": 8,
+   "t0": 16.967,
+   "dur": 2.133,
+   "template": "wide_establish",
+   "angle": "eye",
+   "subject": "hero kid and classmates",
+   "action": "walks toward camera, trips, falls flat on face",
+   "hero_object": null,
+   "place": "school_hallway",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "front-row classmates at frame edges",
+    "palette": [
+     "cream",
+     "royal blue",
+     "red"
+    ]
+   },
+   "character_scale": "small",
+   "change": "DAY 2 writes on; hero walks forward, trips, faceplants",
+   "graphic": [
+    "day_card",
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "rings",
+    "impact_frame",
+    "poof"
+   ],
+   "purpose": "escalation",
+   "note": "One-point corridor lined with crowd aims every line at the walking hero."
+  },
+  {
+   "i": 9,
+   "t0": 19.1,
+   "dur": 0.8,
+   "template": "crowd_ews",
+   "angle": "eye",
+   "subject": "classmates crowd",
+   "action": "gasp with hands raised",
+   "hero_object": null,
+   "place": "school_hallway",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 5,
+    "foreground_object": null,
+    "palette": [
+     "cream",
+     "royal blue",
+     "red"
+    ]
+   },
+   "character_scale": "tiny",
+   "change": "four gasping classmates pull out to the whole packed corridor",
+   "graphic": [
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "reaction",
+   "note": "0.56x pull-out makes 'the WHOLE school' literal on the stressed word."
+  },
+  {
+   "i": 10,
+   "t0": 19.9,
+   "dur": 3.267,
+   "template": "two_shot",
+   "angle": "eye",
+   "subject": "hero kid and classmate",
+   "action": "hero taps YES and explodes; classmate leans in deadpan",
+   "hero_object": "hero's head on the floor",
+   "place": "school_hallway",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "scattered red blocks",
+    "palette": [
+     "cream",
+     "royal blue",
+     "orange"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "hero explodes into blocks; classmate steps in over his head",
+   "graphic": [
+    "counter",
+    "ui_panel",
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "rings",
+    "sparkles"
+   ],
+   "purpose": "joke",
+   "note": "Classmate's half-lid deadpan on 'though' undercuts the escape."
+  },
+  {
+   "i": 11,
+   "t0": 23.167,
+   "dur": 1.233,
+   "template": "wide_establish",
+   "angle": "eye",
+   "subject": "classmates with dodgeballs",
+   "action": "line up holding dodgeballs",
+   "hero_object": "dodgeballs",
+   "place": "gym",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": null,
+    "palette": [
+     "tan wood",
+     "blue",
+     "red"
+    ]
+   },
+   "character_scale": "small",
+   "change": "DAY 3 title rings in and holds; kids raise dodgeballs",
+   "graphic": [
+    "day_card"
+   ],
+   "vfx": [
+    "rings"
+   ],
+   "purpose": "setup",
+   "note": "Bleachers, scoreboard and court lines say 'gym' before the VO does."
+  },
+  {
+   "i": 12,
+   "t0": 24.4,
+   "dur": 0.3,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "frozen gritted-teeth grin, sweating",
+   "hero_object": null,
+   "place": "gym",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "red",
+     "tan wood",
+     "white"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "almost none; sweat drops hold through the beat",
+   "graphic": [
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "reaction",
+   "note": "0.3 s nervous grin lands 'dodgeball' as a threat."
+  },
+  {
+   "i": 13,
+   "t0": 24.7,
+   "dur": 0.733,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "kneels and peels the spawn pad off the floor",
+   "hero_object": "spawn pad",
+   "place": "bedroom",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "teddy-bear toy chest",
+    "palette": [
+     "sky blue",
+     "tan wood",
+     "orange"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "pad lies flat, then tilts up in his hands",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "sparkles"
+   ],
+   "purpose": "escalation",
+   "note": "Smug half-lids plus a prop pickup make the scheme readable without words."
+  },
+  {
+   "i": 14,
+   "t0": 25.433,
+   "dur": 2.533,
+   "template": "transformation",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "sets pad down, hits button, shatters, rebuilds in forcefield",
+   "hero_object": "spawn pad",
+   "place": "gym",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": null,
+    "palette": [
+     "tan wood",
+     "blue",
+     "red"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "pad carried in; hero shatters; rebuilt inside hex bubble",
+   "graphic": [
+    "counter",
+    "ui_panel"
+   ],
+   "vfx": [
+    "speed_lines",
+    "glow",
+    "poof",
+    "shake",
+    "sparkles"
+   ],
+   "purpose": "escalation",
+   "note": "Second full respawn adds radial speed lines and earns the FORCEFIELD reveal."
+  },
+  {
+   "i": 15,
+   "t0": 27.967,
+   "dur": 0.233,
+   "template": "group",
+   "angle": "eye",
+   "subject": "classmates",
+   "action": "flinch and gape",
+   "hero_object": null,
+   "place": "gym",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "tan wood",
+     "blue",
+     "red"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "almost none; classmates gape as shock lines pop",
+   "graphic": [
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "reaction",
+   "note": "0.23 s crowd reaction cut between the shield and the gloat."
+  },
+  {
+   "i": 16,
+   "t0": 28.2,
+   "dur": 2.1,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "hero kid in forcefield",
+   "action": "smug pose as balls bounce off",
+   "hero_object": "hex bubble shield",
+   "place": "gym",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "blue",
+     "tan wood",
+     "red"
+    ]
+   },
+   "character_scale": "large",
+   "change": "push-in to knees; shield timer 9 to 7; BOING pops",
+   "graphic": [
+    "comic_word",
+    "counter"
+   ],
+   "vfx": [
+    "shake",
+    "glow",
+    "sparkles"
+   ],
+   "purpose": "payoff",
+   "note": "Biggest punch in the film (25.2) lands on 'Missed me' with smug half-lids."
+  },
+  {
+   "i": 17,
+   "t0": 30.3,
+   "dur": 1.8,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "hero kid at desk",
+   "action": "holds up math homework, smirks, reaches for button",
+   "hero_object": "MATH homework sheet",
+   "place": "study_desk",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "desk top",
+    "palette": [
+     "sky blue",
+     "tan",
+     "yellow"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "DAY 4 writes on; push-in as homework rises; counter reads 4",
+   "graphic": [
+    "day_card",
+    "counter",
+    "ui_panel"
+   ],
+   "vfx": [
+    "rings"
+   ],
+   "purpose": "escalation",
+   "note": "Opens the list beat: one problem, one press, counter ticks."
+  },
+  {
+   "i": 18,
+   "t0": 32.1,
+   "dur": 1.3,
+   "template": "mcu",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "grimaces at broccoli forkful, slaps button, poofs",
+   "hero_object": "broccoli",
+   "place": "dining_room",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "broccoli plate on gingham",
+    "palette": [
+     "peach",
+     "red",
+     "green"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "counter 19 to 48; grimace, button, poof cloud",
+   "graphic": [
+    "counter",
+    "ui_panel",
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "poof"
+   ],
+   "purpose": "escalation",
+   "note": "Poof cloud replaces the full respawn; counter rolls fast between list items."
+  },
+  {
+   "i": 19,
+   "t0": 33.4,
+   "dur": 1.267,
+   "template": "two_shot",
+   "angle": "eye",
+   "subject": "hero kid and dentist",
+   "action": "hero flinches at the drill, presses button, poofs",
+   "hero_object": "dentist drill",
+   "place": "dentist_office",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "dentist chair",
+    "palette": [
+     "mint",
+     "teal",
+     "yellow"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "counter 72 to 97; dentist closes in; poof cloud",
+   "graphic": [
+    "counter",
+    "comic_word",
+    "ui_panel",
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "poof"
+   ],
+   "purpose": "escalation",
+   "note": "BZZZ! comic word sells the threat inside the same 1.3 s list rhythm."
+  },
+  {
+   "i": 20,
+   "t0": 34.667,
+   "dur": 0.467,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "respawns and throws arms up in a cheer",
+   "hero_object": "RESPAWNS 99 counter",
+   "place": "bedroom",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "teddy-bear toy chest",
+    "palette": [
+     "tan wood",
+     "orange",
+     "sky blue"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "ghost body solidifies, arms up, shield closes; 99 gets ringed",
+   "graphic": [
+    "counter"
+   ],
+   "vfx": [
+    "glow",
+    "rings",
+    "sparkles"
+   ],
+   "purpose": "payoff",
+   "note": "Gold ring on 99 caps the list montage like a high score."
+  },
+  {
+   "i": 21,
+   "t0": 35.133,
+   "dur": 3.0,
+   "template": "showcase",
+   "angle": "eye",
+   "subject": "subscribe button",
+   "action": "hero's arm presses SUBSCRIBE, then he waves",
+   "hero_object": "SUBSCRIBE button",
+   "place": "abstract",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "abstract_burst",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "royal blue",
+     "white",
+     "red"
+    ]
+   },
+   "character_scale": "small",
+   "change": "SUBSCRIBE becomes SUBSCRIBED; forcefield badge and hex border appear",
+   "graphic": [
+    "ui_panel",
+    "label_tag",
+    "counter"
+   ],
+   "vfx": [
+    "sunburst",
+    "glow",
+    "sparkles"
+   ],
+   "purpose": "cta",
+   "note": "CTA reuses the story's reward: subscribing grants a forcefield."
+  },
+  {
+   "i": 22,
+   "t0": 38.133,
+   "dur": 1.2,
+   "template": "wide_establish",
+   "angle": "eye",
+   "subject": "spawn pad in the empty bedroom",
+   "action": "none",
+   "hero_object": "spawn pad",
+   "place": "bedroom",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 4,
+    "foreground_object": "toy chest",
+    "palette": [
+     "navy",
+     "warm yellow",
+     "orange"
+    ]
+   },
+   "character_scale": "none",
+   "change": "DAY 5 writes on, numeral rings, title blurs out",
+   "graphic": [
+    "day_card"
+   ],
+   "vfx": [
+    "rings",
+    "glow"
+   ],
+   "purpose": "setup",
+   "note": "Night grade and a door light cone on the pad flag the twist."
+  },
+  {
+   "i": 23,
+   "t0": 39.333,
+   "dur": 0.633,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "mom",
+   "action": "walks in through the door",
+   "hero_object": "spawn pad",
+   "place": "bedroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "spawn pad",
+    "palette": [
+     "indigo",
+     "lavender",
+     "warm yellow"
+    ]
+   },
+   "character_scale": "small",
+   "change": "mom steps from the doorway into the light cone",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "glow"
+   ],
+   "purpose": "reveal",
+   "note": "Antagonist enters along the light cone already aimed at the pad."
+  },
+  {
+   "i": 24,
+   "t0": 39.967,
+   "dur": 1.3,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "mom",
+   "action": "bends, grabs the spawn pad, tilts it up",
+   "hero_object": "spawn pad",
+   "place": "bedroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "indigo",
+     "lavender",
+     "warm yellow"
+    ]
+   },
+   "character_scale": "large",
+   "change": "pad lifts from the floor and tilts toward camera",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "sparkles"
+   ],
+   "purpose": "escalation",
+   "note": "Mirrors the hero's own Day 3 pad pickup, now in mom's hands."
+  },
+  {
+   "i": 25,
+   "t0": 41.267,
+   "dur": 0.6,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "mom",
+   "action": "holds the pad up beside her face and winks",
+   "hero_object": "spawn pad",
+   "place": "bedroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "indigo",
+     "lavender",
+     "teal"
+    ]
+   },
+   "character_scale": "large",
+   "change": "smug grin turns to a wink; sparkle pops on the pad",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "sparkles"
+   ],
+   "purpose": "escalation",
+   "note": "Wink to camera makes mom a fellow schemer."
+  },
+  {
+   "i": 26,
+   "t0": 41.867,
+   "dur": 0.467,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "mom",
+   "action": "carries the pad out through the door",
+   "hero_object": "spawn pad",
+   "place": "bedroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "navy",
+     "lavender",
+     "warm yellow"
+    ]
+   },
+   "character_scale": "small",
+   "change": "mom moves toward the lit doorway carrying the pad",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "glow",
+    "motion_blur"
+   ],
+   "purpose": "escalation",
+   "note": "Wider settle-in shows the pad leaving its spot; blur sells the exit."
+  },
+  {
+   "i": 27,
+   "t0": 42.333,
+   "dur": 1.733,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "sits on sofa with laptop, grins, slams button",
+   "hero_object": "RESPAWN button",
+   "place": "living_room",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "sleeping dog",
+    "palette": [
+     "navy",
+     "teal",
+     "orange"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "hero leans forward and hits the button with a wide grin",
+   "graphic": [
+    "ui_panel"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "setup",
+   "note": "Sleeping dog and laptop show he is dodging bedtime at a glance."
+  },
+  {
+   "i": 28,
+   "t0": 44.067,
+   "dur": 3.233,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "hero kid in bathtub",
+   "action": "splashes into tub, duck bonks head, stares deadpan",
+   "hero_object": "rubber duck",
+   "place": "bathroom",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "clawfoot tub",
+    "palette": [
+     "mint",
+     "pink",
+     "white"
+    ]
+   },
+   "character_scale": "small",
+   "change": "beam over empty tub; splash; mom enters with DINNER card",
+   "graphic": [
+    "emotion_symbol",
+    "label_tag"
+   ],
+   "vfx": [
+    "glow",
+    "impact_frame",
+    "sparkles"
+   ],
+   "purpose": "joke",
+   "note": "Respawn lands in the wrong room; mom's card entrance shows she rigged it."
+  },
+  {
+   "i": 29,
+   "t0": 47.3,
+   "dur": 0.333,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "hero kid in bathtub",
+   "action": "grins and smacks the button, vanishes",
+   "hero_object": "RESPAWN button",
+   "place": "bathroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "clawfoot tub",
+    "palette": [
+     "mint",
+     "pink",
+     "white"
+    ]
+   },
+   "character_scale": "small",
+   "change": "grinning hero replaced by a white poof cloud",
+   "graphic": [
+    "ui_panel"
+   ],
+   "vfx": [
+    "poof",
+    "rings"
+   ],
+   "purpose": "transition",
+   "note": "0.3 s poof works as the cut to the next trap."
+  },
+  {
+   "i": 30,
+   "t0": 47.633,
+   "dur": 1.833,
+   "template": "mcu",
+   "angle": "eye",
+   "subject": "hero kid and mom",
+   "action": "respawns at the table, recoils from the broccoli pile",
+   "hero_object": "broccoli",
+   "place": "dining_room",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "broccoli plate",
+    "palette": [
+     "peach",
+     "red",
+     "green"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "two-shot with DENTIST card pushes 1.66x into hero's grimace",
+   "graphic": [
+    "label_tag",
+    "emotion_symbol",
+    "ui_panel"
+   ],
+   "vfx": [
+    "glow",
+    "poof"
+   ],
+   "purpose": "joke",
+   "note": "16.3 punch on 'broccoli'; mom's card already names the next trap."
+  },
+  {
+   "i": 31,
+   "t0": 49.467,
+   "dur": 1.4,
+   "template": "group",
+   "angle": "eye",
+   "subject": "hero kid, dentist and mom",
+   "action": "hero respawns in chair; dentist leans in laughing",
+   "hero_object": "BED card",
+   "place": "dentist_office",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "dentist chair",
+    "palette": [
+     "pale blue",
+     "teal",
+     "yellow"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "respawn beam, punch-in on shocked hero, mom raises BED card",
+   "graphic": [
+    "label_tag",
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "glow",
+    "sparkles"
+   ],
+   "purpose": "joke",
+   "note": "24.8 punch on 'DENTIST'; three-character staging keeps mom in every trap."
+  },
+  {
+   "i": 32,
+   "t0": 50.867,
+   "dur": 2.1,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "mom",
+   "action": "talks with arms open, raises BED card, winks",
+   "hero_object": "BED card",
+   "place": "bedroom",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "lavender",
+     "tan",
+     "sky blue"
+    ]
+   },
+   "character_scale": "large",
+   "change": "open-mouth talk, card raise, then wink and heart pop",
+   "graphic": [
+    "label_tag",
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "sparkles"
+   ],
+   "purpose": "payoff",
+   "note": "Centred, near-static 2.1 s hold carrying the film's only lip sync."
+  },
+  {
+   "i": 33,
+   "t0": 52.967,
+   "dur": 2.733,
+   "template": "screen_ui",
+   "angle": "eye",
+   "subject": "comment section",
+   "action": "none",
+   "hero_object": "YUCK sticker",
+   "place": "abstract",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "blurred",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "white",
+     "pink",
+     "lavender"
+    ]
+   },
+   "character_scale": "none",
+   "change": "YUCK typed and posted; sticker stamps; replies roll in",
+   "graphic": [
+    "chat",
+    "ui_panel",
+    "comic_word"
+   ],
+   "vfx": [
+    "sparkles"
+   ],
+   "purpose": "cta",
+   "note": "Fake comment sheet acts out the CTA with replies quoting story jokes."
+  },
+  {
+   "i": 34,
+   "t0": 55.7,
+   "dur": 0.867,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "sits in dentist chair, hesitantly presses button, poofs",
+   "hero_object": "RESPAWN button",
+   "place": "dentist_office",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "dentist chair",
+    "palette": [
+     "pale blue",
+     "teal",
+     "red"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "hero reaches for the button; white poof replaces him",
+   "graphic": [
+    "ui_panel"
+   ],
+   "vfx": [
+    "poof"
+   ],
+   "purpose": "setup",
+   "note": "Tilted, sheepish '...Respawn?' caption reads as one last hopeful try."
+  },
+  {
+   "i": 35,
+   "t0": 56.567,
+   "dur": 0.767,
+   "template": "wide_establish",
+   "angle": "eye",
+   "subject": "hero kid in bed and mom at door",
+   "action": "drops into bed under the covers",
+   "hero_object": "bed",
+   "place": "bedroom",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 4,
+    "foreground_object": "toy chest",
+    "palette": [
+     "red",
+     "navy",
+     "warm yellow"
+    ]
+   },
+   "character_scale": "small",
+   "change": "beam drops him into bed; 0.53x pull-out reveals mom watching",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "glow",
+    "sparkles"
+   ],
+   "purpose": "payoff",
+   "note": "Pull-out puts mom and the bed in one frame: she won."
+  },
+  {
+   "i": 36,
+   "t0": 57.333,
+   "dur": 0.1,
+   "template": "montage_grid",
+   "angle": "eye",
+   "subject": "rewind flashes: mom at door, hero in bed",
+   "action": "plays in reverse",
+   "hero_object": null,
+   "place": "rewind_montage",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "faded navy",
+     "blue",
+     "faded red"
+    ]
+   },
+   "character_scale": "small",
+   "change": "night bedroom wide flips to hero-in-bed close under REWIND tag",
+   "graphic": [
+    "label_tag"
+   ],
+   "vfx": [
+    "motion_blur"
+   ],
+   "purpose": "loop",
+   "note": "VHS scanlines and a REWIND tag justify replaying the film backwards."
+  },
+  {
+   "i": 37,
+   "t0": 57.433,
+   "dur": 0.1,
+   "template": "montage_grid",
+   "angle": "eye",
+   "subject": "rewind flashes: comments, mom, dentist",
+   "action": "plays in reverse",
+   "hero_object": null,
+   "place": "rewind_montage",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "faded navy",
+     "grey",
+     "faded red"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "comment sheet, mom's 'sweetie' pose, dentist chair, in reverse",
+   "graphic": [
+    "label_tag",
+    "chat"
+   ],
+   "vfx": [
+    "motion_blur"
+   ],
+   "purpose": "loop",
+   "note": "Each 0.1 s flash is a recognisable earlier beat, in reverse order."
+  },
+  {
+   "i": 38,
+   "t0": 57.533,
+   "dur": 0.167,
+   "template": "montage_grid",
+   "angle": "eye",
+   "subject": "rewind flashes: bathtub, laptop, mom with pad",
+   "action": "plays in reverse",
+   "hero_object": null,
+   "place": "rewind_montage",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "faded navy",
+     "grey",
+     "faded red"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "bathtub, sofa with laptop, mom tilting the pad",
+   "graphic": [
+    "label_tag"
+   ],
+   "vfx": [
+    "motion_blur"
+   ],
+   "purpose": "loop",
+   "note": "Day 5 beats rewind first, so the twist is re-read in passing."
+  },
+  {
+   "i": 39,
+   "t0": 57.7,
+   "dur": 0.1,
+   "template": "montage_grid",
+   "angle": "eye",
+   "subject": "rewind flashes: subscribe CTA, 99 cheer, broccoli",
+   "action": "plays in reverse",
+   "hero_object": null,
+   "place": "rewind_montage",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "faded blue",
+     "grey",
+     "faded red"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "subscribe CTA, 99-counter cheer, broccoli grimace",
+   "graphic": [
+    "label_tag",
+    "counter",
+    "ui_panel"
+   ],
+   "vfx": [
+    "motion_blur"
+   ],
+   "purpose": "loop",
+   "note": "Counter flashes 99 then 19, showing the score unwinding."
+  },
+  {
+   "i": 40,
+   "t0": 57.8,
+   "dur": 0.1,
+   "template": "montage_grid",
+   "angle": "eye",
+   "subject": "rewind flashes: forcefield gloats, pad pickup",
+   "action": "plays in reverse",
+   "hero_object": null,
+   "place": "rewind_montage",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "faded navy",
+     "grey",
+     "faded red"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "forcefield close, gym forcefield, bedroom pad pickup",
+   "graphic": [
+    "label_tag",
+    "counter"
+   ],
+   "vfx": [
+    "motion_blur"
+   ],
+   "purpose": "loop",
+   "note": "Shield shots cluster here so Day 3 reads as one flash."
+  },
+  {
+   "i": 41,
+   "t0": 57.9,
+   "dur": 0.433,
+   "template": "montage_grid",
+   "angle": "eye",
+   "subject": "rewind flashes ending on the RESPAWN button",
+   "action": "plays in reverse",
+   "hero_object": "RESPAWN button",
+   "place": "rewind_montage",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "faded green",
+     "faded red",
+     "cream"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "kitchen and bed flashes land on the frame-0 RESPAWN button",
+   "graphic": [
+    "label_tag",
+    "ui_panel"
+   ],
+   "vfx": [
+    "motion_blur",
+    "sunburst"
+   ],
+   "purpose": "loop",
+   "note": "Ends on the opening button frame so the replay restarts seamlessly."
+  }
+ ],
+ "places": [
+  {
+   "slug": "bedroom",
+   "shots": 13,
+   "layers_back_to_front": "blue starry wallpaper with window, yellow curtains, rocket poster and blue door > wooden-headboard bed with red lightning bedspread, nightstand lamp > spawn pad on an orange ring > plank floor > teddy-bear toy chest at the bottom edge",
+   "key_objects": [
+    "red lightning-bolt bed",
+    "spawn pad on orange ring",
+    "window with yellow curtains",
+    "rocket poster",
+    "teddy-bear toy chest",
+    "blue door"
+   ],
+   "palette": "day: red, tan wood, sky blue; night (Day 5): navy, lavender, warm yellow",
+   "lighting": "day flat high-key (luma ~145-155); night cool blue grade (luma ~100-117) with a warm door light cone falling on the pad",
+   "foreground": "teddy-bear toy chest cropped at the bottom edge; bedspread in the bed shots",
+   "character_placement": "hero centred on the spawn pad (feet ~85% down) or tucked in bed; mom enters from the door frame-left",
+   "camera_treatment": "slow push-ins, a 5 s 1.98x creep on the bed, whip pan bed-to-pad, settle-in/out on mom, 0.53x pull-out reveal at the end"
+  },
+  {
+   "slug": "kitchen",
+   "shots": 2,
+   "layers_back_to_front": "backyard bushes, picket fence and doghouse through a wide window > white tile splashback > blue counters > tan floor with pink oval rug",
+   "key_objects": [
+    "ice cream cone",
+    "doghouse",
+    "pink oval rug",
+    "red dog bowl",
+    "dog"
+   ],
+   "palette": "grass green, blue, coral pink",
+   "lighting": "flat high-key daylight (luma ~158)",
+   "foreground": "red dog bowl in the floor insert",
+   "character_placement": "hero centred full-figure on the rug; dog enters frame-left at floor level",
+   "camera_treatment": "push-in with a blurred follow tilt to the floor and back; high-angle floor insert"
+  },
+  {
+   "slug": "school_hallway",
+   "shots": 3,
+   "layers_back_to_front": "ceiling light panels > converging chevron trim and red/blue lockers > rows of classmates on both sides > cream checker floor",
+   "key_objects": [
+    "red and blue lockers",
+    "chevron wall trim",
+    "checker floor",
+    "crowd of recoloured classmates"
+   ],
+   "palette": "cream, royal blue, red",
+   "lighting": "brightest, least saturated set (luma ~185, sat ~65)",
+   "foreground": "front-row classmates cropped at frame edges",
+   "character_placement": "hero in the centre aisle walking at the lens; crowd lines both sides; one classmate steps into the foreground for the kicker",
+   "camera_treatment": "symmetrical one-point perspective at eye level; 0.56x pull-out to reveal the whole crowd"
+  },
+  {
+   "slug": "gym",
+   "shots": 5,
+   "layers_back_to_front": "high windows, scoreboard and hoop > blue bleachers > line of classmates > wooden court with red and white lines",
+   "key_objects": [
+    "GUEST 0 scoreboard",
+    "basketball hoop",
+    "bleachers",
+    "dodgeballs",
+    "spawn pad"
+   ],
+   "palette": "tan wood, blue, red",
+   "lighting": "flat high-key (luma ~160-175)",
+   "foreground": "court line arcs at the bottom",
+   "character_placement": "hero centred on the pad; classmates small in a line behind or as a reaction group",
+   "camera_treatment": "push-ins with zoom punches and shake on impacts; radial speed-line burst on the respawn"
+  },
+  {
+   "slug": "study_desk",
+   "shots": 1,
+   "layers_back_to_front": "blue starry wall with window and cork board > desk lamp > wooden desk",
+   "key_objects": [
+    "MATH homework sheet",
+    "cork board",
+    "desk lamp"
+   ],
+   "palette": "sky blue, tan, yellow",
+   "lighting": "flat daylight (luma ~157)",
+   "foreground": "desk top cutting the hero at the chest",
+   "character_placement": "hero centred behind the desk, chest up",
+   "camera_treatment": "push-in under the DAY 4 title"
+  },
+  {
+   "slug": "dining_room",
+   "shots": 2,
+   "layers_back_to_front": "peach striped wallpaper with fruit painting and a night window with red curtain > green pendant lamp > red gingham table > broccoli plate",
+   "key_objects": [
+    "broccoli pile",
+    "gingham tablecloth",
+    "green pendant lamp",
+    "DENTIST card"
+   ],
+   "palette": "peach, red, green",
+   "lighting": "warm interior (luma ~134-159)",
+   "foreground": "broccoli plate on the gingham table",
+   "character_placement": "hero behind the table, chest up; mom frame-left holding a card on Day 5",
+   "camera_treatment": "push-in to MCU with a 16.3 zoom punch"
+  },
+  {
+   "slug": "dentist_office",
+   "shots": 3,
+   "layers_back_to_front": "pale blue wall with BRUSH! tooth poster, certificate and window > dentist lamp > teal chair > grey floor",
+   "key_objects": [
+    "tooth poster",
+    "dentist lamp",
+    "teal dentist chair",
+    "drill"
+   ],
+   "palette": "pale blue, teal, yellow",
+   "lighting": "cool and low-saturation (warm -9 to -27)",
+   "foreground": "dentist chair base",
+   "character_placement": "hero in the chair centre; dentist frame-right; mom frame-left",
+   "camera_treatment": "push-in and pull-out with the 24.8 zoom punch on 'DENTIST'"
+  },
+  {
+   "slug": "living_room",
+   "shots": 1,
+   "layers_back_to_front": "dark blue wall > teal sofa > hero with laptop > sleeping dog",
+   "key_objects": [
+    "laptop with lightning logo",
+    "teal sofa",
+    "sleeping dog",
+    "RESPAWN button"
+   ],
+   "palette": "navy, teal, orange",
+   "lighting": "dim night (luma ~103)",
+   "foreground": "sleeping dog across the bottom",
+   "character_placement": "hero centred waist-up on the sofa",
+   "camera_treatment": "push-in with slight rotation"
+  },
+  {
+   "slug": "bathroom",
+   "shots": 2,
+   "layers_back_to_front": "yellow wall with window > mint tiles and a shelf of bottles > white clawfoot tub with foam > pink checker floor with purple mat",
+   "key_objects": [
+    "clawfoot tub",
+    "rubber duck",
+    "bottle shelf",
+    "DINNER card"
+   ],
+   "palette": "mint, pink, white",
+   "lighting": "very bright, low saturation (luma ~192, sat ~61)",
+   "foreground": "tub rim covering the hero below the shoulders",
+   "character_placement": "hero's head centred above the foam; mom enters frame-left",
+   "camera_treatment": "push-in with an 11.9 punch on the splash"
+  },
+  {
+   "slug": "abstract",
+   "shots": 4,
+   "layers_back_to_front": "radial sunburst (or blur) over the bedroom > a single UI element: RESPAWN button, SUBSCRIBE button with badge, or comment sheet",
+   "key_objects": [
+    "RESPAWN button",
+    "SUBSCRIBE button",
+    "10s FORCEFIELD badge",
+    "comment sheet",
+    "YUCK sticker"
+   ],
+   "palette": "hook red, cream, gold; CTA royal blue, white, red; comments white, pink",
+   "lighting": "hook warm; the CTA is the coldest frame in the film (luma 92, warm -69)",
+   "foreground": "the UI element itself",
+   "character_placement": "no character, an arm only, or the hero small at bottom-left",
+   "camera_treatment": "18-degree rotating fly-in on the hook button; otherwise static or a slow pan"
+  },
+  {
+   "slug": "rewind_montage",
+   "shots": 6,
+   "layers_back_to_front": "earlier shots replayed in reverse > VHS scanlines and RGB split > REWIND tag top-left",
+   "key_objects": [
+    "REWIND tag",
+    "RESPAWNS counter",
+    "RESPAWN button"
+   ],
+   "palette": "desaturated versions of each set",
+   "lighting": "darkened and flattened (luma ~76-115)",
+   "foreground": "REWIND overlay",
+   "character_placement": "as in the source shots",
+   "camera_treatment": "static 0.1 s flashes in reverse order, ending on the frame-0 button"
+  }
+ ],
+ "summary": [
+  "Camera motion is a steady push-in on 25 of 42 shots; the biggest zoom punches land exactly on punchline words: 25.2 on 'Missed me' (shot 16), 24.8 on 'DENTIST chair' (31), 16.3 on 'broccoli' (30), 12.7 on the ice-cream drop (5).",
+  "Angles stay eye-level and frontal almost throughout: 41 of 42 shots are eye level, the only exception is a high-angle floor insert of the melted ice cream (shot 7). There are no OTS, POV, low-angle or Dutch shots.",
+  "Full-figure framing dominates because the gags are whole-body (breaking into blocks, tripping, carrying the pad). Reaction beats get short group or crowd cuts of 0.2-0.8 s (shots 9, 15) and one 0.56x pull-out that makes 'the WHOLE school' literal.",
+  "Every day moves to a new set that reads in one frame (kitchen, hallway, gym, desk, dining room, dentist, bathroom). The bedroom is the hub with 13 shots, and the spawn pad is the prop whose position carries the plot (shots 13, 14, 22-26).",
+  "The respawn VFX is shown in full twice (shots 4 and 14: dialog, block scatter, teal beam, pink ghost, hex bubble) and is then shortened to a white poof cloud that ends the shot (shots 18, 19, 29, 30, 34).",
+  "Graphics carry the game logic: a top-left RESPAWNS pill from shot 6 that rolls to 99 with a gold ring (shot 20), a shield timer over the head, an 'Are you sure?' dialog, and DAY titles written over the first shot of each location instead of on a separate card.",
+  "Acting relies on face swaps more than body animation: shock lines, smug half-lids, sweat drops and a deadpan classmate. Mom's 2.1 s centred 'sweetie' hold (shot 32) is the only lip-synced line and ends on a wink and a heart.",
+  "The ending loops through six 0.1 s VHS-rewind flashes (shots 36-41) of earlier beats in reverse order, landing on the frame-0 RESPAWN button."
+ ]
+}

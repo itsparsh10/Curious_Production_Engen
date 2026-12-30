@@ -1,0 +1,39 @@
+--- sealed/engine2/tools/plan_check.py
++++ repaired/engine2/tools/plan_check.py
+@@ -38,6 +38,8 @@
+     except Exception as e:  # noqa
+         print(f'ERROR plan.json does not parse: {e}')
+         return 1
++    if not isinstance(P, dict) or not isinstance(P.get('episode', {}), dict):
++        return report(ep, ['plan and episode must be JSON objects'], [], [])
+     if P.get('schema') != 'cp-plan/11':
+         for k in ('episode', 'scenes'):
+             if k not in P:
+@@ -74,7 +76,11 @@
+     sp = os.path.join(ep, 'script.json')
+     S = None
+     if os.path.exists(sp):
+-        S = json.load(open(sp))
++        with open(sp) as stream:
++            S = json.load(stream)
++        if not isinstance(S, list) or not all(isinstance(line, str) or
++                (isinstance(line, dict) and isinstance(line.get('text'), str)) for line in S):
++            return report(ep, E + ['script.json must be a list of strings or objects with text'], W, OK)
+         rev = epi.get('script_revision')
+         if not rev:
+             W.append('episode.script_revision missing: the plan cannot prove which script it was written for')
+@@ -118,6 +124,14 @@
+         import density_check  # noqa: E402
+         dE, dW, dOK = density_check.check(fmt, lines, P, ep)
+         E += dE; W += dW; OK += dOK
++        # V12 Phase 5 additive guard: the story engine (Day structure or free shape, craft devices, counter); story_check.py
++        import story_check  # noqa: E402
++        try:
++            sE, sW, sOK = story_check.check(fmt, lines, P, ep)
++        except (KeyError, TypeError, ValueError, AttributeError, IndexError) as exc:
++            E.append(f'invalid story or timing data: {exc}')
++        else:
++            E += sE; W += sW; OK += sOK
+     assets = {x.get('id'): x for x in P.get('assets', [])}
+     creatures = {i for i, x in assets.items() if x.get('kind') == 'creature'}
+     for L in lines:

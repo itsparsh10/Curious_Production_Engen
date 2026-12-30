@@ -1,0 +1,152 @@
+[
+ {
+  "id": "L001",
+  "who": "pip",
+  "text": "What if Nana's game controller could pause real life?",
+  "emotion": "curious"
+ },
+ {
+  "id": "L002",
+  "who": "nana",
+  "text": "Press start, sweetie. Grandma's got this one.",
+  "emotion": "proud, playful"
+ },
+ {
+  "id": "L003",
+  "who": "narrator",
+  "text": "Day one. The kitchen.",
+  "emotion": "storyteller"
+ },
+ {
+  "id": "L004",
+  "who": "narrator",
+  "text": "(the milk freezes mid-spill, hanging in the air)",
+  "emotion": "comic"
+ },
+ {
+  "id": "L005",
+  "who": "pip",
+  "text": "Nana! You paused the milk in the air!",
+  "emotion": "amazed"
+ },
+ {
+  "id": "L006",
+  "who": "nana",
+  "text": "And saved the floor. Speedrun.",
+  "emotion": "smug"
+ },
+ {
+  "id": "L007",
+  "who": "narrator",
+  "text": "Day two. The street. The rain.",
+  "emotion": "storyteller"
+ },
+ {
+  "id": "L008",
+  "who": "pip",
+  "text": "The raindrops are just hanging there, like glitter!",
+  "emotion": "delight"
+ },
+ {
+  "id": "L009",
+  "who": "nana",
+  "text": "Umbrellas are for beginners.",
+  "emotion": "smug"
+ },
+ {
+  "id": "L010",
+  "who": "narrator",
+  "text": "Day three. The backyard. Pause the bee.",
+  "emotion": "storyteller"
+ },
+ {
+  "id": "L011",
+  "who": "mina",
+  "text": "The bee is stuck in the air! It's waving!",
+  "emotion": "amazed, a little scared"
+ },
+ {
+  "id": "L012",
+  "who": "nana",
+  "text": "Bees can wait. Lemonade can't.",
+  "emotion": "proud"
+ },
+ {
+  "id": "L013",
+  "who": "narrator",
+  "text": "Day four. Pip's class. Pop quiz.",
+  "emotion": "storyteller"
+ },
+ {
+  "id": "L014",
+  "who": "pip",
+  "text": "Nana paused the quiz! I have forever to finish!",
+  "emotion": "excited, greedy"
+ },
+ {
+  "id": "L015",
+  "who": "pip",
+  "text": "Everyone who subscribes gets one free pause!",
+  "emotion": "excited, to the camera"
+ },
+ {
+  "id": "L016",
+  "who": "narrator",
+  "text": "Day five. Movie night. Bean finds the controller.",
+  "emotion": "storyteller, building"
+ },
+ {
+  "id": "L017",
+  "who": "narrator",
+  "text": "(a tiny click, and Nana freezes mid-dance)",
+  "emotion": "comic"
+ },
+ {
+  "id": "L018",
+  "who": "pip",
+  "text": "Bean paused Nana! Mid-dance!",
+  "emotion": "panic"
+ },
+ {
+  "id": "L019",
+  "who": "mina",
+  "text": "Bean, press it again! Gently, please!",
+  "emotion": "worried"
+ },
+ {
+  "id": "L020",
+  "who": "pip",
+  "text": "Nana, blink twice if you can hear us!",
+  "emotion": "worried, kind"
+ },
+ {
+  "id": "L021",
+  "who": "narrator",
+  "text": "(Bean presses every button at once)",
+  "emotion": "comic"
+ },
+ {
+  "id": "L022",
+  "who": "nana",
+  "text": "Pause is fun. Hugs are better unpaused.",
+  "emotion": "warm"
+ },
+ {
+  "id": "L023",
+  "who": "mom",
+  "text": "Group hug, everybody. No pausing allowed.",
+  "emotion": "warm"
+ },
+ {
+  "id": "L024",
+  "who": "pip",
+  "text": "Comment PAUSE if you'd pause your homework!",
+  "emotion": "excited, to the camera"
+ },
+ {
+  "id": "L025",
+  "who": "narrator",
+  "text": "(Bean presses rewind... and everyone walks backwards)",
+  "emotion": "comic"
+ }
+]

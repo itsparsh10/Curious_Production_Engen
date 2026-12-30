@@ -1,0 +1,393 @@
+{
+ "history": [
+  [
+   "2026-12-29 13:22:03",
+   "prepare",
+   "PREPARED",
+   "format short"
+  ],
+  [
+   "2026-12-29 13:22:03",
+   "validate-input",
+   "INPUT_VALID",
+   "26 lines"
+  ],
+  [
+   "2026-12-29 13:22:03",
+   "voice",
+   "VOICED",
+   "speed 1.12"
+  ],
+  [
+   "2026-12-29 13:22:03",
+   "align",
+   "ALIGNED",
+   ""
+  ],
+  [
+   "2026-12-29 13:22:04",
+   "direct",
+   "DIRECTED",
+   "shots.js (no plan.json)"
+  ],
+  [
+   "2026-12-29 13:22:07",
+   "compile",
+   "COMPILED",
+   ""
+  ],
+  [
+   "2026-12-29 13:26:36",
+   "prepare",
+   "PREPARED",
+   "format short"
+  ],
+  [
+   "2026-12-29 13:26:36",
+   "validate-input",
+   "INPUT_VALID",
+   "26 lines"
+  ],
+  [
+   "2026-12-29 13:26:36",
+   "voice",
+   "VOICED",
+   "speed 1.12"
+  ],
+  [
+   "2026-12-29 13:26:36",
+   "align",
+   "ALIGNED",
+   ""
+  ],
+  [
+   "2026-12-29 13:26:36",
+   "direct",
+   "DIRECTED",
+   "shots.js (no plan.json)"
+  ],
+  [
+   "2026-12-29 13:26:40",
+   "compile",
+   "COMPILED",
+   ""
+  ],
+  [
+   "2026-12-29 13:30:52",
+   "prepare",
+   "PREPARED",
+   "format short"
+  ],
+  [
+   "2026-12-29 13:30:52",
+   "validate-input",
+   "INPUT_VALID",
+   "26 lines"
+  ],
+  [
+   "2026-12-29 13:30:52",
+   "voice",
+   "VOICED",
+   "speed 1.12"
+  ],
+  [
+   "2026-12-29 13:30:52",
+   "align",
+   "ALIGNED",
+   ""
+  ],
+  [
+   "2026-12-29 13:30:53",
+   "direct",
+   "DIRECTED",
+   "shots.js (no plan.json)"
+  ],
+  [
+   "2026-12-29 13:30:55",
+   "compile",
+   "COMPILED",
+   ""
+  ],
+  [
+   "2026-12-29 13:42:44",
+   "prepare",
+   "PREPARED",
+   "format short"
+  ],
+  [
+   "2026-12-29 13:42:44",
+   "validate-input",
+   "INPUT_VALID",
+   "26 lines"
+  ],
+  [
+   "2026-12-29 13:42:44",
+   "voice",
+   "VOICED",
+   "speed 1.12"
+  ],
+  [
+   "2026-12-29 13:42:44",
+   "align",
+   "ALIGNED",
+   ""
+  ],
+  [
+   "2026-12-29 13:42:44",
+   "direct",
+   "DIRECTED",
+   "shots.js (no plan.json)"
+  ],
+  [
+   "2026-12-29 13:42:47",
+   "compile",
+   "COMPILED",
+   ""
+  ],
+  [
+   "2026-12-29 13:44:45",
+   "prepare",
+   "PREPARED",
+   "format short"
+  ],
+  [
+   "2026-12-29 13:44:45",
+   "validate-input",
+   "INPUT_VALID",
+   "26 lines"
+  ],
+  [
+   "2026-12-29 13:44:46",
+   "voice",
+   "VOICED",
+   "speed 1.12"
+  ],
+  [
+   "2026-12-29 13:44:46",
+   "align",
+   "ALIGNED",
+   ""
+  ],
+  [
+   "2026-12-29 13:44:46",
+   "direct",
+   "DIRECTED",
+   "shots.js (no plan.json)"
+  ],
+  [
+   "2026-12-29 13:44:49",
+   "compile",
+   "COMPILED",
+   ""
+  ],
+  [
+   "2026-12-29 13:59:30",
+   "prepare",
+   "PREPARED",
+   "format short"
+  ],
+  [
+   "2026-12-29 13:59:31",
+   "validate-input",
+   "INPUT_VALID",
+   "26 lines"
+  ],
+  [
+   "2026-12-29 13:59:31",
+   "voice",
+   "VOICED",
+   "speed 1.12"
+  ],
+  [
+   "2026-12-29 13:59:31",
+   "align",
+   "ALIGNED",
+   ""
+  ],
+  [
+   "2026-12-29 13:59:31",
+   "direct",
+   "DIRECTED",
+   "shots.js (no plan.json)"
+  ],
+  [
+   "2026-12-29 13:59:34",
+   "compile",
+   "COMPILED",
+   ""
+  ],
+  [
+   "2026-12-29 14:00:53",
+   "prepare",
+   "PREPARED",
+   "format short"
+  ],
+  [
+   "2026-12-29 14:00:53",
+   "validate-input",
+   "INPUT_VALID",
+   "26 lines"
+  ],
+  [
+   "2026-12-29 14:00:53",
+   "voice",
+   "VOICED",
+   "speed 1.12"
+  ],
+  [
+   "2026-12-29 14:00:53",
+   "align",
+   "ALIGNED",
+   ""
+  ],
+  [
+   "2026-12-29 14:00:53",
+   "direct",
+   "DIRECTED",
+   "shots.js (no plan.json)"
+  ],
+  [
+   "2026-12-29 14:00:56",
+   "compile",
+   "COMPILED",
+   ""
+  ],
+  [
+   "2026-12-29 14:02:05",
+   "prepare",
+   "PREPARED",
+   "format short"
+  ],
+  [
+   "2026-12-29 14:02:05",
+   "validate-input",
+   "INPUT_VALID",
+   "26 lines"
+  ],
+  [
+   "2026-12-29 14:02:05",
+   "voice",
+   "VOICED",
+   "speed 1.12"
+  ],
+  [
+   "2026-12-29 14:02:05",
+   "align",
+   "ALIGNED",
+   ""
+  ],
+  [
+   "2026-12-29 14:02:05",
+   "direct",
+   "DIRECTED",
+   "shots.js (no plan.json)"
+  ],
+  [
+   "2026-12-29 14:02:08",
+   "compile",
+   "COMPILED",
+   ""
+  ],
+  [
+   "2026-12-29 14:05:00",
+   "prepare",
+   "PREPARED",
+   "format short"
+  ],
+  [
+   "2026-12-29 14:05:01",
+   "validate-input",
+   "INPUT_VALID",
+   "26 lines"
+  ],
+  [
+   "2026-12-29 14:05:01",
+   "voice",
+   "VOICED",
+   "speed 1.12"
+  ],
+  [
+   "2026-12-29 14:05:01",
+   "align",
+   "ALIGNED",
+   ""
+  ],
+  [
+   "2026-12-29 14:05:01",
+   "direct",
+   "DIRECTED",
+   "shots.js (no plan.json)"
+  ],
+  [
+   "2026-12-29 14:05:04",
+   "compile",
+   "COMPILED",
+   ""
+  ],
+  [
+   "2026-12-29 14:06:32",
+   "prepare",
+   "PREPARED",
+   "format short"
+  ],
+  [
+   "2026-12-29 14:06:32",
+   "validate-input",
+   "INPUT_VALID",
+   "26 lines"
+  ],
+  [
+   "2026-12-29 14:06:32",
+   "voice",
+   "VOICED",
+   "speed 1.12"
+  ],
+  [
+   "2026-12-29 14:06:32",
+   "align",
+   "ALIGNED",
+   ""
+  ],
+  [
+   "2026-12-29 14:06:33",
+   "direct",
+   "DIRECTED",
+   "shots.js (no plan.json)"
+  ],
+  [
+   "2026-12-29 14:06:35",
+   "compile",
+   "COMPILED",
+   ""
+  ],
+  [
+   "2026-12-29 14:06:43",
+   "storyboard",
+   "STORYBOARDED",
+   "stills/_snaps.jpg"
+  ],
+  [
+   "2026-12-29 14:06:43",
+   "preview",
+   "PREVIEW_UNAVAILABLE",
+   "no physical clips to preview"
+  ],
+  [
+   "2026-12-29 14:06:55",
+   "review",
+   "REVIEWED",
+   ""
+  ],
+  [
+   "2026-12-29 14:09:45",
+   "render",
+   "DIAGNOSTIC_RENDERED",
+   "79 shots"
+  ]
+ ],
+ "status": "DIAGNOSTIC_RENDERED",
+ "stage": "render",
+ "note": "79 shots",
+ "time": "2026-12-29 14:09:45",
+ "mode": "diagnostic"
+}

@@ -1,0 +1,2092 @@
+{
+ "short": "S4",
+ "shots": [
+  {
+   "i": 0,
+   "t0": 0.0,
+   "dur": 1.867,
+   "template": "giant_face",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "holds tablet, mouth o to big grin",
+   "hero_object": "gold Robux coin",
+   "place": "night_bedroom",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": "tablet",
+    "palette": [
+     "navy",
+     "brown",
+     "red"
+    ]
+   },
+   "character_scale": "large",
+   "change": "coin pops above head, grin appears, HUD counter pops in",
+   "graphic": [
+    "counter"
+   ],
+   "vfx": [
+    "glow",
+    "sparkles"
+   ],
+   "purpose": "hook",
+   "note": "Coin appears on the word 'ONE', so the premise is shown instantly"
+  },
+  {
+   "i": 1,
+   "t0": 1.867,
+   "dur": 1.0,
+   "template": "giant_face",
+   "angle": "eye",
+   "subject": "hero kid eyes",
+   "action": "eyes held wide, small o mouth",
+   "hero_object": "eyes",
+   "place": "night_bedroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 1,
+    "foreground_object": null,
+    "palette": [
+     "cream",
+     "black",
+     "red"
+    ]
+   },
+   "character_scale": "huge",
+   "change": "slow push-in on unblinking eyes",
+   "graphic": [
+    "counter"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "hook",
+   "note": "ECU on the eyes names the body part the premise is about"
+  },
+  {
+   "i": 2,
+   "t0": 2.867,
+   "dur": 0.433,
+   "template": "giant_face",
+   "angle": "dutch",
+   "subject": "hero kid",
+   "action": "first blink, then worried wavy mouth",
+   "hero_object": "+1 Robux coin",
+   "place": "night_bedroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": "tablet",
+    "palette": [
+     "navy",
+     "brown",
+     "gold"
+    ]
+   },
+   "character_scale": "large",
+   "change": "ring burst fades, coin, +1 and ? hold overhead",
+   "graphic": [
+    "counter",
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "rings",
+    "coins_particles",
+    "shake"
+   ],
+   "purpose": "premise",
+   "note": "First blink pays out on 'blinked'; counter ticks 0 to 1"
+  },
+  {
+   "i": 3,
+   "t0": 3.3,
+   "dur": 1.6,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "holds coin up, squint test-blink, gasps",
+   "hero_object": "Robux coin",
+   "place": "night_bedroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "tablet",
+    "palette": [
+     "navy",
+     "teal",
+     "orange"
+    ]
+   },
+   "character_scale": "large",
+   "change": "squint blink, DING ring, toast pops in, shocked face",
+   "graphic": [
+    "counter",
+    "comic_word",
+    "ui_panel"
+   ],
+   "vfx": [
+    "rings",
+    "sparkles"
+   ],
+   "purpose": "premise",
+   "note": "Roblox-style '+1 Robux' toast makes the reward feel like real game UI"
+  },
+  {
+   "i": 4,
+   "t0": 4.9,
+   "dur": 0.7,
+   "template": "full_body",
+   "angle": "dutch",
+   "subject": "hero kid",
+   "action": "jumps, arms up in V, star eyes",
+   "hero_object": "coin rain",
+   "place": "night_bedroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "abstract_burst",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "gold",
+     "navy",
+     "red"
+    ]
+   },
+   "character_scale": "large",
+   "change": "coins keep raining around a held jump pose",
+   "graphic": [
+    "counter"
+   ],
+   "vfx": [
+    "sunburst",
+    "coins_particles",
+    "sparkles"
+   ],
+   "purpose": "reaction",
+   "note": "One held jump pose on a sunburst sells 'It's real!'"
+  },
+  {
+   "i": 5,
+   "t0": 5.6,
+   "dur": 0.967,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "cracks knuckles, determined scowl",
+   "hero_object": null,
+   "place": "day_bedroom",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "peach",
+     "sky blue",
+     "red"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "DAY 1 title writes on with swoosh underline",
+   "graphic": [
+    "day_card",
+    "counter",
+    "comic_word"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "setup",
+   "note": "Hard cut to a bright new room under a DAY title resets escalation"
+  },
+  {
+   "i": 6,
+   "t0": 6.567,
+   "dur": 1.567,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "blinks rapidly, gritted teeth, sweating",
+   "hero_object": "coins popping off face",
+   "place": "day_bedroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "peach",
+     "sky blue",
+     "red"
+    ]
+   },
+   "character_scale": "large",
+   "change": "coins stream off eyes, counter climbs 4 to 80",
+   "graphic": [
+    "counter"
+   ],
+   "vfx": [
+    "coins_particles",
+    "sparkles"
+   ],
+   "purpose": "escalation",
+   "note": "Counter climbing in-shot makes the greed measurable"
+  },
+  {
+   "i": 7,
+   "t0": 8.133,
+   "dur": 2.067,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "hard blink, then dizzy grin in coin pile, arms up",
+   "hero_object": "coin pile",
+   "place": "day_bedroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "coin pile",
+    "palette": [
+     "gold",
+     "peach",
+     "red"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "eye ECU blink pulls out to kid waist-deep in coins",
+   "graphic": [
+    "counter",
+    "comic_word",
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "impact_frame",
+    "sunburst",
+    "coins_particles",
+    "shake"
+   ],
+   "purpose": "reveal",
+   "note": "Pull-back turns 'a hundred Robux' into a physical pile"
+  },
+  {
+   "i": 8,
+   "t0": 10.2,
+   "dur": 0.867,
+   "template": "two_shot",
+   "angle": "eye",
+   "subject": "mom and hero kid",
+   "action": "seated at breakfast, mom sips, kid droopy-eyed",
+   "hero_object": "pink heart mug",
+   "place": "kitchen",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "gingham table with cereal bowl",
+    "palette": [
+     "mint",
+     "sky blue",
+     "yellow"
+    ]
+   },
+   "character_scale": "small",
+   "change": "DAY 2 title writes on over the table",
+   "graphic": [
+    "day_card",
+    "counter"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "setup",
+   "note": "Breakfast two-shot sets mom up as the audience for the gag"
+  },
+  {
+   "i": 9,
+   "t0": 11.067,
+   "dur": 1.6,
+   "template": "giant_face",
+   "angle": "eye",
+   "subject": "hero kid dry eyes",
+   "action": "forced slow creaking blink",
+   "hero_object": "tumbleweed",
+   "place": "kitchen",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 1,
+    "foreground_object": null,
+    "palette": [
+     "cream",
+     "brown",
+     "orange"
+    ]
+   },
+   "character_scale": "huge",
+   "change": "tumbleweed rolls across cracked eyes, lids creak shut",
+   "graphic": [
+    "counter",
+    "comic_word"
+   ],
+   "vfx": [
+    "shake"
+   ],
+   "purpose": "joke",
+   "note": "Literal picture of 'so dry': cracked waffle eyes plus a tumbleweed"
+  },
+  {
+   "i": 10,
+   "t0": 12.667,
+   "dur": 1.433,
+   "template": "two_shot",
+   "angle": "eye",
+   "subject": "hero kid and mom",
+   "action": "kid blinks, mom eyes him suspiciously",
+   "hero_object": "+1 coin",
+   "place": "kitchen",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "gingham table",
+    "palette": [
+     "mint",
+     "sky blue",
+     "pink"
+    ]
+   },
+   "character_scale": "small",
+   "change": "coin pops on blink, push-in to mom's raised brow",
+   "graphic": [
+    "counter"
+   ],
+   "vfx": [
+    "coins_particles",
+    "sparkles"
+   ],
+   "purpose": "joke",
+   "note": "Biggest zoom punch lands on the DING; mom misreads blink as wink"
+  },
+  {
+   "i": 11,
+   "t0": 14.1,
+   "dur": 0.8,
+   "template": "giant_face",
+   "angle": "dutch",
+   "subject": "mom",
+   "action": "talks with smug half-lidded smirk",
+   "hero_object": null,
+   "place": "kitchen",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 1,
+    "foreground_object": null,
+    "palette": [
+     "tan",
+     "lavender",
+     "pink"
+    ]
+   },
+   "character_scale": "large",
+   "change": "mouth goes from open smile to flat line",
+   "graphic": [
+    "counter"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "joke",
+   "note": "Lip-synced mom line with one raised brow and a slight tilt"
+  },
+  {
+   "i": 12,
+   "t0": 14.9,
+   "dur": 1.567,
+   "template": "two_shot",
+   "angle": "eye",
+   "subject": "mom and hero kid",
+   "action": "mom winks and talks, kid stares worried",
+   "hero_object": "pink heart mug",
+   "place": "kitchen",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "gingham table with cereal bowl",
+    "palette": [
+     "mint",
+     "pink",
+     "sky blue"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "whip pan from winking mom to worried kid",
+   "graphic": [
+    "counter",
+    "comic_word"
+   ],
+   "vfx": [
+    "motion_blur"
+   ],
+   "purpose": "joke",
+   "note": "In-shot whip pan links mom's wink straight to the kid's face"
+  },
+  {
+   "i": 13,
+   "t0": 16.467,
+   "dur": 1.5,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "grins as coins pop off his eyes",
+   "hero_object": "rolling Robux counter",
+   "place": "avatar_shop",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "game_world",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "sky blue",
+     "red",
+     "green"
+    ]
+   },
+   "character_scale": "large",
+   "change": "DAY 3 writes on, counter rolls 82k to 930k",
+   "graphic": [
+    "day_card",
+    "counter"
+   ],
+   "vfx": [
+    "coins_particles",
+    "rings"
+   ],
+   "purpose": "setup",
+   "note": "Odometer-rolling HUD carries the time skip to wealth"
+  },
+  {
+   "i": 14,
+   "t0": 17.967,
+   "dur": 0.767,
+   "template": "ms",
+   "angle": "dutch",
+   "subject": "hero kid",
+   "action": "arms up, coin eyes, huge grin",
+   "hero_object": "1,000,000 numerals",
+   "place": "gold_sunburst",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "abstract_burst",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "gold",
+     "orange",
+     "yellow"
+    ]
+   },
+   "character_scale": "large",
+   "change": "coins rain past the gold 1,000,000 numerals",
+   "graphic": [
+    "counter"
+   ],
+   "vfx": [
+    "sunburst",
+    "coins_particles",
+    "glow"
+   ],
+   "purpose": "payoff",
+   "note": "Peak-saturation sunburst and giant numerals sell 'RICH' in 0.8 s"
+  },
+  {
+   "i": 15,
+   "t0": 18.733,
+   "dur": 0.367,
+   "template": "screen_ui",
+   "angle": "eye",
+   "subject": "Buy Item modal",
+   "action": "hero's hand presses Buy",
+   "hero_object": "Dominus Buy button",
+   "place": "gold_sunburst",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "blurred",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "navy",
+     "gold",
+     "blue"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "hand reaches in and presses the blue Buy button",
+   "graphic": [
+    "ui_panel",
+    "counter"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "escalation",
+   "note": "Fake Roblox purchase modal states item and price as hard fact"
+  },
+  {
+   "i": 16,
+   "t0": 19.1,
+   "dur": 1.367,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "hero kid in Dominus",
+   "action": "smirks, then star eyes with arms up",
+   "hero_object": "Dominus helmet",
+   "place": "gold_mansion",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "outdoor",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "gold",
+     "green",
+     "white"
+    ]
+   },
+   "character_scale": "large",
+   "change": "pans from avatar shop to lawn, counter drops in red",
+   "graphic": [
+    "counter"
+   ],
+   "vfx": [
+    "shake"
+   ],
+   "purpose": "escalation",
+   "note": "Red -500,000 floater shows the spend; one shot per list item"
+  },
+  {
+   "i": 17,
+   "t0": 20.467,
+   "dur": 0.6,
+   "template": "showcase",
+   "angle": "eye",
+   "subject": "cosmic egg",
+   "action": "none",
+   "hero_object": "cosmic egg",
+   "place": "purple_burst",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "abstract_burst",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "purple",
+     "violet",
+     "rainbow"
+    ]
+   },
+   "character_scale": "none",
+   "change": "egg cracks while counter drops in red",
+   "graphic": [
+    "label_tag",
+    "counter"
+   ],
+   "vfx": [
+    "glow",
+    "sunburst"
+   ],
+   "purpose": "escalation",
+   "note": "Price tag and cracking egg on a radial burst read as a loot reveal"
+  },
+  {
+   "i": 18,
+   "t0": 21.067,
+   "dur": 0.267,
+   "template": "showcase",
+   "angle": "eye",
+   "subject": "secret pet dragon-cat",
+   "action": "hatches and poses with wings out",
+   "hero_object": "Galaxy Dragon-Cat",
+   "place": "purple_burst",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "abstract_burst",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "purple",
+     "rainbow",
+     "gold"
+    ]
+   },
+   "character_scale": "small",
+   "change": "rarity '1 in 1,000,000' and name tags pop in",
+   "graphic": [
+    "label_tag",
+    "counter"
+   ],
+   "vfx": [
+    "sparkles",
+    "rings",
+    "glow"
+   ],
+   "purpose": "reveal",
+   "note": "SECRET banner and rarity tag borrow pet-sim hatch language"
+  },
+  {
+   "i": 19,
+   "t0": 21.333,
+   "dur": 0.9,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "hero kid in Dominus with pet",
+   "action": "arms up cheer, star eyes",
+   "hero_object": "gold mansion",
+   "place": "gold_mansion",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "outdoor",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": "coins on lawn",
+    "palette": [
+     "gold",
+     "green",
+     "sky blue"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "pull-out widens to show mansion and pet",
+   "graphic": [
+    "counter"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "payoff",
+   "note": "Every purchase in one frame: helmet, pet, mansion behind"
+  },
+  {
+   "i": 20,
+   "t0": 22.233,
+   "dur": 1.033,
+   "template": "wide_establish",
+   "angle": "eye",
+   "subject": "classroom with hero kid at desk",
+   "action": "sits at desk, eyes go wide",
+   "hero_object": "TEST chalkboard",
+   "place": "classroom",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "hero's desk",
+    "palette": [
+     "cream",
+     "orange",
+     "blue"
+    ]
+   },
+   "character_scale": "small",
+   "change": "DAY 4 writes on, kid's tired eyes pop open",
+   "graphic": [
+    "day_card",
+    "counter"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "setup",
+   "note": "TEST/QUIET signage sets the rule the blinking will break"
+  },
+  {
+   "i": 21,
+   "t0": 23.267,
+   "dur": 1.067,
+   "template": "giant_face",
+   "angle": "eye",
+   "subject": "hero kid bloodshot eyes",
+   "action": "squints, blinks, eyes reopen bloodshot",
+   "hero_object": "bloodshot eyes",
+   "place": "classroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 1,
+    "foreground_object": null,
+    "palette": [
+     "cream",
+     "red",
+     "black"
+    ]
+   },
+   "character_scale": "huge",
+   "change": "lids close and reopen fully bloodshot",
+   "graphic": [
+    "counter"
+   ],
+   "vfx": [
+    "shake"
+   ],
+   "purpose": "escalation",
+   "note": "Red-veined eyes show the cost has grown since Day 2"
+  },
+  {
+   "i": 22,
+   "t0": 24.333,
+   "dur": 1.333,
+   "template": "mcu",
+   "angle": "eye",
+   "subject": "hero kid at desk",
+   "action": "blinks, shocked, then freezes",
+   "hero_object": "stacked Robux toasts",
+   "place": "classroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "desk with test paper",
+    "palette": [
+     "cream",
+     "blue",
+     "gold"
+    ]
+   },
+   "character_scale": "small",
+   "change": "DING words and toasts stack, then cut wide to class",
+   "graphic": [
+    "comic_word",
+    "ui_panel",
+    "counter"
+   ],
+   "vfx": [
+    "rings",
+    "coins_particles",
+    "shake"
+   ],
+   "purpose": "joke",
+   "note": "Stacking notification toasts make each audible ding visible"
+  },
+  {
+   "i": 23,
+   "t0": 25.667,
+   "dur": 0.433,
+   "template": "group",
+   "angle": "eye",
+   "subject": "classmates and teacher",
+   "action": "stare straight at camera",
+   "hero_object": null,
+   "place": "classroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "test papers and coins on desk",
+    "palette": [
+     "cream",
+     "orange",
+     "red"
+    ]
+   },
+   "character_scale": "small",
+   "change": "push-in holds on rows of unblinking stares",
+   "graphic": [
+    "counter"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "reaction",
+   "note": "Rows of frontal stares make the class a wall of judgment"
+  },
+  {
+   "i": 24,
+   "t0": 26.1,
+   "dur": 0.467,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "hero kid at desk",
+   "action": "sits frozen, eyes dart sideways",
+   "hero_object": null,
+   "place": "classroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "desk with test paper",
+    "palette": [
+     "cream",
+     "blue",
+     "red"
+    ]
+   },
+   "character_scale": "small",
+   "change": "eyes shift side to side, sweat drop appears",
+   "graphic": [
+    "counter",
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "reaction",
+   "note": "Reverse shot puts kid in front and starers behind in one frame"
+  },
+  {
+   "i": 25,
+   "t0": 26.567,
+   "dur": 2.467,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "arms up cheer as subscribe is pressed",
+   "hero_object": "FREE BLINK ticket",
+   "place": "gold_sunburst",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "abstract_burst",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "gold",
+     "yellow",
+     "red"
+    ]
+   },
+   "character_scale": "large",
+   "change": "Subscribe pressed, turns Subscribed, FREE BLINK ticket pops",
+   "graphic": [
+    "ui_panel",
+    "label_tag",
+    "counter"
+   ],
+   "vfx": [
+    "sunburst",
+    "sparkles"
+   ],
+   "purpose": "cta",
+   "note": "Mid-roll CTA reward is the premise itself: one free blink"
+  },
+  {
+   "i": 26,
+   "t0": 29.033,
+   "dur": 1.567,
+   "template": "two_shot",
+   "angle": "eye",
+   "subject": "mom and hero kid",
+   "action": "mom stands arms crossed, glaring",
+   "hero_object": "coin piles",
+   "place": "kitchen",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "coin piles on floor",
+    "palette": [
+     "mint",
+     "orange",
+     "lavender"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "DAY 5 writes on over glaring mom",
+   "graphic": [
+    "day_card",
+    "counter"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "setup",
+   "note": "Sunset kitchen with coins everywhere; mom framed full body as the boss"
+  },
+  {
+   "i": 27,
+   "t0": 30.6,
+   "dur": 3.867,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "mom",
+   "action": "red-faced table slam, then smirk",
+   "hero_object": null,
+   "place": "kitchen",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "gingham table",
+    "palette": [
+     "mint",
+     "orange",
+     "red"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "red-faced slam, smirk, then whip pan to shocked kid",
+   "graphic": [
+    "comic_word",
+    "counter"
+   ],
+   "vfx": [
+    "impact_frame",
+    "smoke",
+    "shake",
+    "motion_blur"
+   ],
+   "purpose": "escalation",
+   "note": "Red tint, SLAM word and a 15.8 punch land the authority turn"
+  },
+  {
+   "i": 28,
+   "t0": 34.467,
+   "dur": 0.433,
+   "template": "giant_face",
+   "angle": "eye",
+   "subject": "mom",
+   "action": "talks with a confident smile",
+   "hero_object": null,
+   "place": "kitchen",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 1,
+    "foreground_object": null,
+    "palette": [
+     "tan",
+     "lavender",
+     "black"
+    ]
+   },
+   "character_scale": "huge",
+   "change": "mouth opens into a wide toothy grin",
+   "graphic": [
+    "counter"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "setup",
+   "note": "Tight lip-synced face states the stakes straight to camera"
+  },
+  {
+   "i": 29,
+   "t0": 34.9,
+   "dur": 0.7,
+   "template": "giant_face",
+   "angle": "eye",
+   "subject": "mom",
+   "action": "laughs menacingly",
+   "hero_object": null,
+   "place": "kitchen",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 1,
+    "foreground_object": null,
+    "palette": [
+     "brown",
+     "lavender",
+     "black"
+    ]
+   },
+   "character_scale": "huge",
+   "change": "eye glint sparkle fades, mouth stays open laughing",
+   "graphic": [
+    "counter"
+   ],
+   "vfx": [
+    "sparkles"
+   ],
+   "purpose": "escalation",
+   "note": "Dark band across her eyes turns friendly mom menacing"
+  },
+  {
+   "i": 30,
+   "t0": 35.6,
+   "dur": 0.567,
+   "template": "two_shot",
+   "angle": "eye",
+   "subject": "mom and hero kid",
+   "action": "mom holds tablet over kid, kid gasps",
+   "hero_object": "tablet",
+   "place": "kitchen",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "gingham table",
+    "palette": [
+     "mint",
+     "orange",
+     "lavender"
+    ]
+   },
+   "character_scale": "small",
+   "change": "kid's mouth drops open, sweat appears",
+   "graphic": [
+    "counter",
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "sunburst"
+   ],
+   "purpose": "escalation",
+   "note": "Tablet raised as hostage makes 'no more Roblox' concrete"
+  },
+  {
+   "i": 31,
+   "t0": 36.167,
+   "dur": 0.967,
+   "template": "split_screen",
+   "angle": "eye",
+   "subject": "mom vs hero kid",
+   "action": "both stare, eye lasers clash",
+   "hero_object": "VS lightning divider",
+   "place": "split_vs",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "abstract_burst",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": "VS badge",
+    "palette": [
+     "pink",
+     "orange",
+     "purple"
+    ]
+   },
+   "character_scale": "huge",
+   "change": "mom's grin narrows to a smirk",
+   "graphic": [
+    "comic_word"
+   ],
+   "vfx": [
+    "glow",
+    "sparkles"
+   ],
+   "purpose": "escalation",
+   "note": "Lightning-crack split with VS frames the contest as a fight"
+  },
+  {
+   "i": 32,
+   "t0": 37.133,
+   "dur": 0.133,
+   "template": "insert_object",
+   "angle": "eye",
+   "subject": "trophy shelf",
+   "action": "none",
+   "hero_object": "STARING CHAMPION trophy",
+   "place": "trophy_shelf",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "pink",
+     "gold",
+     "purple"
+    ]
+   },
+   "character_scale": "none",
+   "change": "blurred wide shelf, almost no change in 0.1 s",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "motion_blur"
+   ],
+   "purpose": "reveal",
+   "note": "Four-frame blurred flash introduces the shelf before the clean push"
+  },
+  {
+   "i": 33,
+   "t0": 37.267,
+   "dur": 0.467,
+   "template": "insert_object",
+   "angle": "eye",
+   "subject": "trophy shelf",
+   "action": "none",
+   "hero_object": "STARING CHAMPION trophy",
+   "place": "trophy_shelf",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "framed photos of past wins",
+    "palette": [
+     "pink",
+     "gold",
+     "purple"
+    ]
+   },
+   "character_scale": "none",
+   "change": "light glints sweep across the trophies",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "glow",
+    "sparkles"
+   ],
+   "purpose": "reveal",
+   "note": "Mom's record of wins is shown as evidence, not told"
+  },
+  {
+   "i": 34,
+   "t0": 37.733,
+   "dur": 0.333,
+   "template": "insert_object",
+   "angle": "eye",
+   "subject": "champion trophy",
+   "action": "none",
+   "hero_object": "STARING CHAMPION MOM trophy",
+   "place": "trophy_shelf",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "pink",
+     "gold",
+     "red"
+    ]
+   },
+   "character_scale": "none",
+   "change": "sparkle glints cross the #1 cup",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "sparkles"
+   ],
+   "purpose": "reveal",
+   "note": "Push to the #1 cup lands 'never lost' visually"
+  },
+  {
+   "i": 35,
+   "t0": 38.067,
+   "dur": 1.233,
+   "template": "insert_object",
+   "angle": "eye",
+   "subject": "framed win photos",
+   "action": "none",
+   "hero_object": "VS. CAT photo",
+   "place": "trophy_shelf",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": "#1 medals",
+    "palette": [
+     "lavender",
+     "gold",
+     "orange"
+    ]
+   },
+   "character_scale": "none",
+   "change": "slides past VS. CAT, VS. STATUE and goldfish frames",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "motion_blur"
+   ],
+   "purpose": "joke",
+   "note": "Absurd past opponents (cat, statue, goldfish) are the joke"
+  },
+  {
+   "i": 36,
+   "t0": 39.3,
+   "dur": 0.467,
+   "template": "two_shot",
+   "angle": "eye",
+   "subject": "mom and hero kid",
+   "action": "stare at each other across table",
+   "hero_object": "eye-laser spark",
+   "place": "kitchen",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "pink heart mug on table",
+    "palette": [
+     "mint",
+     "orange",
+     "gold"
+    ]
+   },
+   "character_scale": "small",
+   "change": "eye-laser spark flickers between the two",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "glow",
+    "sparkles"
+   ],
+   "purpose": "escalation",
+   "note": "Both face camera; lasers connect the stares without profiles"
+  },
+  {
+   "i": 37,
+   "t0": 39.767,
+   "dur": 0.733,
+   "template": "insert_object",
+   "angle": "eye",
+   "subject": "wall clock",
+   "action": "none",
+   "hero_object": "wall clock",
+   "place": "kitchen",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "mint",
+     "red",
+     "cream"
+    ]
+   },
+   "character_scale": "none",
+   "change": "hands spin forward from 6:00",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "motion_blur"
+   ],
+   "purpose": "transition",
+   "note": "Spinning clock hands compress an hour into 0.7 s"
+  },
+  {
+   "i": 38,
+   "t0": 40.5,
+   "dur": 0.467,
+   "template": "two_shot",
+   "angle": "eye",
+   "subject": "mom and hero kid",
+   "action": "still staring",
+   "hero_object": null,
+   "place": "kitchen",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "mug and gingham table",
+    "palette": [
+     "mint",
+     "orange",
+     "pink"
+    ]
+   },
+   "character_scale": "small",
+   "change": "blur clears onto the same staring two-shot",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "motion_blur"
+   ],
+   "purpose": "transition",
+   "note": "Repeating the exact frame shows nothing changed except time"
+  },
+  {
+   "i": 39,
+   "t0": 40.967,
+   "dur": 0.6,
+   "template": "insert_object",
+   "angle": "eye",
+   "subject": "wall clock",
+   "action": "none",
+   "hero_object": "wall clock",
+   "place": "kitchen",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "lavender",
+     "red",
+     "blue"
+    ]
+   },
+   "character_scale": "none",
+   "change": "hands spin while the light cools toward night",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "motion_blur"
+   ],
+   "purpose": "transition",
+   "note": "Cooling grade on the clock carries sunset into night"
+  },
+  {
+   "i": 40,
+   "t0": 41.567,
+   "dur": 0.6,
+   "template": "two_shot",
+   "angle": "eye",
+   "subject": "mom and hero kid",
+   "action": "still staring, kid exhausted",
+   "hero_object": null,
+   "place": "kitchen",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "gingham table",
+    "palette": [
+     "navy",
+     "blue",
+     "lavender"
+    ]
+   },
+   "character_scale": "small",
+   "change": "blur clears to night kitchen with moon window",
+   "graphic": [
+    "comic_word"
+   ],
+   "vfx": [
+    "motion_blur"
+   ],
+   "purpose": "escalation",
+   "note": "Moon window, cobwebs and a cricket 'chirp' show hours passing"
+  },
+  {
+   "i": 41,
+   "t0": 42.167,
+   "dur": 1.0,
+   "template": "giant_face",
+   "angle": "dutch",
+   "subject": "hero kid bloodshot eyes",
+   "action": "strains, mouth tightens to gritted teeth",
+   "hero_object": "bloodshot eyes",
+   "place": "kitchen",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 1,
+    "foreground_object": null,
+    "palette": [
+     "cream",
+     "red",
+     "brown"
+    ]
+   },
+   "character_scale": "huge",
+   "change": "open strained mouth tightens into gritted teeth",
+   "graphic": [
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "shake"
+   ],
+   "purpose": "escalation",
+   "note": "Shake plus tilt make the strain of not blinking physical"
+  },
+  {
+   "i": 42,
+   "t0": 43.167,
+   "dur": 0.8,
+   "template": "giant_face",
+   "angle": "eye",
+   "subject": "mom eyes",
+   "action": "stares unblinking as a fly lands",
+   "hero_object": "fly",
+   "place": "kitchen",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 1,
+    "foreground_object": null,
+    "palette": [
+     "tan",
+     "lavender",
+     "black"
+    ]
+   },
+   "character_scale": "huge",
+   "change": "fly lands and taps her eye, she never flinches",
+   "graphic": [
+    "comic_word"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "joke",
+   "note": "A fly tapping her eyeball proves mom is unbeatable"
+  },
+  {
+   "i": 43,
+   "t0": 43.967,
+   "dur": 1.033,
+   "template": "giant_face",
+   "angle": "eye",
+   "subject": "hero kid crying eyes",
+   "action": "tears stream while fighting the blink",
+   "hero_object": "tear streams",
+   "place": "kitchen",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 1,
+    "foreground_object": null,
+    "palette": [
+     "cream",
+     "red",
+     "blue"
+    ]
+   },
+   "character_scale": "huge",
+   "change": "tears stream, NOPE! pops above head",
+   "graphic": [
+    "comic_word"
+   ],
+   "vfx": [
+    "shake"
+   ],
+   "purpose": "escalation",
+   "note": "Cobweb in hair and tear streams escalate the kid's suffering"
+  },
+  {
+   "i": 44,
+   "t0": 45.0,
+   "dur": 0.633,
+   "template": "giant_face",
+   "angle": "eye",
+   "subject": "mom",
+   "action": "smirks, then puffs cheeks to blow",
+   "hero_object": null,
+   "place": "kitchen",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "lavender",
+     "navy",
+     "pink"
+    ]
+   },
+   "character_scale": "large",
+   "change": "smirk turns into a puffed-cheek inhale",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "escalation",
+   "note": "Anticipation pose telegraphs the cheat before it happens"
+  },
+  {
+   "i": 45,
+   "t0": 45.633,
+   "dur": 0.4,
+   "template": "two_shot",
+   "angle": "eye",
+   "subject": "mom and hero kid",
+   "action": "mom blows air into kid's face",
+   "hero_object": "wind gust",
+   "place": "kitchen",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "gingham table",
+    "palette": [
+     "navy",
+     "blue",
+     "lavender"
+    ]
+   },
+   "character_scale": "small",
+   "change": "wind lines sweep from mom across kid's face",
+   "graphic": [
+    "comic_word"
+   ],
+   "vfx": [
+    "speed_lines",
+    "trail"
+   ],
+   "purpose": "joke",
+   "note": "WHOOSH wind lines make the cheat readable at a glance"
+  },
+  {
+   "i": 46,
+   "t0": 46.033,
+   "dur": 0.967,
+   "template": "giant_face",
+   "angle": "dutch",
+   "subject": "hero kid",
+   "action": "forced blink, then worried wavy mouth",
+   "hero_object": "+1 coin",
+   "place": "kitchen",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 1,
+    "foreground_object": null,
+    "palette": [
+     "cream",
+     "orange",
+     "gold"
+    ]
+   },
+   "character_scale": "huge",
+   "change": "eyes shut, ring burst, +1 DING coin pops",
+   "graphic": [
+    "comic_word",
+    "counter"
+   ],
+   "vfx": [
+    "rings",
+    "glow",
+    "coins_particles"
+   ],
+   "purpose": "reveal",
+   "note": "The loss lands as the same coin pop that used to be the reward"
+  },
+  {
+   "i": 47,
+   "t0": 47.0,
+   "dur": 0.4,
+   "template": "giant_face",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "cries NOOOO with mouth wide open",
+   "hero_object": null,
+   "place": "kitchen",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 1,
+    "foreground_object": null,
+    "palette": [
+     "cream",
+     "orange",
+     "blue"
+    ]
+   },
+   "character_scale": "large",
+   "change": "tears stream and mouth opens wider",
+   "graphic": [
+    "counter",
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "reaction",
+   "note": "Lip-synced scream with tear streams is the emotional low point"
+  },
+  {
+   "i": 48,
+   "t0": 47.4,
+   "dur": 2.933,
+   "template": "two_shot",
+   "angle": "dutch",
+   "subject": "mom and hero kid",
+   "action": "kid spins crying, mom grabs tablet, pats his head",
+   "hero_object": "tablet",
+   "place": "kitchen",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "gingham table",
+    "palette": [
+     "navy",
+     "blue",
+     "lavender"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "360 roll lands on mom confiscating tablet, kid's head thuds",
+   "graphic": [
+    "comic_word",
+    "counter",
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "motion_blur",
+    "sparkles"
+   ],
+   "purpose": "payoff",
+   "note": "The film's only 360 degree roll is spent on the defeat"
+  },
+  {
+   "i": 49,
+   "t0": 50.333,
+   "dur": 1.7,
+   "template": "mcu",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "sits sad, frowning",
+   "hero_object": "GAME UPDATE panel",
+   "place": "night_bedroom",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "checkered blanket",
+    "palette": [
+     "navy",
+     "teal",
+     "orange"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "update progress bar fills to UPDATED",
+   "graphic": [
+    "ui_panel",
+    "counter"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "reveal",
+   "note": "Twist arrives as patch notes the kid cannot argue with"
+  },
+  {
+   "i": 50,
+   "t0": 52.033,
+   "dur": 0.6,
+   "template": "giant_face",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "gasps, then grits teeth",
+   "hero_object": "red -1 coin",
+   "place": "night_bedroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 1,
+    "foreground_object": null,
+    "palette": [
+     "navy",
+     "cream",
+     "red"
+    ]
+   },
+   "character_scale": "large",
+   "change": "red coin flies off head, mouth o turns gritted",
+   "graphic": [
+    "counter",
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "coins_particles"
+   ],
+   "purpose": "reveal",
+   "note": "Red coin inverts the gold reward symbol at a glance"
+  },
+  {
+   "i": 51,
+   "t0": 52.633,
+   "dur": 0.5,
+   "template": "giant_face",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "props eyelids open with both arms",
+   "hero_object": "red Robux counter",
+   "place": "night_bedroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 1,
+    "foreground_object": null,
+    "palette": [
+     "navy",
+     "red",
+     "cream"
+    ]
+   },
+   "character_scale": "large",
+   "change": "arms rise to prop eyes, counter turns red, ticks down",
+   "graphic": [
+    "counter",
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "coins_particles"
+   ],
+   "purpose": "escalation",
+   "note": "Whole-arm eyelid prop reads as a clear silhouette gag"
+  },
+  {
+   "i": 52,
+   "t0": 53.133,
+   "dur": 1.3,
+   "template": "giant_face",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "blinks repeatedly despite holding lids",
+   "hero_object": "red -1 coins",
+   "place": "night_bedroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 1,
+    "foreground_object": null,
+    "palette": [
+     "navy",
+     "red",
+     "cream"
+    ]
+   },
+   "character_scale": "large",
+   "change": "each blink flings a red coin, counter 41,257 to 41,253",
+   "graphic": [
+    "counter"
+   ],
+   "vfx": [
+    "coins_particles",
+    "trail",
+    "glow"
+   ],
+   "purpose": "joke",
+   "note": "Seven zoom punches, one per paid blink, under a red vignette"
+  },
+  {
+   "i": 53,
+   "t0": 54.433,
+   "dur": 1.3,
+   "template": "screen_ui",
+   "angle": "eye",
+   "subject": "YouTube comment sheet",
+   "action": "hero's arm types and posts BLINK",
+   "hero_object": "comment box",
+   "place": "night_bedroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "ui_screen",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": "hero's arm as cursor",
+    "palette": [
+     "charcoal",
+     "white",
+     "orange"
+    ]
+   },
+   "character_scale": "small",
+   "change": "BLINK typed and posted, comment count rises",
+   "graphic": [
+    "chat",
+    "counter"
+   ],
+   "vfx": [
+    "impact_frame"
+   ],
+   "purpose": "cta",
+   "note": "Comment CTA acted out with fake viewer replies saying BLINK"
+  },
+  {
+   "i": 54,
+   "t0": 55.733,
+   "dur": 0.267,
+   "template": "giant_face",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "worried wavy mouth, sweating",
+   "hero_object": "red -1 coin",
+   "place": "night_bedroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 1,
+    "foreground_object": null,
+    "palette": [
+     "navy",
+     "cream",
+     "red"
+    ]
+   },
+   "character_scale": "large",
+   "change": "another red coin flies away",
+   "graphic": [
+    "counter",
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "coins_particles",
+    "trail"
+   ],
+   "purpose": "cta",
+   "note": "Reaction hold under 'just blinked' lets the viewer check themselves"
+  },
+  {
+   "i": 55,
+   "t0": 56.0,
+   "dur": 0.7,
+   "template": "giant_face",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "none, tablet in hands",
+   "hero_object": "tablet",
+   "place": "night_bedroom",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": "tablet",
+    "palette": [
+     "navy",
+     "brown",
+     "cream"
+    ]
+   },
+   "character_scale": "large",
+   "change": "whip-blur pan lands back on the opening frame",
+   "graphic": [
+    "counter"
+   ],
+   "vfx": [
+    "motion_blur",
+    "speed_lines"
+   ],
+   "purpose": "loop",
+   "note": "Whip-blur into the frame-0 composition closes the loop"
+  }
+ ],
+ "places": [
+  {
+   "slug": "night_bedroom",
+   "shots": 12,
+   "layers_back_to_front": "navy wall with moon/star window and poster -> bed with teal/orange checkered blanket -> hero -> tablet",
+   "key_objects": [
+    "tablet",
+    "moon window",
+    "checkered blanket",
+    "Robux coin",
+    "GAME UPDATE panel"
+   ],
+   "palette": "navy, teal, orange, hero's red shirt; cream face",
+   "lighting": "dim cool night grade (luma ~75-120) with warm face fill; red vignette on the twist",
+   "foreground": "tablet held at chest or blanket edge",
+   "character_placement": "hero centred and frontal, head in the upper half, usually filling the frame width",
+   "camera_treatment": "tight giant faces with slow push-in and settle; seven punches on paid blinks; whip-blur loop at the end"
+  },
+  {
+   "slug": "day_bedroom",
+   "shots": 3,
+   "layers_back_to_front": "cream wall, cloud window, rocket poster, shelf with teddy -> desk monitor -> pink rug -> hero",
+   "key_objects": [
+    "rocket poster",
+    "window",
+    "desk monitor",
+    "coin pile"
+   ],
+   "palette": "peach, sky blue, pink, red",
+   "lighting": "bright warm day with soft light rays (warm 90-100)",
+   "foreground": "none, then the coin pile in shot 7",
+   "character_placement": "hero centred, waist-up, frontal",
+   "camera_treatment": "push-in with punches, shake on fast blinking, pull-back reveal to coin pile"
+  },
+  {
+   "slug": "kitchen",
+   "shots": 23,
+   "layers_back_to_front": "mint wall with window, wall clock, fridge, yellow scalloped valance -> seated mom and kid -> blue gingham table with mug, bowl, coins",
+   "key_objects": [
+    "blue gingham table",
+    "pink heart mug",
+    "wall clock",
+    "window",
+    "coin piles",
+    "tablet"
+   ],
+   "palette": "mint, sky blue, blue gingham, mom's lavender",
+   "lighting": "same set re-graded: bright day (luma ~179), orange sunset, blue moonlit night with cobwebs",
+   "foreground": "gingham table edge with mug, cereal bowl or coins",
+   "character_placement": "mom left, kid right, both facing camera behind the table with heads in the upper third",
+   "camera_treatment": "repeated static two-shots, in-shot whip pans between faces, giant-face cut-ins per beat, clock inserts with blur, one 360 roll"
+  },
+  {
+   "slug": "avatar_shop",
+   "shots": 1,
+   "layers_back_to_front": "sky -> 'AVATAR SHOP' storefront with palms, NEW tags, mannequins -> hero",
+   "key_objects": [
+    "AVATAR SHOP sign",
+    "palm trees",
+    "noob mannequins"
+   ],
+   "palette": "sky blue, red, green, white",
+   "lighting": "flat bright daylight",
+   "foreground": "none",
+   "character_placement": "hero centred waist-up under the sign",
+   "camera_treatment": "push-in with vertical pan and punch under the DAY 3 title"
+  },
+  {
+   "slug": "gold_sunburst",
+   "shots": 3,
+   "layers_back_to_front": "gold radial rays -> coin rain -> hero or UI modal",
+   "key_objects": [
+    "1,000,000 numerals",
+    "Buy Item modal",
+    "Subscribe button",
+    "FREE BLINK ticket"
+   ],
+   "palette": "gold, orange, yellow",
+   "lighting": "flat high-key, peak saturation (sat ~150-176)",
+   "foreground": "UI modal or subscribe button",
+   "character_placement": "hero centred, arms up, frontal",
+   "camera_treatment": "settle-in then slow push; 6.5 degree dutch on 'RICH'"
+  },
+  {
+   "slug": "purple_burst",
+   "shots": 2,
+   "layers_back_to_front": "violet radial rays -> glow ring -> egg or pet -> price and rarity tags",
+   "key_objects": [
+    "cosmic egg",
+    "Galaxy Dragon-Cat",
+    "SECRET banner",
+    "price tag"
+   ],
+   "palette": "purple, violet, rainbow accents",
+   "lighting": "dark saturated (luma 59-90) with glow behind the item",
+   "foreground": "label tags",
+   "character_placement": "item centred mid-frame, no people",
+   "camera_treatment": "short 0.3-0.6 s holds with pull-out and punch"
+  },
+  {
+   "slug": "gold_mansion",
+   "shots": 2,
+   "layers_back_to_front": "sky -> gold domed mansion -> green lawn with coins -> hero",
+   "key_objects": [
+    "gold mansion",
+    "Dominus helmet",
+    "dragon-cat pet",
+    "coins on lawn"
+   ],
+   "palette": "gold, green, sky blue",
+   "lighting": "bright flat daylight",
+   "foreground": "coins scattered on lawn",
+   "character_placement": "hero centred, full body, pet beside him",
+   "camera_treatment": "horizontal whip in from the shop, then pull-out reveal"
+  },
+  {
+   "slug": "classroom",
+   "shots": 5,
+   "layers_back_to_front": "'TEST / QUIET' chalkboard, clock, 'SHHH!' sign -> back rows of classmates -> hero's desk -> test paper",
+   "key_objects": [
+    "TEST chalkboard",
+    "SHHH sign",
+    "desks",
+    "test paper",
+    "Robux toasts"
+   ],
+   "palette": "cream, orange floor, blue desks, green board",
+   "lighting": "flat bright daylight",
+   "foreground": "hero's desk with test paper and coins",
+   "character_placement": "hero centred at the front desk facing camera, classmates in rows behind",
+   "camera_treatment": "push-ins, a wide establishing frame, a frontal group reverse; shake and punches on dings"
+  },
+  {
+   "slug": "split_vs",
+   "shots": 1,
+   "layers_back_to_front": "two half-faces on pink and orange -> lightning-crack divider -> VS badge and laser spark",
+   "key_objects": [
+    "VS badge",
+    "lightning divider",
+    "eye lasers"
+   ],
+   "palette": "pink, orange, purple",
+   "lighting": "flat",
+   "foreground": "VS badge",
+   "character_placement": "mom's face left half, kid's face right half, eyes level",
+   "camera_treatment": "push-in with slight rotate and a punch"
+  },
+  {
+   "slug": "trophy_shelf",
+   "shots": 4,
+   "layers_back_to_front": "pink striped wall -> purple shelves of trophies -> framed win photos and #1 medals",
+   "key_objects": [
+    "STARING CHAMPION trophy",
+    "#1 medals",
+    "VS. CAT / VS. STATUE / goldfish photos"
+   ],
+   "palette": "pink, gold, purple",
+   "lighting": "bright with moving light glints",
+   "foreground": "hanging medals",
+   "character_placement": "no live characters; mom appears only in photos",
+   "camera_treatment": "blurred flash in, push-in to the #1 cup, pan across photos with blur dissolve"
+  }
+ ],
+ "summary": [
+  "Every shot is eye-level and frontal, even two-shots; the only angle change is 5-7.5 degree dutch rolls on comic beats (shots 2, 4, 11, 14, 41, 46) and one full 360 degree roll on the defeat (shot 48).",
+  "Camera motion is a slow push-in on most shots (36 of 56), an ease-in settle on entry, and zoom punches on impact words: the biggest is 23.4 on the DING at 12.7 s, 15.8 on mom's SLAM, and seven punches in shot 52, one per paid blink.",
+  "giant_face is the house shot (19 of 56): every blink gag lands on an eye ECU (shots 1, 9, 21, 41-43, 46, 50-52), while wider frames are kept for DAY openers, rewards and the classroom.",
+  "Backgrounds are few and reused: the kitchen carries 23 shots and is re-graded from day to orange sunset to moonlit night with cobwebs, so time passes without new sets; coins piled on surfaces show wealth.",
+  "Abstract radial bursts replace sets on reward beats: gold for 'RICH', the Buy modal and the subscribe CTA, purple for the egg and SECRET pet showcases.",
+  "A persistent Robux HUD counter sits top-right in almost every shot as a score track; it rolls up on gains and turns red with -N floaters on spending and the twist.",
+  "Story facts arrive as fake platform UI: a '+1 Robux' toast, a Roblox Buy Item modal, stacked toasts in class, a GAME UPDATE patch panel for the twist, and a YouTube comment sheet for the end CTA.",
+  "Bodies barely move. Eyes and replacement mouths do the acting (star, coin, cracked, bloodshot, tearful eyes), and the signature VFX is a coin pop with a gold ring, inverted to red coins for the twist."
+ ]
+}

@@ -1,0 +1,2200 @@
+{
+ "short": "S6",
+ "shots": [
+  {
+   "i": 0,
+   "t0": 0.0,
+   "dur": 0.767,
+   "template": "wide_establish",
+   "angle": "eye",
+   "subject": "dad and hero kid",
+   "action": "dad lowers newspaper, kid stares at tablet",
+   "hero_object": "DAILY DAD newspaper",
+   "place": "living_room",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "coffee table with #1 DAD mug and remote",
+    "palette": [
+     "cream",
+     "teal",
+     "purple"
+    ]
+   },
+   "character_scale": "small",
+   "change": "push-in as dad lowers newspaper; What if pops",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "glow"
+   ],
+   "purpose": "hook",
+   "note": "Whole cast and hub set read in one frame on a push-in"
+  },
+  {
+   "i": 1,
+   "t0": 0.767,
+   "dur": 0.667,
+   "template": "mcu",
+   "angle": "eye",
+   "subject": "dad",
+   "action": "holds newspaper low, says Dad",
+   "hero_object": "DAILY DAD newspaper",
+   "place": "living_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "DAILY DAD newspaper",
+    "palette": [
+     "cream",
+     "teal",
+     "light blue"
+    ]
+   },
+   "character_scale": "large",
+   "change": "o mouth closes to smile; punch-in on DAD",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "hook",
+   "note": "Punch-in lands on DAD, naming the premise character"
+  },
+  {
+   "i": 2,
+   "t0": 1.433,
+   "dur": 0.733,
+   "template": "pov_hands",
+   "angle": "pov",
+   "subject": "tablet game screen, dad leaning in",
+   "action": "dad leans in over the tablet, talking",
+   "hero_object": "tablet",
+   "place": "living_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "blurred",
+    "detail": "low",
+    "depth_layers": 3,
+    "foreground_object": "tablet in kid's orange hands",
+    "palette": [
+     "purple",
+     "orange",
+     "sky blue"
+    ]
+   },
+   "character_scale": "small",
+   "change": "frame settles; dad talks over the tablet",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "hook",
+   "note": "Kid POV shows the Roblox screen before anything is explained"
+  },
+  {
+   "i": 3,
+   "t0": 2.167,
+   "dur": 0.967,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "crosses arms, deadpan side-eye",
+   "hero_object": null,
+   "place": "living_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "cream",
+     "purple",
+     "teal"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "arms fold; open mouth closes to flat deadpan",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "glow"
+   ],
+   "purpose": "setup",
+   "note": "Half-lid deadpan plus crossed arms state the conflict"
+  },
+  {
+   "i": 4,
+   "t0": 3.133,
+   "dur": 1.8,
+   "template": "two_shot",
+   "angle": "eye",
+   "subject": "dad and hero kid",
+   "action": "kid holds tablet up at dad, dad startles",
+   "hero_object": "tablet",
+   "place": "living_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "coffee table with newspaper",
+    "palette": [
+     "cream",
+     "purple",
+     "teal"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "punch on KIDS; ! pops over dad",
+   "graphic": [
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "setup",
+   "note": "Tablet held between them puts the conflict object center frame"
+  },
+  {
+   "i": 5,
+   "t0": 4.933,
+   "dur": 1.1,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "dad",
+   "action": "laughs eyes shut, then cracks knuckles",
+   "hero_object": "#1 DAD mug",
+   "place": "living_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "#1 DAD mug",
+    "palette": [
+     "cream",
+     "teal",
+     "light blue"
+    ]
+   },
+   "character_scale": "large",
+   "change": "laugh turns smug; hands meet with CRACK! star",
+   "graphic": [
+    "comic_word"
+   ],
+   "vfx": [
+    "smoke",
+    "impact_frame"
+   ],
+   "purpose": "setup",
+   "note": "72 degree wall thermostat sits top-left, planted for the Day 5 twist"
+  },
+  {
+   "i": 6,
+   "t0": 6.033,
+   "dur": 0.767,
+   "template": "two_shot",
+   "angle": "eye",
+   "subject": "dad and hero kid",
+   "action": "dad flexes fingers, kid stares confused",
+   "hero_object": null,
+   "place": "living_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "coffee table",
+    "palette": [
+     "cream",
+     "purple",
+     "teal"
+    ]
+   },
+   "character_scale": "small",
+   "change": "? pops over kid as dad's hands move",
+   "graphic": [
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "speed_lines"
+   ],
+   "purpose": "setup",
+   "note": "Kid's ? undercuts dad's brag inside the same frame"
+  },
+  {
+   "i": 7,
+   "t0": 6.8,
+   "dur": 0.267,
+   "template": "mcu",
+   "angle": "eye",
+   "subject": "dad",
+   "action": "smug brows, smirk opens to grin",
+   "hero_object": "eye glint",
+   "place": "living_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "cream",
+     "teal",
+     "blue"
+    ]
+   },
+   "character_scale": "large",
+   "change": "star glint ring grows at his eye; mouth opens",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "sparkles",
+    "rings"
+   ],
+   "purpose": "transition",
+   "note": "Eye glint sets up the match cut to his avatar's face"
+  },
+  {
+   "i": 8,
+   "t0": 7.067,
+   "dur": 0.4,
+   "template": "pov_hands",
+   "angle": "pov",
+   "subject": "dad's avatar on tablet",
+   "action": "sunglasses drop onto avatar face",
+   "hero_object": "sunglasses",
+   "place": "living_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "blurred",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": "tablet in dad's blue hands",
+    "palette": [
+     "blue",
+     "cream",
+     "purple"
+    ]
+   },
+   "character_scale": "small",
+   "change": "sunglasses slide down onto the avatar",
+   "graphic": [
+    "nameplate"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "transition",
+   "note": "Avatar face lands where dad's face was, bridging home and game"
+  },
+  {
+   "i": 9,
+   "t0": 7.467,
+   "dur": 0.967,
+   "template": "title_card",
+   "angle": "high",
+   "subject": "DAY 1 card over game plaza",
+   "action": "avatars wander the plaza",
+   "hero_object": "DAY 1 card",
+   "place": "game_plaza",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "game_world",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "cream",
+     "blue",
+     "yellow"
+    ]
+   },
+   "character_scale": "tiny",
+   "change": "DAY 1 lands with a ring; camera pushes and tilts",
+   "graphic": [
+    "day_card",
+    "ui_panel"
+   ],
+   "vfx": [
+    "rings"
+   ],
+   "purpose": "setup",
+   "note": "Busy plaza under the card shows a full server before the joke"
+  },
+  {
+   "i": 10,
+   "t0": 8.433,
+   "dur": 2.4,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "dad avatar CoolDad1975",
+   "action": "spawns in, then waves",
+   "hero_object": "spawn light beam",
+   "place": "game_plaza",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "spawn pad",
+    "palette": [
+     "blue",
+     "cream",
+     "white"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "light beam fades to avatar; nameplate appears; wave",
+   "graphic": [
+    "nameplate",
+    "ui_panel"
+   ],
+   "vfx": [
+    "glow",
+    "sparkles"
+   ],
+   "purpose": "setup",
+   "note": "Spawn beam plus typed username caption introduce the avatar"
+  },
+  {
+   "i": 11,
+   "t0": 10.833,
+   "dur": 0.633,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "dad",
+   "action": "tongue-out grin, eyes sideways",
+   "hero_object": null,
+   "place": "living_room",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "coffee table",
+    "palette": [
+     "cream",
+     "purple",
+     "teal"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "slow push-in on dad's cheeky grin",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "setup",
+   "note": "Cutaway to real dad's cheeky face primes the joke"
+  },
+  {
+   "i": 12,
+   "t0": 11.467,
+   "dur": 0.833,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "dad avatar",
+   "action": "types in chat, tongue out",
+   "hero_object": "chat box",
+   "place": "game_plaza",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "spawn pad",
+    "palette": [
+     "blue",
+     "cream",
+     "navy"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "chat input types the joke; ... bubble over head",
+   "graphic": [
+    "chat",
+    "speech_bubble",
+    "nameplate"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "setup",
+   "note": "Real chat UI types the joke so viewers read along"
+  },
+  {
+   "i": 13,
+   "t0": 12.3,
+   "dur": 2.733,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "dad avatar",
+   "action": "tells joke, shrugs, laughs at himself",
+   "hero_object": "speech bubble",
+   "place": "game_plaza",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "spawn pad",
+    "palette": [
+     "blue",
+     "cream",
+     "navy"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "bubble swaps question for punchline; ? pops; push-in",
+   "graphic": [
+    "speech_bubble",
+    "chat",
+    "nameplate",
+    "emotion_symbol",
+    "ui_panel"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "joke",
+   "note": "Setup and punchline swap inside one bubble during a push-in"
+  },
+  {
+   "i": 14,
+   "t0": 15.033,
+   "dur": 0.833,
+   "template": "ots",
+   "angle": "eye",
+   "subject": "silent server crowd",
+   "action": "crowd stands frozen, staring",
+   "hero_object": "cricket",
+   "place": "game_plaza",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": "back of dad avatar's head",
+    "palette": [
+     "cream",
+     "blue",
+     "green"
+    ]
+   },
+   "character_scale": "small",
+   "change": "cricket chirps; nobody in the crowd moves",
+   "graphic": [
+    "chat",
+    "ui_panel",
+    "comic_word"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "reaction",
+   "note": "OTS onto a frozen crowd with a chirping cricket makes silence the punchline"
+  },
+  {
+   "i": 15,
+   "t0": 15.867,
+   "dur": 1.133,
+   "template": "high_overview",
+   "angle": "high",
+   "subject": "server players",
+   "action": "players vanish one by one",
+   "hero_object": "player list panel",
+   "place": "game_plaza",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "cream",
+     "red",
+     "blue"
+    ]
+   },
+   "character_scale": "tiny",
+   "change": "players poof away; player list shrinks",
+   "graphic": [
+    "ui_panel",
+    "counter"
+   ],
+   "vfx": [
+    "poof"
+   ],
+   "purpose": "joke",
+   "note": "Poof clouds plus a shrinking player list show the exit literally"
+  },
+  {
+   "i": 16,
+   "t0": 17.0,
+   "dur": 0.767,
+   "template": "wide_establish",
+   "angle": "high",
+   "subject": "dad avatar alone",
+   "action": "waves at the empty plaza",
+   "hero_object": "tumbleweed",
+   "place": "game_plaza",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "cream",
+     "blue",
+     "red"
+    ]
+   },
+   "character_scale": "small",
+   "change": "tumbleweed rolls past; last poof fades",
+   "graphic": [
+    "ui_panel",
+    "counter",
+    "comic_word"
+   ],
+   "vfx": [
+    "poof"
+   ],
+   "purpose": "joke",
+   "note": "Empty plaza, tumbleweed and Players 1 button the failed joke"
+  },
+  {
+   "i": 17,
+   "t0": 17.767,
+   "dur": 0.933,
+   "template": "title_card",
+   "angle": "high",
+   "subject": "DAY 2 card over suburb lawns",
+   "action": "none",
+   "hero_object": "DAY 2 card",
+   "place": "suburb",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "green",
+     "grey",
+     "blue"
+    ]
+   },
+   "character_scale": "none",
+   "change": "DAY 2 shrinks into place; slow push-in",
+   "graphic": [
+    "day_card"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "escalation",
+   "note": "Overgrown lawns under the card preview the day's chore"
+  },
+  {
+   "i": 18,
+   "t0": 18.7,
+   "dur": 1.2,
+   "template": "chase_track",
+   "angle": "dutch",
+   "subject": "dad avatar on mower",
+   "action": "rides mower diagonally across lawn",
+   "hero_object": "red ride-on mower",
+   "place": "suburb",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "green",
+     "grey",
+     "pink"
+    ]
+   },
+   "character_scale": "small",
+   "change": "cash pops +$10 to +$50 rise as mower advances",
+   "graphic": [
+    "counter"
+   ],
+   "vfx": [
+    "coins_particles"
+   ],
+   "purpose": "escalation",
+   "note": "Tilted tracking shot with rising cash turns mowing into a game"
+  },
+  {
+   "i": 19,
+   "t0": 19.9,
+   "dur": 0.9,
+   "template": "high_overview",
+   "angle": "high",
+   "subject": "mower on suburb lawns",
+   "action": "drives mower up a lawn",
+   "hero_object": "tycoon upgrade buttons",
+   "place": "suburb",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "green",
+     "grey",
+     "pink"
+    ]
+   },
+   "character_scale": "tiny",
+   "change": "mower cuts a striped path up the lawn",
+   "graphic": [
+    "ui_panel"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "escalation",
+   "note": "Bottom tycoon buttons make lawn care read as a Roblox game"
+  },
+  {
+   "i": 20,
+   "t0": 20.8,
+   "dur": 0.467,
+   "template": "low_angle",
+   "angle": "low",
+   "subject": "dad avatar on mower",
+   "action": "drives mower at the camera",
+   "hero_object": "red mower",
+   "place": "suburb",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "green",
+     "blue",
+     "orange"
+    ]
+   },
+   "character_scale": "small",
+   "change": "rotated entry settles as the mower charges forward",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "escalation",
+   "note": "Low dutch entry on EVERY gives a lawn chore heroic scale"
+  },
+  {
+   "i": 21,
+   "t0": 21.267,
+   "dur": 1.2,
+   "template": "high_overview",
+   "angle": "high",
+   "subject": "lawn grid",
+   "action": "none",
+   "hero_object": "LAWNS MOWED counter",
+   "place": "lawn_grid",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "green",
+     "white",
+     "grey"
+    ]
+   },
+   "character_scale": "none",
+   "change": "counter 28 jumps to ALL with glow; lawns flip striped",
+   "graphic": [
+    "counter"
+   ],
+   "vfx": [
+    "glow",
+    "sparkles",
+    "shake"
+   ],
+   "purpose": "joke",
+   "note": "Counter jumping to ALL turns the exaggeration into a stat"
+  },
+  {
+   "i": 22,
+   "t0": 22.467,
+   "dur": 0.867,
+   "template": "title_card",
+   "angle": "high",
+   "subject": "DAY 3 card over BBQ queue",
+   "action": "crowd bobs in line",
+   "hero_object": "DAY 3 card",
+   "place": "bbq_plaza",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "game_world",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "green",
+     "red",
+     "cream"
+    ]
+   },
+   "character_scale": "tiny",
+   "change": "DAY 3 writes on with a ring pop",
+   "graphic": [
+    "day_card"
+   ],
+   "vfx": [
+    "rings"
+   ],
+   "purpose": "escalation",
+   "note": "Huge queue under the card shows the server waiting for food"
+  },
+  {
+   "i": 23,
+   "t0": 23.333,
+   "dur": 1.667,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "dad avatar",
+   "action": "raises spatula as grill bursts into flame",
+   "hero_object": "grill",
+   "place": "bbq_plaza",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "grill with burgers",
+    "palette": [
+     "red",
+     "green",
+     "orange"
+    ]
+   },
+   "character_scale": "small",
+   "change": "flames erupt, then pan to sign and burger stack",
+   "graphic": [
+    "nameplate"
+   ],
+   "vfx": [
+    "fire",
+    "sparkles"
+   ],
+   "purpose": "escalation",
+   "note": "Flat cartoon flames hit on 'fires up', matching picture to verb"
+  },
+  {
+   "i": 24,
+   "t0": 25.0,
+   "dur": 0.8,
+   "template": "group",
+   "angle": "eye",
+   "subject": "server crowd",
+   "action": "crowd waits as burgers fly over",
+   "hero_object": "BURGERS counter",
+   "place": "bbq_plaza",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": "avatar girl in purple shirt",
+    "palette": [
+     "cream",
+     "purple",
+     "red"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "burger counter ticks 6 to 8; burgers arc over",
+   "graphic": [
+    "counter",
+    "nameplate"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "escalation",
+   "note": "Foreground avatar against a deep crowd stacks three depth layers"
+  },
+  {
+   "i": 25,
+   "t0": 25.8,
+   "dur": 0.867,
+   "template": "crowd_ews",
+   "angle": "high",
+   "subject": "cheering server crowd",
+   "action": "arms up cheer",
+   "hero_object": "BURGERS counter",
+   "place": "bbq_plaza",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "green",
+     "red",
+     "orange"
+    ]
+   },
+   "character_scale": "tiny",
+   "change": "counter jumps 3,808 to 1,000,000; crowd throws arms up",
+   "graphic": [
+    "counter"
+   ],
+   "vfx": [
+    "glow"
+   ],
+   "purpose": "joke",
+   "note": "Counter hits 1,000,000 on 'MILLION', syncing stat to word"
+  },
+  {
+   "i": 26,
+   "t0": 26.667,
+   "dur": 0.733,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "dad avatar",
+   "action": "arms up, flipping burgers",
+   "hero_object": "flying burgers",
+   "place": "bbq_plaza",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "blurred flying burgers and grill",
+    "palette": [
+     "red",
+     "green",
+     "brown"
+    ]
+   },
+   "character_scale": "small",
+   "change": "burgers rain past the lens",
+   "graphic": [
+    "counter",
+    "nameplate"
+   ],
+   "vfx": [
+    "motion_blur"
+   ],
+   "purpose": "payoff",
+   "note": "Blurred burgers flying past the lens add depth and excess"
+  },
+  {
+   "i": 27,
+   "t0": 27.4,
+   "dur": 1.1,
+   "template": "title_card",
+   "angle": "high",
+   "subject": "DAY 4 card over parade avenue",
+   "action": "crowd column marches",
+   "hero_object": "DAY 4 card",
+   "place": "parade_avenue",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "game_world",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": null,
+    "palette": [
+     "blue",
+     "purple",
+     "yellow"
+    ]
+   },
+   "character_scale": "tiny",
+   "change": "DAY 4 shrinks and settles over the column",
+   "graphic": [
+    "day_card"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "escalation",
+   "note": "One-point avenue packs a huge avatar column under the card"
+  },
+  {
+   "i": 28,
+   "t0": 28.5,
+   "dur": 1.0,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "dad avatar leading crowd",
+   "action": "walks toward camera",
+   "hero_object": "FOLLOWERS counter",
+   "place": "parade_avenue",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "blue",
+     "grey",
+     "pink"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "followers tick 7,294 to 9,993 across the walk",
+   "graphic": [
+    "counter",
+    "nameplate"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "escalation",
+   "note": "Locked-off camera lets the walk cycle and counter carry motion"
+  },
+  {
+   "i": 29,
+   "t0": 29.5,
+   "dur": 0.567,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "dad avatar leading crowd",
+   "action": "walks toward camera",
+   "hero_object": "FOLLOWERS counter",
+   "place": "parade_avenue",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "blue",
+     "grey",
+     "purple"
+    ]
+   },
+   "character_scale": "small",
+   "change": "counter locks at 10,000 with gold sparkle border",
+   "graphic": [
+    "counter",
+    "nameplate"
+   ],
+   "vfx": [
+    "sparkles",
+    "glow"
+   ],
+   "purpose": "escalation",
+   "note": "Gold border and sparkles reward the counter finishing"
+  },
+  {
+   "i": 30,
+   "t0": 30.067,
+   "dur": 0.333,
+   "template": "group",
+   "angle": "dutch",
+   "subject": "dad avatar and followers",
+   "action": "slide down a playground slide",
+   "hero_object": "orange slide",
+   "place": "playground",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "game_world",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": "slide rail",
+    "palette": [
+     "blue",
+     "green",
+     "orange"
+    ]
+   },
+   "character_scale": "small",
+   "change": "rotated frame settles as followers slide after dad",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "joke",
+   "note": "A 0.3 s gag insert proves followers copy him everywhere"
+  },
+  {
+   "i": 31,
+   "t0": 30.4,
+   "dur": 0.4,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "dad avatar with followers",
+   "action": "walks out of the store doorway",
+   "hero_object": "HARDWARE sign",
+   "place": "hardware_store",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "teal",
+     "orange",
+     "red"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "slight pull-out; crowd stays crammed behind the glass",
+   "graphic": [
+    "nameplate"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "joke",
+   "note": "Crowd crammed behind store glass makes the follow gag visual"
+  },
+  {
+   "i": 32,
+   "t0": 30.8,
+   "dur": 0.967,
+   "template": "group",
+   "angle": "eye",
+   "subject": "dad avatar and followers",
+   "action": "walks as crowd calls him DAD",
+   "hero_object": "DAD speech bubbles",
+   "place": "parade_avenue",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "game_world",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "blue",
+     "purple",
+     "grey"
+    ]
+   },
+   "character_scale": "small",
+   "change": "DAD bubbles multiply over the crowd; heart pops",
+   "graphic": [
+    "speech_bubble",
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "joke",
+   "note": "Multiplying DAD bubbles turn the trope into a crowd chant"
+  },
+  {
+   "i": 33,
+   "t0": 31.767,
+   "dur": 1.767,
+   "template": "mcu",
+   "angle": "eye",
+   "subject": "dad avatar",
+   "action": "laughs as the subscribe button is pressed",
+   "hero_object": "SUBSCRIBE button",
+   "place": "parade_avenue",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "blue",
+     "pink",
+     "grey"
+    ]
+   },
+   "character_scale": "large",
+   "change": "SUBSCRIBE pressed to SUBSCRIBED; HIGH 5 tag pops",
+   "graphic": [
+    "ui_panel",
+    "nameplate",
+    "label_tag"
+   ],
+   "vfx": [
+    "rings"
+   ],
+   "purpose": "cta",
+   "note": "Subscribe button sits on the avatar, with the reward tagged"
+  },
+  {
+   "i": 34,
+   "t0": 33.533,
+   "dur": 1.267,
+   "template": "mcu",
+   "angle": "eye",
+   "subject": "dad avatar",
+   "action": "slaps the lens, then winks",
+   "hero_object": "giant high-five hand",
+   "place": "parade_avenue",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": "giant hand",
+    "palette": [
+     "tan",
+     "blue",
+     "yellow"
+    ]
+   },
+   "character_scale": "large",
+   "change": "frame-filling slap hand recoils to a winking MCU",
+   "graphic": [
+    "comic_word",
+    "nameplate"
+   ],
+   "vfx": [
+    "impact_frame",
+    "shake",
+    "sunburst",
+    "sparkles"
+   ],
+   "purpose": "cta",
+   "note": "Fourth-wall slap into the lens delivers the promised reward"
+  },
+  {
+   "i": 35,
+   "t0": 34.8,
+   "dur": 3.5,
+   "template": "two_shot",
+   "angle": "eye",
+   "subject": "dad avatar and kid avatar from behind",
+   "action": "stand facing the tower",
+   "hero_object": "spiral lava tower",
+   "place": "lava_tower",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "game_world",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "dad and kid backs",
+    "palette": [
+     "blue",
+     "purple",
+     "orange"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "DAY 5 card clears; camera tilts up the spiral",
+   "graphic": [
+    "day_card",
+    "nameplate"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "escalation",
+   "note": "Back view then tilt-up shows the tower through the players' eyes"
+  },
+  {
+   "i": 36,
+   "t0": 38.3,
+   "dur": 0.533,
+   "template": "wide_establish",
+   "angle": "eye",
+   "subject": "spiral lava tower",
+   "action": "none",
+   "hero_object": "spiral tower",
+   "place": "lava_tower",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": null,
+    "palette": [
+     "orange",
+     "purple",
+     "blue"
+    ]
+   },
+   "character_scale": "none",
+   "change": "fast pull-out reveals the tower in a lava sea",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "reveal",
+   "note": "Pull-out reveal sets scale and danger in half a second"
+  },
+  {
+   "i": 37,
+   "t0": 38.833,
+   "dur": 0.3,
+   "template": "insert_object",
+   "angle": "eye",
+   "subject": "lava bubble",
+   "action": "none",
+   "hero_object": "lava bubble",
+   "place": "lava_tower",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "orange",
+     "purple",
+     "red"
+    ]
+   },
+   "character_scale": "none",
+   "change": "lava dome swells under the platforms",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "escalation",
+   "note": "A swelling bubble builds tension before the burst"
+  },
+  {
+   "i": 38,
+   "t0": 39.133,
+   "dur": 0.6,
+   "template": "insert_object",
+   "angle": "eye",
+   "subject": "lava bubble",
+   "action": "none",
+   "hero_object": "bursting lava",
+   "place": "lava_tower",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "orange",
+     "yellow",
+     "purple"
+    ]
+   },
+   "character_scale": "none",
+   "change": "bubble bursts into flying orange spheres",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "shake",
+    "smoke"
+   ],
+   "purpose": "escalation",
+   "note": "Burst plus shake lands on the word LAVA"
+  },
+  {
+   "i": 39,
+   "t0": 39.733,
+   "dur": 2.2,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "kid avatar BaconHair",
+   "action": "jumps, screams, falls into lava",
+   "hero_object": "FAILS counter",
+   "place": "lava_tower",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "orange",
+     "red",
+     "blue"
+    ]
+   },
+   "character_scale": "small",
+   "change": "FAILS 20 to 99; avatar lands in lava with OOF",
+   "graphic": [
+    "counter",
+    "comic_word",
+    "nameplate"
+   ],
+   "vfx": [
+    "impact_frame",
+    "poof"
+   ],
+   "purpose": "escalation",
+   "note": "Skull FAILS counter at 99 quantifies the struggle"
+  },
+  {
+   "i": 40,
+   "t0": 41.933,
+   "dur": 0.8,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "rages with gritted teeth",
+   "hero_object": null,
+   "place": "living_room",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "cream",
+     "purple",
+     "teal"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "steam puffs grow, sweat flies, punch on IMPOSSIBLE",
+   "graphic": [
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "smoke",
+    "shake"
+   ],
+   "purpose": "reaction",
+   "note": "Shake, steam and anger vein escalate the rage on the keyword"
+  },
+  {
+   "i": 41,
+   "t0": 42.733,
+   "dur": 0.6,
+   "template": "pov_hands",
+   "angle": "pov",
+   "subject": "kid avatar on tablet",
+   "action": "avatar falls into lava",
+   "hero_object": "tablet",
+   "place": "living_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "blurred",
+    "detail": "low",
+    "depth_layers": 3,
+    "foreground_object": "tablet in kid's orange hands",
+    "palette": [
+     "purple",
+     "orange",
+     "teal"
+    ]
+   },
+   "character_scale": "tiny",
+   "change": "avatar drops into lava; OOF! pops",
+   "graphic": [
+    "comic_word"
+   ],
+   "vfx": [
+    "shake",
+    "poof"
+   ],
+   "purpose": "escalation",
+   "note": "Tablet POV replays the fail inside the real-world beat"
+  },
+  {
+   "i": 42,
+   "t0": 43.333,
+   "dur": 1.2,
+   "template": "two_shot",
+   "angle": "eye",
+   "subject": "dad and hero kid",
+   "action": "dad sips coffee, kid fumes",
+   "hero_object": "#1 DAD mug",
+   "place": "living_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "coffee table",
+    "palette": [
+     "cream",
+     "purple",
+     "teal"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "dad lowers mug and turns to kid",
+   "graphic": [
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "smoke"
+   ],
+   "purpose": "setup",
+   "note": "Calm sipping dad beside a fuming kid sets up the twist"
+  },
+  {
+   "i": 43,
+   "t0": 44.533,
+   "dur": 1.1,
+   "template": "mcu",
+   "angle": "eye",
+   "subject": "dad",
+   "action": "eyes pop, then raises one eyebrow",
+   "hero_object": "#1 DAD mug",
+   "place": "living_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "#1 DAD mug",
+    "palette": [
+     "cream",
+     "purple",
+     "teal"
+    ]
+   },
+   "character_scale": "large",
+   "change": "1.91x push from MS to raised-eyebrow close-up",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "reveal",
+   "note": "Biggest zoom of the Short lands on the twist line"
+  },
+  {
+   "i": 44,
+   "t0": 45.633,
+   "dur": 0.533,
+   "template": "face_cu",
+   "angle": "eye",
+   "subject": "dad",
+   "action": "side-eyes the wall thermostat",
+   "hero_object": "wall thermostat at 72 degrees",
+   "place": "living_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "cream",
+     "teal",
+     "light blue"
+    ]
+   },
+   "character_scale": "large",
+   "change": "push past dad toward the 72 degree thermostat",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "reveal",
+   "note": "Side-eye leads viewers to the thermostat planted since shot 5"
+  },
+  {
+   "i": 45,
+   "t0": 46.167,
+   "dur": 1.867,
+   "template": "low_angle",
+   "angle": "low",
+   "subject": "dad avatar",
+   "action": "lifts thermostat overhead, turns it down",
+   "hero_object": "giant thermostat dial",
+   "place": "lava_tower",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "game_world",
+    "detail": "low",
+    "depth_layers": 3,
+    "foreground_object": "tower platform",
+    "palette": [
+     "blue",
+     "white",
+     "red"
+    ]
+   },
+   "character_scale": "small",
+   "change": "dial clicks 90 HEAT to 60 COOL; red ring turns blue",
+   "graphic": [
+    "comic_word"
+   ],
+   "vfx": [
+    "sunburst",
+    "sparkles"
+   ],
+   "purpose": "reveal",
+   "note": "Real-world thermostat held up like a trophy becomes the game weapon"
+  },
+  {
+   "i": 46,
+   "t0": 48.033,
+   "dur": 0.667,
+   "template": "transformation",
+   "angle": "high",
+   "subject": "lava sea",
+   "action": "none",
+   "hero_object": "freezing lava",
+   "place": "lava_tower",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "high",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "orange",
+     "purple",
+     "white"
+    ]
+   },
+   "character_scale": "tiny",
+   "change": "steam rises as ice spreads from the tower base",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "smoke",
+    "ice"
+   ],
+   "purpose": "payoff",
+   "note": "The world changes in place instead of cutting away"
+  },
+  {
+   "i": 47,
+   "t0": 48.7,
+   "dur": 0.333,
+   "template": "transformation",
+   "angle": "high",
+   "subject": "frozen lava sea",
+   "action": "none",
+   "hero_object": "cracked ice",
+   "place": "lava_tower",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "pale blue",
+     "white",
+     "purple"
+    ]
+   },
+   "character_scale": "tiny",
+   "change": "ice cracks spread; snowflakes drift",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "ice",
+    "sparkles"
+   ],
+   "purpose": "payoff",
+   "note": "Hot orange to cold blue swing is the payoff color beat"
+  },
+  {
+   "i": 48,
+   "t0": 49.033,
+   "dur": 0.633,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "dad avatar",
+   "action": "arms crossed, smug in sunglasses",
+   "hero_object": "WINNER! banner",
+   "place": "lava_tower",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "pale blue",
+     "white",
+     "navy"
+    ]
+   },
+   "character_scale": "large",
+   "change": "WINNER! banner and CoolDad1975 plate pop in",
+   "graphic": [
+    "ui_panel",
+    "nameplate"
+   ],
+   "vfx": [
+    "sunburst"
+   ],
+   "purpose": "payoff",
+   "note": "Crossed arms and sunglasses sell the cool-dad victory"
+  },
+  {
+   "i": 49,
+   "t0": 49.667,
+   "dur": 0.633,
+   "template": "two_shot",
+   "angle": "eye",
+   "subject": "dad and hero kid",
+   "action": "kid gazes at dad star-eyed",
+   "hero_object": null,
+   "place": "living_room",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "coffee table",
+    "palette": [
+     "cream",
+     "purple",
+     "teal"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "slight settle-out; poses hold",
+   "graphic": [
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "payoff",
+   "note": "Back to the couch two-shot closes the game-to-home loop"
+  },
+  {
+   "i": 50,
+   "t0": 50.3,
+   "dur": 0.767,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "hands up, star-eyed awe",
+   "hero_object": null,
+   "place": "living_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "cream",
+     "purple",
+     "teal"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "slow push-in on star-eyed grin",
+   "graphic": [
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "sparkles"
+   ],
+   "purpose": "payoff",
+   "note": "Star eyes read admiration instantly on 'legend'"
+  },
+  {
+   "i": 51,
+   "t0": 51.067,
+   "dur": 3.2,
+   "template": "two_shot",
+   "angle": "eye",
+   "subject": "dad and hero kid",
+   "action": "kid hugs dad, both laugh",
+   "hero_object": "comments panel",
+   "place": "living_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "coffee table with mug",
+    "palette": [
+     "cream",
+     "purple",
+     "white"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "frame widens; comment list scrolls with hearts",
+   "graphic": [
+    "ui_panel",
+    "chat"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "cta",
+   "note": "Fake comments model the exact reply viewers should type"
+  },
+  {
+   "i": 52,
+   "t0": 54.267,
+   "dur": 1.4,
+   "template": "mcu",
+   "angle": "eye",
+   "subject": "dad",
+   "action": "toothy grin, blinks",
+   "hero_object": null,
+   "place": "living_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "cream",
+     "teal",
+     "light blue"
+    ]
+   },
+   "character_scale": "large",
+   "change": "push-in on grin; brief blink",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "joke",
+   "note": "Callback to the Day 1 dad joke works as the button"
+  },
+  {
+   "i": 53,
+   "t0": 55.667,
+   "dur": 0.433,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "screams in horror, arms up",
+   "hero_object": null,
+   "place": "living_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "cream",
+     "purple",
+     "orange"
+    ]
+   },
+   "character_scale": "large",
+   "change": "scream holds with shock lines over head",
+   "graphic": [
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "reaction",
+   "note": "Horror scream turns the callback into the final laugh"
+  },
+  {
+   "i": 54,
+   "t0": 56.1,
+   "dur": 0.1,
+   "template": "montage_grid",
+   "angle": "eye",
+   "subject": "rewind of ending shots",
+   "action": "reverse playback",
+   "hero_object": null,
+   "place": "rewind_montage",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "slate blue",
+     "cream",
+     "purple"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "dad close-up rewinds to comments, then couch two-shot",
+   "graphic": [
+    "ui_panel"
+   ],
+   "vfx": [
+    "motion_blur"
+   ],
+   "purpose": "loop",
+   "note": "VHS REWIND label tells viewers the loop is deliberate"
+  },
+  {
+   "i": 55,
+   "t0": 56.2,
+   "dur": 0.133,
+   "template": "montage_grid",
+   "angle": "eye",
+   "subject": "rewind of twist shots",
+   "action": "reverse playback",
+   "hero_object": null,
+   "place": "rewind_montage",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "slate blue",
+     "cream",
+     "purple"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "thermostat dial, dad side-eye, then couch two-shot",
+   "graphic": [
+    "ui_panel"
+   ],
+   "vfx": [
+    "motion_blur"
+   ],
+   "purpose": "loop",
+   "note": "Reversed key frames recap the story in under a second"
+  },
+  {
+   "i": 56,
+   "t0": 56.333,
+   "dur": 0.167,
+   "template": "montage_grid",
+   "angle": "eye",
+   "subject": "rewind of tower and parade shots",
+   "action": "reverse playback",
+   "hero_object": null,
+   "place": "rewind_montage",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "blue",
+     "purple",
+     "grey"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "tower, subscribed dad, then followers walk",
+   "graphic": [
+    "ui_panel"
+   ],
+   "vfx": [
+    "motion_blur"
+   ],
+   "purpose": "loop",
+   "note": "Recognisable hero frames flash past so the recap still reads"
+  },
+  {
+   "i": 57,
+   "t0": 56.5,
+   "dur": 0.2,
+   "template": "montage_grid",
+   "angle": "eye",
+   "subject": "rewind of Day 2 and Day 1 shots",
+   "action": "reverse playback",
+   "hero_object": null,
+   "place": "rewind_montage",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "game_world",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "green",
+     "blue",
+     "navy"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "mower cash pops, joke bubble, then chat box",
+   "graphic": [
+    "ui_panel"
+   ],
+   "vfx": [
+    "motion_blur"
+   ],
+   "purpose": "loop",
+   "note": "Rewind passes through each day in reverse order"
+  },
+  {
+   "i": 58,
+   "t0": 56.7,
+   "dur": 0.233,
+   "template": "montage_grid",
+   "angle": "eye",
+   "subject": "rewind of opening shots",
+   "action": "reverse playback",
+   "hero_object": null,
+   "place": "rewind_montage",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "cream",
+     "teal",
+     "purple"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "tablet two-shot, newspaper MCU, then opening wide",
+   "graphic": [
+    "ui_panel"
+   ],
+   "vfx": [
+    "motion_blur"
+   ],
+   "purpose": "loop",
+   "note": "Rewind lands on the opening set to set up the loop"
+  },
+  {
+   "i": 59,
+   "t0": 56.933,
+   "dur": 0.1,
+   "template": "wide_establish",
+   "angle": "eye",
+   "subject": "dad and hero kid",
+   "action": "dad holds newspaper, kid on tablet",
+   "hero_object": "DAILY DAD newspaper",
+   "place": "living_room",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "coffee table with #1 DAD mug",
+    "palette": [
+     "cream",
+     "teal",
+     "purple"
+    ]
+   },
+   "character_scale": "small",
+   "change": "REWIND label fades out on the opening frame",
+   "graphic": [
+    "ui_panel"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "loop",
+   "note": "Ends on shot 0's frame so the replay is seamless"
+  }
+ ],
+ "places": [
+  {
+   "slug": "living_room",
+   "shots": 21,
+   "layers_back_to_front": "cream wall with framed family Roblox photos, curtained window onto a tree and picket fence, 72 degree wall thermostat > teal wainscot > purple couch with dad left, kid right > wooden coffee table with mug, remote, newspaper > teal oval rug and slippers",
+   "key_objects": [
+    "DAILY DAD newspaper",
+    "tablet",
+    "#1 DAD mug",
+    "wall thermostat 72 degrees",
+    "purple couch",
+    "coffee table"
+   ],
+   "palette": "cream wall, teal wainscot and rug, purple couch, warm wood, light-blue and orange shirts",
+   "lighting": "flat warm daylight; kid's face lit pale blue by the tablet",
+   "foreground": "coffee table edge with newspaper and mug crosses the bottom third in wide and two-shots",
+   "character_placement": "dad seated left, kid seated right; singles centered with heads in the upper third",
+   "camera_treatment": "eye-level, front-on; WS/two-shot hub cut with MS/MCU singles and tablet POVs; slow push-ins with keyword punches, 1.91x push on the twist (shot 43)"
+  },
+  {
+   "slug": "game_plaza",
+   "shots": 7,
+   "layers_back_to_front": "blue office tower and pastel ARCADE/SHOP/CAFE blocks > trees > cream plaza floor with circular spawn pads > avatars",
+   "key_objects": [
+    "spawn pad",
+    "chat box",
+    "Players list panel",
+    "CoolDad1975 nameplate",
+    "speech bubble",
+    "cricket",
+    "tumbleweed"
+   ],
+   "palette": "cream floor, blue tower, green trees, multicolour avatars",
+   "lighting": "neutral game daylight with soft contact shadows under avatars",
+   "foreground": "spawn pad; back of dad avatar's head in the OTS (shot 14)",
+   "character_placement": "dad centered on the spawn pad; crowd spread through the mid-ground",
+   "camera_treatment": "high-angle DAY card and overview for the crowd, eye-level full body on the pad; push-ins; UI panels pinned top-left and top-right"
+  },
+  {
+   "slug": "suburb",
+   "shots": 4,
+   "layers_back_to_front": "sky > pastel houses with trees > overgrown and striped lawns > grey road with white dashes",
+   "key_objects": [
+    "red ride-on mower",
+    "floating cash rewards",
+    "tycoon upgrade buttons"
+   ],
+   "palette": "bright green lawns, grey road, pastel pink/blue houses",
+   "lighting": "bright daylight, sun flare in the low-angle shot (shot 20)",
+   "foreground": "road and lawn edge",
+   "character_placement": "dad on the mower in the mid-frame, moving on a diagonal",
+   "camera_treatment": "high DAY card, dutch tracking with pull-out (shot 18), high overview, low-angle charge with rotated settle-in (shot 20)"
+  },
+  {
+   "slug": "lawn_grid",
+   "shots": 1,
+   "layers_back_to_front": "green field > rows of lawn tiles receding to the horizon > counter pill at top",
+   "key_objects": [
+    "lawn tiles",
+    "LAWNS MOWED counter"
+   ],
+   "palette": "green, white mowed stripes, grey paths",
+   "lighting": "flat daylight; yellow glow on the counter",
+   "foreground": "nearest row of lawn tiles",
+   "character_placement": "no characters; tiles carry the action",
+   "camera_treatment": "high aerial with push-in, punch and shake when the counter hits ALL"
+  },
+  {
+   "slug": "bbq_plaza",
+   "shots": 5,
+   "layers_back_to_front": "green hedges and trees > DAD'S BBQ red stand with grill and smoke stacks > queue crowd of about 60 avatars > cream ground",
+   "key_objects": [
+    "DAD'S BBQ sign",
+    "grill",
+    "spatula",
+    "burgers",
+    "BURGERS counter",
+    "GRILL MASTER apron"
+   ],
+   "palette": "red stand, green hedges, cream ground, brown burgers",
+   "lighting": "daylight; cartoon flames add orange",
+   "foreground": "grill front, motion-blurred flying burgers, a foreground avatar (shot 24)",
+   "character_placement": "dad behind the grill, centered; crowd fills the lower half",
+   "camera_treatment": "high-angle card and crowd EWS, eye-level MS at the grill; push-ins with pans"
+  },
+  {
+   "slug": "parade_avenue",
+   "shots": 6,
+   "layers_back_to_front": "blue sky > pastel high-rises left and right in one-point perspective > bunting > dense avatar column > grey road with lane dashes",
+   "key_objects": [
+    "FOLLOWERS counter",
+    "bunting flags",
+    "DAD speech bubbles",
+    "SUBSCRIBE button",
+    "HIGH 5 tag"
+   ],
+   "palette": "sky blue, purple and yellow buildings, grey road, multicolour crowd",
+   "lighting": "daylight; distant crowd and buildings lighter and lower contrast",
+   "foreground": "road surface",
+   "character_placement": "dad centered walking toward camera with the crowd packed behind",
+   "camera_treatment": "high DAY card down the avenue, static eye-level walk (shot 28), MCU for the CTA, slap into the lens (shot 34)"
+  },
+  {
+   "slug": "playground",
+   "shots": 1,
+   "layers_back_to_front": "sky > trees and grass > orange slide on a diagonal",
+   "key_objects": [
+    "orange playground slide"
+   ],
+   "palette": "sky blue, grass green, orange",
+   "lighting": "flat daylight",
+   "foreground": "slide rail",
+   "character_placement": "dad leading a line of followers down the slide diagonal",
+   "camera_treatment": "0.3 s dutch insert that settles in from 0.76 zoom"
+  },
+  {
+   "slug": "hardware_store",
+   "shots": 1,
+   "layers_back_to_front": "teal store facade with HARDWARE sign > glass doors with crowd crammed inside > dad in the doorway > pavement",
+   "key_objects": [
+    "HARDWARE sign",
+    "red door",
+    "striped awning"
+   ],
+   "palette": "teal, orange sign, red door",
+   "lighting": "flat daylight",
+   "foreground": "pavement",
+   "character_placement": "dad centered in the doorway",
+   "camera_treatment": "0.4 s eye-level gag insert with a slight pull-out"
+  },
+  {
+   "slug": "lava_tower",
+   "shots": 9,
+   "layers_back_to_front": "blue sky with white clouds > purple spiral tower with coloured slab platforms > dark rock rim > orange lava sea (pale-blue cracked ice after the freeze)",
+   "key_objects": [
+    "spiral tower",
+    "lava bubble",
+    "FAILS counter",
+    "checkpoint flag",
+    "giant thermostat dial",
+    "WINNER! banner"
+   ],
+   "palette": "orange lava, purple tower, sky blue; swings to pale blue and white after the freeze",
+   "lighting": "hot warm grade, then cold after the freeze; white radial burst behind the dial and the WINNER banner",
+   "foreground": "platform slabs; dad and kid backs (shot 35)",
+   "character_placement": "characters small on platforms; dad centered under the dial",
+   "camera_treatment": "back-view tilt-up, fast pull-out reveal, lava inserts with shake, low angle for the thermostat, in-place lava-to-ice transformation"
+  },
+  {
+   "slug": "rewind_montage",
+   "shots": 5,
+   "layers_back_to_front": "earlier shots played in reverse > scanlines and ghosting > REWIND label top-left",
+   "key_objects": [
+    "REWIND label"
+   ],
+   "palette": "desaturated slate blue over the source shots",
+   "lighting": "source lighting, dimmed by the VHS overlay",
+   "foreground": "none",
+   "character_placement": "inherited from the source shots",
+   "camera_treatment": "0.1-0.23 s cuts, each frame a different earlier shot, ending on the opening wide"
+  }
+ ],
+ "summary": [
+  "Angle splits the two worlds: in-game establishing shots are high angle (DAY cards 9, 17, 22, 27; overviews 15, 19, 21, 25), while the living room stays eye-level and front-on. Low angles are saved for the mower charge (20) and the thermostat lift (45).",
+  "37 of 60 shots push in, and 23 carry a measured punch on a keyword (DAD, KIDS, MILLION, IMPOSSIBLE). The biggest move, a 1.91x push, lands on 'Too hot?' (43). Shake appears only on impact or rage (21, 38, 40, 41).",
+  "Rotated settle-ins start gag and action entries off-axis and oversized, then straighten: the mower track (18, z0.79), the low mower (20, z0.85) and the slide insert (30, z0.76).",
+  "The living room is a hub set the Short returns to five times (0-8, 11, 40-44, 49-53, 59). The 72 degree wall thermostat is visible top-left from shot 5 and in 11, 43 and 44, then pays off as the giant dial in 45.",
+  "Every game day is quantified by a top-of-frame counter that eases to an absurd end value and then glows: LAWNS MOWED 28 to ALL (21), BURGERS 6 to 1,000,000 (24-26), FOLLOWERS 7,294 to 10,000 (28-29), FAILS 20 to 99 (39).",
+  "Tablet POVs (2, 8, 41) and an eye-glint match cut from dad's face to his avatar's face (7 to 8) bridge home and game, so the Short never needs an explanatory transition.",
+  "The twist is a transformation in place instead of a cut: the same tower framing goes from orange lava to pale-blue ice (46-47), and the palette swing itself is the payoff before WINNER (48).",
+  "Acting relies on comic symbols on rigid block rigs: ! and ? pops (4, 6, 13), steam and an anger vein (40, 42), star eyes (49-50), horror shock lines (53). VFX add CRACK!, SLAP!, OOF!, CLICK! and poofs, and both CTAs are built in-world (subscribe pill on the avatar 33, lens slap 34, fake comments panel 51)."
+ ]
+}

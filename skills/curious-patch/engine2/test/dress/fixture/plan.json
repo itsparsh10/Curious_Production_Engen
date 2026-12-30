@@ -1,0 +1,1773 @@
+{
+ "schema": "cp-plan/11",
+ "episode": {
+  "id": "fresh_session_snacks_short",
+  "title": "Sneaky Snacks",
+  "format": "short",
+  "profile": "profiles/SHORT.md",
+  "target_s": 55,
+  "look": "C",
+  "mode": "A",
+  "script_revision": "76ba2ceb98258a25ed76f0646ac784e293d6539d581601ae071e5c29f50d0a7d",
+  "voice": {
+   "mode": "external",
+   "revision": ""
+  }
+ },
+ "premise": "Every snack Pip steals comes alive: a gold stitch sews eyes and legs onto it the moment he takes it.",
+ "objective": "Pip wants one real bite of a snack before dinner without Mom catching him.",
+ "stakes": "Every stolen snack runs off before he can eat it, the creatures pile up into a parade, and the parade walks straight to Mom; he stays hungry and gets caught.",
+ "concept": {
+  "alternatives": [
+   {
+    "name": "A. Snack Safari",
+    "summary": "Pip whispers like a nature-show host while each stolen snack becomes a wild 'species' with a field-guide card; key image: Pip crouched behind the fruit bowl watching a herd of popcorn; escalation species by species; payoff: Mom as the apex predator who finds him.",
+    "why_not": "The theme is the skill's own worked example ('the kitchen becomes a wildlife documentary', 05_visual_development.md), so it is the least original option; the host voice puts narration over the action and makes Pip an observer instead of the thief who causes every event; the field-guide cards spend the 55 s on UI instead of creatures."
+   },
+   {
+    "name": "B. Heist HUD",
+    "summary": "A stealth-game overlay: a NOISE meter, '+1 PET HATCHED' toasts and rarity tags as each stolen snack wakes; key image: a popcorn bag tagged LEGENDARY; payoff: a WANTED boss bar over Mom.",
+    "why_not": "Game UI as the plot, rarity tags and running counters are the competitor's signature devices (S3 rarity tags 00:43.1, S4 Robux HUD 00:01.2), so it fails brand review question 3; the rule would be read from UI text instead of from the snack's body."
+   }
+  ],
+  "selected": "C. The Gold Stitch: theft is drawn as sewing. A gold running stitch starts at the thief's fingertip, runs round the stolen snack and sews on eyes and block legs. Each theft wakes a different kind of creature (one runner, a swarm, a giant), every creature joins a parade that follows the giant sandwich out of the kitchen and walks Pip straight to Mom. The strawberry Mina gives him gets no stitch at all; the strawberry Button steals gets the last one.",
+  "reasons": "1) The rule reads in one image at frame 0 with no caption: a freshly stitched cracker with open eyes beside Pip's open mouth. 2) The effect is the brand's own patch thread (SETKIT.stitch, SETKIT.THREAD, SETKIT.GOLD exist), so the magic belongs to Curious Patch and to Pip's gold patch. 3) The payoff uses the strawberry offered and refused in S2, and is shown by the absence of the stitch in a held insert. 4) Escalation changes in kind (a runner, then a swarm, then a giant that leaves the room), and the parade keeps every consequence on screen. 5) The one missing capability (creature.rig) is resolved as episode assets plus episode choreography; nothing is a blocker. 6) No DAY cards, no rewind, no game HUD: none of the reference signatures.",
+  "visual_brief": {
+   "theme": "A gold running stitch sews life into whatever is stolen: theft is drawn as sewing.",
+   "shape_language": "The creatures keep their food shapes and are soft and rounded (a scalloped square cracker, puffy popcorn clusters, a squashy stacked sandwich, a heart-shaped strawberry) with short block legs in R6 logic, against the hard-edged block cast. Height, not sharp angles, carries the threat: the sandwich is the one tall vertical shape. No teeth, no claws.",
+   "color_progression": "Calm buttercream afternoon kitchen (pastel set, LOOK C) -> each creature adds a saturated food colour (cracker gold, popcorn white-butter, sandwich green and red) that spreads across the frame as the chaos grows -> the living room is cooler and still when Mom asks her question (her coral is the strongest colour) -> golden evening warmth at the shared strawberry (its red is the single accent) -> one last gold glint of stitch on Button.",
+   "motifs": [
+    "the gold running stitch: means 'stolen'; it is present on every theft, missing on the shared strawberry, and returns on Button",
+    "Pip's stomach growl: the need that drives every theft; the second growl turns it from a joke into the reason Mina helps",
+    "the parade behind Pip: consequences that follow him, then line up in front of Mom as evidence"
+   ],
+   "key_surprises": [
+    "the cracker opens its eyes (frame 0; hidden until the stitch closes its lap)",
+    "the popcorn bag swells and bursts into a swarm (the creatures are hidden inside the bag until it pops)",
+    "the sandwich stands up taller than Pip (its pickle legs are hidden under the lettuce until it rises)",
+    "the shared strawberry does nothing (the absence of the effect is the reveal)",
+    "Button's stolen strawberry wakes in his mouth"
+   ],
+   "original_props": [
+    "cracker box (Crunch Squares): where the first theft happens; open on the counter",
+    "popcorn bag with a Patch-star print: the 'snack without legs' that proves Pip wrong",
+    "Dad's tower sandwich with a DAD toothpick flag: Dad's, so taking it is the biggest theft; planted on the table in S2",
+    "Mina's strawberry box with a heart cut-out lid (her strawberry emblem): the given snack, offered twice",
+    "the strawberry: given (stays a snack), bitten, then stolen by Button (wakes)"
+   ],
+   "camera_approach": "Close and conspiratorial at the start (CU and MCU at Pip's eye line, as if we are his accomplice), with locked frames on every waking so the stitch and the contact read against a still world. The frame widens with each escalation because each creature is bigger: an ECU insert for the cracker, a pull-back reveal for the swarm, a locked low-angle MWS for the sandwich's height, then a track with the parade. The caught scene is held and still: Mom gets the film's stillest MCU, from a slight low angle. The share returns to a close two-shot that repeats the S2 offer framing. The last CU puts Button's strawberry where the cracker was at frame 0, for the match-cut loop.",
+   "lighting_progression": "S1-S4 kitchen afternoon (warm window light, calm set, a small gold glow that travels only with the stitch); S5 living room late afternoon, a touch cooler and stiller, Mom keyed; S6 gradeMix toward golden evening as the strawberry is shared; S7 the same evening with one gold stitch glint.",
+   "effects_language": "Gold stitch plus a tiny sparkle = the theft rule firing; it always starts at the thief's fingertip or mouth. A small poof = a creature being born, from the snack. Dust at the feet = weight (only the sandwich raises dust). Hearts = sharing. Sweat drop = Pip's guilt. The shared strawberry gets no effect at all. Sound words (GRRMBL) only in the gaps between captions.",
+   "performance": "Pip sneaks (sneak walk, quick lookAround, fast grabs) and recoils in bouncy jolts when things wake; he deflates when caught and goes still and humble at the share. Mina copies his sneak one beat later, then offers calmly. Mom is economical: one raised brow, no gesture. Dad overcommits to his pun and laughs at himself, pushing his glasses up. The cracker is twitchy and fast, the popcorn bouncy in waves, the sandwich slow, heavy and sleepy with dignity. Button is all snatch, then wide-eyed.",
+   "final_impression": "A warm laugh that sharing beats sneaking, and the image of a strawberry blinking in Button's mouth that cuts straight back to a cracker blinking at Pip."
+  },
+  "recurring_motifs": [
+   "Pip's gold patch (the stitch effect is its thread)",
+   "Patch Lane kitchen geography (table left, counter and sink centre, stove, fridge, microwave right)",
+   "Patch Lane living room (arched door left, sofa centre)",
+   "Mina copies Pip one beat later (chemistry rule 1)",
+   "Mom's one raised brow (chemistry rule 4)",
+   "Dad laughs at his own joke while someone stares (chemistry rule 5)",
+   "Button steals things (background gag)"
+  ]
+ },
+ "rules": [
+  {
+   "rule": "Any snack that is stolen comes alive: a gold running stitch runs round it from the thief's fingertip, its eyes open and it grows block legs.",
+   "established_in": "S1",
+   "shown_by": "Frame 0: the stitch closes its lap round the cracker in Pip's fingers and the cracker's eyes pop open on 'steal'; shown in full again on the popcorn bag (S3)."
+  },
+  {
+   "rule": "A snack that is given stays a snack.",
+   "established_in": "S2",
+   "shown_by": "Mina eats one of her own strawberries in S2 and nothing happens; in S6 the strawberry she hands Pip stays still through a held insert with no stitch."
+  }
+ ],
+ "characters": {
+  "pip": {
+   "objective": "one real bite of a snack before dinner, without getting caught",
+   "arc": "sneaky taker who refuses a gift ('Sneaky snacks taste better') -> honest and hungry -> accepts and enjoys a shared snack ('Shared snacks taste better')"
+  },
+  "mina": {
+   "objective": "to share with her big brother",
+   "arc": "copies Pip's sneaking -> sees the faces -> the one who fixes it by giving"
+  },
+  "mom": {
+   "objective": "the family hungry for dinner, rules kept",
+   "arc": "off-screen rule -> deadpan question -> a smile when Pip changes"
+  },
+  "dad": {
+   "objective": "a laugh (even about his own sandwich)",
+   "arc": "delighted by his pun, unbothered by the loss"
+  },
+  "button": {
+   "objective": "the strawberry",
+   "arc": "asleep -> sniffing -> thief, and the rule's last victim"
+  },
+  "tower_sandwich": {
+   "objective": "to stretch its legs and go find its owner",
+   "arc": "Dad's lunch -> a sleepy giant leading the parade -> part of the cheering crowd"
+  }
+ },
+ "script": [
+  {
+   "line": 0,
+   "emotion": "conspiratorial whisper turning to wonder",
+   "intent": "the hook question; Pip lets the viewer in on a secret",
+   "emphasis": "steal",
+   "pause_after": 0.2,
+   "action": "CU: Pip holds a freshly stitched cracker beside his open mouth; its eyes pop open on 'steal' and it blinks on 'alive'",
+   "pronounce": ""
+  },
+  {
+   "line": 1,
+   "emotion": "startled, then gleeful",
+   "intent": "the cracker's first sound: it is alive and it is leaving",
+   "emphasis": "",
+   "pause_after": 0.1,
+   "action": "the cracker leaps from Pip's fingers, scurries along the counter and dives into the fruit bowl",
+   "pronounce": ""
+  },
+  {
+   "line": 2,
+   "emotion": "calm, firm, from the next room",
+   "intent": "the rule Pip is breaking; Mom is near",
+   "emphasis": "dinner",
+   "pause_after": 0.3,
+   "action": "Mom is off screen (living room); Pip whips his hands behind his back",
+   "pronounce": ""
+  },
+  {
+   "line": 3,
+   "emotion": "comic hunger",
+   "intent": "Pip's need, shown not told",
+   "emphasis": "",
+   "pause_after": 0.1,
+   "action": "Pip clutches his stomach; GRRMBL sound word",
+   "pronounce": "a stomach growl, not a voice"
+  },
+  {
+   "line": 4,
+   "emotion": "sweet, offering",
+   "intent": "the plant: a given snack is available",
+   "emphasis": "strawberry",
+   "pause_after": 0.2,
+   "action": "Mina, seated at the table, holds out her strawberry box",
+   "pronounce": ""
+  },
+  {
+   "line": 5,
+   "emotion": "smug, whispered",
+   "intent": "Pip's flaw in one line; mirrored by L021",
+   "emphasis": "Sneaky",
+   "pause_after": 0.4,
+   "action": "Pip waves the box away; Mina shrugs and eats one of her own: nothing happens",
+   "pronounce": ""
+  },
+  {
+   "line": 6,
+   "emotion": "confident kid logic",
+   "intent": "the wrong theory that the next theft disproves",
+   "emphasis": "can't",
+   "pause_after": 0.2,
+   "action": "Pip reaches the popcorn bag on the counter by the microwave",
+   "pronounce": ""
+  },
+  {
+   "line": 7,
+   "emotion": "excited, many voices",
+   "intent": "the swarm is alive and happy",
+   "emphasis": "",
+   "pause_after": 0.0,
+   "action": "popcorn creatures pour over the counter edge and hop round Pip's ankles",
+   "pronounce": ""
+  },
+  {
+   "line": 8,
+   "emotion": "amazed, a little scared",
+   "intent": "a witness names what we see",
+   "emphasis": "faces",
+   "pause_after": 0.3,
+   "action": "Mina, ankle-deep in popcorn, stares",
+   "pronounce": ""
+  },
+  {
+   "line": 9,
+   "emotion": "desperate bargaining",
+   "intent": "the biggest theft, and Pip knows it is",
+   "emphasis": "One",
+   "pause_after": 0.2,
+   "action": "Pip lifts Dad's tower sandwich off the plate with both hands",
+   "pronounce": ""
+  },
+  {
+   "line": 10,
+   "emotion": "big, sleepy, unbothered",
+   "intent": "the sandwich's personality",
+   "emphasis": "",
+   "pause_after": 0.1,
+   "action": "eyes open on the top bun; it yawns in Pip's hands",
+   "pronounce": ""
+  },
+  {
+   "line": 11,
+   "emotion": "panic, chasing",
+   "intent": "Pip sees where the parade is going",
+   "emphasis": "that way",
+   "pause_after": 0.0,
+   "action": "the sandwich stomps off toward frame right with the parade; Pip runs after it",
+   "pronounce": ""
+  },
+  {
+   "line": 12,
+   "emotion": "delighted with his own pun",
+   "intent": "Dad's chemistry beat",
+   "emphasis": "Fast",
+   "pause_after": 0.0,
+   "action": "Dad, seated, points at his walking sandwich",
+   "pronounce": ""
+  },
+  {
+   "line": 13,
+   "emotion": "proud",
+   "intent": "Dad laughs at his own joke while nobody else does",
+   "emphasis": "",
+   "pause_after": 0.5,
+   "action": "Dad laughs and pushes his glasses up; Mom stares at him; one popcorn peeps into the silence",
+   "pronounce": ""
+  },
+  {
+   "line": 14,
+   "emotion": "deadpan",
+   "intent": "the turn: Pip is caught",
+   "emphasis": "walking",
+   "pause_after": 0.4,
+   "action": "Mom turns to Pip in the doorway, one raised brow, no gesture",
+   "pronounce": ""
+  },
+  {
+   "line": 15,
+   "emotion": "guilty, honest",
+   "intent": "Pip's change begins: he tells the truth",
+   "emphasis": "stole",
+   "pause_after": 0.3,
+   "action": "on each noun the named creature steps forward: sandwich on 'it', popcorn on 'popcorn', cracker on 'cracker'",
+   "pronounce": ""
+  },
+  {
+   "line": 16,
+   "emotion": "comic hunger, bigger",
+   "intent": "callback to L004; the need under the theft",
+   "emphasis": "",
+   "pause_after": 0.3,
+   "action": "silence, then the growl; everyone looks at Pip's stomach",
+   "pronounce": "a stomach growl, not a voice"
+  },
+  {
+   "line": 17,
+   "emotion": "kind, a small smile",
+   "intent": "callback to L005: the same offer again",
+   "emphasis": "Still",
+   "pause_after": 0.2,
+   "action": "Mina steps in beside Pip with her strawberry box",
+   "pronounce": ""
+  },
+  {
+   "line": 18,
+   "emotion": "humble, grateful",
+   "intent": "Pip accepts a gift for the first time",
+   "emphasis": "please",
+   "pause_after": 0.3,
+   "action": "Mina hands him one strawberry; he holds it up and braces for the stitch",
+   "pronounce": ""
+  },
+  {
+   "line": 19,
+   "emotion": "relieved delight",
+   "intent": "the second rule pays off: nothing happened",
+   "emphasis": "just",
+   "pause_after": 0.2,
+   "action": "held insert of the still strawberry, then Pip's grin",
+   "pronounce": ""
+  },
+  {
+   "line": 20,
+   "emotion": "warm, mouth half full",
+   "intent": "the change in one line, mirroring L006",
+   "emphasis": "Shared",
+   "pause_after": 0.4,
+   "action": "Pip bites; the creatures cheer; Mom smiles",
+   "pronounce": ""
+  },
+  {
+   "line": 21,
+   "emotion": "surprised",
+   "intent": "the rule turns on another thief",
+   "emphasis": "",
+   "pause_after": 0.1,
+   "action": "the stitch zips round the strawberry in Button's mouth; its eyes pop open",
+   "pronounce": ""
+  },
+  {
+   "line": 22,
+   "emotion": "gleeful outrage",
+   "intent": "the button joke: Pip is now on the right side of the rule",
+   "emphasis": "stole",
+   "pause_after": 0.0,
+   "action": "Pip points at Button; final CU of the blinking strawberry",
+   "pronounce": ""
+  }
+ ],
+ "props": [
+  {
+   "id": "cracker_box",
+   "draw": "ASSET.crackerBox",
+   "owner": "rests open on the counter left of the sink (S1-S4)",
+   "meaning": "the first theft; the source of the first creature"
+  },
+  {
+   "id": "cracker",
+   "draw": "ASSET.crackerCritter",
+   "owner": "Pip's right hand (S1) -> counter -> fruit bowl (S2) -> parade (S4-S6)",
+   "meaning": "the first stolen snack; the rule shown in full"
+  },
+  {
+   "id": "popcorn_bag",
+   "draw": "ASSET.popcornBag",
+   "owner": "counter by the microwave -> Pip's hand (S3) -> empty on the counter",
+   "meaning": "'a snack without legs'; disproves Pip's theory"
+  },
+  {
+   "id": "tower_sandwich",
+   "draw": "ASSET.towerSandwich",
+   "owner": "kitchen table plate (planted S2) -> Pip's two hands (S4) -> walks on its own (S4-S7)",
+   "meaning": "Dad's lunch: the biggest theft, and the creature that takes the evidence to Mom"
+  },
+  {
+   "id": "strawberry_box",
+   "draw": "ASSET.strawberryBox",
+   "owner": "Mina (S2, S6)",
+   "meaning": "the given snack; offered twice"
+  },
+  {
+   "id": "strawberry",
+   "draw": "ASSET.strawberry",
+   "owner": "Mina (S2 eats one; S6 hands one) -> Pip (S6, bitten) -> Button's mouth (S7)",
+   "meaning": "given = stays still; stolen = wakes"
+  },
+  {
+   "id": "fruit_bowl",
+   "draw": "SETS.kitchen (set dressing at the counter)",
+   "owner": "kitchen counter",
+   "meaning": "the cracker's hiding place"
+  }
+ ],
+ "assets": [
+  {
+   "id": "stitch_trace",
+   "kind": "fx",
+   "purpose": "the theft rule: a gold running stitch that starts at a point (the thief's fingertip or mouth) and travels round a snack's outline over a set time, with a sparkle at its head",
+   "file": "assets/stitch_trace.js",
+   "status": "planned"
+  },
+  {
+   "id": "cracker_box",
+   "kind": "prop",
+   "purpose": "an original snack box (Crunch Squares) that rests open on the counter and shows crackers inside",
+   "file": "assets/cracker_box.js",
+   "status": "planned"
+  },
+  {
+   "id": "cracker_critter",
+   "kind": "creature",
+   "purpose": "the first living snack: a scalloped square cheese cracker with cast-style eyes and mouth and short block legs; states asleep (plain cracker), waking, alive; must be held in one hand, hop and land on the counter",
+   "file": "assets/cracker_critter.js",
+   "status": "planned"
+  },
+  {
+   "id": "popcorn_bag",
+   "kind": "prop",
+   "purpose": "a Patch-star microwave popcorn bag with grip, plus swell, wobble and burst states",
+   "file": "assets/popcorn_bag.js",
+   "status": "planned"
+  },
+  {
+   "id": "popcorn_peeps",
+   "kind": "creature",
+   "purpose": "the swarm: three seeded popcorn-kernel cluster shapes with dot eyes and stick feet, drawn about 30-45 at once, each hopping on its own seeded rhythm",
+   "file": "assets/popcorn_peeps.js",
+   "status": "planned"
+  },
+  {
+   "id": "tower_sandwich",
+   "kind": "creature",
+   "purpose": "the giant: a tall stack (bread, lettuce, tomato, cheese, bread) with a DAD toothpick flag; on the plate it is a prop with two grips; awake it has sleepy eyes and a mouth on the top bun, lettuce-leaf arms and pickle legs, stands about 1.15x Pip's height and walks with weight",
+   "file": "assets/tower_sandwich.js",
+   "status": "planned"
+  },
+  {
+   "id": "strawberry_box",
+   "kind": "prop",
+   "purpose": "Mina's small box of strawberries with a heart cut-out lid; one-hand grip; container for the strawberries",
+   "file": "assets/strawberry_box.js",
+   "status": "planned"
+  },
+  {
+   "id": "strawberry",
+   "kind": "prop",
+   "purpose": "one strawberry with whole and bitten states; must be held by Mina, handed to Pip and taken by Button",
+   "file": "assets/strawberry.js",
+   "status": "planned"
+  },
+  {
+   "id": "strawberry_critter",
+   "kind": "creature",
+   "purpose": "the bitten strawberry awake in Button's mouth: tiny eyes, a squeak mouth, a leaf cap that flaps",
+   "file": "assets/strawberry.js",
+   "status": "planned"
+  }
+ ],
+ "environments": [
+  {
+   "id": "kitchen",
+   "set": "kitchen",
+   "geography": "Front elevation (SETS.kitchen). Left: back door (to the garden, unused) and the table with two chairs (Mina at seatL; Dad's sandwich on the plate at the table's right side). Centre: counter with the cookie jar (set dressing), the fruit bowl, then the sink under the window; the cracker box rests open between the fruit bowl and the sink. Right of centre: toaster, stove, fridge; far right: counter with the microwave and the popcorn bag. Exits: characters leave frame right past the fridge toward the living room (off screen); the back door is not used.",
+   "states": [
+    "NORMAL",
+    "POPCORN (creatures on the floor from S3)",
+    "EMPTY_PLATE (from S4)"
+   ]
+  },
+  {
+   "id": "livingRoom",
+   "set": "livingRoom",
+   "geography": "Front elevation (SETS.livingRoom). Left: the arched door, where the parade and Pip enter (screen direction left to right, continuing the kitchen exit). Centre: sofa with Mom at sofaL and Dad at sofaR, coffee table in front. Right: lamp, TV; Button asleep on the rug front-right. The creature line-up stands front-centre-right, facing the sofa, clear of Mom's and Dad's faces.",
+   "states": [
+    "NORMAL",
+    "EVENING (gradeMix in S6)"
+   ]
+  }
+ ],
+ "requirements": [
+  {
+   "id": "R01",
+   "event": "Frame 0: Pip CU holds a stolen cracker beside his open mouth while a gold stitch closes its lap round it; the cracker's eyes pop open on 'steal' and it blinks on 'alive'",
+   "importance": "critical",
+   "scene": "S1",
+   "resolution": "episode_asset",
+   "uses": [
+    "prop.custom",
+    "char.faces",
+    "char.pickup_toss",
+    "SETKIT.stitch",
+    "SETKIT.GOLD",
+    "FX.glow"
+   ],
+   "asset": "cracker_critter",
+   "gap": "creature.rig (missing)",
+   "deliverable": "assets/cracker_critter.js (asleep/waking/alive states, grip, face built from the CP eye and mouth language) + assets/stitch_trace.js; pasted into the ASSETS section of web/shots.js; rendered alone at 360 px wide in both formats before use"
+  },
+  {
+   "id": "R02",
+   "event": "The theft rule effect: the gold running stitch travels from the thief's fingertip round any snack outline, ending in a sparkle (used on cracker, popcorn bag, sandwich, Button's strawberry)",
+   "importance": "critical",
+   "scene": "S1",
+   "resolution": "episode_asset",
+   "uses": [
+    "SETKIT.stitch",
+    "SETKIT.THREAD",
+    "SETKIT.GOLD",
+    "FX.glow",
+    "fx.reward_magic"
+   ],
+   "asset": "stitch_trace",
+   "deliverable": "ASSET.stitchTrace(ctx, t, {path, from, t0, dur}) in assets/stitch_trace.js: a dashed gold seam drawn progressively along the outline from the contact point, pure function of t; full (about 1.0 s) on S1 and S3, fast (0.6 s) on S4, a 0.4 s zip on S7"
+  },
+  {
+   "id": "R03",
+   "event": "Pip's hook line delivered to camera with lip sync; captions stay off Pip's mouth and off the cracker's eyes",
+   "importance": "major",
+   "scene": "S1",
+   "resolution": "existing",
+   "uses": [
+    "char.lipsync",
+    "ui.captions",
+    "audio.external_voice",
+    "cam.framing"
+   ]
+  },
+  {
+   "id": "R04",
+   "event": "The cracker leaps from Pip's fingers, lands on the counter top, scurries left and dives into the fruit bowl",
+   "importance": "major",
+   "scene": "S2",
+   "resolution": "episode_choreography",
+   "uses": [
+    "FX.dust",
+    "kf",
+    "spring",
+    "cam.intent"
+   ],
+   "asset": "cracker_critter",
+   "gap": "creature.rig (missing): no planted-foot solver or motion QA for creatures",
+   "deliverable": "authored hop arcs in shots.js S2 on the counter-top line, squash on each landing, feet on the counter surface; checked by eye on dense stills (10 fps) because motion QA does not cover creatures"
+  },
+  {
+   "id": "R05",
+   "event": "Mom calls the rule from the living room (off screen); Pip hides his hands behind his back with a guilty face",
+   "importance": "major",
+   "scene": "S2",
+   "resolution": "existing",
+   "uses": [
+    "char.lipsync",
+    "audio.external_voice",
+    "ACT.CLIPS.innocent",
+    "char.faces",
+    "char.gaze"
+   ]
+  },
+  {
+   "id": "R06",
+   "event": "Pip's stomach growls (S2) and growls louder (S5), shown with a GRRMBL sound word in the gap between captions",
+   "importance": "major",
+   "scene": "S2",
+   "resolution": "combination",
+   "uses": [
+    "FX.word",
+    "fx.symbols_words",
+    "audio.external_voice"
+   ],
+   "note": "no growl in the 43-sound SFX bank, so both growls are performed lines (L004, L017) attributed to 'narrator' so that Pip's lip sync does not open his mouth on a stomach sound"
+  },
+  {
+   "id": "R07",
+   "event": "Wide of the kitchen plants the table geography: Mina at the table with her strawberry box, Dad's tower sandwich with its DAD flag on the plate",
+   "importance": "major",
+   "scene": "S2",
+   "resolution": "combination",
+   "uses": [
+    "env.home_sets",
+    "SETS.kitchen",
+    "SPOTS",
+    "prop.custom",
+    "ACT.CLIPS.sit"
+   ],
+   "asset": "tower_sandwich"
+  },
+  {
+   "id": "R08",
+   "event": "Mina holds out her strawberry box to Pip; he waves it off",
+   "importance": "major",
+   "scene": "S2",
+   "resolution": "combination",
+   "uses": [
+    "ACT.CLIPS.present",
+    "ACT.CLIPS.shrugGrin",
+    "prop.custom",
+    "char.listener_reaction"
+   ],
+   "asset": "strawberry_box"
+  },
+  {
+   "id": "R09",
+   "event": "Eating: Mina eats one of her own strawberries in S2 (nothing happens: the second rule's plant) and Pip bites the shared strawberry in S6",
+   "importance": "critical",
+   "scene": "S2",
+   "resolution": "episode_choreography",
+   "uses": [
+    "ACT.CLIPS.present",
+    "char.faces",
+    "audio.sfx_music",
+    "prop.custom"
+   ],
+   "asset": "strawberry",
+   "gap": "no eat or bite capability in the registry (capabilities.py find eat bite chew food: nothing found)",
+   "deliverable": "authored in shots.js: present clip lifts the strawberry to the side of the mouth, the prop swaps to its bitten state on the contact frame, 'crunch' cue, two chew mouth changes; verified on dense stills that the strawberry never covers the mouth or eyes"
+  },
+  {
+   "id": "R10",
+   "event": "Pip sneak-walks from the sink past the stove and fridge to the microwave counter; Mina copies his sneak one beat later",
+   "importance": "major",
+   "scene": "S3",
+   "resolution": "existing",
+   "uses": [
+    "char.walk",
+    "ACT.CLIPS.walk",
+    "char.gaze",
+    "cam.moves"
+   ]
+  },
+  {
+   "id": "R11",
+   "event": "Pip picks up the popcorn bag from the counter by the microwave",
+   "importance": "major",
+   "scene": "S3",
+   "resolution": "combination",
+   "uses": [
+    "char.pickup_toss",
+    "ACT.CLIPS.lookAround",
+    "prop.custom"
+   ],
+   "asset": "popcorn_bag"
+  },
+  {
+   "id": "R12",
+   "event": "The popcorn bag wakes: the stitch runs round it, it swells, wobbles and bursts",
+   "importance": "critical",
+   "scene": "S3",
+   "resolution": "episode_asset",
+   "uses": [
+    "prop.custom",
+    "FX.poof",
+    "SETKIT.stitch",
+    "audio.sfx_music"
+   ],
+   "asset": "popcorn_bag",
+   "deliverable": "assets/popcorn_bag.js with swell, wobble and burst states keyed by time; stitch_trace on its outline; FX.poof at the bag top on the burst frame; 'wobble' and 'pop' cues"
+  },
+  {
+   "id": "R13",
+   "event": "Dozens of popcorn creatures pour over the counter edge and hop across the floor round Pip's and Mina's ankles; they stay on the floor and later follow the parade",
+   "importance": "critical",
+   "scene": "S3",
+   "resolution": "episode_choreography",
+   "uses": [
+    "FX.emit",
+    "rng",
+    "FX.dust",
+    "cam.moves"
+   ],
+   "asset": "popcorn_peeps",
+   "gap": "creature.rig (missing); no crowd system for non-avatar creatures (CROWD draws avatars only)",
+   "deliverable": "assets/popcorn_peeps.js (3 seeded shapes) + a seeded swarm function in shots.js: FX.emit with a custom particle fn for the pour, then rng(seed) floor positions and hop phases on the floor line, about 30-45 visible in 9:16; never in front of a cast face; checked on dense stills"
+  },
+  {
+   "id": "R14",
+   "event": "Mina reacts in shock to the faces; Pip panics",
+   "importance": "major",
+   "scene": "S3",
+   "resolution": "existing",
+   "uses": [
+    "ACT.CLIPS.shock",
+    "char.faces",
+    "char.lipsync"
+   ]
+  },
+  {
+   "id": "R15",
+   "event": "Pip lifts Dad's tower sandwich off the plate with both hands",
+   "importance": "major",
+   "scene": "S4",
+   "resolution": "combination",
+   "uses": [
+    "char.two_hand_lift",
+    "ACT.CLIPS.lift",
+    "PROPS.gripsOf",
+    "prop.custom"
+   ],
+   "asset": "tower_sandwich"
+  },
+  {
+   "id": "R16",
+   "event": "The sandwich wakes in Pip's hands: the stitch climbs the stack, eyes open on the top bun and it yawns",
+   "importance": "critical",
+   "scene": "S4",
+   "resolution": "episode_asset",
+   "uses": [
+    "prop.custom",
+    "char.faces",
+    "SETKIT.stitch",
+    "audio.external_voice"
+   ],
+   "asset": "tower_sandwich",
+   "gap": "creature.rig (missing)",
+   "deliverable": "assets/tower_sandwich.js prop state (two grips) and awake state (eyes, yawning mouth that opens on the L011 loudness via ACT.mouthAt or an authored curve, lettuce arms, folded pickle legs)"
+  },
+  {
+   "id": "R17",
+   "event": "Pickle legs drop out under the lettuce; the sandwich pushes free of Pip's hands and lands on the floor, taller than Pip, with a thud and dust; seen from a low angle",
+   "importance": "critical",
+   "scene": "S4",
+   "resolution": "episode_choreography",
+   "uses": [
+    "FX.dust",
+    "cam.angles",
+    "CAM.angle",
+    "light.shadows"
+   ],
+   "asset": "tower_sandwich",
+   "gap": "creature.rig (missing); prop release is a toss clip, so the self-propelled exit from the hands is authored",
+   "deliverable": "shots.js S4: the held prop hides on the push-off frame and the creature draw takes over at the same world point; authored drop with landing squash, FX.dust at both feet, LIGHT.contact under it; low-angle keystone limited so set edges do not show; checked on dense stills"
+  },
+  {
+   "id": "R18",
+   "event": "The sandwich stomps out of the kitchen toward frame right; the cracker climbs out of the fruit bowl and the popcorn fall in behind it as a parade; Pip runs after it",
+   "importance": "critical",
+   "scene": "S4",
+   "resolution": "episode_choreography",
+   "uses": [
+    "char.run",
+    "ACT.CLIPS.run",
+    "CAMDIR.track",
+    "env.home_sets"
+   ],
+   "asset": "tower_sandwich",
+   "gap": "creature.rig (missing): creature walk cycles have no foot solver",
+   "deliverable": "a creature walk function in shots.js (body bob, alternating pickle legs with each foot held still on the floor line while planted), the cracker's climb out of the bowl, popcorn following on seeded offsets; Pip's run is the engine clip; camera CAMDIR.track on the sandwich"
+  },
+  {
+   "id": "R19",
+   "event": "Cut from the kitchen to the living room as movement continuation: the parade exits kitchen frame right and enters the living room through the arched door at frame left",
+   "importance": "major",
+   "scene": "S5",
+   "resolution": "combination",
+   "uses": [
+    "edit.transitions",
+    "TRANS.cut",
+    "edit.block_timeline",
+    "SETS.livingRoom"
+   ]
+  },
+  {
+   "id": "R20",
+   "event": "Mom and Dad sit on the sofa; Button sleeps on the rug (planted for S7)",
+   "importance": "major",
+   "scene": "S5",
+   "resolution": "combination",
+   "uses": [
+    "ACT.CLIPS.sit",
+    "SETS.livingRoom",
+    "char.dog",
+    "CP.drawDog",
+    "FX.symbol"
+   ]
+  },
+  {
+   "id": "R21",
+   "event": "The parade lines up in front of the sofa facing Mom and Dad; Pip skids into the doorway too late",
+   "importance": "major",
+   "scene": "S5",
+   "resolution": "episode_choreography",
+   "uses": [
+    "char.run",
+    "CAMDIR.shot"
+   ],
+   "asset": "tower_sandwich",
+   "deliverable": "shots.js S5: authored creature walk-in and stop positions (front-centre-right, clear of Mom's and Dad's faces); Pip run with skid stop"
+  },
+  {
+   "id": "R22",
+   "event": "Dad's pun 'Fast food!' and his laugh at his own joke with a glasses push while Mom stares; one popcorn peeps into the silence",
+   "importance": "major",
+   "scene": "S5",
+   "resolution": "existing",
+   "uses": [
+    "char.dad_glasses_watch",
+    "ACT.CLIPS.adjustSpecs",
+    "char.faces",
+    "char.lipsync",
+    "char.gaze"
+   ]
+  },
+  {
+   "id": "R23",
+   "event": "Mom turns to Pip with one raised brow and asks her deadpan question in a still MCU",
+   "importance": "critical",
+   "scene": "S5",
+   "resolution": "existing",
+   "uses": [
+    "char.faces",
+    "char.gaze",
+    "char.lipsync",
+    "cam.intent",
+    "cam.angles"
+   ]
+  },
+  {
+   "id": "R24",
+   "event": "Pip confesses; on each named snack the creature steps forward on its own word",
+   "importance": "major",
+   "scene": "S5",
+   "resolution": "episode_choreography",
+   "uses": [
+    "ACT.CLIPS.deflate",
+    "WORD_IN",
+    "char.lipsync",
+    "edit.block_timeline"
+   ],
+   "deliverable": "shots.js S5: creature step-forward keys placed at WORD_IN times of 'it', 'popcorn' and 'cracker' in L016 once the real alignment exists (STAGE=align)"
+  },
+  {
+   "id": "R25",
+   "event": "Mina steps in and offers the strawberry box again",
+   "importance": "major",
+   "scene": "S6",
+   "resolution": "existing",
+   "uses": [
+    "char.walk",
+    "ACT.CLIPS.present",
+    "char.lipsync"
+   ]
+  },
+  {
+   "id": "R26",
+   "event": "Hand-to-hand handoff: Mina gives Pip one strawberry",
+   "importance": "critical",
+   "scene": "S6",
+   "resolution": "episode_choreography",
+   "uses": [
+    "ACT.CLIPS.present",
+    "ACT.CLIPS.reach",
+    "char.pickup_toss",
+    "PROPS.gripOf"
+   ],
+   "asset": "strawberry",
+   "gap": "props have one holder (stage.js PROPS: grab {by}); no handoff between two actors in the registry (find give handoff hand over pass: nothing)",
+   "deliverable": "shots.js S6: two prop instances swapped on one contact frame (Mina's held strawberry hides as Pip's reach reaches the same world point; Pip's strawberry is a pickup from that point); verified on dense stills that the strawberry never jumps"
+  },
+  {
+   "id": "R27",
+   "event": "The shared strawberry does nothing: Pip braces, a held insert of the still strawberry, no stitch, then his relief",
+   "importance": "critical",
+   "scene": "S6",
+   "resolution": "existing",
+   "uses": [
+    "cam.intent",
+    "cam.framing",
+    "char.faces"
+   ]
+  },
+  {
+   "id": "R28",
+   "event": "Pip bites; the creatures cheer (popcorn hop in a wave, cracker waves, sandwich bounces); Mom smiles, Dad cheers; hearts",
+   "importance": "major",
+   "scene": "S6",
+   "resolution": "episode_choreography",
+   "uses": [
+    "ACT.CLIPS.cheer",
+    "FX.symbol",
+    "FX.emit",
+    "char.faces"
+   ],
+   "asset": "popcorn_peeps",
+   "deliverable": "shots.js S6: creature cheer keys (popcorn wave by seeded phase, cracker arm wave, sandwich bounce with squash); FX.symbol hearts from Mina and Pip"
+  },
+  {
+   "id": "R29",
+   "event": "Light warms toward golden evening as the strawberry is shared",
+   "importance": "major",
+   "scene": "S6",
+   "resolution": "existing",
+   "uses": [
+    "light.grades",
+    "LIGHT.gradeMix",
+    "color.look_system"
+   ]
+  },
+  {
+   "id": "R30",
+   "event": "Button wakes, leaps and snatches the half strawberry from Pip's fingers into his mouth",
+   "importance": "critical",
+   "scene": "S7",
+   "resolution": "episode_choreography",
+   "uses": [
+    "char.dog",
+    "CP.drawDog",
+    "kf",
+    "audio.sfx_music"
+   ],
+   "asset": "strawberry",
+   "gap": "char.dog partial: CP.drawDog draws only x, y, s, face, t, flip (no poses, no mouth carry, no physics clips)",
+   "deliverable": "shots.js S7: Button's hop authored as x/y keys with a landing squash; the strawberry prop drawn at Button's mouth point (front layer) from the snatch frame; 'whoosh' cue"
+  },
+  {
+   "id": "R31",
+   "event": "The stolen strawberry wakes in Button's mouth: the stitch zips round it, its eyes pop, it squeaks; Button's eyes go wide",
+   "importance": "critical",
+   "scene": "S7",
+   "resolution": "episode_asset",
+   "uses": [
+    "prop.custom",
+    "SETKIT.stitch",
+    "char.faces",
+    "audio.external_voice"
+   ],
+   "asset": "strawberry_critter",
+   "gap": "creature.rig (missing)",
+   "deliverable": "assets/strawberry.js awake state (tiny eyes, squeak mouth, flapping leaf cap) + stitch_trace 0.4 s zip from Button's mouth; Button face 'shock'"
+  },
+  {
+   "id": "R32",
+   "event": "Pip points at Button: 'Button! You stole it!'",
+   "importance": "major",
+   "scene": "S7",
+   "resolution": "existing",
+   "uses": [
+    "ACT.CLIPS.pointAt",
+    "char.faces",
+    "char.lipsync"
+   ]
+  },
+  {
+   "id": "R33",
+   "event": "Loop: the last CU of the strawberry blinking in Button's mouth sits at frame 0's screen position and size and hard-cuts to frame 0 (the cracker blinking at Pip's mouth); no rewind device",
+   "importance": "major",
+   "scene": "S7",
+   "resolution": "combination",
+   "uses": [
+    "edit.transitions",
+    "TRANS.cut",
+    "cam.framing",
+    "CAM.frame"
+   ]
+  },
+  {
+   "id": "R34",
+   "event": "Creature sounds (cracker squeak, popcorn peeps, sandwich yawn, strawberry squeak) come from the ElevenLabs session as creature lines; foley from the SFX bank (pop, squeak, wobble, crunch, thud, whoosh, cheer)",
+   "importance": "major",
+   "scene": "S2",
+   "resolution": "combination",
+   "uses": [
+    "audio.external_voice",
+    "audio.sfx_music"
+   ]
+  },
+  {
+   "id": "R35",
+   "event": "Creatures' mouths move on their own sounds (yawn, squeaks, peeps): creature lip sync",
+   "importance": "minor",
+   "scene": "S4",
+   "resolution": "episode_choreography",
+   "uses": [
+    "ACT.mouthAt",
+    "char.lipsync"
+   ],
+   "gap": "char.lipsync drives cast actors; a creature asset has no mouth set",
+   "deliverable": "each creature draw takes an 'open' 0..1 value; shots.js feeds it from the line's loudness (ACT.mouthAt if it accepts an arbitrary line, else an authored curve over the line's real window)"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "S1",
+   "name": "The cracker wakes",
+   "dur": 3.2,
+   "location": "kitchen",
+   "characters": {
+    "pip": {
+     "wants": "to eat the cracker he just pinched before anyone sees",
+     "knows": "nothing about the rule yet",
+     "emotion": "sneaky -> frozen wonder"
+    },
+    "cracker_critter": {
+     "wants": "to see who is holding it",
+     "knows": "it has just woken up",
+     "emotion": "sleepy -> startled"
+    }
+   },
+   "beats": [
+    {
+     "id": "S1.B1",
+     "t": 0,
+     "what": "Frame 0: CU of Pip at the counter, mouth open, a stolen cracker beside it; the gold stitch is closing its lap round the cracker",
+     "why": "the premise must read before any word",
+     "line": 0,
+     "camera": {
+      "intent": "emotion",
+      "why": "Pip's face and the cracker share one readable frame at phone size"
+     },
+     "action": "Pip holds the cracker up beside his open mouth; his eyes cross toward it",
+     "sound": "thread-pull zip"
+    },
+    {
+     "id": "S1.B2",
+     "t": 1.0,
+     "what": "ECU insert: the cracker's eyes pop open on 'steal' and two tiny legs drop under it",
+     "why": "the rule fires on the word that names its cause",
+     "camera": {
+      "intent": "insert",
+      "why": "the eyes opening is the whole premise; nothing else may compete"
+     },
+     "action": "eyes pop, legs drop",
+     "sound": "pop"
+    },
+    {
+     "id": "S1.B3",
+     "t": 2.1,
+     "what": "Back on Pip, frozen; the cracker blinks at him on 'alive'",
+     "why": "Pip's shock tells the viewer this is new to him too",
+     "camera": {
+      "intent": "reaction",
+      "why": "his eyes land where they were at frame 0, so the cut does not jump"
+     },
+     "action": "Pip face curious -> shock (react)",
+     "sound": ""
+    }
+   ],
+   "contacts": [
+    {
+     "actor": "pip",
+     "event": "holds the cracker in a one-hand grip",
+     "support": "cracker_critter grip point"
+    }
+   ],
+   "lighting": "kitchen afternoon, LOOK C; a small gold glow travels with the stitch head only",
+   "effects": "stitch_trace from Pip's fingertip round the cracker; sparkle where the stitch closes",
+   "continuity": {
+    "pip": "at the counter left of the sink, the cracker in his right hand",
+    "inventory": {
+     "pip": [
+      "cracker"
+     ]
+    },
+    "room": "kitchen NORMAL, cracker box open on the counter"
+   },
+   "cause": "Pip has just pinched a cracker from the open box (the instant before frame 0)",
+   "consequence": "a living cracker sits in Pip's hand"
+  },
+  {
+   "id": "S2",
+   "name": "Runaway, rule, refusal",
+   "dur": 7.8,
+   "location": "kitchen",
+   "characters": {
+    "pip": {
+     "wants": "to catch the cracker, then to look innocent, then to keep sneaking",
+     "knows": "a stolen cracker came alive",
+     "emotion": "shock -> guilty -> smug"
+    },
+    "mina": {
+     "wants": "to share her strawberries with Pip",
+     "knows": "she just saw a cracker run past",
+     "emotion": "cheerful -> shrug"
+    },
+    "mom": {
+     "wants": "everyone hungry for dinner",
+     "knows": "Pip is in the kitchen",
+     "emotion": "firm (off screen)"
+    },
+    "cracker_critter": {
+     "wants": "to get away",
+     "knows": "where the fruit bowl is",
+     "emotion": "gleeful"
+    }
+   },
+   "beats": [
+    {
+     "id": "S2.B1",
+     "t": 0,
+     "what": "The cracker leaps from Pip's fingers, lands on the counter, scurries left and dives into the fruit bowl",
+     "why": "the creature acts for itself: Pip cannot eat what he steals",
+     "line": 1,
+     "camera": {
+      "intent": "action",
+      "why": "a locked frame of the counter keeps every hop readable against a still world"
+     },
+     "action": "authored hop arcs on the counter line with squash",
+     "sound": "squeak, tiny steps, plop"
+    },
+    {
+     "id": "S2.B2",
+     "t": 1.8,
+     "what": "Mom calls the rule from the living room; Pip whips his hands behind his back",
+     "why": "the conflict arrives the moment he breaks the rule",
+     "line": 2,
+     "camera": {
+      "intent": "comedy",
+      "why": "the innocent pose is the joke and needs his whole body"
+     },
+     "action": "Pip innocent clip, guilty face, eyes to frame right where Mom's voice comes from",
+     "sound": ""
+    },
+    {
+     "id": "S2.B3",
+     "t": 3.8,
+     "what": "Wide: Mina at the table with her strawberry box, Dad's tower sandwich with its DAD flag on the plate beside her; Pip's stomach growls",
+     "why": "plants the sandwich and the strawberries before they matter, and shows the hunger",
+     "line": 3,
+     "camera": {
+      "intent": "establish",
+      "why": "the table geography is what S4 and S6 start from"
+     },
+     "action": "Pip clutches his stomach; GRRMBL word",
+     "sound": "growl (L004)"
+    },
+    {
+     "id": "S2.B4",
+     "t": 4.8,
+     "what": "Mina holds out her strawberry box",
+     "why": "the given snack is offered",
+     "line": 4,
+     "camera": {
+      "intent": "twoShot",
+      "why": "the offer and the refusal must be in one frame"
+     },
+     "action": "Mina present clip toward Pip",
+     "sound": ""
+    },
+    {
+     "id": "S2.B5",
+     "t": 5.9,
+     "what": "Pip waves it off; Mina shrugs and eats one of her own strawberries: nothing happens",
+     "why": "Pip's flaw in one line; the second rule is planted without a word",
+     "line": 5,
+     "camera": {
+      "intent": "dialogue",
+      "why": "Pip's smug face carries the line while Mina's untouched strawberry stays in frame"
+     },
+     "action": "Pip shrugGrin; Mina eats (R09)",
+     "sound": "crunch"
+    }
+   ],
+   "contacts": [
+    {
+     "actor": "cracker_critter",
+     "event": "hops and lands",
+     "support": "counter top, then fruit bowl"
+    },
+    {
+     "actor": "mina",
+     "event": "holds the box, eats one strawberry",
+     "support": "strawberry_box grip"
+    }
+   ],
+   "lighting": "kitchen afternoon, warm window light from the sink window",
+   "effects": "small dust at each cracker landing; GRRMBL from Pip's stomach in the caption gap; no effect on Mina's strawberry",
+   "continuity": {
+    "pip": "centre-left in the kitchen, hands empty",
+    "mina": "seated at seatL with the strawberry box",
+    "cracker_critter": "hidden in the fruit bowl",
+    "inventory": {
+     "mina": [
+      "strawberry_box"
+     ]
+    },
+    "room": "kitchen NORMAL, sandwich on the table plate"
+   },
+   "cause": "the cracker woke in Pip's hand",
+   "consequence": "Pip refuses the given snack and keeps stealing; the 'given stays still' rule is planted"
+  },
+  {
+   "id": "S3",
+   "name": "The popcorn swarm",
+   "dur": 8.5,
+   "location": "kitchen",
+   "characters": {
+    "pip": {
+     "wants": "a snack that cannot run away",
+     "knows": "stolen crackers run",
+     "emotion": "determined -> panic"
+    },
+    "mina": {
+     "wants": "to do what Pip does",
+     "knows": "Pip is sneaking",
+     "emotion": "copying -> amazed"
+    },
+    "popcorn_peeps": {
+     "wants": "to explore everything at once",
+     "knows": "",
+     "emotion": "excited"
+    }
+   },
+   "beats": [
+    {
+     "id": "S3.B1",
+     "t": 0,
+     "what": "Pip sneak-walks right past the stove and the fridge; Mina copies his sneak a beat behind",
+     "why": "a new plan, and Mina's chemistry beat",
+     "camera": {
+      "intent": "track",
+      "why": "the follow keeps both sneakers in frame and shows the route to the popcorn"
+     },
+     "action": "Pip walk style sneak; Mina walk style sneak starting 0.3 s later",
+     "sound": "soft steps"
+    },
+    {
+     "id": "S3.B2",
+     "t": 1.6,
+     "what": "Pip reaches the popcorn bag by the microwave and picks it up",
+     "why": "his theory is that a snack without legs is safe",
+     "line": 6,
+     "camera": {
+      "intent": "comedy",
+      "why": "his confident line plays on his face with the bag in frame"
+     },
+     "action": "lookAround, then pickup",
+     "sound": ""
+    },
+    {
+     "id": "S3.B3",
+     "t": 3.3,
+     "what": "Insert: the stitch runs round the bag, the bag swells, wobbles and bursts",
+     "why": "the rule shown in full a second time, on a new kind of snack",
+     "camera": {
+      "intent": "insert",
+      "why": "the swelling bag is the setup; it must fill the frame"
+     },
+     "action": "bag states swell -> wobble -> burst",
+     "sound": "wobble, pop"
+    },
+    {
+     "id": "S3.B4",
+     "t": 4.3,
+     "what": "Dozens of popcorn creatures pour over the counter edge and hop across the floor round Pip's ankles",
+     "why": "the escalation is number and spread",
+     "line": 7,
+     "camera": {
+      "intent": "reveal",
+      "why": "pulling back shows how many there are and that they now own the floor"
+     },
+     "action": "pour (FX.emit), then seeded floor hops",
+     "sound": "peep chorus (L008), plops"
+    },
+    {
+     "id": "S3.B5",
+     "t": 6.0,
+     "what": "Mina, ankle-deep in popcorn, stares; Pip panics",
+     "why": "a witness names what we see",
+     "line": 8,
+     "camera": {
+      "intent": "reaction",
+      "why": "her shock measures how big this is"
+     },
+     "action": "Mina shock clip; Pip panic face",
+     "sound": ""
+    }
+   ],
+   "contacts": [
+    {
+     "actor": "pip",
+     "event": "pickup of the popcorn bag",
+     "support": "popcorn_bag grip"
+    },
+    {
+     "actor": "popcorn_peeps",
+     "event": "land on the floor",
+     "support": "floor line"
+    }
+   ],
+   "lighting": "afternoon; the popcorn adds bright warm whites at floor level",
+   "effects": "stitch on the bag, FX.poof at the bag top, tiny dust at popcorn landings",
+   "continuity": {
+    "pip": "by the microwave counter, empty-handed (the burst bag lies on the counter)",
+    "mina": "behind Pip, standing in popcorn",
+    "popcorn_peeps": "spread over the kitchen floor",
+    "room": "kitchen POPCORN"
+   },
+   "cause": "Pip believes a snack without legs cannot run away",
+   "consequence": "the kitchen floor is alive and Pip is desperate for one real bite"
+  },
+  {
+   "id": "S4",
+   "name": "The tower sandwich",
+   "dur": 10.0,
+   "location": "kitchen",
+   "characters": {
+    "pip": {
+     "wants": "one bite before anything else wakes",
+     "knows": "every stolen snack has woken so far",
+     "emotion": "desperate -> horrified -> panic"
+    },
+    "tower_sandwich": {
+     "wants": "to stretch its legs and find its owner",
+     "knows": "it is Dad's",
+     "emotion": "sleepy -> purposeful"
+    },
+    "mina": {
+     "wants": "to see what happens",
+     "knows": "snacks have faces now",
+     "emotion": "wide-eyed"
+    }
+   },
+   "beats": [
+    {
+     "id": "S4.B1",
+     "t": 0,
+     "what": "Pip spots Dad's sandwich on the table, crosses to it and lifts it in both hands",
+     "why": "the biggest theft, chosen out of hunger",
+     "line": 9,
+     "camera": {
+      "intent": "action",
+      "why": "the two-hand lift must read whole: hands on the bread, weight in the knees"
+     },
+     "action": "walk to the table, lift clip with two grips",
+     "sound": ""
+    },
+    {
+     "id": "S4.B2",
+     "t": 3.2,
+     "what": "The stitch climbs the stack, eyes open on the top bun and it yawns",
+     "why": "the sandwich's personality: big, sleepy, unbothered",
+     "line": 10,
+     "camera": {
+      "intent": "insert",
+      "why": "the yawn is the creature's character beat, at Pip's eye level"
+     },
+     "action": "fast stitch climb, eyes open, yawn",
+     "sound": "yawn (L011)"
+    },
+    {
+     "id": "S4.B3",
+     "t": 4.6,
+     "what": "Pickle legs drop out under the lettuce; it pushes free of Pip's hands and lands on the floor, taller than him",
+     "why": "the escalation is size: this one is bigger than the thief",
+     "camera": {
+      "intent": "action",
+      "angle": "low",
+      "why": "a locked low-angle frame with Pip in it gives the height a scale"
+     },
+     "action": "push-off, drop, landing squash",
+     "sound": "thud",
+     "fx": "FX.dust at both feet"
+    },
+    {
+     "id": "S4.B4",
+     "t": 6.0,
+     "what": "It stomps toward frame right; the cracker climbs out of the fruit bowl and the popcorn fall in behind it: a parade",
+     "why": "every consequence now follows one leader",
+     "camera": {
+      "intent": "track",
+      "why": "the follow shows the parade forming and where it is heading"
+     },
+     "action": "creature walk cycle, followers on seeded offsets",
+     "sound": "heavy steps, peeps"
+    },
+    {
+     "id": "S4.B5",
+     "t": 7.3,
+     "what": "Pip runs after it",
+     "why": "he realises the parade is heading to Mom",
+     "line": 11,
+     "camera": {
+      "intent": "comedy",
+      "why": "Pip's panic against the parade's calm in one frame"
+     },
+     "action": "Pip run toward frame right",
+     "sound": ""
+    }
+   ],
+   "contacts": [
+    {
+     "actor": "pip",
+     "event": "two-hand lift of the sandwich",
+     "support": "tower_sandwich grips"
+    },
+    {
+     "actor": "tower_sandwich",
+     "event": "lands and walks",
+     "support": "floor line"
+    }
+   ],
+   "lighting": "afternoon; the low angle shows more of the bright ceiling and pendants behind the sandwich",
+   "effects": "stitch climb, dust on the landing and on the first steps only",
+   "continuity": {
+    "pip": "exits frame right, running",
+    "tower_sandwich": "exits frame right leading",
+    "cracker_critter": "following the sandwich",
+    "popcorn_peeps": "following",
+    "mina": "stays in the kitchen",
+    "room": "kitchen EMPTY_PLATE, a few popcorn left behind"
+   },
+   "cause": "Pip is hungrier and thinks one bite of something big is worth it",
+   "consequence": "the creatures leave the kitchen toward the living room, where Mom and Dad are"
+  },
+  {
+   "id": "S5",
+   "name": "Caught",
+   "dur": 11.0,
+   "location": "livingRoom",
+   "characters": {
+    "mom": {
+     "wants": "an answer",
+     "knows": "the sandwich is Dad's and Pip is behind this",
+     "emotion": "surprise -> deadpan"
+    },
+    "dad": {
+     "wants": "a laugh",
+     "knows": "that is his sandwich",
+     "emotion": "delight"
+    },
+    "pip": {
+     "wants": "to stop the parade before Mom sees it",
+     "knows": "it is too late",
+     "emotion": "panic -> guilty -> honest"
+    },
+    "tower_sandwich": {
+     "wants": "its owner",
+     "knows": "where Dad is",
+     "emotion": "purposeful"
+    },
+    "button": {
+     "wants": "to sleep",
+     "knows": "",
+     "emotion": "asleep"
+    }
+   },
+   "beats": [
+    {
+     "id": "S5.B1",
+     "t": 0,
+     "what": "The parade comes through the arched door at frame left and marches in front of the sofa where Mom and Dad sit; Button sleeps on the rug",
+     "why": "the evidence arrives before Pip does",
+     "camera": {
+      "intent": "establish",
+      "why": "door, sofa and rug geography, and the parade passing the parents"
+     },
+     "action": "creature walks; Mom and Dad seated",
+     "sound": "steps, peeps"
+    },
+    {
+     "id": "S5.B2",
+     "t": 2.0,
+     "what": "The parade lines up facing the sofa; Pip skids into the doorway",
+     "why": "Pip arrives one second too late",
+     "camera": {
+      "intent": "action",
+      "why": "his skid stop and the finished line-up read in one frame"
+     },
+     "action": "Pip run with skid stop",
+     "sound": "skid"
+    },
+    {
+     "id": "S5.B3",
+     "t": 3.0,
+     "what": "Dad's pun, then his laugh at his own joke and a glasses push; one popcorn peeps into the silence; Mom stares at Dad",
+     "why": "the family's chemistry beat before the turn",
+     "lines": [
+      12,
+      13
+     ],
+     "camera": {
+      "intent": "comedy",
+      "why": "Dad's laugh and Mom's stare need to be in one frame"
+     },
+     "action": "Dad laugh face, adjustSpecs; Mom stare",
+     "sound": "one peep"
+    },
+    {
+     "id": "S5.B4",
+     "t": 5.2,
+     "what": "Mom turns to Pip, one raised brow, and asks",
+     "why": "the turn: Pip is caught",
+     "line": 14,
+     "camera": {
+      "intent": "emotion",
+      "angle": "low",
+      "why": "a still MCU from a slight low angle after the chaos gives Mom the power of the scene (SHORT.md: Power (Mom) MCU low angle)"
+     },
+     "action": "Mom brows 'one', deadpan, no gesture",
+     "sound": ""
+    },
+    {
+     "id": "S5.B5",
+     "t": 7.4,
+     "what": "Pip confesses; each named creature steps forward on its word; silence; his stomach growls",
+     "why": "the start of Pip's change: honesty, and the need under the theft",
+     "lines": [
+      15,
+      16
+     ],
+     "camera": {
+      "intent": "dialogue",
+      "why": "Pip and the line-up together so each noun lands on its creature"
+     },
+     "action": "Pip deflate; creature steps on WORD_IN times; everyone looks at Pip's stomach",
+     "sound": "growl (L017)"
+    }
+   ],
+   "contacts": [
+    {
+     "actor": "mom",
+     "event": "seated",
+     "support": "sofa (sofaL)"
+    },
+    {
+     "actor": "dad",
+     "event": "seated",
+     "support": "sofa (sofaR)"
+    },
+    {
+     "actor": "tower_sandwich",
+     "event": "walks and stops",
+     "support": "floor line"
+    }
+   ],
+   "lighting": "living room late afternoon, a touch cooler and stiller than the kitchen; Mom keyed (LOOK.keyLight)",
+   "effects": "zzz over Button; a sweat drop on Pip at Mom's question; GRRMBL in the gap after the confession",
+   "continuity": {
+    "pip": "in the doorway at frame left",
+    "mom": "seated sofaL",
+    "dad": "seated sofaR",
+    "button": "asleep on the rug front-right",
+    "creatures": "lined up front-centre-right, facing the sofa",
+    "room": "living room NORMAL"
+   },
+   "cause": "the parade walked the evidence to the parents",
+   "consequence": "Pip owns up and his hunger is out in the open"
+  },
+  {
+   "id": "S6",
+   "name": "The shared strawberry",
+   "dur": 9.0,
+   "location": "livingRoom",
+   "characters": {
+    "mina": {
+     "wants": "to help Pip",
+     "knows": "he refused her once",
+     "emotion": "kind"
+    },
+    "pip": {
+     "wants": "to eat something without trouble",
+     "knows": "stolen snacks wake",
+     "emotion": "humble -> nervous -> relieved -> warm"
+    },
+    "mom": {
+     "wants": "Pip to learn",
+     "knows": "he told the truth",
+     "emotion": "deadpan -> smile"
+    },
+    "dad": {
+     "wants": "to join the cheer",
+     "knows": "",
+     "emotion": "happy"
+    },
+    "button": {
+     "wants": "the smell of strawberry",
+     "knows": "",
+     "emotion": "asleep -> sniffing"
+    }
+   },
+   "beats": [
+    {
+     "id": "S6.B1",
+     "t": 0,
+     "what": "Mina steps in beside Pip with her strawberry box and offers again",
+     "why": "the S2 offer returns when Pip can finally hear it",
+     "line": 17,
+     "camera": {
+      "intent": "twoShot",
+      "why": "repeats the S2 offer framing so the callback is felt"
+     },
+     "action": "Mina walks in from the door, present clip",
+     "sound": ""
+    },
+    {
+     "id": "S6.B2",
+     "t": 1.5,
+     "what": "Pip says yes; Mina hands him one strawberry",
+     "why": "the snack is given, not taken",
+     "line": 18,
+     "camera": {
+      "intent": "insert",
+      "why": "the hand-to-hand handoff is the moment of giving"
+     },
+     "action": "handoff (R26)",
+     "sound": ""
+    },
+    {
+     "id": "S6.B3",
+     "t": 2.6,
+     "what": "Pip braces for the stitch: nothing happens",
+     "why": "the second rule pays off as an absence",
+     "camera": {
+      "intent": "hold",
+      "why": "holding on a strawberry that does nothing makes the absence the reveal"
+     },
+     "action": "Pip squints, then opens one eye",
+     "sound": "silence"
+    },
+    {
+     "id": "S6.B4",
+     "t": 3.6,
+     "what": "Pip's delight",
+     "why": "relief is the emotional change made visible",
+     "line": 19,
+     "camera": {
+      "intent": "reaction",
+      "why": "his face carries the turn"
+     },
+     "action": "face relieved -> happy",
+     "sound": ""
+    },
+    {
+     "id": "S6.B5",
+     "t": 4.9,
+     "what": "He bites; the creatures cheer; Mom smiles; Dad cheers; Button lifts his head and sniffs",
+     "why": "the payoff, and the plant for the button joke",
+     "line": 20,
+     "camera": {
+      "intent": "pull",
+      "why": "pulling back releases the tension and gathers the family, the creatures and Button into one frame"
+     },
+     "action": "bite (R09), cheers (R28), Button sniffs",
+     "sound": "crunch, cheer"
+    }
+   ],
+   "contacts": [
+    {
+     "actor": "mina",
+     "event": "hands over the strawberry",
+     "support": "strawberry grip"
+    },
+    {
+     "actor": "pip",
+     "event": "takes and bites the strawberry",
+     "support": "strawberry grip"
+    }
+   ],
+   "lighting": "gradeMix from late afternoon toward golden evening across the scene",
+   "effects": "no stitch on the strawberry; hearts from Mina and Pip; popcorn hop wave",
+   "continuity": {
+    "pip": "near the doorway, half a strawberry in his right hand",
+    "mina": "beside Pip, box in hand",
+    "button": "awake on the rug, head up",
+    "room": "living room EVENING"
+   },
+   "cause": "Pip confessed and is still hungry",
+   "consequence": "Pip has changed: he accepts and enjoys a shared snack; half a strawberry is left in his hand"
+  },
+  {
+   "id": "S7",
+   "name": "Button's turn",
+   "dur": 5.5,
+   "location": "livingRoom",
+   "characters": {
+    "button": {
+     "wants": "the strawberry",
+     "knows": "it smells good",
+     "emotion": "greedy -> shock"
+    },
+    "pip": {
+     "wants": "to finish his strawberry",
+     "knows": "stolen snacks wake",
+     "emotion": "happy -> gleeful outrage"
+    },
+    "strawberry_critter": {
+     "wants": "out of the dog's mouth",
+     "knows": "it was just stolen",
+     "emotion": "surprised"
+    }
+   },
+   "beats": [
+    {
+     "id": "S7.B1",
+     "t": 0,
+     "what": "Button leaps up and snatches the half strawberry from Pip's fingers",
+     "why": "Button steals things: the rule meets a new thief",
+     "camera": {
+      "intent": "action",
+      "why": "the snatch must read whole, hand and mouth in one frame"
+     },
+     "action": "authored dog hop; the strawberry attaches to Button's mouth point",
+     "sound": "whoosh"
+    },
+    {
+     "id": "S7.B2",
+     "t": 0.9,
+     "what": "The stitch zips round the strawberry in Button's mouth; its eyes pop; it squeaks; Button's eyes go wide",
+     "why": "the rule is about stealing, not about Pip",
+     "line": 21,
+     "camera": {
+      "intent": "insert",
+      "why": "the effect on the stolen object at the thief's mouth"
+     },
+     "action": "stitch zip 0.4 s, eyes pop, Button face shock",
+     "sound": "squeak (L022)"
+    },
+    {
+     "id": "S7.B3",
+     "t": 2.0,
+     "what": "Pip points at Button",
+     "why": "Pip is on the right side of the rule now",
+     "line": 22,
+     "camera": {
+      "intent": "reaction",
+      "why": "his gleeful outrage is the last laugh"
+     },
+     "action": "pointAt Button",
+     "sound": ""
+    },
+    {
+     "id": "S7.B4",
+     "t": 4.0,
+     "what": "CU: the strawberry blinks in Button's mouth, framed where the cracker was at frame 0; hard cut to frame 0",
+     "why": "the loop: one stolen snack blinking cuts to the first",
+     "camera": {
+      "intent": "graphic",
+      "why": "same screen position and size as the frame 0 cracker, so the loop reads as one image"
+     },
+     "action": "blink",
+     "sound": ""
+    }
+   ],
+   "contacts": [
+    {
+     "actor": "button",
+     "event": "snatches the strawberry",
+     "support": "Button's mouth point"
+    }
+   ],
+   "lighting": "golden evening; one gold glint of stitch",
+   "effects": "stitch_trace zip from Button's mouth; tiny sparkle; no shake, no flash",
+   "continuity": {
+    "button": "on the rug with the strawberry creature in his mouth",
+    "pip": "pointing, near the doorway",
+    "room": "living room EVENING"
+   },
+   "cause": "Button smelled the strawberry in S6",
+   "consequence": "the rule turns on another thief and the last blink cuts back to frame 0"
+  }
+ ],
+ "verification": [
+  "Frame 0 reads with no caption at 360 px wide: Pip's face, the cracker, its open eyes and the gold stitch (S1 00:00.0)",
+  "the cracker's eyes open on the aligned word 'steal' in L001 (S1, about 00:01.0)",
+  "the stitch always starts at the thief's fingertip or mouth (S1, S3, S4, S7)",
+  "the cracker's feet are on the counter-top line on every landing (S2 00:03.2-00:05.0, dense stills)",
+  "Dad's sandwich with the DAD flag is visible on the table in the S2 wide, before S4 (S2 about 00:07.0)",
+  "Mina's own strawberry in S2 and the shared one in S6 show no stitch and no eyes on any frame",
+  "popcorn creatures never cover Pip's, Mina's, Mom's or Dad's eyes or mouth (S3-S6)",
+  "the sandwich stands taller than Pip after it lands and its planted feet do not slide (S4 00:24.1-00:29.5)",
+  "screen direction: the parade exits the kitchen frame right and enters the living room from the left door (S4 -> S5 cut)",
+  "each named creature steps forward on its own aligned word in L016 (S5)",
+  "the strawberry handoff has no jump between Mina's hand and Pip's hand (S6, dense stills)",
+  "captions never cover a cast face or a creature's eyes",
+  "the last frame's strawberry sits within a few percent of frame 0's cracker position and size (S7 end vs S1 start)",
+  "Pip's mouth does not move on the stomach growls (L004, L017)"
+ ],
+ "audio": {
+  "voice": "external (ElevenLabs; voice/manifest.json): pip, mina, mom, dad speech; four creature lines; two stomach growls and Dad's laugh as nonverbal lines",
+  "music": "S1-S2 a light pizzicato sneak; S3-S4 the same theme busier and bouncier; S5 drops to near silence for Mom's question and the growl; S6 warm and full at the bite; S7 a quick comic sting under the squeak that can loop into S1",
+  "sfx": "physical events from the motion trace (steps, landings, the lift); authored cues: zip (stitch), pop, squeak, plop, wobble, crunch, thud, whoosh, cheer"
+ },
+ "render": {
+  "engine": "engine2",
+  "fps": 30,
+  "size": "1080x1920"
+ },
+ "dress": {
+  "counter": {
+   "icon": "burger",
+   "label": "SNACKS STOLEN",
+   "from_line": 0,
+   "start": 0,
+   "steps": [
+    {
+     "line": 0,
+     "value": 1
+    },
+    {
+     "line": 7,
+     "value": 2
+    },
+    {
+     "line": 10,
+     "value": 3
+    },
+    {
+     "line": 22,
+     "value": 4
+    }
+   ]
+  },
+  "note": "V12 Phase 2: the stolen-snack count is the story spine (S4 Robux chip, S1 RESPAWNS). Symbols come from the line emotions; SFX words from the creature and nonverbal lines."
+ }
+}

@@ -1,0 +1,25 @@
+line,id,speaker,voice,text,kind,event,caption,emotion,intention,emphasis,tags,pause_after,action,pronounce,file
+0,L001,pip,,What if my shadow did everything one second before me?,speech,,,curious,,,,0.0,,,L001_pip.wav
+1,L002,narrator,,(a whoosh: the shadow waves before Pip does),nonverbal,,WHOOSH!,"eerie, comic",,,,0.0,,,L002_narrator.wav
+2,L003,narrator,,Day one. The classroom.,speech,,,storyteller,,,,0.0,,,L003_narrator.wav
+3,L004,pip,,My shadow raised its hand before I did!,speech,,,amazed,,,,0.0,,,L004_pip.wav
+4,L005,zoe,,"Teacher picked your shadow, Pip.",speech,,,deadpan,,,,0.0,,,L005_zoe.wav
+5,L006,narrator,,Day two. The hallway. Two seconds ahead.,speech,,,storyteller,,,,0.0,,,L006_narrator.wav
+6,L007,pip,,It's dodging the dodgeball before it's thrown!,speech,,,excited,,,,0.0,,,L007_pip.wav
+7,L008,zoe,,Then why did you get hit?,speech,,,smug,,,,0.0,,,L008_zoe.wav
+8,L009,narrator,,Day three. The park. Five seconds.,speech,,,storyteller,,,,0.0,,,L009_narrator.wav
+9,L010,pip,,My shadow is already down the big slide!,speech,,,"excited, then worried",,,,0.0,,,L010_pip.wav
+10,L011,mina,,"Your shadow is winning tag, Pip.",speech,,,delight,,,,0.0,,,L011_mina.wav
+11,L012,narrator,,Day four. The school gate. Ten seconds.,speech,,,storyteller,,,,0.0,,,L012_narrator.wav
+12,L013,pip,,My shadow got to school before I woke up!,speech,,,panic,,,,0.0,,,L013_pip.wav
+13,L014,pip,,Everyone who subscribes gets a shadow that waits!,speech,,,"excited, to the camera",,,,0.0,,,L014_pip.wav
+14,L015,narrator,,Day five. Home. A whole minute ahead.,speech,,,"storyteller, bigger",,,,0.0,,,L015_narrator.wav
+15,L016,mom,,"Pip, your shadow already ate your dessert.",speech,,,deadpan,,,,0.0,,,L016_mom.wav
+16,L017,pip,,Hey! That was my dessert!,speech,,,outrage,,,,0.0,,,L017_pip.wav
+17,L018,narrator,,(the shadow pats its full shadow tummy),nonverbal,,BURP!,comic,,,,0.0,,,L018_narrator.wav
+18,L019,mina,,Now it's eating MY dessert!,speech,,,shock,,,,0.0,,,L019_mina.wav
+19,L020,pip,,"Shadow, please wait for me this time.",speech,,,"humble, kind",,,,0.0,,,L020_pip.wav
+20,L021,narrator,,"(the shadow stops, and holds out half a cookie)",nonverbal,,AWW!,tender,,,,0.0,,,L021_narrator.wav
+21,L022,pip,,"We share, shadow. Same time. Together.",speech,,,warm,,,,0.0,,,L022_pip.wav
+22,L023,pip,,Comment SHADOW if yours is slow too!,speech,,,"excited, to the camera",,,,0.0,,,L023_pip.wav
+23,L024,narrator,,(the shadow winks... one second early),nonverbal,,WINK!,comic,,,,0.0,,,L024_narrator.wav

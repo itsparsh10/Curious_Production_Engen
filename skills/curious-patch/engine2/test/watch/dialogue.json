@@ -1,0 +1,376 @@
+[
+  {
+    "set": "kitchen",
+    "mood": "mystery",
+    "lines": [
+      {
+        "who": "dad",
+        "text": "My watch says I already ate breakfast tomorrow.",
+        "face": "smug",
+        "move": "adjustSpecs",
+        "reply": "confused"
+      },
+      {
+        "who": "pip",
+        "text": "Then what did you have?",
+        "face": "confused",
+        "move": "lean",
+        "reply": "curious"
+      },
+      {
+        "who": "dad",
+        "text": "Apparently, six pancakes and the little paper flag that comes on top.",
+        "face": "happy",
+        "move": "shrugGrin",
+        "reply": "curious"
+      },
+      {
+        "who": "pip",
+        "text": "Dad. Your watch has a button that says skip.",
+        "face": "suspicious",
+        "move": "cross",
+        "reply": "curious"
+      },
+      {
+        "who": "dad",
+        "text": "Exactly! One tap and I never have to wait for anything again.",
+        "face": "overconfident",
+        "move": "gloat",
+        "reply": "suspicious",
+        "aside": true
+      },
+      {
+        "who": "pip",
+        "text": "Wait. What happens to the stuff in between?",
+        "face": "worried",
+        "move": "shake",
+        "reply": "curious"
+      },
+      {
+        "who": "dad",
+        "text": "Let's find out. Skip washing the dishes!",
+        "face": "grin",
+        "move": "fist",
+        "reply": "curious",
+        "sound": "magic",
+        "hold": 0.45
+      },
+      {
+        "who": "pip",
+        "text": "Dad? Your sleeves are soaked. And it's nearly lunchtime!",
+        "face": "shock",
+        "move": "cheeks",
+        "reply": "worried"
+      },
+      {
+        "who": "dad",
+        "text": "Funny. I remember pressing the button. I don't remember doing the dishes.",
+        "face": "confused",
+        "move": "adjustSpecs",
+        "reply": "curious"
+      },
+      {
+        "who": "pip",
+        "text": "We were going to build my cardboard spaceship this morning.",
+        "face": "nervous",
+        "move": "lean",
+        "reply": "curious"
+      },
+      {
+        "who": "dad",
+        "text": "Oh. Well, the whole afternoon is still ours. I promise.",
+        "face": "guilty",
+        "move": "deflate",
+        "reply": "worried"
+      }
+    ]
+  },
+  {
+    "set": "livingRoom",
+    "mood": "happy",
+    "lines": [
+      {
+        "who": "pip",
+        "text": "Okay, Captain Dad. First we need a name for our ship.",
+        "face": "happy",
+        "move": "fist",
+        "reply": "curious"
+      },
+      {
+        "who": "dad",
+        "text": "The Unbelievably Fast Flying Machine That Never Has to Wait in Line.",
+        "face": "smug",
+        "move": "gloat",
+        "reply": "confused"
+      },
+      {
+        "who": "pip",
+        "text": "That's longer than the ship! Let's call it Pickle.",
+        "face": "laugh",
+        "move": "shake",
+        "reply": "grin",
+        "aside": true
+      },
+      {
+        "who": "dad",
+        "text": "Pickle? What kind of spaceship is called Pickle?",
+        "face": "curious",
+        "move": "lean",
+        "reply": "curious"
+      },
+      {
+        "who": "pip",
+        "text": "A really fast one. Can you hold this end while I tape the wings?",
+        "face": "grin",
+        "move": "shrugGrin",
+        "reply": "curious"
+      },
+      {
+        "who": "dad",
+        "text": "Absolutely. Only, this tape takes forever to peel.",
+        "face": "happy",
+        "move": "nod",
+        "reply": "curious"
+      },
+      {
+        "who": "pip",
+        "text": "Don't even think about pressing that button.",
+        "face": "panic",
+        "move": "stopPalm",
+        "reply": "curious"
+      },
+      {
+        "who": "dad",
+        "text": "I wasn't going to. My wrist just happened to be right here.",
+        "face": "nervous",
+        "move": "adjustSpecs",
+        "reply": "curious"
+      },
+      {
+        "who": "pip",
+        "text": "The sun went down! Dad, you skipped the entire afternoon!",
+        "face": "shock",
+        "move": "cheeks",
+        "reply": "worried",
+        "sound": "magic",
+        "hold": 0.45
+      },
+      {
+        "who": "dad",
+        "text": "But the wings are perfect. Look at those little stars on the sides.",
+        "face": "confused",
+        "move": "lean",
+        "reply": "curious"
+      },
+      {
+        "who": "pip",
+        "text": "I drew them. You were right there. You even helped me spell astronaut.",
+        "face": "sad",
+        "move": "deflate",
+        "reply": "sad",
+        "hold": 0.48
+      },
+      {
+        "who": "dad",
+        "text": "I don't remember a single star.",
+        "face": "worried",
+        "move": "shake",
+        "reply": "curious"
+      }
+    ]
+  },
+  {
+    "set": "bedroom",
+    "mood": "mystery",
+    "lines": [
+      {
+        "who": "dad",
+        "text": "Hey, buddy. I found the instructions on the back of my watch.",
+        "face": "sad",
+        "move": "deflate",
+        "reply": "sad",
+        "hold": 0.48
+      },
+      {
+        "who": "pip",
+        "text": "Does it say how to get our afternoon back?",
+        "face": "suspicious",
+        "move": "cross",
+        "reply": "curious"
+      },
+      {
+        "who": "dad",
+        "text": "No. It says every time I skip something, I lose the memory of it.",
+        "face": "guilty",
+        "move": "shake",
+        "reply": "worried"
+      },
+      {
+        "who": "pip",
+        "text": "So if you skip bedtime, you'll forget our secret countdown?",
+        "face": "worried",
+        "move": "lean",
+        "reply": "curious"
+      },
+      {
+        "who": "dad",
+        "text": "I'd forget our countdown. And our voices. And probably the name of the spaceship.",
+        "face": "sad",
+        "move": "nod",
+        "reply": "sad",
+        "hold": 0.48
+      },
+      {
+        "who": "pip",
+        "text": "What is the name of the spaceship?",
+        "face": "curious",
+        "move": "lean",
+        "reply": "curious"
+      },
+      {
+        "who": "dad",
+        "text": "I was really hoping you wouldn't ask me that.",
+        "face": "embarrassed",
+        "move": "shrugGrin",
+        "reply": "curious",
+        "hold": 0.48
+      },
+      {
+        "who": "pip",
+        "text": "Pickle. And we didn't finish the most important part yet.",
+        "face": "happy",
+        "move": "nod",
+        "reply": "curious"
+      },
+      {
+        "who": "dad",
+        "text": "The engines?",
+        "face": "curious",
+        "move": "adjustSpecs",
+        "reply": "curious"
+      },
+      {
+        "who": "pip",
+        "text": "The sound the engines make. We have to invent it together.",
+        "face": "grin",
+        "move": "shake",
+        "reply": "curious"
+      },
+      {
+        "who": "dad",
+        "text": "I can do a very convincing rocket. Listen. Pfffft!",
+        "face": "overconfident",
+        "move": "gloat",
+        "reply": "suspicious",
+        "aside": true
+      },
+      {
+        "who": "pip",
+        "text": "That sounds like a duck sitting on a balloon!",
+        "face": "laugh",
+        "move": "shrugGrin",
+        "reply": "grin",
+        "aside": true
+      },
+      {
+        "who": "dad",
+        "text": "Then you do the rocket part. I'll do the duck.",
+        "face": "happy",
+        "move": "lean",
+        "reply": "curious"
+      }
+    ]
+  },
+  {
+    "set": "livingRoom",
+    "mood": "happy",
+    "lines": [
+      {
+        "who": "pip",
+        "text": "Captain Dad, are we ready to launch?",
+        "face": "determined",
+        "move": "fist",
+        "reply": "curious"
+      },
+      {
+        "who": "dad",
+        "text": "Ready. We've got enough fuel to reach the moon and get back before breakfast.",
+        "face": "happy",
+        "move": "nod",
+        "reply": "curious"
+      },
+      {
+        "who": "pip",
+        "text": "What if the countdown takes a really, really long time?",
+        "face": "curious",
+        "move": "lean",
+        "reply": "curious"
+      },
+      {
+        "who": "dad",
+        "text": "Then I'll be here for every single number.",
+        "face": "smile",
+        "move": "shake",
+        "reply": "curious"
+      },
+      {
+        "who": "pip",
+        "text": "Three! Two! One! Blast off!",
+        "face": "grin",
+        "move": "fist",
+        "reply": "curious"
+      },
+      {
+        "who": "dad",
+        "text": "Quack!",
+        "face": "laugh",
+        "move": "shrugGrin",
+        "reply": "grin",
+        "aside": true
+      },
+      {
+        "who": "pip",
+        "text": "Did you just fly our spaceship straight into the laundry basket?",
+        "face": "laugh",
+        "move": "lean",
+        "reply": "grin",
+        "aside": true
+      },
+      {
+        "who": "dad",
+        "text": "That was a perfectly controlled landing on Planet Socks.",
+        "face": "smug",
+        "move": "adjustSpecs",
+        "reply": "confused"
+      },
+      {
+        "who": "pip",
+        "text": "Tomorrow, can we build another one?",
+        "face": "happy",
+        "move": "nod",
+        "reply": "curious"
+      },
+      {
+        "who": "dad",
+        "text": "Of course. But first, I have a very important job.",
+        "face": "grin",
+        "move": "fist",
+        "reply": "curious"
+      },
+      {
+        "who": "pip",
+        "text": "What's that?",
+        "face": "confused",
+        "move": "lean",
+        "reply": "curious"
+      },
+      {
+        "who": "dad",
+        "text": "Waiting for tomorrow. With you.",
+        "face": "happy",
+        "move": "shrugGrin",
+        "reply": "curious"
+      }
+    ]
+  }
+]

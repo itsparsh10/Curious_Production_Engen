@@ -1,0 +1,117 @@
+{
+ "format": "short",
+ "status": "WARN",
+ "metrics": {
+  "duration": 57.563,
+  "shots": 57,
+  "cuts_per_min": 59.41316470649549,
+  "median_shot": 0.767,
+  "share_over_2_5s": 0.05263157894736842,
+  "moving": 0.8245614035087719,
+  "push_med": 0.03200000000000003,
+  "punches_per_min": 18.762052012577524,
+  "punch_p90": 8.542000000000003,
+  "shake": 0.21052631578947367,
+  "blur": 0.15789473684210525,
+  "motion_median": 3.7502777576446533,
+  "caption_on": 0.481,
+  "cap_chg_min": 33.354759133471156,
+  "hook_cuts": 3,
+  "last_shot": 0.1,
+  "onsets_per_min": 64.7,
+  "lufs": -14.3,
+  "lra": 1.9,
+  "quiet": 0.1579861111111111,
+  "luma": 138.81541442871094,
+  "sat": 111.01378631591797,
+  "words": 139,
+  "wpm": 144.88473498601533,
+  "speech_share": 0.9987839410732589,
+  "gaps05_min": 0.0,
+  "first_word": 0.0,
+  "caption_best": 0.481,
+  "measure_seconds": 19.1
+ },
+ "gates": {
+  "duration": {
+   "status": "PASS",
+   "value": 57.563,
+   "want": "52..59"
+  },
+  "cuts_per_min": {
+   "status": "PASS",
+   "value": 59.41316470649549,
+   "want": "55..70"
+  },
+  "share_over_2_5s": {
+   "status": "PASS",
+   "value": 0.05263157894736842,
+   "want": "<= 0.12"
+  },
+  "moving": {
+   "status": "WARN",
+   "value": 0.8245614035087719,
+   "want": ">= 0.85"
+  },
+  "punch_p90": {
+   "status": "PASS",
+   "value": 8.542000000000003,
+   "want": ">= 7.0"
+  },
+  "shake": {
+   "status": "WARN",
+   "value": 0.21052631578947367,
+   "want": ">= 0.4"
+  },
+  "motion_median": {
+   "status": "WARN",
+   "value": 3.7502777576446533,
+   "want": ">= 5.5"
+  },
+  "wpm": {
+   "status": "PASS",
+   "value": 144.88473498601533,
+   "want": ">= 135"
+  },
+  "gaps05_min": {
+   "status": "PASS",
+   "value": 0.0,
+   "want": "<= 1.0"
+  },
+  "caption_best": {
+   "status": "PASS",
+   "value": 0.481,
+   "want": ">= 0.45"
+  },
+  "hook_cuts": {
+   "status": "PASS",
+   "value": 3,
+   "want": ">= 3"
+  },
+  "first_word": {
+   "status": "PASS",
+   "value": 0.0,
+   "want": "<= 0.4"
+  },
+  "last_shot": {
+   "status": "PASS",
+   "value": 0.1,
+   "want": "<= 0.7"
+  },
+  "lufs": {
+   "status": "PASS",
+   "value": -14.3,
+   "want": "-14.3..-13.7"
+  },
+  "lra": {
+   "status": "PASS",
+   "value": 1.9,
+   "want": "<= 3.5"
+  },
+  "quiet": {
+   "status": "WARN",
+   "value": 0.1579861111111111,
+   "want": "<= 0.05"
+  }
+ }
+}

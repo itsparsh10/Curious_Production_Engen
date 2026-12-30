@@ -1,0 +1,94 @@
+{
+ "score": 11,
+ "of": 11,
+ "rows": [
+  {
+   "n": 1,
+   "name": "Camera angle (flat)",
+   "pass": true,
+   "measured": "0 tilted frames, 0 tilted cards",
+   "target": "0 / 0",
+   "fix": ""
+  },
+  {
+   "n": 2,
+   "name": "Camera motion",
+   "pass": true,
+   "measured": "push 70 %, settle 0 %, shake 0 %",
+   "target": "push 50-78, settle <= 15, shake <= 12",
+   "fix": ""
+  },
+  {
+   "n": 3,
+   "name": "Overlap (OpenCV)",
+   "pass": true,
+   "measured": "0 FAIL, 9 touching",
+   "target": "0 FAIL, touching <= 15 %",
+   "fix": ""
+  },
+  {
+   "n": 4,
+   "name": "Faces clear",
+   "pass": true,
+   "measured": "0 faces hidden or cut",
+   "target": "0",
+   "fix": ""
+  },
+  {
+   "n": 5,
+   "name": "Text + graphics",
+   "pass": true,
+   "measured": "0 text FAIL, graphics 83 %, vfx 49 %",
+   "target": "0, >= 75 %, >= 45 %",
+   "fix": ""
+  },
+  {
+   "n": 6,
+   "name": "Depth (front piece)",
+   "pass": true,
+   "measured": "100 % of 37 room shots",
+   "target": ">= 45 %",
+   "fix": ""
+  },
+  {
+   "n": 7,
+   "name": "Colour",
+   "pass": true,
+   "measured": "sat 114, bright 187, loud 18%",
+   "target": "sat 98-126, bright 172-214, loud 10-32 %, no clash",
+   "fix": ""
+  },
+  {
+   "n": 8,
+   "name": "Background detail",
+   "pass": true,
+   "measured": "edge 0.069; thin rooms none; flat walls none",
+   "target": "edge .04-.09 (whole frame), 3+ wall objects + furniture, pattern or band",
+   "fix": ""
+  },
+  {
+   "n": 9,
+   "name": "Editing rhythm",
+   "pass": true,
+   "measured": "median 0.80 s, 0 long, 3 cuts in 3 s, 11 % under .5 s",
+   "target": ".55-1.15 s, <= 10 %, >= 3, >= 10 %",
+   "fix": ""
+  },
+  {
+   "n": 10,
+   "name": "Variety",
+   "pass": true,
+   "measured": "14 templates, 0 runs of 3, top place pip_bedroom 19 %, 0 alike neighbours",
+   "target": ">= 11, 0, <= 45 %, 0",
+   "fix": ""
+  },
+  {
+   "n": 11,
+   "name": "Light and depth",
+   "pass": true,
+   "measured": "flat 0.52, soft 0.17, lower diagonals 0.23",
+   "target": "flat <= .58, soft >= .105, diagonals >= .18",
+   "fix": ""
+  }
+ ]
+}

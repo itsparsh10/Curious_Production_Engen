@@ -1,0 +1,430 @@
+{
+ "schema": "cp-lock/1",
+ "policy": "Protected foundations are locked. Extend them with new files and options; do not rewrite them. The only allowed change to a locked file is a necessary, verified bug fix (or a minimal additive guard), sealed with engine2/tools/lock_check.py seal-fix, a reason and regression evidence. Production builds stop on an unsealed change.",
+ "sealed": "2026-12-27 19:55:15",
+ "components": [
+  {
+   "id": "engine_canonical",
+   "name": "Canonical Engine 2",
+   "decision": "lock",
+   "note": "engine2/ is the only engine. No forks, no copies in episode folders (make.sh prepare checks copies by hash). Legacy engine/ and shorts/ are read-only.",
+   "files": [
+    "engine2/CONTRACT.md"
+   ]
+  },
+  {
+   "id": "character_identity",
+   "name": "Character identity, faces, Dad's glasses, hairstyles, wardrobe, body proportions",
+   "decision": "lock",
+   "files": [
+    "cast/cast.js",
+    "cast/CAST_V2.md",
+    "assets/fonts/Montserrat.ttf",
+    "assets/fonts/LilitaOne.ttf",
+    "assets/fonts/Fredoka.ttf"
+   ]
+  },
+  {
+   "id": "character_personality",
+   "name": "Character personality definitions and acting layers",
+   "decision": "lock",
+   "files": [
+    "engine2/web/motion.js",
+    "engine2/web/acting.js",
+    "bible/02_CAST.md"
+   ]
+  },
+  {
+   "id": "contact_feet_collision",
+   "name": "Hand-to-object contact, foot planting, collision mathematics",
+   "decision": "protect",
+   "files": [
+    "engine2/web/physics.js",
+    "engine2/web/stage.js"
+   ]
+  },
+  {
+   "id": "lip_sync",
+   "name": "Existing lip synchronization and word alignment",
+   "decision": "protect",
+   "files": [
+    "engine2/tools/align.py",
+    "engine2/tools/align_fix.py",
+    "engine2/tools/av_sync.py"
+   ]
+  },
+  {
+   "id": "shared_timeline",
+   "name": "Shared physical timeline across cuts",
+   "decision": "protect",
+   "files": [
+    "engine2/web/camdir.js",
+    "engine2/web/comp.js",
+    "engine2/web/core.js",
+    "engine2/web/cam.js"
+   ]
+  },
+  {
+   "id": "format_profiles",
+   "name": "Separate Shorts and landscape profiles",
+   "decision": "lock",
+   "files": [
+    "profiles/SHORT.md",
+    "profiles/LONG.md",
+    "engine2/camera_recipes.json",
+    "engine2/web/recipes.js",
+    "engine2/web/direct.js",
+    "engine2/norms.json"
+   ]
+  },
+  {
+   "id": "audio_preservation",
+   "name": "Audio preservation (lines are moved, never stretched)",
+   "decision": "lock",
+   "files": [
+    "engine2/tools/voice_place.py",
+    "engine2/tools/audio.py",
+    "engine2/tools/voice_ingest.py"
+   ]
+  },
+  {
+   "id": "approval_system",
+   "name": "Approval system and staged build",
+   "decision": "lock",
+   "files": [
+    "engine2/make.sh",
+    "engine2/tools/approval.py"
+   ]
+  },
+  {
+   "id": "qa_integrity",
+   "name": "Technical QA integrity",
+   "decision": "lock",
+   "files": [
+    "engine2/tools/qa.py",
+    "engine2/tools/motion_qa.py",
+    "engine2/tools/story_qa.py",
+    "engine2/tools/review.js",
+    "engine2/tools/check_episode.sh",
+    "engine2/tools/framing_report.py",
+    "engine2/tools/trace.js",
+    "engine2/tools/ui_counter_test.js",
+    "engine2/tools/verify_tests.py",
+    "engine2/tools/test_clips.py",
+    "engine2/tools/suite_cues.py",
+    "engine2/tools/suite_deliver.py",
+    "engine2/tools/suite_sheets.py",
+    "engine2/tools/caption_qa.js",
+    "engine2/tools/plan_check.py",
+    "engine2/tools/gap_report.py",
+    "engine2/tools/density_check.py",
+    "engine2/tools/master_v12.af",
+    "engine2/web/dress.js",
+    "engine2/tools/direction_pass.py",
+    "engine2/tools/dress_qa.js"
+   ]
+  },
+  {
+   "id": "regression_fixtures",
+   "name": "The ten animation tests (fixtures)",
+   "decision": "lock",
+   "files": [
+    "engine2/test/motion_suite/shots.js",
+    "engine2/test/cinematic/shots.js",
+    "engine2/test/cinematic/script.json",
+    "engine2/test/cinematic/episode_extra.js",
+    "engine2/tools/ten_tests.sh",
+    "engine2/tools/suite.sh"
+   ]
+  },
+  {
+   "id": "originality_rules",
+   "name": "Originality requirements and competitor blacklist",
+   "decision": "lock",
+   "files": [
+    "bible/01_BRAND.md"
+   ]
+  }
+ ],
+ "read_only": [
+  {
+   "id": "previous_outputs",
+   "name": "Previous production outputs",
+   "manifest": ".work/v11/baseline/manifest_outputs.json"
+  },
+  {
+   "id": "reference_library",
+   "name": "Competitor reference library",
+   "manifest": ".work/v11/baseline/manifest_references.json"
+  }
+ ],
+ "hashes": {
+  "engine2/CONTRACT.md": "e69e1b4da59157980e946d416a99ce911c51ee2299574baddc2adea2f9ccab62",
+  "cast/cast.js": "f49681bd498460d2467dcfd6919e269da4f422a354cefa79dd0e3222e49af2e4",
+  "cast/CAST_V2.md": "c2751930653336235e9d31dd42ba6b7be06efe95e34484a182d8469f14c32a7f",
+  "assets/fonts/Montserrat.ttf": "0f7b311b2f3279e4eef9b2f968bcdbab6e28f4daeb1f049f4f278a902bcd82f7",
+  "assets/fonts/LilitaOne.ttf": "f5b641c45c69d772ee4eda687bc9fda411d5cad6b0b45371491da4580cbc8d59",
+  "assets/fonts/Fredoka.ttf": "2ba02e68b152868aef9ba28e24b3648c7d457fe6f25c761f2c2c53fb61a73fc8",
+  "engine2/web/motion.js": "98c19873c36352c9c20b4693546662fd02bd1263db1f1f24c4f47fa269d2d0e8",
+  "engine2/web/acting.js": "de8ad3c7b4ec1e2f47e8fc8a60dc138a410a6670973805d8676e9ab38361552e",
+  "bible/02_CAST.md": "b1a92cfe0635ab9eb45be46020cb6a3bbda55baca960a1a0a557a095cb6a0ba1",
+  "engine2/web/physics.js": "146ab6a0210e6702fa1e83c495b300caa56c0ed78c5de837de4ef730b7862182",
+  "engine2/web/stage.js": "65f3ac0a0b721b45fe38c506a15cb7af908ab91ec2916eddd5d5cdcc41618ebe",
+  "engine2/tools/align.py": "136f62ed698bd960cd691f39370cd9e3784aa40c09c5faba15531d44414a5446",
+  "engine2/tools/align_fix.py": "abd94ee7a60393a18eb3a6cfadc753d6fad1f2bcd23343ebfa8d352bc2dc8652",
+  "engine2/tools/av_sync.py": "1ef5ae65e49defdb3ffcb8504ec208b731bb733fb95ebe42a737138e302a7e38",
+  "engine2/web/camdir.js": "2627496d56d2c34252cb0076afdd5d2b66c05680784e1f299b69530fbf93c123",
+  "engine2/web/comp.js": "dabc2995440a3f44acf0f5b4bde6334613682445463e89a9400c077dced1f2d3",
+  "engine2/web/core.js": "e26bd926afc7b4583b538a8137c314d5a768cdee0d567d4ec9761e15212b07ae",
+  "engine2/web/cam.js": "8f6ead229327f76ff50b5898b8b8e4882023eb5bba2d5cf072b4dd1dae051a11",
+  "profiles/SHORT.md": "9f7f536f84ebe480efa9d051731fe6700fc6d11f666f92f224f809b3f88146c3",
+  "profiles/LONG.md": "a5f2921c73f1ca4b72aa1d2637dfcc3851c87bae1f91e8ba1d02481086274f5d",
+  "engine2/camera_recipes.json": "cf56ba8e384f05657c0e99a70a8905490dcf761e50207d64d67f14f7701b63b5",
+  "engine2/web/recipes.js": "160188ccaced7d268b04a5e01a9d4c242a2e9f58fba5c3b9ae4e34135477784e",
+  "engine2/web/direct.js": "d4290e61c6178a575763047df22cfda3dd5d1ad1fec847a4ab6950e4e38d3e65",
+  "engine2/norms.json": "d6e6291a44e1f7976b1f4865eab943e54f30f3eeb063c52f201655537bcda878",
+  "engine2/tools/voice_place.py": "5af70e3226681037a93a89b592ba3afd858530e0c0eabfb8779d441716240eda",
+  "engine2/tools/audio.py": "5d3b3e545e69f22ba3f59419ecd11ec4e91650a4604547e49d926da88b0714c8",
+  "engine2/make.sh": "bf4101beca0c06283bb5b84814321d40c7cf74bf964b10385e5c8b9b18d56646",
+  "engine2/tools/qa.py": "c9a4a8ee07e9aee703e1c1d1e7f0a1b505c6e6a843c1e69fde2279dda6dc6527",
+  "engine2/tools/motion_qa.py": "2a510b393a209a24144cf7c54ccf6abe35923486a2bff031aac6c4b17fff6848",
+  "engine2/tools/story_qa.py": "3ad6e8d26ffc90ef56cc4b4c84e9eb8beb95426b34f533924aacfbbb3f820e3e",
+  "engine2/tools/review.js": "ea66694c49f719c8c3fe53feaa7876ba8db2298b18c498fe00c10ab8e81bc39a",
+  "engine2/tools/check_episode.sh": "a260496fc5ff9764fdbfec46bbd981c3c79d7dd86645f0616ad45882f53b914a",
+  "engine2/tools/framing_report.py": "fb81ed612e893394fb8083b20324969b7fd14e463acac8e5dbc358629b92df26",
+  "engine2/tools/trace.js": "2731df6e695b6dca249633a27476d1e4e67d28199012cede0f56f7d3731d2162",
+  "engine2/tools/ui_counter_test.js": "0a9cd72fc2a81349c41ff88be8fe49ee0bac47e9885ceb2f4bf04660a2f1eabb",
+  "engine2/tools/verify_tests.py": "b50e1a7ba191999f35f81c5630c2fc66fc09d59ed9adfa2cf38b1805100b3db2",
+  "engine2/tools/test_clips.py": "b922b83e83194c1ba98336891d4f0938a043ad037a9495ae11b53331e12663e1",
+  "engine2/tools/suite_cues.py": "3bb27c3ca6b05308ae7e61e886a88f6589fab4039ecb738332b448dea8c4741d",
+  "engine2/tools/suite_deliver.py": "27f6f9009f65ad1215abbeb90fc999aea5bac738563839dcba3b115d45ae47d0",
+  "engine2/tools/suite_sheets.py": "414214345c353ea08de1195ec265a37ffb47f5b087dd618711031789d2f3d5c6",
+  "engine2/test/motion_suite/shots.js": "63da9d029d570a31c56f99c64b5f198cfd760ce2da62ea189ba6ee6928a4833d",
+  "engine2/test/cinematic/shots.js": "d917a8ac79f28fb630455bd5ab8579e0bcc6bd10a1f1ae0c46e18c9efb4edc77",
+  "engine2/test/cinematic/script.json": "a4c3e62c1a1cf7fa43686ee5110179d9616f24a7c955fc4a185d50c680ea3bd4",
+  "engine2/test/cinematic/episode_extra.js": "5c76b1e1e9a278e48616bd5e0874341c94b577a4c710501a0a394057f20cadd3",
+  "engine2/tools/ten_tests.sh": "f57efbf635af4ed5ecdd9321f1cdcde7a7af2916ee5f745a8e18055737bf5dcd",
+  "engine2/tools/suite.sh": "4a10118cf56097d188421c0070fe0dbad6c02b69660885b35b7de1ebc93e2bf4",
+  "bible/01_BRAND.md": "c1a8b9d57afd160c1925053bed12a660a86bce62fd349ce21fd41062af379dd9",
+  "engine2/tools/approval.py": "a7f506faaa844b1647af31e0e4869e24cfeaf2cd3a74a7916ffdc2b57de26b4f",
+  "engine2/tools/caption_qa.js": "bb6e8627f09d09799f43e3007348f170b8522a90016f9518923c8580dc9ec643",
+  "engine2/tools/plan_check.py": "825e2fb4b62a355c93cc19bfe23ccc81274101c9528c9037281e3bce528e13b8",
+  "engine2/tools/voice_ingest.py": "cf1574e0b88803768882013eef750eeb7eee48b96e6dc41bf0071d4492e4f37b",
+  "engine2/tools/gap_report.py": "98a6f36afa6cecf6d3e940fb73a743375b0594c7e8c2da97d67b9fe7878ea2b0",
+  "engine2/tools/density_check.py": "af9bedced3e7ec9fb666b0c0a74dda4f6f6d2ac2a584148cbbaf1d90931342ee",
+  "engine2/tools/master_v12.af": "78e90511b73298ed80a57798b3bace13353fb830067d646947d30f59b47d8d30",
+  "engine2/web/dress.js": "fde40c75a1a1b0d6e54bd02d0fcfe0f0ba3624485e4f094cfe2e8b756d1ad258",
+  "engine2/tools/direction_pass.py": "0f2a636c39e9ec29d56ffd52df4ec60a6d01a8d23666253f96696614c4685330",
+  "engine2/tools/dress_qa.js": "d82a5b40a941d3ed5bd2ce2b66078badb2144167bdf88e23be97f169192a80e9"
+ },
+ "history": [
+  {
+   "date": "2026-12-27 20:23:13",
+   "file": "engine2/make.sh",
+   "old": "699d7d8c23078c62ae8336dc0c387efb1664c3dd5c9dbe912c5b5809e45f2187",
+   "new": "164e0bb1a83a57a964e1951350e0ed91d4a718be19ba2ff3654d8a8c64723563",
+   "reason": "V11 additive guards: refuse TTS and raw voice files on external-voice episodes, verify recordings, lock check at prepare, cp-plan/11 check at direct, voice positions after align. Approval, render, mix and QA regions byte-identical.",
+   "evidence": ".work/v11/lock_evidence/make_sh_v11.md"
+  },
+  {
+   "date": "2026-12-27 23:52:37",
+   "file": "engine2/web/comp.js",
+   "old": "e7e274ebb70efcd6a6e89e65a1fc86ca2d04c5b54b4c5b3fb9d2ebf0adfbf32a",
+   "new": "dabc2995440a3f44acf0f5b4bde6334613682445463e89a9400c077dced1f2d3",
+   "reason": "Phase 2.5: nonverbal / creature / sfx event tokens (nocap) must never become spoken captions (assignment section 7).",
+   "evidence": ".work/v11/lock_evidence/phase2_5_protected_changes.md"
+  },
+  {
+   "date": "2026-12-27 23:52:37",
+   "file": "engine2/web/motion.js",
+   "old": "d71458b68a5b8865782bf78bd1afca7d4e2328f25961678343f7cde655197034",
+   "new": "98c19873c36352c9c20b4693546662fd02bd1263db1f1f24c4f47fa269d2d0e8",
+   "reason": "Phase 2.5: per-speaker loudness (AMP_BY) so overlapping speakers move their mouths independently; V10 path unchanged without AMP_BY.",
+   "evidence": ".work/v11/lock_evidence/phase2_5_protected_changes.md"
+  },
+  {
+   "date": "2026-12-27 23:52:38",
+   "file": "engine2/tools/voice_place.py",
+   "old": "d1c0a961007c82470643f3e4eab95389fd390ef41661a4aeb60c893cf0674ad7",
+   "new": "5af70e3226681037a93a89b592ba3afd858530e0c0eabfb8779d441716240eda",
+   "reason": "Phase 2.5: honour approved interruptions (lines.json overlap); default 0 keeps the V10 placement exactly.",
+   "evidence": ".work/v11/lock_evidence/phase2_5_protected_changes.md"
+  },
+  {
+   "date": "2026-12-27 23:52:38",
+   "file": "engine2/tools/av_sync.py",
+   "old": "71f4c2eb786114771f18ad84790b7ea3a303efafba73c44feebb4af7a35b512b",
+   "new": "1ef5ae65e49defdb3ffcb8504ec208b731bb733fb95ebe42a737138e302a7e38",
+   "reason": "Phase 2.5: sounds that do not come from a mouth (mouth false) are not counted as speech in MOUTH_COVERAGE; no threshold changed.",
+   "evidence": ".work/v11/lock_evidence/phase2_5_protected_changes.md"
+  },
+  {
+   "date": "2026-12-27 23:52:38",
+   "file": "engine2/web/stage.js",
+   "old": "c4b3eea457b1d09178102ee446ce6492d924a066087104e5e98b6ce1e99212ec",
+   "new": "65f3ac0a0b721b45fe38c506a15cb7af908ab91ec2916eddd5d5cdcc41618ebe",
+   "reason": "Phase 2.5 caption intelligence: captions avoid faces, chest emblems, Dad's watch hand and story props inside the caption band (D10).",
+   "evidence": ".work/v11/lock_evidence/phase2_5_protected_changes.md"
+  },
+  {
+   "date": "2026-12-27 23:52:38",
+   "file": "engine2/make.sh",
+   "old": "164e0bb1a83a57a964e1951350e0ed91d4a718be19ba2ff3654d8a8c64723563",
+   "new": "2f39159ccddec90d51f413d7c09cf0230536e51f3166945f654b70ab79bd3a89",
+   "reason": "Phase 2.5: approval integrity (D3), V11 production mode, caption QA, documented QA exceptions, creatures.js engine file; existing approve checks kept.",
+   "evidence": ".work/v11/lock_evidence/phase2_5_protected_changes.md"
+  },
+  {
+   "date": "2026-12-27 23:52:38",
+   "file": "bible/02_CAST.md",
+   "old": "65dd8105e3d54600e8bb1e8b8f82fe97ff4b19e6cd0e79c4c7edb16b30c8bb67",
+   "new": "b1a92cfe0635ab9eb45be46020cb6a3bbda55baca960a1a0a557a095cb6a0ba1",
+   "reason": "Phase 2.5 legacy documentation correction: active cast reference rewritten from the Engine 2 rig; Engine 1 text kept as history.",
+   "evidence": ".work/v11/lock_evidence/phase2_5_protected_changes.md"
+  },
+  {
+   "date": "2026-12-27 23:52:38",
+   "file": "engine2/tools/approval.py",
+   "old": null,
+   "new": "a7f506faaa844b1647af31e0e4869e24cfeaf2cd3a74a7916ffdc2b57de26b4f",
+   "reason": "added to approval_system: approval integrity evidence and verification used by make.sh approve and deliver",
+   "evidence": "LOCK.json"
+  },
+  {
+   "date": "2026-12-27 23:52:38",
+   "file": "engine2/tools/caption_qa.js",
+   "old": null,
+   "new": "bb6e8627f09d09799f43e3007348f170b8522a90016f9518923c8580dc9ec643",
+   "reason": "added to qa_integrity: caption intelligence checks run in every V11 production build",
+   "evidence": "LOCK.json"
+  },
+  {
+   "date": "2026-12-27 23:52:38",
+   "file": "engine2/tools/plan_check.py",
+   "old": null,
+   "new": "4df2d14d901b9e1b35aeb4f6e493478c18a635592b27934a9d71db48e5397fcb",
+   "reason": "added to qa_integrity: V11 production plan validation run in the direct stage",
+   "evidence": "LOCK.json"
+  },
+  {
+   "date": "2026-12-27 23:52:38",
+   "file": "engine2/tools/voice_ingest.py",
+   "old": null,
+   "new": "f506b5d34721abfd8668e2d3fff0e3dcaac8f5cf24c380434e4d7f8e6d2e007e",
+   "reason": "added to audio_preservation: external recordings are preserved byte-exact and never re-timed by this tool",
+   "evidence": "LOCK.json"
+  },
+  {
+   "date": "2026-12-28 00:00:37",
+   "file": "engine2/tools/voice_ingest.py",
+   "old": "f506b5d34721abfd8668e2d3fff0e3dcaac8f5cf24c380434e4d7f8e6d2e007e",
+   "new": "cf1574e0b88803768882013eef750eeb7eee48b96e6dc41bf0071d4492e4f37b",
+   "reason": "narration lines kept their no-mouth rule: the ingest default kind speech no longer overrides who=narrator (found by the portrait fixture build)",
+   "evidence": ".work/v11/validation/04_external_audio/build_short.log"
+  },
+  {
+   "date": "2026-12-28 11:14:29",
+   "file": "engine2/tools/gap_report.py",
+   "old": null,
+   "new": "98a6f36afa6cecf6d3e940fb73a743375b0594c7e8c2da97d67b9fe7878ea2b0",
+   "reason": "added to qa_integrity: V12 Phase 0-1 tool (engine2/tools/gap_report.py)",
+   "evidence": "LOCK.json"
+  },
+  {
+   "date": "2026-12-28 11:14:29",
+   "file": "engine2/tools/density_check.py",
+   "old": null,
+   "new": "af9bedced3e7ec9fb666b0c0a74dda4f6f6d2ac2a584148cbbaf1d90931342ee",
+   "reason": "added to qa_integrity: V12 Phase 0-1 tool (engine2/tools/density_check.py)",
+   "evidence": "LOCK.json"
+  },
+  {
+   "date": "2026-12-28 11:14:29",
+   "file": "engine2/tools/master_v12.af",
+   "old": null,
+   "new": "78e90511b73298ed80a57798b3bace13353fb830067d646947d30f59b47d8d30",
+   "reason": "added to qa_integrity: V12 Phase 0-1 tool (engine2/tools/master_v12.af)",
+   "evidence": "LOCK.json"
+  },
+  {
+   "date": "2026-12-28 11:14:53",
+   "file": "engine2/tools/plan_check.py",
+   "old": "4df2d14d901b9e1b35aeb4f6e493478c18a635592b27934a9d71db48e5397fcb",
+   "new": "1890fbbd68e727aa4b2ec5e70d76521665ed731fd2962f916dfbf1e903eedbe0",
+   "reason": "V12 Phase 1: additive density guard (density_check.py) for cp-plan/11 Short plans; mistakes.txt M4 M31 M32",
+   "evidence": ".work/v12/lock_evidence/phase0_1_protected_changes.md"
+  },
+  {
+   "date": "2026-12-28 11:14:53",
+   "file": "engine2/make.sh",
+   "old": "2f39159ccddec90d51f413d7c09cf0230536e51f3166945f654b70ab79bd3a89",
+   "new": "295d0a9fbdf392fdbabdcf222ca4212aa2ccf096940cc730426bce8da76caf15",
+   "reason": "V12 Phase 1: V11 productions master with tools/master_v12.af (legacy string unchanged); MODE passed to plan_check; fix unbound pids on full resume",
+   "evidence": ".work/v12/lock_evidence/phase0_1_protected_changes.md"
+  },
+  {
+   "date": "2026-12-28 14:32:58",
+   "file": "engine2/make.sh",
+   "old": "295d0a9fbdf392fdbabdcf222ca4212aa2ccf096940cc730426bce8da76caf15",
+   "new": "b21a0df27765e9c50806ea40d5780e5553dc9f59f829d5da7cdb66b9ea6b1e08",
+   "reason": "V12 Phases 2-3: dress.js in ENGINE_FILES; direction pass in the compile stage of V11 productions (legacy gets window.DRESS = null); dress_qa.js in the validate stage",
+   "evidence": ".work/v12/lock_evidence/phase2_3_protected_changes.md"
+  },
+  {
+   "date": "2026-12-28 14:32:58",
+   "file": "engine2/web/dress.js",
+   "old": null,
+   "new": "d4f32f81043cbcc581ed48bf2091be530959b26af95af94134f1bcf03110fd0a",
+   "reason": "added to qa_integrity: V12 Phase 2-3 (engine2/web/dress.js)",
+   "evidence": "LOCK.json"
+  },
+  {
+   "date": "2026-12-28 14:32:58",
+   "file": "engine2/tools/direction_pass.py",
+   "old": null,
+   "new": "a2fc821116e9110028a022bd9cdb89069577cad09f3b8b966a25aaf41af76f6f",
+   "reason": "added to qa_integrity: V12 Phase 2-3 (engine2/tools/direction_pass.py)",
+   "evidence": "LOCK.json"
+  },
+  {
+   "date": "2026-12-28 14:32:58",
+   "file": "engine2/tools/dress_qa.js",
+   "old": null,
+   "new": "d82a5b40a941d3ed5bd2ce2b66078badb2144167bdf88e23be97f169192a80e9",
+   "reason": "added to qa_integrity: V12 Phase 2-3 (engine2/tools/dress_qa.js)",
+   "evidence": "LOCK.json"
+  },
+  {
+   "date": "2026-12-29 18:23:05",
+   "file": "engine2/make.sh",
+   "old": "b21a0df27765e9c50806ea40d5780e5553dc9f59f829d5da7cdb66b9ea6b1e08",
+   "new": "bf4101beca0c06283bb5b84814321d40c7cf74bf964b10385e5c8b9b18d56646",
+   "reason": "Fresh preparation failed canonical copy verification for char_views.js and motion_life.js. Copy both, initialize direction files, clear disabled prelude and verify the lock on the separate approval entry.",
+   "evidence": "skills/curious-patch/studio/tests/foundation16/evidence.md"
+  },
+  {
+   "date": "2026-12-29 18:23:05",
+   "file": "engine2/tools/plan_check.py",
+   "old": "1890fbbd68e727aa4b2ec5e70d76521665ed731fd2962f916dfbf1e903eedbe0",
+   "new": "825e2fb4b62a355c93cc19bfe23ccc81274101c9528c9037281e3bce528e13b8",
+   "reason": "Keep the missing production story guard, report malformed story data and reject invalid script structures. Preserve the diagnostic-only warning path.",
+   "evidence": "skills/curious-patch/studio/tests/foundation16/evidence.md"
+  },
+  {
+   "date": "2026-12-29 18:23:05",
+   "file": "engine2/web/dress.js",
+   "old": "d4f32f81043cbcc581ed48bf2091be530959b26af95af94134f1bcf03110fd0a",
+   "new": "fde40c75a1a1b0d6e54bd02d0fcfe0f0ba3624485e4f094cfe2e8b756d1ad258",
+   "reason": "Preserve V16 extreme faces, acting and story panels. Count unavoidable day-card face overlaps and reject invalid reframe intervals that could cause an unbounded loop.",
+   "evidence": "skills/curious-patch/studio/tests/foundation16/evidence.md"
+  },
+  {
+   "date": "2026-12-29 18:23:05",
+   "file": "engine2/tools/direction_pass.py",
+   "old": "a2fc821116e9110028a022bd9cdb89069577cad09f3b8b966a25aaf41af76f6f",
+   "new": "0f2a636c39e9ec29d56ffd52df4ec60a6d01a8d23666253f96696614c4685330",
+   "reason": "All four fresh direction fixtures failed before web existed. Create it before writing the rewind prelude, respect explicit disabled panels and reject invalid rewind durations.",
+   "evidence": "skills/curious-patch/studio/tests/foundation16/evidence.md"
+  }
+ ]
+}

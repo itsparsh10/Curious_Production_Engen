@@ -1,0 +1,2248 @@
+{
+ "short": "S3",
+ "shots": [
+  {
+   "i": 0,
+   "t0": 0.0,
+   "dur": 0.867,
+   "template": "group",
+   "angle": "eye",
+   "subject": "whole family on couch",
+   "action": "family sits smiling, dog sleeps on rug",
+   "hero_object": "white down-arrow over hero",
+   "place": "living_room",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 4,
+    "foreground_object": "sleeping dog on coral rug",
+    "palette": [
+     "teal",
+     "coral",
+     "cream"
+    ]
+   },
+   "character_scale": "small",
+   "change": "white down-arrow drops in over hero, slow push-in",
+   "graphic": [
+    "label_tag"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "hook",
+   "note": "Whole cast plus dog in one frontal wide; arrow singles out 'you'"
+  },
+  {
+   "i": 1,
+   "t0": 0.867,
+   "dur": 0.767,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "hero kid under trade window",
+   "action": "sits grinning on couch",
+   "hero_object": "trade window with ??? legendary card",
+   "place": "living_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "navy",
+     "teal",
+     "orange"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "family cards fly into YOUR OFFER, ??? card lands",
+   "graphic": [
+    "ui_panel",
+    "label_tag"
+   ],
+   "vfx": [
+    "glow"
+   ],
+   "purpose": "premise",
+   "note": "Premise shown as working trade UI dropped over the family"
+  },
+  {
+   "i": 2,
+   "t0": 1.633,
+   "dur": 0.767,
+   "template": "face_cu",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "smug grin, one brow raised",
+   "hero_object": "sparkles around head",
+   "place": "living_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "teal",
+     "cream",
+     "red"
+    ]
+   },
+   "character_scale": "large",
+   "change": "sparkles twinkle around smirking face, light settle-in",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "sparkles",
+    "sunburst"
+   ],
+   "purpose": "hook",
+   "note": "Smirk plus sparkles answers the hook question with mischief"
+  },
+  {
+   "i": 3,
+   "t0": 2.4,
+   "dur": 0.933,
+   "template": "wide_establish",
+   "angle": "eye",
+   "subject": "hero kid in bed at night",
+   "action": "lies under covers holding phone",
+   "hero_object": "phone glow",
+   "place": "night_bedroom",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 4,
+    "foreground_object": null,
+    "palette": [
+     "purple",
+     "navy",
+     "red"
+    ]
+   },
+   "character_scale": "tiny",
+   "change": "1.5x push-in toward bed and glowing phone",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "glow"
+   ],
+   "purpose": "setup",
+   "note": "Dim cool night grade leaves the phone as the only light"
+  },
+  {
+   "i": 4,
+   "t0": 3.333,
+   "dur": 1.167,
+   "template": "screen_ui",
+   "angle": "pov",
+   "subject": "hero's Roblox profile page",
+   "action": "hands hold phone",
+   "hero_object": "profile card xXBaconBoyXx",
+   "place": "phone_ui",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "ui_screen",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": "orange forearms in bottom corners",
+    "palette": [
+     "navy",
+     "white",
+     "orange"
+    ]
+   },
+   "character_scale": "none",
+   "change": "profile page nearly static, captions change",
+   "graphic": [
+    "ui_panel"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "setup",
+   "note": "Blocky forearms in bottom corners make the insert read as POV"
+  },
+  {
+   "i": 5,
+   "t0": 4.5,
+   "dur": 0.9,
+   "template": "screen_ui",
+   "angle": "pov",
+   "subject": "TRADE FAMILY button",
+   "action": "hands hold phone",
+   "hero_object": "red TRADE FAMILY button",
+   "place": "phone_ui",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "ui_screen",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": "orange forearms in bottom corners",
+    "palette": [
+     "navy",
+     "red",
+     "white"
+    ]
+   },
+   "character_scale": "none",
+   "change": "red TRADE FAMILY button pops in with overshoot and shake",
+   "graphic": [
+    "ui_panel"
+   ],
+   "vfx": [
+    "shake",
+    "glow"
+   ],
+   "purpose": "premise",
+   "note": "Fake platform feature introduces the power with a pop and shake"
+  },
+  {
+   "i": 6,
+   "t0": 5.4,
+   "dur": 0.233,
+   "template": "screen_ui",
+   "angle": "pov",
+   "subject": "TRADE FAMILY button",
+   "action": "none",
+   "hero_object": "glowing TRADE FAMILY button",
+   "place": "phone_ui",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "ui_screen",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": "orange forearms at frame edges",
+    "palette": [
+     "red",
+     "navy",
+     "pink"
+    ]
+   },
+   "character_scale": "none",
+   "change": "tight on glowing button, speed rays below",
+   "graphic": [
+    "ui_panel"
+   ],
+   "vfx": [
+    "glow",
+    "speed_lines"
+   ],
+   "purpose": "premise",
+   "note": "0.2 s tight insert doubles the hit on 'FAMILY'"
+  },
+  {
+   "i": 7,
+   "t0": 5.633,
+   "dur": 0.567,
+   "template": "face_cu",
+   "angle": "eye",
+   "subject": "hero kid in bed",
+   "action": "shock, then smile, then smirk",
+   "hero_object": null,
+   "place": "night_bedroom",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": "red blanket with phone glow",
+    "palette": [
+     "red",
+     "pink",
+     "purple"
+    ]
+   },
+   "character_scale": "large",
+   "change": "wide-eyed shock turns into a sly smirk",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "glow"
+   ],
+   "purpose": "reaction",
+   "note": "Three expressions in 0.6 s, face lit red by the screen"
+  },
+  {
+   "i": 8,
+   "t0": 6.2,
+   "dur": 1.867,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "little sister on stool",
+   "action": "stands on stool holding up cookie, star eyes",
+   "hero_object": "cookie",
+   "place": "kitchen",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "fruit bowl and COOKIES jar on counter",
+    "palette": [
+     "mint",
+     "pink",
+     "blue"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "DAY 1 writes on, push-in to sister grabbing cookie",
+   "graphic": [
+    "day_card"
+   ],
+   "vfx": [
+    "shake"
+   ],
+   "purpose": "setup",
+   "note": "Day card over the wide kitchen, then 1.7x push to the culprit"
+  },
+  {
+   "i": 9,
+   "t0": 8.067,
+   "dur": 0.433,
+   "template": "face_cu",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "happy face snaps into shock",
+   "hero_object": null,
+   "place": "hallway_door",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "orange",
+     "peach",
+     "red"
+    ]
+   },
+   "character_scale": "large",
+   "change": "smile turns into wide-eyed shock with emanata lines",
+   "graphic": [
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "reaction",
+   "note": "Zoom punch on 'LAST' plus shock lines on a plain wall"
+  },
+  {
+   "i": 10,
+   "t0": 8.5,
+   "dur": 0.367,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "little sister on stool",
+   "action": "munches cookie, crumbs on face",
+   "hero_object": "cookie",
+   "place": "kitchen",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "COOKIES jar and fruit bowl",
+    "palette": [
+     "mint",
+     "pink",
+     "blue"
+    ]
+   },
+   "character_scale": "large",
+   "change": "sister chews, red alert mark becomes innocent halo",
+   "graphic": [
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "sparkles"
+   ],
+   "purpose": "joke",
+   "note": "Fake-innocent halo over a crumb-covered face makes the crime funny"
+  },
+  {
+   "i": 11,
+   "t0": 8.867,
+   "dur": 0.333,
+   "template": "face_cu",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "narrows eyes into scheming smirk",
+   "hero_object": null,
+   "place": "hallway_door",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "orange",
+     "peach",
+     "blue"
+    ]
+   },
+   "character_scale": "large",
+   "change": "flat glare becomes one-brow-raised smirk",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "setup",
+   "note": "The pre-trade smirk; plain wall keeps all focus on the brows"
+  },
+  {
+   "i": 12,
+   "t0": 9.2,
+   "dur": 1.467,
+   "template": "screen_ui",
+   "angle": "pov",
+   "subject": "trade window with DragonLord_99",
+   "action": "hands hold phone",
+   "hero_object": "DRAGON legendary card",
+   "place": "phone_ui",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "ui_screen",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": "orange forearms in bottom corners",
+    "palette": [
+     "navy",
+     "pink",
+     "gold"
+    ]
+   },
+   "character_scale": "none",
+   "change": "Little Sister card slots in, DRAGON legendary card lands",
+   "graphic": [
+    "ui_panel",
+    "label_tag"
+   ],
+   "vfx": [
+    "sparkles",
+    "glow"
+   ],
+   "purpose": "escalation",
+   "note": "Day 1 teaches the trade layout reused for every later trade"
+  },
+  {
+   "i": 13,
+   "t0": 10.667,
+   "dur": 1.433,
+   "template": "two_shot",
+   "angle": "eye",
+   "subject": "dragon and hero kid",
+   "action": "dragon arrives, hero laughs holding tablet",
+   "hero_object": "teal dragon",
+   "place": "kitchen",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "teal",
+     "mint",
+     "blue"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "dragon materialises, camera pans and rolls onto hero",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "poof",
+    "sparkles"
+   ],
+   "purpose": "payoff",
+   "note": "Reward appears where the sister stood; small roll adds bounce"
+  },
+  {
+   "i": 14,
+   "t0": 12.1,
+   "dur": 0.633,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "laughs, holds tablet out to camera",
+   "hero_object": "tablet showing Trade Completed W",
+   "place": "kitchen",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "green",
+     "blue",
+     "red"
+    ]
+   },
+   "character_scale": "large",
+   "change": "tablet screen flips to Trade Completed with W badge",
+   "graphic": [
+    "ui_panel"
+   ],
+   "vfx": [
+    "sparkles"
+   ],
+   "purpose": "payoff",
+   "note": "Confirmation screen held to camera closes the trade loop"
+  },
+  {
+   "i": 15,
+   "t0": 12.733,
+   "dur": 0.967,
+   "template": "giant_face",
+   "angle": "eye",
+   "subject": "dragon, hero kid in front",
+   "action": "hero laughs, dragon grins behind him",
+   "hero_object": "dragon's giant face",
+   "place": "kitchen",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "teal",
+     "blue",
+     "red"
+    ]
+   },
+   "character_scale": "huge",
+   "change": "dragon blinks then squeezes eyes into a huge grin",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "rings",
+    "sparkles",
+    "shake"
+   ],
+   "purpose": "payoff",
+   "note": "Dragon face fills the frame and dwarfs the hero on 'ever'"
+  },
+  {
+   "i": 16,
+   "t0": 13.7,
+   "dur": 1.533,
+   "template": "title_card",
+   "angle": "eye",
+   "subject": "family on couch, DAY 2",
+   "action": "dad laughs, mom and hero roll eyes",
+   "hero_object": "DAY 2 title",
+   "place": "living_room",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "coffee table",
+    "palette": [
+     "cream",
+     "coral",
+     "teal"
+    ]
+   },
+   "character_scale": "tiny",
+   "change": "close family pre-lap cuts wide, DAY 2 writes on",
+   "graphic": [
+    "day_card"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "transition",
+   "note": "Pre-lap of dad laughing primes the joke before the Day card"
+  },
+  {
+   "i": 17,
+   "t0": 15.233,
+   "dur": 0.6,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "dad on couch",
+   "action": "arms spread, starts a joke",
+   "hero_object": "Dad Jokes counter 486",
+   "place": "living_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "cream",
+     "teal",
+     "blue"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "speech bubble grows from 'Why' to 'Why did'",
+   "graphic": [
+    "counter",
+    "speech_bubble"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "setup",
+   "note": "Leaderboard pill turns dad's habit into a game stat"
+  },
+  {
+   "i": 18,
+   "t0": 15.833,
+   "dur": 0.4,
+   "template": "face_cu",
+   "angle": "eye",
+   "subject": "hero kid on couch",
+   "action": "sweat-drop eye-roll, then smirk",
+   "hero_object": "Dad Jokes counter 487",
+   "place": "living_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "teal",
+     "cream",
+     "red"
+    ]
+   },
+   "character_scale": "large",
+   "change": "annoyed eye-roll turns into scheming smirk",
+   "graphic": [
+    "counter",
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "reaction",
+   "note": "Counter ticks to 487 while the static frame lets acting read"
+  },
+  {
+   "i": 19,
+   "t0": 16.233,
+   "dur": 0.767,
+   "template": "screen_ui",
+   "angle": "pov",
+   "subject": "trade window with RobuxBank",
+   "action": "finger slides in to press ACCEPT",
+   "hero_object": "1,000,000,000 Robux card",
+   "place": "phone_ui",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "ui_screen",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "orange forearms in bottom corners",
+    "palette": [
+     "navy",
+     "gold",
+     "orange"
+    ]
+   },
+   "character_scale": "none",
+   "change": "hand moves in and hits ACCEPT mid-joke",
+   "graphic": [
+    "ui_panel",
+    "speech_bubble",
+    "label_tag"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "escalation",
+   "note": "Dad's cut-off 'Why did the-' bubble stays above the phone"
+  },
+  {
+   "i": 20,
+   "t0": 17.0,
+   "dur": 2.433,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "hero kid in coin flood",
+   "action": "shocked, then pogo-bounces on coins arms up",
+   "hero_object": "Robux counter 1,000,000,000",
+   "place": "living_room",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "coin pile",
+    "palette": [
+     "gold",
+     "teal",
+     "red"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "pull-out reveals coin flood, counter rolls to one billion",
+   "graphic": [
+    "counter"
+   ],
+   "vfx": [
+    "impact_frame",
+    "sunburst",
+    "coins_particles"
+   ],
+   "purpose": "payoff",
+   "note": "0.68x pull-out reveals the coin flood under a sunburst counter"
+  },
+  {
+   "i": 21,
+   "t0": 19.433,
+   "dur": 0.2,
+   "template": "wide_establish",
+   "angle": "eye",
+   "subject": "hero kid alone on couch at night",
+   "action": "sits looking at glowing phone",
+   "hero_object": "phone glow",
+   "place": "living_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 4,
+    "foreground_object": null,
+    "palette": [
+     "navy",
+     "teal",
+     "brown"
+    ]
+   },
+   "character_scale": "small",
+   "change": "none, static dim beat",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "glow"
+   ],
+   "purpose": "transition",
+   "note": "0.2 s dim night beat marks time passing between days"
+  },
+  {
+   "i": 22,
+   "t0": 19.633,
+   "dur": 0.933,
+   "template": "title_card",
+   "angle": "eye",
+   "subject": "hero kid alone on couch, DAY 3",
+   "action": "sits on emptier couch",
+   "hero_object": "DAY 3 title",
+   "place": "living_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 4,
+    "foreground_object": null,
+    "palette": [
+     "green",
+     "teal",
+     "cream"
+    ]
+   },
+   "character_scale": "small",
+   "change": "DAY 3 writes on, gold ring flashes on numeral",
+   "graphic": [
+    "day_card"
+   ],
+   "vfx": [
+    "rings"
+   ],
+   "purpose": "transition",
+   "note": "Empty couch and dragon in window show trades persist on set"
+  },
+  {
+   "i": 23,
+   "t0": 20.567,
+   "dur": 0.867,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "mom in doorway",
+   "action": "arms crossed, taps wristwatch",
+   "hero_object": "alarm-clock thought bubble",
+   "place": "mom_doorway",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "coin pile",
+    "palette": [
+     "orange",
+     "purple",
+     "pink"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "mom taps watch, alarm-clock bubble pops in",
+   "graphic": [
+    "speech_bubble"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "setup",
+   "note": "Doorway frames mom as a gatekeeper; bunny slippers keep it soft"
+  },
+  {
+   "i": 24,
+   "t0": 21.433,
+   "dur": 0.433,
+   "template": "mcu",
+   "angle": "eye",
+   "subject": "hero kid on couch",
+   "action": "eye-roll, then smirk",
+   "hero_object": null,
+   "place": "living_room",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "teal",
+     "cream",
+     "red"
+    ]
+   },
+   "character_scale": "large",
+   "change": "1.3x push-in as eye-roll turns into smirk",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "reaction",
+   "note": "Same pre-trade smirk as Days 1 and 2 cues the next trade"
+  },
+  {
+   "i": 25,
+   "t0": 21.867,
+   "dur": 0.467,
+   "template": "screen_ui",
+   "angle": "pov",
+   "subject": "trade window with RoboMom3000",
+   "action": "finger presses ACCEPT",
+   "hero_object": "Robot Mom rare card",
+   "place": "phone_ui",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "ui_screen",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": "orange forearm and finger",
+    "palette": [
+     "navy",
+     "green",
+     "red"
+    ]
+   },
+   "character_scale": "none",
+   "change": "finger presses ACCEPT, green burst",
+   "graphic": [
+    "ui_panel",
+    "label_tag"
+   ],
+   "vfx": [
+    "glow"
+   ],
+   "purpose": "escalation",
+   "note": "Third use of the layout reads instantly; only cards change"
+  },
+  {
+   "i": 26,
+   "t0": 22.333,
+   "dur": 2.533,
+   "template": "two_shot",
+   "angle": "eye",
+   "subject": "Robot Mom and hero kid",
+   "action": "robot rolls in and serves an ice cream tower",
+   "hero_object": "giant ice cream sundae",
+   "place": "living_room",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "coin pile",
+    "palette": [
+     "pink",
+     "white",
+     "teal"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "camera tracks robot from doorway to hero getting sundae",
+   "graphic": [
+    "ui_panel"
+   ],
+   "vfx": [
+    "smoke"
+   ],
+   "purpose": "payoff",
+   "note": "One-frame-width track follows the robot; leftover mom card top-right"
+  },
+  {
+   "i": 27,
+   "t0": 24.867,
+   "dur": 0.8,
+   "template": "two_shot",
+   "angle": "eye",
+   "subject": "Robot Mom and hero kid",
+   "action": "hero cheers with star eyes holding tablet",
+   "hero_object": "green YES stamp",
+   "place": "living_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "green",
+     "pink",
+     "coral"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "green YES stamp slams in, robot screen reads YES",
+   "graphic": [
+    "comic_word"
+   ],
+   "vfx": [
+    "confetti",
+    "sparkles",
+    "shake"
+   ],
+   "purpose": "joke",
+   "note": "Rubber-stamp YES with shake turns one word into a gag"
+  },
+  {
+   "i": 28,
+   "t0": 25.667,
+   "dur": 1.2,
+   "template": "two_shot",
+   "angle": "eye",
+   "subject": "hero kid and grandpa on couch",
+   "action": "grandpa reads newspaper, then turns to crystal",
+   "hero_object": "DAY 4 title",
+   "place": "living_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "cream",
+     "coral",
+     "teal"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "DAY 4 writes on, grandpa dematerialises into blue crystal",
+   "graphic": [
+    "day_card"
+   ],
+   "vfx": [
+    "rings",
+    "ice",
+    "sparkles"
+   ],
+   "purpose": "escalation",
+   "note": "Day card and first trade share one shot to speed up greed"
+  },
+  {
+   "i": 29,
+   "t0": 26.867,
+   "dur": 1.6,
+   "template": "screen_ui",
+   "angle": "pov",
+   "subject": "trade window with GoldMansions",
+   "action": "hands hold phone",
+   "hero_object": "family snapshot cards",
+   "place": "phone_ui",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "ui_screen",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": "orange forearms in bottom corners",
+    "palette": [
+     "navy",
+     "teal",
+     "red"
+    ]
+   },
+   "character_scale": "none",
+   "change": "grandpa, grandma, baby brother cards pop in one per name",
+   "graphic": [
+    "ui_panel",
+    "label_tag"
+   ],
+   "vfx": [
+    "sparkles"
+   ],
+   "purpose": "escalation",
+   "note": "One card pops per spoken name in the list sentence"
+  },
+  {
+   "i": 30,
+   "t0": 28.467,
+   "dur": 0.8,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "dog",
+   "action": "sits, tilts head, poofs into a card",
+   "hero_object": "question-mark bubble",
+   "place": "living_room",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": "red ball",
+    "palette": [
+     "coral",
+     "tan",
+     "teal"
+    ]
+   },
+   "character_scale": "small",
+   "change": "? bubble pops, dog vanishes in cloud leaving a card",
+   "graphic": [
+    "emotion_symbol"
+   ],
+   "vfx": [
+    "poof",
+    "sparkles"
+   ],
+   "purpose": "joke",
+   "note": "Dog gets its own shot; confused '?' then poof lands 'even the dog'"
+  },
+  {
+   "i": 31,
+   "t0": 29.267,
+   "dur": 1.833,
+   "template": "transformation",
+   "angle": "eye",
+   "subject": "living room turning into gold mansion",
+   "action": "none",
+   "hero_object": "GOLD MANSION mythic card",
+   "place": "gold_mansion",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "coffee table",
+    "palette": [
+     "gold",
+     "purple",
+     "teal"
+    ]
+   },
+   "character_scale": "tiny",
+   "change": "mythic card lands, living room morphs into gold mansion",
+   "graphic": [
+    "ui_panel",
+    "label_tag"
+   ],
+   "vfx": [
+    "sparkles",
+    "glow"
+   ],
+   "purpose": "payoff",
+   "note": "Set transforms around the same window, so the upgrade reads instantly"
+  },
+  {
+   "i": 32,
+   "t0": 31.1,
+   "dur": 3.033,
+   "template": "showcase",
+   "angle": "eye",
+   "subject": "egg hatching a baby dragon",
+   "action": "hero's arm presses SUBSCRIBE",
+   "hero_object": "egg on purple velvet pedestal",
+   "place": "gold_mansion",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "blurred",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": "hero forearm pressing button",
+    "palette": [
+     "gold",
+     "purple",
+     "red"
+    ]
+   },
+   "character_scale": "small",
+   "change": "SUBSCRIBE pressed, egg lands on pedestal, hatches baby dragon",
+   "graphic": [
+    "ui_panel",
+    "label_tag"
+   ],
+   "vfx": [
+    "sparkles",
+    "glow"
+   ],
+   "purpose": "cta",
+   "note": "Subscribe gift reuses the Day 1 dragon reward on blurred set"
+  },
+  {
+   "i": 33,
+   "t0": 34.133,
+   "dur": 0.967,
+   "template": "title_card",
+   "angle": "eye",
+   "subject": "empty banquet hall, DAY 5",
+   "action": "none",
+   "hero_object": "DAY 5 title",
+   "place": "banquet_hall",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "table with empty plates",
+    "palette": [
+     "gold",
+     "maroon",
+     "grey"
+    ]
+   },
+   "character_scale": "none",
+   "change": "DAY 5 writes on centred over empty hall",
+   "graphic": [
+    "day_card"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "transition",
+   "note": "One-point endless table, desaturated, sells emptiness at once"
+  },
+  {
+   "i": 34,
+   "t0": 35.1,
+   "dur": 2.533,
+   "template": "wide_establish",
+   "angle": "eye",
+   "subject": "hero kid alone at head of table",
+   "action": "sits on throne, face falls",
+   "hero_object": "empty banquet table",
+   "place": "banquet_hall",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "high",
+    "depth_layers": 4,
+    "foreground_object": "candelabra and plates",
+    "palette": [
+     "maroon",
+     "grey",
+     "gold"
+    ]
+   },
+   "character_scale": "tiny",
+   "change": "3.95x push from hall wide to sad hero MCU",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "reveal",
+   "note": "Biggest push in the film travels the empty table to his face"
+  },
+  {
+   "i": 35,
+   "t0": 37.633,
+   "dur": 0.667,
+   "template": "insert_object",
+   "angle": "eye",
+   "subject": "empty plates and coin stack",
+   "action": "none",
+   "hero_object": "stack of gold coins on plate",
+   "place": "banquet_hall",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "blurred",
+    "detail": "low",
+    "depth_layers": 3,
+    "foreground_object": "coin stack on plate",
+    "palette": [
+     "grey",
+     "gold",
+     "maroon"
+    ]
+   },
+   "character_scale": "none",
+   "change": "background defocuses, top coin tips off the stack",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "reveal",
+   "note": "Defocused robot and one falling coin illustrate 'quiet'"
+  },
+  {
+   "i": 36,
+   "t0": 38.3,
+   "dur": 1.233,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "hero kid on throne",
+   "action": "cries, phone lights up in hand",
+   "hero_object": "glowing phone",
+   "place": "banquet_hall",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "table with plates",
+    "palette": [
+     "maroon",
+     "grey",
+     "gold"
+    ]
+   },
+   "character_scale": "small",
+   "change": "tears start, phone in hand lights up",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "glow"
+   ],
+   "purpose": "setup",
+   "note": "Grey hall; the only bright thing is the phone"
+  },
+  {
+   "i": 37,
+   "t0": 39.533,
+   "dur": 1.1,
+   "template": "screen_ui",
+   "angle": "pov",
+   "subject": "trade request notification",
+   "action": "hands hold phone",
+   "hero_object": "UnicornQueen7 trade request",
+   "place": "phone_ui",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "ui_screen",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": "orange forearms in bottom corners",
+    "palette": [
+     "navy",
+     "red",
+     "green"
+    ]
+   },
+   "character_scale": "none",
+   "change": "notification slides in, gold ring pulses on 'request.'",
+   "graphic": [
+    "ui_panel"
+   ],
+   "vfx": [
+    "rings"
+   ],
+   "purpose": "reveal",
+   "note": "One notification on a dark screen, full colour against grey hall"
+  },
+  {
+   "i": 38,
+   "t0": 40.633,
+   "dur": 0.6,
+   "template": "mcu",
+   "angle": "eye",
+   "subject": "hero kid crying",
+   "action": "sobs, eyes squeezed shut",
+   "hero_object": null,
+   "place": "banquet_hall",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": "coin stacks",
+    "palette": [
+     "grey",
+     "maroon",
+     "gold"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "eyes close, tear streak runs down",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "reaction",
+   "note": "Grey grade and tears hold the sad beat before the offer"
+  },
+  {
+   "i": 39,
+   "t0": 41.233,
+   "dur": 2.133,
+   "template": "screen_ui",
+   "angle": "pov",
+   "subject": "trade window with UnicornQueen7",
+   "action": "hands hold phone",
+   "hero_object": "PRICELESS cookie card",
+   "place": "phone_ui",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "ui_screen",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": "orange forearms in bottom corners",
+    "palette": [
+     "navy",
+     "gold",
+     "pink"
+    ]
+   },
+   "character_scale": "none",
+   "change": "his prizes fill YOUR OFFER, sister's cookie lands opposite",
+   "graphic": [
+    "ui_panel",
+    "label_tag"
+   ],
+   "vfx": [
+    "sparkles",
+    "glow"
+   ],
+   "purpose": "reveal",
+   "note": "Everything he won against one cookie; rarity tag states moral"
+  },
+  {
+   "i": 40,
+   "t0": 43.367,
+   "dur": 0.433,
+   "template": "face_cu",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "teary eyes turn into crying laugh",
+   "hero_object": null,
+   "place": "banquet_hall",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": "coin stacks",
+    "palette": [
+     "grey",
+     "maroon",
+     "gold"
+    ]
+   },
+   "character_scale": "large",
+   "change": "sad tears become a happy crying grin",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "reaction",
+   "note": "Face flips from sad to happy in 0.4 s on 'big brother'"
+  },
+  {
+   "i": 41,
+   "t0": 43.8,
+   "dur": 0.2,
+   "template": "screen_ui",
+   "angle": "pov",
+   "subject": "trade window, cookie PRICELESS",
+   "action": "finger presses ACCEPT",
+   "hero_object": "ACCEPT button",
+   "place": "phone_ui",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "ui_screen",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": "orange forearm and finger",
+    "palette": [
+     "navy",
+     "gold",
+     "green"
+    ]
+   },
+   "character_scale": "none",
+   "change": "finger hits ACCEPT, green burst flashes",
+   "graphic": [
+    "ui_panel",
+    "label_tag"
+   ],
+   "vfx": [
+    "glow"
+   ],
+   "purpose": "payoff",
+   "note": "0.2 s press in the fastest cut run of the film"
+  },
+  {
+   "i": 42,
+   "t0": 44.0,
+   "dur": 0.4,
+   "template": "face_cu",
+   "angle": "eye",
+   "subject": "hero kid",
+   "action": "laugh-cries with arcing tear fountains",
+   "hero_object": null,
+   "place": "banquet_hall",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": "coin stacks",
+    "palette": [
+     "grey",
+     "maroon",
+     "orange"
+    ]
+   },
+   "character_scale": "large",
+   "change": "tear streams arc out as he laughs",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "reaction",
+   "note": "Cartoon tear fountains turn sadness into relief on 'ACCEPT!'"
+  },
+  {
+   "i": 43,
+   "t0": 44.4,
+   "dur": 0.3,
+   "template": "screen_ui",
+   "angle": "pov",
+   "subject": "trade window confirming",
+   "action": "none",
+   "hero_object": "Confirming countdown button",
+   "place": "phone_ui",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "ui_screen",
+    "detail": "med",
+    "depth_layers": 2,
+    "foreground_object": "phone bezel",
+    "palette": [
+     "navy",
+     "gold",
+     "green"
+    ]
+   },
+   "character_scale": "none",
+   "change": "countdown ticks down, Trade Completed! banner appears",
+   "graphic": [
+    "ui_panel",
+    "counter"
+   ],
+   "vfx": [
+    "speed_lines"
+   ],
+   "purpose": "payoff",
+   "note": "Confirming countdown adds suspense to the final trade"
+  },
+  {
+   "i": 44,
+   "t0": 44.7,
+   "dur": 4.367,
+   "template": "screen_ui",
+   "angle": "eye",
+   "subject": "comment sheet over reunited family",
+   "action": "family hugs, then sits behind comments",
+   "hero_object": "COOKIE comment",
+   "place": "living_room",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "blurred",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "coffee table",
+    "palette": [
+     "white",
+     "coral",
+     "green"
+    ]
+   },
+   "character_scale": "tiny",
+   "change": "family wide gives way to comment sheet over blur",
+   "graphic": [
+    "chat",
+    "ui_panel",
+    "counter"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "cta",
+   "note": "Comment CTA staged as a fake comment sheet with keyword"
+  },
+  {
+   "i": 45,
+   "t0": 49.067,
+   "dur": 0.733,
+   "template": "two_shot",
+   "angle": "eye",
+   "subject": "sister and hero kid",
+   "action": "hero holds cookie, both smile",
+   "hero_object": "cookie",
+   "place": "living_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": "coffee table with cookies",
+    "palette": [
+     "cream",
+     "teal",
+     "coral"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "2.57x snap from family wide to sister and hero",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "setup",
+   "note": "Snap push on 'Hey kiddo!' re-centres the tag on the cookie"
+  },
+  {
+   "i": 46,
+   "t0": 49.8,
+   "dur": 1.4,
+   "template": "two_shot",
+   "angle": "eye",
+   "subject": "dad and mom holding baby",
+   "action": "dad lip-syncs joke, arm out",
+   "hero_object": "dad's mouth",
+   "place": "living_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "cream",
+     "teal",
+     "blue"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "dad mouths the setup, frowns on 'sad?'",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "setup",
+   "note": "On-screen speaker lip-syncs and acts each word"
+  },
+  {
+   "i": 47,
+   "t0": 51.2,
+   "dur": 0.4,
+   "template": "group",
+   "angle": "eye",
+   "subject": "whole family on couch",
+   "action": "family stares, waiting",
+   "hero_object": "cookie plate on coffee table",
+   "place": "living_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 4,
+    "foreground_object": "coffee table with cookie plate",
+    "palette": [
+     "green",
+     "coral",
+     "cream"
+    ]
+   },
+   "character_scale": "small",
+   "change": "slight push-in, family holds still",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "setup",
+   "note": "Wide beat restores the whole cast before the punchline"
+  },
+  {
+   "i": 48,
+   "t0": 51.6,
+   "dur": 0.8,
+   "template": "two_shot",
+   "angle": "eye",
+   "subject": "dad and mom holding baby",
+   "action": "dad delivers punchline with smug closed-eye grin",
+   "hero_object": "drum kit popping in",
+   "place": "living_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "cream",
+     "teal",
+     "blue"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "dad's grin closes smugly, drum kit and BA- pop in",
+   "graphic": [
+    "comic_word"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "joke",
+   "note": "Zoom punch on 'CRUMMY!' as the rimshot kit appears"
+  },
+  {
+   "i": 49,
+   "t0": 52.4,
+   "dur": 0.367,
+   "template": "two_shot",
+   "angle": "eye",
+   "subject": "grandpa and grandma",
+   "action": "groan and roll eyes",
+   "hero_object": "BA-DUM TSS drum kit",
+   "place": "living_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "cream",
+     "pink",
+     "green"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "cymbal flashes as TSS! lands over groaning grandparents",
+   "graphic": [
+    "comic_word"
+   ],
+   "vfx": [
+    "sparkles"
+   ],
+   "purpose": "reaction",
+   "note": "Grandparents' flat groan sells the bad pun"
+  },
+  {
+   "i": 50,
+   "t0": 52.767,
+   "dur": 0.4,
+   "template": "group",
+   "angle": "eye",
+   "subject": "hero kid, sister, mom and baby",
+   "action": "unamused stares",
+   "hero_object": "cookie in hero's hand",
+   "place": "living_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "green",
+     "orange",
+     "pink"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "1.3x push-in on unimpressed faces",
+   "graphic": [
+    "comic_word"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "reaction",
+   "note": "Second reaction cut spreads the groan across the family"
+  },
+  {
+   "i": 51,
+   "t0": 53.167,
+   "dur": 0.5,
+   "template": "face_cu",
+   "angle": "eye",
+   "subject": "hero kid holding cookie",
+   "action": "lip-syncs 'Where's that', grinning",
+   "hero_object": "cookie",
+   "place": "living_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "teal",
+     "cream",
+     "orange"
+    ]
+   },
+   "character_scale": "large",
+   "change": "mouth shapes change as he speaks",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "joke",
+   "note": "Hero lip-syncs only his last line, making the relapse his own"
+  },
+  {
+   "i": 52,
+   "t0": 53.667,
+   "dur": 0.133,
+   "template": "insert_object",
+   "angle": "top_down",
+   "subject": "tablet on couch cushion",
+   "action": "none",
+   "hero_object": "tablet",
+   "place": "living_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "teal",
+     "black",
+     "blue"
+    ]
+   },
+   "character_scale": "none",
+   "change": "screen line widens as tablet powers on",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "glow"
+   ],
+   "purpose": "transition",
+   "note": "Dark tablet lies tilted on a crumb-dotted cushion"
+  },
+  {
+   "i": 53,
+   "t0": 53.8,
+   "dur": 0.5,
+   "template": "insert_object",
+   "angle": "top_down",
+   "subject": "tablet showing profile",
+   "action": "none",
+   "hero_object": "TRADE FAMILY button",
+   "place": "living_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "teal",
+     "navy",
+     "red"
+    ]
+   },
+   "character_scale": "none",
+   "change": "profile with TRADE FAMILY button appears, push-in",
+   "graphic": [
+    "ui_panel"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "payoff",
+   "note": "Callback to the opening button, shown as an object, not POV"
+  },
+  {
+   "i": 54,
+   "t0": 54.3,
+   "dur": 0.667,
+   "template": "face_cu",
+   "angle": "eye",
+   "subject": "hero kid holding cookie",
+   "action": "sly smirk, eyes narrowing",
+   "hero_object": "cookie",
+   "place": "living_room",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "low",
+    "depth_layers": 2,
+    "foreground_object": null,
+    "palette": [
+     "teal",
+     "cream",
+     "red"
+    ]
+   },
+   "character_scale": "large",
+   "change": "smirk deepens as eyes narrow",
+   "graphic": [
+    "none"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "joke",
+   "note": "Ends the story on the smirk that preceded every trade"
+  },
+  {
+   "i": 55,
+   "t0": 54.967,
+   "dur": 0.167,
+   "template": "group",
+   "angle": "eye",
+   "subject": "rewind of tag shots",
+   "action": "plays backwards",
+   "hero_object": "REWIND label",
+   "place": "rewind_montage",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "teal",
+     "grey",
+     "orange"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "hero CU, family wide, sister two-shot flash backwards",
+   "graphic": [
+    "label_tag"
+   ],
+   "vfx": [
+    "motion_blur"
+   ],
+   "purpose": "loop",
+   "note": "VHS OSD, scanlines and RGB split replay the film backwards"
+  },
+  {
+   "i": 56,
+   "t0": 55.133,
+   "dur": 0.167,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "rewind of Day 5 shots",
+   "action": "plays backwards",
+   "hero_object": "REWIND label",
+   "place": "rewind_montage",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "grey",
+     "maroon",
+     "navy"
+    ]
+   },
+   "character_scale": "small",
+   "change": "cookie trade window, crying hero, hall flash backwards",
+   "graphic": [
+    "label_tag",
+    "ui_panel"
+   ],
+   "vfx": [
+    "motion_blur"
+   ],
+   "purpose": "loop",
+   "note": "About two frames per earlier shot keeps the rewind readable"
+  },
+  {
+   "i": 57,
+   "t0": 55.3,
+   "dur": 0.1,
+   "template": "full_body",
+   "angle": "eye",
+   "subject": "rewind of Day 4 and subscribe shots",
+   "action": "plays backwards",
+   "hero_object": "REWIND label",
+   "place": "rewind_montage",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "purple",
+     "gold",
+     "teal"
+    ]
+   },
+   "character_scale": "small",
+   "change": "baby dragon, mansion, GoldMansions window flash backwards",
+   "graphic": [
+    "label_tag",
+    "ui_panel"
+   ],
+   "vfx": [
+    "motion_blur"
+   ],
+   "purpose": "loop",
+   "note": "Rewind order recaps the trades in reverse"
+  },
+  {
+   "i": 58,
+   "t0": 55.4,
+   "dur": 0.133,
+   "template": "two_shot",
+   "angle": "eye",
+   "subject": "rewind of Day 3 shots",
+   "action": "plays backwards",
+   "hero_object": "REWIND label",
+   "place": "rewind_montage",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "green",
+     "pink",
+     "teal"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "YES stamp, Robot Mom sundae, hero smirk flash backwards",
+   "graphic": [
+    "label_tag",
+    "comic_word"
+   ],
+   "vfx": [
+    "motion_blur"
+   ],
+   "purpose": "loop",
+   "note": "Desaturated VHS look separates the recap from the story"
+  },
+  {
+   "i": 59,
+   "t0": 55.533,
+   "dur": 0.1,
+   "template": "ms",
+   "angle": "eye",
+   "subject": "rewind of Day 2 and Day 1 shots",
+   "action": "plays backwards",
+   "hero_object": "REWIND label",
+   "place": "rewind_montage",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "gold",
+     "blue",
+     "red"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "coin flood, dad's joke, hero with tablet flash backwards",
+   "graphic": [
+    "label_tag",
+    "counter",
+    "speech_bubble"
+   ],
+   "vfx": [
+    "motion_blur"
+   ],
+   "purpose": "loop",
+   "note": "Each flash is a recognisable key pose from its day"
+  },
+  {
+   "i": 60,
+   "t0": 55.633,
+   "dur": 0.1,
+   "template": "screen_ui",
+   "angle": "eye",
+   "subject": "rewind of Day 1, setup and hook",
+   "action": "plays backwards",
+   "hero_object": "REWIND label",
+   "place": "rewind_montage",
+   "same_place_as_prev": true,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 3,
+    "foreground_object": null,
+    "palette": [
+     "pink",
+     "navy",
+     "teal"
+    ]
+   },
+   "character_scale": "medium",
+   "change": "halo sister, profile button, hook trade window flash backwards",
+   "graphic": [
+    "label_tag",
+    "ui_panel"
+   ],
+   "vfx": [
+    "motion_blur"
+   ],
+   "purpose": "loop",
+   "note": "Rewind reaches the hook shots just before frame 0"
+  },
+  {
+   "i": 61,
+   "t0": 55.733,
+   "dur": 0.133,
+   "template": "group",
+   "angle": "eye",
+   "subject": "whole family on couch",
+   "action": "family sits smiling, dog sleeps on rug",
+   "hero_object": "sleeping dog",
+   "place": "living_room",
+   "same_place_as_prev": false,
+   "background": {
+    "type": "room_interior",
+    "detail": "med",
+    "depth_layers": 4,
+    "foreground_object": "sleeping dog on coral rug",
+    "palette": [
+     "teal",
+     "coral",
+     "cream"
+    ]
+   },
+   "character_scale": "small",
+   "change": "REWIND label fades out, colour returns",
+   "graphic": [
+    "label_tag"
+   ],
+   "vfx": [
+    "none"
+   ],
+   "purpose": "loop",
+   "note": "Lands on the opening frame so the Short loops cleanly"
+  }
+ ],
+ "places": [
+  {
+   "slug": "living_room",
+   "shots": 26,
+   "layers_back_to_front": "green garden with fence and doghouse (dragon from Day 2) in big window -> cream dotted wallpaper, blue curtains, framed photos, floor lamp, plant -> white wainscot and teal couch with family -> wood floor, coral oval rug, low coffee table, sleeping dog",
+   "key_objects": [
+    "teal couch",
+    "garden window",
+    "blue curtains",
+    "coral oval rug",
+    "coffee table",
+    "floor lamp",
+    "coin piles (Day 2 on)",
+    "dragon in window"
+   ],
+   "palette": "cream, teal, coral, grass green, sky blue",
+   "lighting": "flat bright daylight cel colour, one shade tone, no cast shadows; one 0.2 s dim blue night variant lit by the phone",
+   "foreground": "coral rug edge, coffee table with cookie plate, sleeping dog, coin piles after Day 2",
+   "character_placement": "family lined up across the couch in the middle third, all frontal; singles centred against the couch back",
+   "camera_treatment": "frontal eye level; wide for DAY cards and family beats, then push-ins to MS and CU; set re-dressed each day to show trades"
+  },
+  {
+   "slug": "night_bedroom",
+   "shots": 2,
+   "layers_back_to_front": "night window with moon and fence -> purple star wallpaper and curtains -> wooden bed with hero under covers -> purple oval rug",
+   "key_objects": [
+    "moon window",
+    "star wallpaper",
+    "bed",
+    "glowing phone"
+   ],
+   "palette": "navy, purple, red",
+   "lighting": "dim cool night grade (luma about 60-95); phone glow lights the face pink-red",
+   "foreground": "blanket edge with phone glow in the CU",
+   "character_placement": "hero centred in bed, small in the wide",
+   "camera_treatment": "centred wide with 1.5x push-in, then a CU of the face reacting"
+  },
+  {
+   "slug": "phone_ui",
+   "shots": 11,
+   "layers_back_to_front": "dark navy phone screen (living room or hall faintly behind) -> UI panels, cards and buttons -> hero's orange forearms in bottom corners",
+   "key_objects": [
+    "trade window (YOUR OFFER / THEIR OFFER, TRADE VALUE bar, DECLINE / ACCEPT)",
+    "profile page",
+    "TRADE FAMILY button",
+    "trade request notification",
+    "rarity tags"
+   ],
+   "palette": "navy, red, green, gold",
+   "lighting": "flat self-lit UI at full saturation, even during the grey Day 5 hall",
+   "foreground": "orange blocky forearms, a finger pressing ACCEPT",
+   "character_placement": "no bodies; avatars appear as portrait cards in the offer slots",
+   "camera_treatment": "POV, near-static with small push-ins, settles and pops; lower-middle band left clear for captions"
+  },
+  {
+   "slug": "kitchen",
+   "shots": 5,
+   "layers_back_to_front": "garden window with yellow curtain -> mint tile wall with shelves -> blue cabinets and counter with COOKIES jar and fruit bowl -> pink stool and pink rug",
+   "key_objects": [
+    "COOKIES jar",
+    "pink stool",
+    "fruit bowl",
+    "blue cabinets",
+    "dragon"
+   ],
+   "palette": "mint, pink, sky blue",
+   "lighting": "flat bright daylight",
+   "foreground": "cookie jar and fruit bowl on the counter",
+   "character_placement": "sister centred on the stool; later the dragon fills the back with the hero small in front",
+   "camera_treatment": "DAY card wide then 1.7x push-in; a pan with slight roll onto the reward; CU dragon face backdrop"
+  },
+  {
+   "slug": "hallway_door",
+   "shots": 2,
+   "layers_back_to_front": "plain warm orange wall with door-frame strips -> hero",
+   "key_objects": [
+    "door frame"
+   ],
+   "palette": "orange, peach",
+   "lighting": "flat warm",
+   "foreground": "none",
+   "character_placement": "hero centred in CU",
+   "camera_treatment": "reaction CUs with zoom punches; empty wall keeps focus on the face"
+  },
+  {
+   "slug": "mom_doorway",
+   "shots": 1,
+   "layers_back_to_front": "warm wall with light switch -> open door frame with mom -> side table and wood floor with coin pile",
+   "key_objects": [
+    "door frame",
+    "wristwatch",
+    "alarm-clock thought bubble",
+    "coin pile"
+   ],
+   "palette": "orange, purple, pink",
+   "lighting": "flat warm daylight",
+   "foreground": "coin pile at lower right",
+   "character_placement": "mom full body centred in the door frame",
+   "camera_treatment": "frontal full shot with slow push-in"
+  },
+  {
+   "slug": "gold_mansion",
+   "shots": 2,
+   "layers_back_to_front": "garden window with dragon -> gold walls, arches and chandelier -> gold couch, Robot Mom -> coffee table; blurred version with purple velvet pedestal for the CTA",
+   "key_objects": [
+    "chandelier",
+    "gold arches",
+    "coffee table",
+    "purple velvet pedestal",
+    "egg / baby dragon"
+   ],
+   "palette": "gold, purple, teal",
+   "lighting": "warm golden glow; defocused behind the subscribe overlay",
+   "foreground": "coffee table; hero's forearm pressing SUBSCRIBE",
+   "character_placement": "Robot Mom small at left; showcase object centred on the pedestal",
+   "camera_treatment": "in-place transformation from the living room around the same window; blurred backdrop for the showcase"
+  },
+  {
+   "slug": "banquet_hall",
+   "shots": 7,
+   "layers_back_to_front": "sunset windows and gold doors -> chandeliers and maroon throne -> endless white table with plates and coin stacks -> red carpet runner",
+   "key_objects": [
+    "endless banquet table",
+    "throne",
+    "coin stacks on plates",
+    "chandeliers",
+    "candelabra"
+   ],
+   "palette": "maroon, gold, desaturated grey",
+   "lighting": "desaturated (sat about 67-98) with a purple-pink sunset; CUs stay grey while phone inserts stay full colour",
+   "foreground": "plates, coin stacks, candelabra",
+   "character_placement": "hero tiny at the vanishing point on the throne, then centred in MCU and CU",
+   "camera_treatment": "one-point perspective; 3.95x push from wide to MCU; defocus on 'quiet'; CU/insert alternation for the climax"
+  },
+  {
+   "slug": "rewind_montage",
+   "shots": 6,
+   "layers_back_to_front": "earlier shots replayed in reverse -> VHS scanlines and RGB split -> '<< REWIND' OSD top left",
+   "key_objects": [
+    "REWIND OSD",
+    "replayed key frames"
+   ],
+   "palette": "desaturated versions of every set",
+   "lighting": "flattened, desaturated (sat about 54-84) VHS look",
+   "foreground": "REWIND label",
+   "character_placement": "whatever the source shots had",
+   "camera_treatment": "static, 0.1-0.17 s per shot, about two frames per earlier shot"
+  }
+ ],
+ "summary": [
+  "Angles never leave frontal eye level except the 11 POV phone inserts (orange forearms in the bottom corners) and 2 top-down tablet inserts at the end; there are no low, high or OTS setups, and the 3 measured rolls (max 4.4 deg, shot 30) never read as a Dutch tilt.",
+  "Push-in is the default move (37 of 62 shots per shots.json); the biggest moves carry structure: a 3.95x push from the empty banquet hall to the hero's sad MCU (shot 34), a 2.57x snap on 'Hey kiddo!' (45), and the only big pull-out (0.68x) reveals the coin flood (20).",
+  "One trade window layout is reused for all six trades (shots 1, 12, 19, 25, 29, 39-43), so every POV insert reads in under a second; rarity tags (COMMON family, LEGENDARY/MYTHIC prizes, PRICELESS cookie) carry the moral.",
+  "The living room is re-dressed instead of replaced: the dragon stays in the window, coin piles accumulate and the couch empties (16, 21, 22, 28), then the room morphs in place into the gold mansion around the same window (31).",
+  "Acting lives in the face: the same one-brow smirk precedes every trade (2, 7, 11, 18, 24) and closes the story (54); close shots hold the head at about 50-60% of frame width, which with Roblox proportions still shows the torso.",
+  "DAY cards write on over wide or full shots of the set that day (8, 16, 22, 28, 33), and Day 5 swaps colour for grey (sat 67-98) while phone inserts stay full colour.",
+  "Graphics are game-native: a Dad Jokes counter (17-18), a Robux counter with sunburst (20), a YES rubber stamp (27), a BA-DUM TSS rimshot (48-50) and a fake comment sheet as the CTA (44).",
+  "VFX are small and tied to one story event each: crystal or poof for every traded relative (13, 28, 30), sparkles on card landings, shake on only 4 shots, and a 7-shot VHS rewind (55-61) that lands on frame 0 for the loop."
+ ]
+}

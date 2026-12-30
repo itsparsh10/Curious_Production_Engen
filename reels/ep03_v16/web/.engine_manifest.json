@@ -1,0 +1,134 @@
+{
+ "web/sets_base.js": {
+  "source": "/Users/sparshsharma/Desktop/Final do or die/skills/curious-patch/engine2/web/sets_base.js",
+  "sha1": "3341907227d4d502c424ea09c9d642da1240dabd"
+ },
+ "web/sets_v15.js": {
+  "source": "/Users/sparshsharma/Desktop/Final do or die/skills/curious-patch/engine2/web/sets_v15.js",
+  "sha1": "cff5142317a0ff4dc9602d3cb506ad10e9adfa82"
+ },
+ "web/ui.js": {
+  "source": "/Users/sparshsharma/Desktop/Final do or die/skills/curious-patch/engine2/web/ui.js",
+  "sha1": "70d6f5a35137195477226df7b51e4c42027f1844"
+ },
+ "web/palette.js": {
+  "source": "/Users/sparshsharma/Desktop/Final do or die/skills/curious-patch/engine2/web/palette.js",
+  "sha1": "cc715d3535e115fa764b3cb23ef09be740536e0c"
+ },
+ "web/sets_v15_floor.js": {
+  "source": "/Users/sparshsharma/Desktop/Final do or die/skills/curious-patch/engine2/web/sets_v15_floor.js",
+  "sha1": "ce93554a95689ad04e1f394fe4fb49b285a69cfd"
+ },
+ "web/sets_v16_studio.js": {
+  "source": "/Users/sparshsharma/Desktop/Final do or die/skills/curious-patch/engine2/web/sets_v16_studio.js",
+  "sha1": "a4c9e8863eef877e7973f4dc15de9f3595d190a9"
+ },
+ "web/cam.js": {
+  "source": "/Users/sparshsharma/Desktop/Final do or die/skills/curious-patch/engine2/web/cam.js",
+  "sha1": "0905a3e71175e0bbe69588e444eabf9918e9eddb"
+ },
+ "web/core.js": {
+  "source": "/Users/sparshsharma/Desktop/Final do or die/skills/curious-patch/engine2/web/core.js",
+  "sha1": "5cf42d6393a9824af68e37f66b84208ab6e88482"
+ },
+ "web/sets_world.js": {
+  "source": "/Users/sparshsharma/Desktop/Final do or die/skills/curious-patch/engine2/web/sets_world.js",
+  "sha1": "41e5c79a30052de4246637c1bffa074feb3a5790"
+ },
+ "web/comp.js": {
+  "source": "/Users/sparshsharma/Desktop/Final do or die/skills/curious-patch/engine2/web/comp.js",
+  "sha1": "871b9d8f62bb1040f137e66177a35a1d86fa2244"
+ },
+ "web/creatures.js": {
+  "source": "/Users/sparshsharma/Desktop/Final do or die/skills/curious-patch/engine2/web/creatures.js",
+  "sha1": "89c6f54449a1efc9fd1af071d93d88df73e65f52"
+ },
+ "web/sets_persp.js": {
+  "source": "/Users/sparshsharma/Desktop/Final do or die/skills/curious-patch/engine2/web/sets_persp.js",
+  "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+ },
+ "web/light.js": {
+  "source": "/Users/sparshsharma/Desktop/Final do or die/skills/curious-patch/engine2/web/light.js",
+  "sha1": "cbab6bdfff7bfceb60da3796f77d9c137071bdeb"
+ },
+ "web/sets_v15_wall.js": {
+  "source": "/Users/sparshsharma/Desktop/Final do or die/skills/curious-patch/engine2/web/sets_v15_wall.js",
+  "sha1": "a8c1b3400b5b0dc11091b69059e3c0c35f32a582"
+ },
+ "web/camdir.js": {
+  "source": "/Users/sparshsharma/Desktop/Final do or die/skills/curious-patch/engine2/web/camdir.js",
+  "sha1": "cf88accf9dee86a09e5b6fd249fbab82feaa9c56"
+ },
+ "web/acting.js": {
+  "source": "/Users/sparshsharma/Desktop/Final do or die/skills/curious-patch/engine2/web/acting.js",
+  "sha1": "28ba351e5ac4b9420510b0df4359b2d98a3085e0"
+ },
+ "web/fx.js": {
+  "source": "/Users/sparshsharma/Desktop/Final do or die/skills/curious-patch/engine2/web/fx.js",
+  "sha1": "984cf05f02c74b82b79efd3802f9ed4844de9650"
+ },
+ "web/stage.js": {
+  "source": "/Users/sparshsharma/Desktop/Final do or die/skills/curious-patch/engine2/web/stage.js",
+  "sha1": "f9dcf585efec92407d8af7d36c72a18589eb1d7a"
+ },
+ "web/char_views.js": {
+  "source": "/Users/sparshsharma/Desktop/Final do or die/skills/curious-patch/engine2/web/char_views.js",
+  "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+ },
+ "web/props.js": {
+  "source": "/Users/sparshsharma/Desktop/Final do or die/skills/curious-patch/engine2/web/props.js",
+  "sha1": "f282627fd821093aa9ec0b1c85a70e59b041e17d"
+ },
+ "web/motion_life.js": {
+  "source": "/Users/sparshsharma/Desktop/Final do or die/skills/curious-patch/engine2/web/motion_life.js",
+  "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+ },
+ "web/direct.js": {
+  "source": "/Users/sparshsharma/Desktop/Final do or die/skills/curious-patch/engine2/web/direct.js",
+  "sha1": "f53c6c411203e072256b232d19736372f416b26d"
+ },
+ "web/sets_vault.js": {
+  "source": "/Users/sparshsharma/Desktop/Final do or die/skills/curious-patch/engine2/web/sets_vault.js",
+  "sha1": "d87c4b14944582f97f3ce663d8e49024d2013b51"
+ },
+ "web/dress.js": {
+  "source": "/Users/sparshsharma/Desktop/Final do or die/skills/curious-patch/engine2/web/dress.js",
+  "sha1": "c187a611aff86bead15349911223304d74b1de3e"
+ },
+ "web/sets_home.js": {
+  "source": "/Users/sparshsharma/Desktop/Final do or die/skills/curious-patch/engine2/web/sets_home.js",
+  "sha1": "0790a2e5c37d3fa1139dc4a70e8d4a0636eb2d92"
+ },
+ "web/motion.js": {
+  "source": "/Users/sparshsharma/Desktop/Final do or die/skills/curious-patch/engine2/web/motion.js",
+  "sha1": "880de7059bae9d068da731defebc1fcda81dd88f"
+ },
+ "web/sets_v17.js": {
+  "source": "/Users/sparshsharma/Desktop/Final do or die/skills/curious-patch/engine2/web/sets_v17.js",
+  "sha1": "b3c074c957c17c9aac9f7dbe54d7c1e1a2a2da18"
+ },
+ "web/physics.js": {
+  "source": "/Users/sparshsharma/Desktop/Final do or die/skills/curious-patch/engine2/web/physics.js",
+  "sha1": "27e28b14eab141332aa54e22f50997d81864027d"
+ },
+ "web/sets_v16_acting.js": {
+  "source": "/Users/sparshsharma/Desktop/Final do or die/skills/curious-patch/engine2/web/sets_v16_acting.js",
+  "sha1": "d38d65a6c344883a96b0b55b38dd0761504b2940"
+ },
+ "web/sets_studio.js": {
+  "source": "/Users/sparshsharma/Desktop/Final do or die/skills/curious-patch/engine2/web/sets_studio.js",
+  "sha1": "07a2cf4c795fab3efa4776a5ee6c388f60196b6f"
+ },
+ "web/recipes.js": {
+  "source": "/Users/sparshsharma/Desktop/Final do or die/skills/curious-patch/engine2/web/recipes.js",
+  "sha1": "27f090480921886f7ab6d5aac8da685169962edb"
+ },
+ "web/index.html": {
+  "source": "/Users/sparshsharma/Desktop/Final do or die/skills/curious-patch/engine2/web/index.html",
+  "sha1": "edff27b60bc8d6c34d98c7788d6d3abd0386c1eb"
+ },
+ "web/cast.js": {
+  "source": "/Users/sparshsharma/Desktop/Final do or die/skills/curious-patch/cast/cast.js",
+  "sha1": "ef4df20e55aa502870af80c860401fda5dcd0c0a"
+ }
+}

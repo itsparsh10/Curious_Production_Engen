@@ -1,0 +1,18 @@
+shot  1 @0.56s  OVERLAP mom+dad 12.8 | OVERLAP dad+leo 13.3 | OVERLAP leo+mina 6.6
+shot  5 @3.03s  OVERLAP pip+dad 7.5
+shot 15 @9.99s  EYE-JUMP 0.26
+shot 34 @24.02s  EYE-JUMP 0.27
+shot 36 @25.37s  OVERLAP leo+pip 15.4
+shot 48 @34.92s  EYE-JUMP 0.29
+shot 53 @38.15s  EYE-JUMP 0.27
+shot 54 @39.05s  EYE-JUMP 0.27
+shot 62 @44.96s  OVERLAP mom+pip 1
+shot 64 @46.53s  OVERLAP dad+pip 5.7 | OVERLAP pip+mom 0.9 | EYE-JUMP 0.31
+shot 73 @53.48s  EYE-JUMP 0.31
+shot 76 @54.98s  CUT-OFF pip 1 | OVERLAP button+pip 8.1 | EYE-JUMP 0.28
+shot 77 @55.57s  CUT-OFF pip 1 | OVERLAP button+pip 47
+79 shots, 13 with issues
+PASS  face in frame 0, % of width (>= 22): 74
+PASS  cuts in the first 3 s (>= 3): 4
+PASS  median shot, s (<= 1.4): 0.75
+PASS  longest shot, s (<= 3.0): 1.34

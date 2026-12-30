@@ -1,0 +1,49 @@
+--- incoming/engine2/tools/direction_pass.py
++++ repaired/engine2/tools/direction_pass.py
+@@ -20,7 +20,7 @@
+   plan.json "dress": {"symbols": false} or {"auto": {"cues": false}} turns a part off; "extra_words": [...] adds words.
+ Writes a report to audio/direction_pass.json.
+ """
+-import json, os, re, sys
++import json, math, os, re, sys
+ 
+ # V12 Phase 3 camera energy (mistakes.txt M3): push x2 (median push per shot 7 % vs our 3.2-3.7 %), punches x3 capped,
+ # a shake on physical hits (competitor: shake on 49 % of Short shots vs our 17-20 %). plan "dress": {"energy": false} = off
+@@ -131,27 +131,30 @@
+         data['reframes'] = REFRAMES[fmt] if D.get('reframes', True) is True else D['reframes']
+     # Phase 4.4 / 5: story devices from plan "story" (days, mid-roll, comment CTA); "dress" values win
+     ST = P.get('story') or {}
+-    days = D.get('days') or [{'line': d['line'], 'day': d['day'], **({'sub': d['sub']} if d.get('sub') else {})} for d in ST.get('days', []) if 'line' in d]
++    days = D['days'] if 'days' in D else [{'line': d['line'], 'day': d['day'], **({'sub': d['sub']} if d.get('sub') else {})} for d in ST.get('days', []) if 'line' in d]
+     if days: data['days'] = days
+-    sub = D.get('subscribe') or ST.get('midroll')
++    sub = D.get('subscribe', ST.get('midroll'))
+     if sub: data['subscribe'] = {k: sub[k] for k in ('line', 't', 'dur', 'label', 'done', 'press') if k in sub}
+-    cta = D.get('cta') or ST.get('cta')
++    cta = D.get('cta', ST.get('cta'))
+     if cta: data['cta'] = {k: cta[k] for k in ('line', 't', 'dur', 'word', 'comments') if k in cta}
+     rw = D.get('rewind', ST.get('ending', {}).get('rewind', True) if isinstance(ST.get('ending'), dict) else True)
+     rep['rewind'] = rw
+     pre = '// written by tools/direction_pass.py (V12 Phase 4.3): the rewind loop back to frame 1, after the last shot.\n'
+-    if rw:
+-        dur = rw.get('dur') if isinstance(rw, dict) else REWIND[fmt]
++    if rw or isinstance(rw, dict):
++        dur = rw.get('dur', REWIND[fmt]) if isinstance(rw, dict) else REWIND[fmt]
++        if type(dur) not in (float, int) or not math.isfinite(dur) or dur <= 0:
++            sys.exit('dress.rewind.dur must be a finite positive number')
+         pre += ('if (typeof EPISODE !== "undefined" && !EPISODE.rewind) { let _v; EPISODE.rewind = { dur: %s, get at() { '
+                 'if (_v === undefined) { if (typeof _SH === "undefined" || !_SH.length) return Infinity; _v = _SH[_SH.length - 1].end; } return _v; } }; }\n' % dur)
+-    open(os.path.join(ep, 'web', 'dress_pre.js'), 'w').write(pre)
+     os.makedirs(os.path.join(ep, 'web'), exist_ok=True)
++    with open(os.path.join(ep, 'web', 'dress_pre.js'), 'w') as stream:
++        stream.write(pre)
+     open(os.path.join(ep, 'web', 'dress_data.js'), 'w').write(
+         '// written by tools/direction_pass.py (V12 Phase 2). Do not edit: change the script emotions or plan.json "dress".\n'
+         'window.DRESS = ' + json.dumps(data, ensure_ascii=False) + ';\n')
+     os.makedirs(os.path.join(ep, 'audio'), exist_ok=True)
+     json.dump(rep, open(os.path.join(ep, 'audio', 'direction_pass.json'), 'w'), indent=1)
+-    print(f'direction pass: reframes {"on" if data.get("reframes") else "off"}, rewind {"on" if rep["rewind"] else "off"}, '
++    print(f'direction pass: reframes {"on" if data.get("reframes") else "off"}, rewind {"on" if rw or isinstance(rw, dict) else "off"}, '
+           f'{len(data.get("days", []))} day cards, subscribe {"on" if data.get("subscribe") else "off"}, cta {"on" if data.get("cta") else "off"}; '
+           f'{len(syms)} emotion symbols, {len(data["extremes"])} big-beat faces, life {"on" if data.get("life") else "off"}, counter {"on" if counter else "off"}, '
+           f'{len(sheet_words)} SFX words from the delivery sheet, auto SFX words from line events and hit cues -> web/dress_data.js'

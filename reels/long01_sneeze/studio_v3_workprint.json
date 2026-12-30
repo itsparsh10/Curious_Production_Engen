@@ -1,0 +1,8290 @@
+{
+ "schema": "cp-studio/1",
+ "episode": "long01_sneeze",
+ "format": "long",
+ "v16": {
+  "version": 16,
+  "acting": {},
+  "framing": {}
+ },
+ "sound": "off",
+ "caption": {
+  "maxWords": 3,
+  "maxChars": 16,
+  "size": 104,
+  "colors": {
+   "sneeze": "#FF7EB6",
+   "choo": "#FF7EB6",
+   "achoo": "#FF7EB6",
+   "hat": "#FF5A6E",
+   "strawberry": "#FF5A6E",
+   "real": "#FFD23F",
+   "two": "#5CE1FF",
+   "four": "#5CE1FF",
+   "eight": "#5CE1FF",
+   "million": "#FFB627",
+   "billion": "#FF4D4D",
+   "thousand": "#FFB627",
+   "noob": "#C9D2DE",
+   "door": "#C58BFF",
+   "cash": "#4CEB7A",
+   "money": "#4CEB7A",
+   "tycoon": "#4CEB7A",
+   "dragon": "#C58BFF",
+   "glitch": "#FF4D4D",
+   "flower": "#FF7EB6",
+   "flowers": "#FF7EB6",
+   "earth": "#4CEB7A",
+   "afk": "#5CB8FF",
+   "twenty": "#FF4D4D",
+   "minutes": "#FF4D4D",
+   "bless": "#FFD23F",
+   "brother": "#FFD23F",
+   "subscribers": "#FF4D4D",
+   "comment": "#FFD23F",
+   "pop": "#FF7EB6"
+  },
+  "upper": [
+   "hat",
+   "achoo",
+   "choo",
+   "pop",
+   "afk",
+   "noob",
+   "glitch"
+  ]
+ },
+ "counter": {
+  "label": "COPIES OF YOU",
+  "icon": "follower",
+  "start": 1,
+  "from": {
+   "line": 24,
+   "word": 0
+  },
+  "x": 0.025,
+  "align": "left",
+  "y": 0.065,
+  "scale": 1.25,
+  "values": [
+   [
+    {
+     "line": 24,
+     "word": 0
+    },
+    2
+   ],
+   [
+    {
+     "line": 31,
+     "word": 1
+    },
+    4
+   ],
+   [
+    {
+     "line": 39,
+     "word": 0
+    },
+    8
+   ],
+   [
+    {
+     "line": 54,
+     "word": 0
+    },
+    16
+   ],
+   [
+    {
+     "line": 54,
+     "word": 1
+    },
+    64
+   ],
+   [
+    {
+     "line": 54,
+     "word": 2
+    },
+    256
+   ],
+   [
+    {
+     "line": 55,
+     "word": 0
+    },
+    4096
+   ],
+   [
+    {
+     "line": 60,
+     "word": 3
+    },
+    1048576
+   ],
+   [
+    {
+     "line": 72,
+     "word": 3
+    },
+    1073741824
+   ],
+   [
+    {
+     "line": 96,
+     "word": 0
+    },
+    536870912
+   ],
+   [
+    {
+     "line": 97,
+     "word": 3
+    },
+    1048576
+   ],
+   [
+    {
+     "line": 97,
+     "word": 5
+    },
+    1024
+   ],
+   [
+    {
+     "line": 97,
+     "word": 6
+    },
+    2
+   ],
+   [
+    {
+     "line": 98,
+     "word": 0
+    },
+    1
+   ]
+  ],
+  "hideDuring": [
+   [
+    {
+     "line": 40,
+     "word": 1
+    },
+    {
+     "line": 41,
+     "word": 0
+    }
+   ],
+   [
+    {
+     "line": 41,
+     "word": 2
+    },
+    {
+     "line": 42,
+     "word": 8
+    }
+   ],
+   [
+    {
+     "line": 44,
+     "word": 0
+    },
+    {
+     "line": 45,
+     "word": 1
+    }
+   ],
+   [
+    {
+     "line": 46,
+     "word": 0
+    },
+    {
+     "line": 49,
+     "word": 0
+    }
+   ],
+   [
+    {
+     "line": 63,
+     "word": 0
+    },
+    {
+     "line": 65,
+     "word": 2
+    }
+   ],
+   [
+    {
+     "line": 73,
+     "word": 0
+    },
+    {
+     "line": 74,
+     "word": 0
+    }
+   ],
+   [
+    {
+     "line": 76,
+     "word": 7
+    },
+    {
+     "line": 77,
+     "word": 0
+    }
+   ],
+   [
+    {
+     "line": 78,
+     "word": 2
+    },
+    {
+     "line": 79,
+     "word": 2
+    }
+   ],
+   [
+    {
+     "line": 90,
+     "word": 0
+    },
+    {
+     "line": 90,
+     "word": 5
+    }
+   ],
+   [
+    {
+     "line": 99,
+     "word": 2
+    },
+    {
+     "line": 100,
+     "word": 4
+    }
+   ],
+   [
+    {
+     "line": 104,
+     "word": 0
+    },
+    {
+     "line": 105,
+     "word": 2
+    }
+   ]
+  ]
+ },
+ "hud": [
+  {
+   "fn": "meter",
+   "from": {
+    "line": 24,
+    "word": 0
+   },
+   "until": {
+    "line": 104,
+    "word": 0
+   },
+   "hideDuring": [
+    [
+     {
+      "line": 40,
+      "word": 1
+     },
+     {
+      "line": 41,
+      "word": 0
+     }
+    ],
+    [
+     {
+      "line": 41,
+      "word": 2
+     },
+     {
+      "line": 42,
+      "word": 8
+     }
+    ],
+    [
+     {
+      "line": 44,
+      "word": 0
+     },
+     {
+      "line": 45,
+      "word": 1
+     }
+    ],
+    [
+     {
+      "line": 46,
+      "word": 0
+     },
+     {
+      "line": 49,
+      "word": 0
+     }
+    ],
+    [
+     {
+      "line": 63,
+      "word": 0
+     },
+     {
+      "line": 65,
+      "word": 2
+     }
+    ],
+    [
+     {
+      "line": 73,
+      "word": 0
+     },
+     {
+      "line": 74,
+      "word": 0
+     }
+    ],
+    [
+     {
+      "line": 76,
+      "word": 7
+     },
+     {
+      "line": 77,
+      "word": 0
+     }
+    ],
+    [
+     {
+      "line": 78,
+      "word": 2
+     },
+     {
+      "line": 79,
+      "word": 2
+     }
+    ],
+    [
+     {
+      "line": 90,
+      "word": 0
+     },
+     {
+      "line": 90,
+      "word": 5
+     }
+    ],
+    [
+     {
+      "line": 99,
+      "word": 2
+     },
+     {
+      "line": 100,
+      "word": 4
+     }
+    ],
+    [
+     {
+      "line": 104,
+      "word": 0
+     },
+     {
+      "line": 105,
+      "word": 2
+     }
+    ]
+   ],
+   "opts": {
+    "label": "YOU",
+    "side": "right",
+    "badge": "x2",
+    "log": [
+     1,
+     9000000000
+    ],
+    "marks": [
+     {
+      "v": 2,
+      "label": "2"
+     },
+     {
+      "v": 1024,
+      "label": "1K"
+     },
+     {
+      "v": 1048576,
+      "label": "1M"
+     },
+     {
+      "v": 1073741824,
+      "label": "1B"
+     },
+     {
+      "v": 8300000000,
+      "label": "EARTH"
+     }
+    ]
+   },
+   "keys": {
+    "value": [
+     [
+      {
+       "line": 24,
+       "word": 0
+      },
+      1
+     ],
+     [
+      {
+       "line": 24,
+       "word": 0
+      },
+      2
+     ],
+     [
+      {
+       "line": 31,
+       "word": 1
+      },
+      4
+     ],
+     [
+      {
+       "line": 39,
+       "word": 0
+      },
+      8
+     ],
+     [
+      {
+       "line": 54,
+       "word": 0
+      },
+      16
+     ],
+     [
+      {
+       "line": 54,
+       "word": 1
+      },
+      64
+     ],
+     [
+      {
+       "line": 54,
+       "word": 2
+      },
+      256
+     ],
+     [
+      {
+       "line": 55,
+       "word": 0
+      },
+      4096
+     ],
+     [
+      {
+       "line": 60,
+       "word": 3
+      },
+      1048576
+     ],
+     [
+      {
+       "line": 72,
+       "word": 3
+      },
+      1073741824
+     ],
+     [
+      {
+       "line": 96,
+       "word": 0
+      },
+      536870912
+     ],
+     [
+      {
+       "line": 97,
+       "word": 3
+      },
+      1048576
+     ],
+     [
+      {
+       "line": 97,
+       "word": 5
+      },
+      1024
+     ],
+     [
+      {
+       "line": 97,
+       "word": 6
+      },
+      2
+     ],
+     [
+      {
+       "line": 98,
+       "word": 0
+      },
+      1
+     ]
+    ]
+   },
+   "badgeAt": [
+    {
+     "line": 24,
+     "word": 0
+    },
+    {
+     "line": 31,
+     "word": 1
+    },
+    {
+     "line": 39,
+     "word": 0
+    },
+    {
+     "line": 54,
+     "word": 0
+    },
+    {
+     "line": 54,
+     "word": 1
+    },
+    {
+     "line": 54,
+     "word": 2
+    },
+    {
+     "line": 55,
+     "word": 0
+    },
+    {
+     "line": 60,
+     "word": 3
+    },
+    {
+     "line": 72,
+     "word": 3
+    }
+   ]
+  },
+  {
+   "fn": "timer",
+   "from": {
+    "line": 78,
+    "word": 6
+   },
+   "until": {
+    "line": 96,
+    "word": 0
+   },
+   "hideDuring": [
+    [
+     {
+      "line": 80,
+      "word": 0
+     },
+     {
+      "line": 80,
+      "word": 3
+     }
+    ],
+    [
+     {
+      "line": 92,
+      "word": 0
+     },
+     {
+      "line": 92,
+      "word": 3
+     }
+    ]
+   ],
+   "opts": {
+    "label": "AFK KICK",
+    "fmt": "mm:ss",
+    "rate": 0,
+    "x": 0.68,
+    "align": "center",
+    "y": 0.065,
+    "scale": 1.2,
+    "urgent": 10
+   },
+   "keys": {
+    "secs": [
+     [
+      {
+       "line": 78,
+       "word": 6
+      },
+      1200
+     ],
+     [
+      {
+       "line": 80,
+       "word": 0
+      },
+      1196
+     ],
+     [
+      {
+       "line": 82,
+       "word": 4
+      },
+      900
+     ],
+     [
+      {
+       "line": 83,
+       "word": 4
+      },
+      600
+     ],
+     [
+      {
+       "line": 84,
+       "word": 5
+      },
+      120
+     ],
+     [
+      {
+       "line": 88,
+       "word": 4
+      },
+      60
+     ],
+     [
+      {
+       "line": 92,
+       "word": 0
+      },
+      10
+     ],
+     [
+      {
+       "line": 94,
+       "word": 0
+      },
+      2
+     ]
+    ]
+   }
+  }
+ ],
+ "rewind": {
+  "at": {
+   "line": 107,
+   "word": -1
+  },
+  "dur": 0.9
+ },
+ "edit": {
+  "lead": 1
+ },
+ "scenes": [
+  {
+   "id": "s18_door",
+   "kind": "base",
+   "base": "v18world",
+   "brief": "The last door of the hardest obby: a two-player gate over lava, pads P1 and P2.",
+   "options": {
+    "world": "obby",
+    "below": "lava",
+    "stage": "STAGE 99",
+    "move": 0.25
+   }
+  },
+  {
+   "id": "s18_door_night",
+   "kind": "base",
+   "base": "v18world",
+   "brief": "The same door at night: Pip asleep on P1, P2 empty.",
+   "options": {
+    "world": "obby",
+    "time": "night",
+    "below": "lava",
+    "stage": "STAGE 99",
+    "move": 0.25
+   },
+   "redress_of": "s18_door"
+  },
+  {
+   "id": "s18_door_dawn",
+   "kind": "base",
+   "base": "v18world",
+   "brief": "The same door at sunrise: the payoff and the loop.",
+   "options": {
+    "world": "obby",
+    "time": "morning",
+    "below": "lava",
+    "stage": "STAGE 99",
+    "move": 0.25
+   },
+   "redress_of": "s18_door"
+  },
+  {
+   "id": "s18_tycoon",
+   "kind": "base",
+   "base": "v18world",
+   "brief": "Behind the door: a money tycoon that pays per player.",
+   "options": {
+    "world": "tycoon",
+    "title": "PIP'S TYCOON",
+    "item": "gem",
+    "cash": 50,
+    "buttons": [
+     [
+      "+1 DROPPER",
+      50,
+      "#4CEB7A"
+     ],
+     [
+      "UPGRADE",
+      250,
+      "#FFB627"
+     ],
+     [
+      "DRAGON",
+      9999,
+      "#C58BFF"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s18_tycoon_night",
+   "kind": "base",
+   "base": "v18world",
+   "brief": "The tycoon at night, full of sleeping copies.",
+   "options": {
+    "world": "tycoon",
+    "time": "night",
+    "title": "PIP'S TYCOON",
+    "item": "gem",
+    "cash": 9999999
+   },
+   "redress_of": "s18_tycoon"
+  },
+  {
+   "id": "s18_garden",
+   "kind": "base",
+   "base": "v18world",
+   "brief": "A floating flower island: the giant flower that makes Pip sneeze.",
+   "options": {
+    "world": "skyIsland",
+    "time": "morning",
+    "rays": 0.6,
+    "flowers": {
+     "n": 70,
+     "y0": 0.7,
+     "y1": 0.97,
+     "scale": 38
+    }
+   }
+  },
+  {
+   "id": "s18_island_night",
+   "kind": "base",
+   "base": "v18world",
+   "brief": "The whole map at night, copies asleep everywhere.",
+   "options": {
+    "world": "skyIsland",
+    "time": "night"
+   },
+   "redress_of": "s18_garden"
+  },
+  {
+   "id": "s18_glitch",
+   "kind": "base",
+   "base": "v18world",
+   "brief": "The server breaks: the duplicate glitch.",
+   "options": {
+    "world": "voidServer",
+    "glitch": 0.45,
+    "sign": "DUPLICATE GLITCH",
+    "players": 8
+   }
+  },
+  {
+   "id": "s18_park",
+   "kind": "base",
+   "base": "v18world",
+   "brief": "The lobby: where the copies fill the server.",
+   "options": {
+    "world": "patchPark",
+    "time": "afternoon"
+   }
+  },
+  {
+   "id": "s18_park_spring",
+   "kind": "base",
+   "base": "v18world",
+   "brief": "Spring update: ten million flowers in the lobby.",
+   "options": {
+    "world": "patchPark",
+    "time": "morning",
+    "flowers": {
+     "n": 90,
+     "y0": 0.64,
+     "y1": 0.98,
+     "scale": 38,
+     "grow": 1
+    }
+   },
+   "redress_of": "s18_park"
+  },
+  {
+   "id": "s18_park_evening",
+   "kind": "base",
+   "base": "v18world",
+   "brief": "Sunset lobby: a billion of you, Mom and Dad join.",
+   "options": {
+    "world": "patchPark",
+    "time": "evening"
+   },
+   "redress_of": "s18_park"
+  },
+  {
+   "id": "s18_park_night",
+   "kind": "base",
+   "base": "v18world",
+   "brief": "Night lobby: everyone AFK, the 20-minute countdown.",
+   "options": {
+    "world": "patchPark",
+    "time": "night"
+   },
+   "redress_of": "s18_park"
+  },
+  {
+   "id": "s18_park_dawn",
+   "kind": "base",
+   "base": "v18world",
+   "brief": "Sunrise lobby: the copies pop away.",
+   "options": {
+    "world": "patchPark",
+    "time": "morning"
+   },
+   "redress_of": "s18_park"
+  },
+  {
+   "id": "s18_lava",
+   "kind": "base",
+   "base": "v18world",
+   "brief": "The lava island at night: sleeping copies, Mina searching.",
+   "options": {
+    "world": "lava",
+    "time": "night"
+   }
+  },
+  {
+   "id": "s18_maths",
+   "kind": "backdrop",
+   "style": "grid",
+   "colors": [
+    "#24318F",
+    "#0E1440"
+   ],
+   "brief": "The maths: big doubling numbers."
+  },
+  {
+   "id": "s18_menu",
+   "kind": "backdrop",
+   "style": "dots",
+   "colors": [
+    "#5B3FD6",
+    "#2D1E8A"
+   ],
+   "brief": "Game menus over a soft purple field (gift, avatar)."
+  },
+  {
+   "id": "s18_maths2",
+   "kind": "backdrop",
+   "style": "burst",
+   "colors": [
+    "#FF9A3D",
+    "#C2410C"
+   ],
+   "brief": "The maths, louder: a million."
+  },
+  {
+   "id": "s18_maths3",
+   "kind": "backdrop",
+   "style": "dots",
+   "colors": [
+    "#1F7A5A",
+    "#0B3B2C"
+   ],
+   "brief": "The maths against Earth."
+  },
+  {
+   "id": "s18_burst",
+   "kind": "backdrop",
+   "style": "burst",
+   "colors": [
+    "#FF6FA8",
+    "#B8162F"
+   ],
+   "brief": "Showcase: the worst hat ever."
+  },
+  {
+   "id": "s18_homework",
+   "kind": "room",
+   "style": "v15",
+   "palette": "dreamy_bedroom",
+   "brief": "Subscribe gag: a copy doing your homework.",
+   "wall": {
+    "pattern": "stars"
+   },
+   "band": {
+    "kind": "none"
+   },
+   "floor": {
+    "kind": "plain"
+   },
+   "light": {
+    "window": [
+     -330,
+     760
+    ],
+    "a": 0.45
+   },
+   "back": [
+    {
+     "part": "v_window",
+     "x": -330,
+     "y": 760,
+     "w": 360,
+     "h": 440,
+     "curtain": "@fabric",
+     "view": "street"
+    },
+    {
+     "part": "v_poster",
+     "x": 120,
+     "y": 880,
+     "w": 200,
+     "h": 260,
+     "kind": "rocket",
+     "title": "A+"
+    },
+    {
+     "part": "v_shelf",
+     "x": 380,
+     "y": 700,
+     "w": 300,
+     "items": [
+      "books",
+      "plant"
+     ]
+    },
+    {
+     "part": "v_clock",
+     "x": -60,
+     "y": 1000,
+     "w": 110
+    }
+   ],
+   "mid": [
+    {
+     "part": "v_bookcase",
+     "x": 560,
+     "z": 0.1
+    }
+   ],
+   "front": [
+    {
+     "part": "v_desk",
+     "x": 0,
+     "w": 900,
+     "h": 260,
+     "dy": 40,
+     "items": [
+      "books",
+      "laptop",
+      "pencils"
+     ]
+    }
+   ],
+   "spots": {
+    "desk": [
+     0
+    ]
+   }
+  },
+  {
+   "id": "s18_snacks",
+   "kind": "room",
+   "style": "v15",
+   "palette": "sunny_kitchen",
+   "brief": "Subscribe gag: the copy that eats your snacks.",
+   "wall": {
+    "pattern": "dots"
+   },
+   "band": {
+    "kind": "tile",
+    "h": 330
+   },
+   "floor": {
+    "kind": "checker"
+   },
+   "light": {
+    "window": [
+     330,
+     700
+    ],
+    "a": 0.5
+   },
+   "back": [
+    {
+     "part": "v_cabinets",
+     "x": -170,
+     "y": 1060,
+     "w": 760,
+     "h": 290
+    },
+    {
+     "part": "v_window",
+     "x": 330,
+     "y": 690,
+     "w": 360,
+     "h": 440,
+     "curtain": "@fabric",
+     "sillPlant": true
+    },
+    {
+     "part": "v_clock",
+     "x": -410,
+     "y": 700,
+     "w": 110
+    },
+    {
+     "part": "v_shelf",
+     "x": -180,
+     "y": 590,
+     "w": 330,
+     "items": [
+      "jar",
+      "plant"
+     ]
+    }
+   ],
+   "mid": [
+    {
+     "part": "v_fridge",
+     "x": -560,
+     "z": 0.08
+    }
+   ],
+   "front": [
+    {
+     "part": "v_counter",
+     "x": 0,
+     "w": 1400,
+     "h": 750,
+     "dy": 630,
+     "doors": 6,
+     "items": [
+      "fruit",
+      "jar",
+      "mug"
+     ]
+    }
+   ],
+   "spots": {
+    "counter": [
+     0
+    ]
+   }
+  }
+ ],
+ "cards": [
+  {
+   "id": "h01",
+   "start": 0,
+   "template": "face_cu",
+   "place": "s18_park",
+   "purpose": "hook",
+   "picture": "Pip fills the frame, nose twitching, eyes crossing",
+   "change": "his face scrunches toward a sneeze",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "nervous",
+     "hat": "strawberry",
+     "faces": [
+      [
+       0.5,
+       "jawdrop"
+      ]
+     ]
+    }
+   ],
+   "vfx": [
+    {
+     "type": "speedLines",
+     "kind": "radial",
+     "alpha": 0.35
+    }
+   ],
+   "camera": {
+    "push": 0
+   },
+   "punch": false
+  },
+  {
+   "id": "h02",
+   "start": {
+    "line": 0,
+    "word": 3
+   },
+   "template": "face_cu",
+   "place": "s18_park",
+   "purpose": "hook",
+   "picture": "ACHOO: Pip sneezes straight at the camera",
+   "change": "the sneeze blasts, the face snaps to scream",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "scream",
+     "clip": "recoil",
+     "hat": "strawberry"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "word",
+     "text": "ACHOO!",
+     "at": 0.08,
+     "style": "pink",
+     "y": 0.15,
+     "size": 106
+    }
+   ],
+   "vfx": [
+    {
+     "type": "poof",
+     "at": 0.05,
+     "r": 220,
+     "k": 0.9
+    },
+    {
+     "type": "shake",
+     "at": 0.05,
+     "amp": 12
+    }
+   ],
+   "fx18": {
+    "flash": {
+     "at": 0.05,
+     "k": 0.5
+    }
+   },
+   "hit": true,
+   "camera": {
+    "push": 0
+   }
+  },
+  {
+   "id": "h03",
+   "start": {
+    "line": 0,
+    "word": 6
+   },
+   "template": "two_shot",
+   "place": "s18_park",
+   "purpose": "premise",
+   "picture": "a second Pip pops out of the cloud beside him",
+   "change": "the copy lands and grins back at him",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "l",
+     "face": "shock",
+     "hat": "strawberry"
+    },
+    {
+     "id": "pip2",
+     "at": "r",
+     "face": "grin",
+     "clip": "wave"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "label",
+     "at": 0.1,
+     "opts": {
+      "text": "x2",
+      "y": 0.16,
+      "size": 64
+     }
+    }
+   ],
+   "vfx": [
+    {
+     "type": "poof",
+     "at": 0,
+     "r": 200,
+     "k": 0.9,
+     "who": "pip2"
+    }
+   ],
+   "punch": false,
+   "camera": {
+    "push": 0
+   },
+   "cap": {
+    "y": 0.815
+   }
+  },
+  {
+   "id": "h04",
+   "start": {
+    "line": 0,
+    "word": 9
+   },
+   "template": "wide_establish",
+   "place": "s18_park",
+   "purpose": "premise",
+   "picture": "the lobby with two Pips on the spawn pad",
+   "change": "the camera pushes in on the pair",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "l",
+     "face": "grin",
+     "hat": "strawberry"
+    },
+    {
+     "id": "pip2",
+     "at": "r",
+     "face": "grin"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "word",
+     "text": "ROBLOX",
+     "at": 0.08,
+     "style": "blue",
+     "y": 0.2,
+     "size": 124
+    }
+   ],
+   "punch": false
+  },
+  {
+   "id": "h05",
+   "start": {
+    "line": 1,
+    "word": 3
+   },
+   "template": "group",
+   "place": "s18_park",
+   "purpose": "escalation",
+   "picture": "both Pips sneeze together and two more pop out",
+   "change": "four Pips stand where two were",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "ll",
+     "face": "scream",
+     "hat": "strawberry"
+    },
+    {
+     "id": "pip2",
+     "at": "l",
+     "face": "scream"
+    },
+    {
+     "id": "pip3",
+     "at": "r",
+     "face": "grin"
+    },
+    {
+     "id": "pip4",
+     "at": "rr",
+     "face": "grin"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "word",
+     "text": "x4",
+     "at": 0.08,
+     "style": "yellow",
+     "y": 0.18,
+     "size": 124
+    }
+   ],
+   "vfx": [
+    {
+     "type": "poof",
+     "at": 0,
+     "r": 180,
+     "k": 0.9,
+     "who": "pip3"
+    },
+    {
+     "type": "poof",
+     "at": 0.06,
+     "r": 180,
+     "k": 0.9,
+     "who": "pip4"
+    }
+   ],
+   "fx18": {
+    "flash": {
+     "at": 0.05,
+     "k": 0.5
+    }
+   },
+   "punch": false
+  },
+  {
+   "id": "h06",
+   "start": {
+    "line": 2,
+    "word": 1
+   },
+   "template": "crowd_ews",
+   "place": "s18_park_evening",
+   "purpose": "escalation",
+   "picture": "sunset: the whole lobby packed with Pips",
+   "change": "the crowd bounces as the camera pulls out",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "grin",
+     "hat": "strawberry"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "toast",
+     "at": 0.3,
+     "opts": {
+      "title": "SERVER FULL",
+      "text": "4,096 / 4,096 players"
+     }
+    }
+   ],
+   "setO": {
+    "clones": {
+     "n": 160,
+     "mood": "shout",
+     "y0": 0.58,
+     "y1": 0.84,
+     "x0": -1300,
+     "x1": 1300,
+     "scale": 0.28,
+     "real": [
+      0.62,
+      0.7
+     ],
+     "realFace": "grin"
+    }
+   },
+   "camera": {
+    "push": -0.025
+   },
+   "transition": "whip",
+   "punch": false
+  },
+  {
+   "id": "h07",
+   "start": {
+    "line": 2,
+    "word": 6
+   },
+   "template": "high_overview",
+   "place": "s18_park_evening",
+   "purpose": "escalation",
+   "picture": "from above, Pips to the horizon",
+   "change": "rows of Pips jump in waves",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "laugh",
+     "hat": "strawberry"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "word",
+     "text": "YOU",
+     "at": 0.08,
+     "style": "blue",
+     "y": 0.22,
+     "size": 124
+    }
+   ],
+   "setO": {
+    "clones": [
+     {
+      "n": 180,
+      "mood": "cheer",
+      "y0": 0.5,
+      "y1": 0.66,
+      "x0": -1300,
+      "x1": 1300,
+      "scale": 0.16,
+      "p": 0.8
+     },
+     {
+      "n": 60,
+      "mood": "cheer",
+      "y0": 0.68,
+      "y1": 0.86,
+      "x0": -1300,
+      "x1": 1300,
+      "scale": 0.34,
+      "real": [
+       0.4,
+       0.5
+      ]
+     }
+    ]
+   },
+   "camera": {
+    "push": -0.02
+   },
+   "punch": false,
+   "vfx": [
+    {
+     "type": "motes",
+     "n": 14,
+     "color": "#FFF4C2"
+    }
+   ]
+  },
+  {
+   "id": "h08",
+   "start": {
+    "line": 3,
+    "word": 0
+   },
+   "template": "ms",
+   "place": "s18_park_evening",
+   "purpose": "shock",
+   "picture": "Mom stands in the middle of a sea of Pips",
+   "change": "she spins round, every face is the same",
+   "cast": [
+    {
+     "id": "mom",
+     "at": "c",
+     "face": "shock",
+     "clip": "tremble"
+    }
+   ],
+   "setO": {
+    "clones": {
+     "n": 140,
+     "mood": "idle",
+     "y0": 0.6,
+     "y1": 0.88,
+     "x0": -1300,
+     "x1": 1300,
+     "scale": 0.34,
+     "real": [
+      0.2,
+      0.8
+     ]
+    }
+   },
+   "punch": false
+  },
+  {
+   "id": "h09",
+   "start": {
+    "line": 3,
+    "word": 5
+   },
+   "template": "mcu",
+   "place": "s18_park_evening",
+   "purpose": "shock",
+   "picture": "Mom close, eyes darting",
+   "change": "her face drops to worried",
+   "cast": [
+    {
+     "id": "mom",
+     "at": "c",
+     "face": "worried",
+     "faces": [
+      [
+       0.3,
+       "panic"
+      ]
+     ]
+    }
+   ],
+   "graphics": [
+    {
+     "type": "symbol",
+     "kind": "question",
+     "at": 0.1
+    }
+   ],
+   "setO": {
+    "clones": {
+     "n": 60,
+     "mood": "idle",
+     "y0": 0.7,
+     "y1": 0.9,
+     "x0": -1300,
+     "x1": 1300,
+     "scale": 0.4
+    }
+   },
+   "punch": false,
+   "camera": {
+    "push": 0
+   }
+  },
+  {
+   "id": "h10",
+   "start": {
+    "line": 4,
+    "word": 0
+   },
+   "template": "crowd_ews",
+   "place": "s18_park_evening",
+   "purpose": "joke",
+   "picture": "every Pip shouts ME at once",
+   "change": "a thousand arms shoot up",
+   "cast": [
+    {
+     "id": "mom",
+     "at": "c",
+     "face": "jawdrop"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "word",
+     "text": "ME!",
+     "at": 0.08,
+     "style": "red",
+     "y": 0.22,
+     "size": 170
+    }
+   ],
+   "vfx": [
+    {
+     "type": "shake",
+     "at": 0.02,
+     "amp": 14
+    }
+   ],
+   "setO": {
+    "clones": {
+     "n": 260,
+     "mood": "shout",
+     "y0": 0.55,
+     "y1": 0.88,
+     "x0": -1300,
+     "x1": 1300,
+     "scale": 0.3,
+     "real": [
+      0.7,
+      0.6
+     ]
+    }
+   },
+   "punch": false
+  },
+  {
+   "id": "h11",
+   "start": {
+    "line": 5,
+    "word": 0
+   },
+   "template": "high_overview",
+   "place": "s18_park_night",
+   "purpose": "premise",
+   "picture": "night lobby, the camera glides over the crowd",
+   "change": "one Pip in the crowd glows for a frame",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "smug",
+     "hat": "strawberry"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "label",
+     "at": 0.2,
+     "opts": {
+      "text": "ONLY 1 IS REAL",
+      "y": 0.15,
+      "size": 56
+     }
+    }
+   ],
+   "setO": {
+    "clones": {
+     "n": 300,
+     "mood": "idle",
+     "y0": 0.52,
+     "y1": 0.88,
+     "x0": -1300,
+     "x1": 1300,
+     "scale": 0.24,
+     "real": [
+      0.55,
+      0.55
+     ]
+    }
+   },
+   "punch": false,
+   "vfx": [
+    {
+     "type": "motes",
+     "n": 14,
+     "color": "#FFF4C2"
+    }
+   ]
+  },
+  {
+   "id": "h12",
+   "start": {
+    "line": 5,
+    "word": 6
+   },
+   "template": "ms",
+   "place": "s18_park_night",
+   "purpose": "reveal",
+   "picture": "the real Pip among copies, a ring pulses round him",
+   "change": "the ring tightens on his hat",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "smug",
+     "clip": "hips",
+     "hat": "strawberry"
+    }
+   ],
+   "vfx": [
+    {
+     "type": "rings",
+     "at": 0.1,
+     "r": 300,
+     "color": "#FFD23F"
+    },
+    {
+     "type": "glow",
+     "r": 420,
+     "color": "#FFE9A8"
+    }
+   ],
+   "setO": {
+    "clones": {
+     "n": 60,
+     "mood": "idle",
+     "y0": 0.64,
+     "y1": 0.86,
+     "x0": -1300,
+     "x1": 1300,
+     "scale": 0.38
+    }
+   },
+   "punch": false
+  },
+  {
+   "id": "h13",
+   "start": {
+    "line": 6,
+    "word": 3
+   },
+   "template": "showcase",
+   "place": "s18_burst",
+   "purpose": "joke",
+   "picture": "the strawberry hat spins on a pink burst",
+   "change": "the hat pops in and wobbles",
+   "graphics": [
+    {
+     "type": "word",
+     "text": "WORST HAT EVER",
+     "at": 0.08,
+     "style": "red",
+     "y": 0.18,
+     "size": 96
+    }
+   ],
+   "vfx": [
+    {
+     "type": "sparks",
+     "at": 0.1
+    }
+   ],
+   "object": {
+    "prop": "strawberryHat",
+    "w": 200
+   },
+   "punch": false
+  },
+  {
+   "id": "h14",
+   "start": {
+    "line": 6,
+    "word": 5
+   },
+   "template": "face_cu",
+   "place": "s18_park_night",
+   "purpose": "joke",
+   "picture": "Pip under the hat, proud of it",
+   "change": "his smile slides to a smug wink",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "smug",
+     "hat": "strawberry",
+     "faces": [
+      [
+       0.5,
+       "smugmax"
+      ]
+     ]
+    }
+   ],
+   "graphics": [
+    {
+     "type": "symbol",
+     "kind": "sparkles",
+     "at": 0.1
+    }
+   ],
+   "punch": false,
+   "camera": {
+    "push": 0
+   }
+  },
+  {
+   "id": "h15",
+   "start": {
+    "line": 7,
+    "word": 0
+   },
+   "template": "crowd_ews",
+   "place": "s18_park_night",
+   "purpose": "premise",
+   "picture": "the crowd at night with a big countdown above it",
+   "change": "the countdown ticks and flashes red",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "determined",
+     "hat": "strawberry"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "timer",
+     "at": 0,
+     "opts": {
+      "secs": 10,
+      "rate": 1,
+      "style": "big",
+      "y": 0.3,
+      "urgent": 10
+     }
+    }
+   ],
+   "setO": {
+    "clones": {
+     "n": 280,
+     "mood": "idle",
+     "y0": 0.55,
+     "y1": 0.88,
+     "x0": -1300,
+     "x1": 1300,
+     "scale": 0.26,
+     "real": [
+      0.35,
+      0.7
+     ]
+    }
+   },
+   "punch": false,
+   "vfx": [
+    {
+     "type": "motes",
+     "n": 14,
+     "color": "#FFF4C2"
+    }
+   ]
+  },
+  {
+   "id": "h16",
+   "start": {
+    "line": 7,
+    "word": 5
+   },
+   "template": "crowd_ews",
+   "place": "s18_park_night",
+   "purpose": "transition",
+   "picture": "the whole picture rewinds like a tape",
+   "change": "scenes scrub backwards into the obby",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "shock",
+     "hat": "strawberry"
+    }
+   ],
+   "fx18": {
+    "rewind": 1,
+    "glitch": 0.5
+   },
+   "transition": "glitch",
+   "setO": {
+    "clones": {
+     "n": 280,
+     "mood": "run",
+     "y0": 0.55,
+     "y1": 0.88,
+     "x0": -1300,
+     "x1": 1300,
+     "scale": 0.26,
+     "dir": -1,
+     "speed": 900
+    }
+   },
+   "punch": false
+  },
+  {
+   "id": "a01",
+   "start": {
+    "line": 8,
+    "word": 0
+   },
+   "template": "wide_establish",
+   "place": "s18_door",
+   "purpose": "setup",
+   "picture": "the last door over the lava, Pip alone on pad P1",
+   "change": "the camera pushes toward the locked gate",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "l",
+     "face": "disappointed",
+     "clip": "idle"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "dayCard",
+     "at": 0,
+     "opts": {
+      "day": 1,
+      "title": "CHAPTER",
+      "sub": "THE LAST DOOR",
+      "style": "plate",
+      "dots": 7,
+      "today": 1,
+      "y": 0.13
+     }
+    }
+   ],
+   "setO": {
+    "door2": {
+     "open": 0,
+     "p1": 1,
+     "p2": 0
+    }
+   },
+   "punch": false,
+   "camera": {
+    "push": 0
+   },
+   "vfx": [
+    {
+     "type": "motes",
+     "n": 14,
+     "color": "#FFF4C2"
+    }
+   ]
+  },
+  {
+   "id": "a02",
+   "start": {
+    "line": 8,
+    "word": 5
+   },
+   "template": "full_body",
+   "place": "s18_door",
+   "purpose": "setup",
+   "picture": "Pip shoves the gate with both hands",
+   "change": "the gate does not move, he slides back",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "determined",
+     "clip": "reach"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "word",
+     "text": "LOCKED",
+     "at": 0.08,
+     "style": "red",
+     "y": 0.22,
+     "size": 124
+    }
+   ],
+   "setO": {
+    "door2": {
+     "open": 0,
+     "p1": 0,
+     "p2": 0
+    }
+   },
+   "punch": false
+  },
+  {
+   "id": "a03",
+   "start": {
+    "line": 8,
+    "word": 8
+   },
+   "template": "ms",
+   "place": "s18_door",
+   "purpose": "setup",
+   "picture": "Pip under the stage sign: STAGE 99 of 99",
+   "change": "his shoulders slump",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "sad",
+     "clip": "deflate"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "label",
+     "at": 0.1,
+     "opts": {
+      "text": "STAGE 99 / 99",
+      "y": 0.14,
+      "size": 52
+     }
+    }
+   ],
+   "setO": {
+    "door2": {
+     "open": 0,
+     "p1": 1,
+     "p2": 0
+    }
+   },
+   "punch": false,
+   "camera": {
+    "push": 0
+   }
+  },
+  {
+   "id": "a04",
+   "start": {
+    "line": 9,
+    "word": 2
+   },
+   "template": "full_body",
+   "place": "s18_door",
+   "purpose": "setup",
+   "picture": "the two pads: P1 green under Pip, P2 red and empty",
+   "change": "P2 blinks red",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "l",
+     "face": "curious",
+     "clip": "point"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "label",
+     "at": 0.1,
+     "opts": {
+      "text": "2 PLAYERS NEEDED",
+      "y": 0.16,
+      "size": 56
+     }
+    }
+   ],
+   "setO": {
+    "door2": {
+     "open": 0,
+     "p1": 1,
+     "p2": [
+      [
+       0,
+       0
+      ],
+      [
+       0.4,
+       0
+      ]
+     ]
+    }
+   },
+   "punch": false
+  },
+  {
+   "id": "a05",
+   "start": {
+    "line": 9,
+    "word": 5
+   },
+   "template": "mcu",
+   "place": "s18_door",
+   "purpose": "reaction",
+   "picture": "Pip alone, sighing",
+   "change": "a sweat drop slides down",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "disappointed"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "symbol",
+     "kind": "sweat",
+     "at": 0.1
+    }
+   ],
+   "punch": false,
+   "camera": {
+    "push": 0
+   }
+  },
+  {
+   "id": "a06",
+   "start": {
+    "line": 10,
+    "word": 0
+   },
+   "template": "ms",
+   "place": "s18_door",
+   "purpose": "setup",
+   "picture": "Mina spawns beside him, waving",
+   "change": "she pops in with sparkles and bounces",
+   "cast": [
+    {
+     "id": "mina",
+     "at": "r",
+     "face": "happy",
+     "clip": "wave"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "toast",
+     "at": 0.1,
+     "opts": {
+      "title": "MinaStar joined",
+      "text": "Player 2?"
+     }
+    }
+   ],
+   "vfx": [
+    {
+     "type": "sparks",
+     "at": 0.02
+    }
+   ],
+   "setO": {
+    "door2": {
+     "open": 0,
+     "p1": 1,
+     "p2": 0
+    }
+   },
+   "punch": false
+  },
+  {
+   "id": "a07",
+   "start": {
+    "line": 11,
+    "word": 0
+   },
+   "template": "two_shot",
+   "place": "s18_door",
+   "purpose": "joke",
+   "picture": "Pip holds up a palm at Mina",
+   "change": "Mina's smile drops",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "l",
+     "face": "smug",
+     "clip": "stopPalm"
+    },
+    {
+     "id": "mina",
+     "at": "r",
+     "face": "happy",
+     "faces": [
+      [
+       0.5,
+       "sad"
+      ]
+     ]
+    }
+   ],
+   "setO": {
+    "door2": {
+     "open": 0,
+     "p1": 1,
+     "p2": 0
+    }
+   },
+   "punch": false,
+   "camera": {
+    "push": 0
+   },
+   "cap": {
+    "y": 0.815
+   }
+  },
+  {
+   "id": "a08",
+   "start": {
+    "line": 11,
+    "word": 4
+   },
+   "template": "mcu",
+   "place": "s18_door",
+   "purpose": "reaction",
+   "picture": "Mina, hurt, under a NOOB label",
+   "change": "her lip wobbles",
+   "cast": [
+    {
+     "id": "mina",
+     "at": "c",
+     "face": "sad"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "label",
+     "at": 0.05,
+     "opts": {
+      "text": "NOOB",
+      "y": 0.16,
+      "size": 60,
+      "color": "#9AA3B5"
+     }
+    }
+   ],
+   "punch": false
+  },
+  {
+   "id": "a09",
+   "start": {
+    "line": 12,
+    "word": 1
+   },
+   "template": "two_shot",
+   "place": "s18_door",
+   "purpose": "setup",
+   "picture": "Mina holds out a gift box",
+   "change": "Pip leans in, suspicious",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "l",
+     "face": "suspicious",
+     "clip": "cross"
+    },
+    {
+     "id": "mina",
+     "at": "r",
+     "face": "happy",
+     "clip": "present"
+    }
+   ],
+   "setO": {
+    "door2": {
+     "open": 0,
+     "p1": 1,
+     "p2": 0
+    }
+   },
+   "punch": false,
+   "camera": {
+    "push": 0
+   },
+   "cap": {
+    "y": 0.815
+   }
+  },
+  {
+   "id": "a10",
+   "start": {
+    "line": 12,
+    "word": 4
+   },
+   "template": "screen_ui",
+   "place": "s18_menu",
+   "purpose": "setup",
+   "picture": "a gift popup: MinaStar sent you a present",
+   "change": "the cursor clicks ACCEPT",
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "modal",
+     "at": 0,
+     "opts": {
+      "title": "MinaStar sent you a gift!",
+      "text": "Strawberry Hat",
+      "buttons": [
+       {
+        "label": "ACCEPT",
+        "col": "#4CEB7A"
+       },
+       {
+        "label": "DECLINE",
+        "col": "#FF5A6E"
+       }
+      ],
+      "press": {
+       "i": 0,
+       "t": 0.9
+      }
+     }
+    }
+   ],
+   "punch": false
+  },
+  {
+   "id": "a11",
+   "start": {
+    "line": 13,
+    "word": 1
+   },
+   "template": "ms",
+   "place": "s18_door",
+   "purpose": "reveal",
+   "picture": "the strawberry hat lands on Pip's head",
+   "change": "a poof, and the hat is on",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "shock",
+     "hat": "strawberry"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "toast",
+     "at": 0.2,
+     "opts": {
+      "title": "EQUIPPED",
+      "text": "Strawberry Hat"
+     }
+    }
+   ],
+   "vfx": [
+    {
+     "type": "poof",
+     "at": 0,
+     "r": 150,
+     "k": 0.1
+    }
+   ],
+   "punch": false
+  },
+  {
+   "id": "a12",
+   "start": {
+    "line": 13,
+    "word": 6
+   },
+   "template": "mcu",
+   "place": "s18_door",
+   "purpose": "setup",
+   "picture": "Mina beams, hands on her cheeks",
+   "change": "hearts float up",
+   "cast": [
+    {
+     "id": "mina",
+     "at": "c",
+     "face": "love",
+     "clip": "cheeks"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "symbol",
+     "kind": "hearts",
+     "at": 0.1
+    }
+   ],
+   "punch": false
+  },
+  {
+   "id": "a13",
+   "start": {
+    "line": 14,
+    "word": 0
+   },
+   "template": "face_cu",
+   "place": "s18_door",
+   "purpose": "joke",
+   "picture": "Pip under the hat, disgusted",
+   "change": "his face curdles to angry",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "suspicious",
+     "hat": "strawberry",
+     "faces": [
+      [
+       0.5,
+       "angry"
+      ]
+     ]
+    }
+   ],
+   "punch": false,
+   "camera": {
+    "push": 0
+   }
+  },
+  {
+   "id": "a14",
+   "start": {
+    "line": 14,
+    "word": 3
+   },
+   "template": "ms",
+   "place": "s18_door",
+   "purpose": "joke",
+   "picture": "Pip yanks at the hat, it will not come off",
+   "change": "he tugs, the hat bounces back",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "angry",
+     "clip": "reach",
+     "hat": "strawberry"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "word",
+     "text": "UGH!",
+     "at": 0.08,
+     "style": "green",
+     "y": 0.22,
+     "size": 124
+    }
+   ],
+   "punch": false
+  },
+  {
+   "id": "a15",
+   "start": {
+    "line": 15,
+    "word": 3
+   },
+   "template": "screen_ui",
+   "place": "s18_menu",
+   "purpose": "joke",
+   "picture": "the avatar menu: UNEQUIP is greyed out",
+   "change": "the cursor clicks, an error shakes",
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "modal",
+     "at": 0,
+     "opts": {
+      "title": "Avatar",
+      "text": "Strawberry Hat (equipped)",
+      "buttons": [
+       {
+        "label": "UNEQUIP",
+        "col": "#9AA3B5"
+       }
+      ],
+      "press": {
+       "i": 0,
+       "t": 0.5
+      }
+     }
+    },
+    {
+     "type": "ui",
+     "fn": "toast",
+     "at": 1.0,
+     "opts": {
+      "title": "ERROR",
+      "text": "Unequip is broken today"
+     }
+    }
+   ],
+   "punch": false
+  },
+  {
+   "id": "a16",
+   "start": {
+    "line": 15,
+    "word": 6
+   },
+   "template": "mcu",
+   "place": "s18_door",
+   "purpose": "reaction",
+   "picture": "Pip, stuck with the hat",
+   "change": "his jaw drops",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "shock",
+     "hat": "strawberry",
+     "faces": [
+      [
+       0.3,
+       "jawdrop"
+      ]
+     ]
+    }
+   ],
+   "graphics": [
+    {
+     "type": "word",
+     "text": "BROKEN!",
+     "at": 0.08,
+     "style": "red",
+     "y": 0.22,
+     "size": 124
+    }
+   ],
+   "punch": false
+  },
+  {
+   "id": "a17",
+   "start": {
+    "line": 16,
+    "word": 0
+   },
+   "template": "group",
+   "place": "s18_door",
+   "purpose": "joke",
+   "picture": "Mom's giant face fills the sky, shouting down",
+   "change": "the kids flinch and look up",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "l",
+     "face": "shock",
+     "clip": "recoil",
+     "hat": "strawberry"
+    },
+    {
+     "id": "mina",
+     "at": "r",
+     "face": "worried"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "timer",
+     "at": 0,
+     "opts": {
+      "secs": 300,
+      "rate": 1,
+      "label": "DINNER",
+      "y": 0.08
+     }
+    }
+   ],
+   "setO": {
+    "door2": {
+     "open": 0,
+     "p1": 1,
+     "p2": 0
+    },
+    "skyFace": {
+     "id": "mom",
+     "face": "yell",
+     "x": 0.5,
+     "y": 0.27,
+     "s": 4.0
+    }
+   },
+   "punch": false,
+   "vfx": [
+    {
+     "type": "motes",
+     "n": 14,
+     "color": "#FFF4C2"
+    }
+   ]
+  },
+  {
+   "id": "a18",
+   "start": {
+    "line": 17,
+    "word": 4
+   },
+   "template": "two_shot",
+   "place": "s18_door",
+   "purpose": "setup",
+   "picture": "Pip turns his back on Mina",
+   "change": "Mina's face falls",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "l",
+     "face": "smug",
+     "clip": "cross",
+     "hat": "strawberry"
+    },
+    {
+     "id": "mina",
+     "at": "r",
+     "face": "sad"
+    }
+   ],
+   "setO": {
+    "door2": {
+     "open": 0,
+     "p1": 1,
+     "p2": 0
+    }
+   },
+   "punch": false,
+   "cap": {
+    "y": 0.815
+   }
+  },
+  {
+   "id": "a19",
+   "start": {
+    "line": 17,
+    "word": 6
+   },
+   "template": "mcu",
+   "place": "s18_door",
+   "purpose": "setup",
+   "picture": "Pip dreams of a second him",
+   "change": "a thought bubble pops: 2 x ME",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "scheme",
+     "hat": "strawberry"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "thought",
+     "at": 0.1,
+     "opts": {
+      "x": 0.62,
+      "y": 0.3,
+      "text": "2 x ME!",
+      "side": "right"
+     }
+    }
+   ],
+   "punch": false,
+   "camera": {
+    "push": 0
+   }
+  },
+  {
+   "id": "a20",
+   "start": {
+    "line": 18,
+    "word": 1
+   },
+   "template": "face_cu",
+   "place": "s18_door",
+   "purpose": "hook",
+   "picture": "Pip's nose fills the frame, twitching",
+   "change": "the nose wiggles, pollen glows round it",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "curious",
+     "hat": "strawberry",
+     "faces": [
+      [
+       0.6,
+       "nervous"
+      ]
+     ]
+    }
+   ],
+   "vfx": [
+    {
+     "type": "motes",
+     "n": 18,
+     "color": "#FFF4C2"
+    }
+   ],
+   "camera": {
+    "push": 0
+   },
+   "punch": false
+  },
+  {
+   "id": "a21",
+   "start": {
+    "line": 19,
+    "word": 0
+   },
+   "template": "face_cu",
+   "place": "s18_door",
+   "purpose": "escalation",
+   "picture": "Pip winds up the sneeze",
+   "change": "his head tips back, eyes squeeze",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "nervous",
+     "hat": "strawberry",
+     "faces": [
+      [
+       0.6,
+       "scream"
+      ]
+     ]
+    }
+   ],
+   "vfx": [
+    {
+     "type": "speedLines",
+     "kind": "radial",
+     "alpha": 0.4
+    }
+   ],
+   "punch": false,
+   "camera": {
+    "push": 0
+   }
+  },
+  {
+   "id": "a22",
+   "start": {
+    "line": 19,
+    "word": 2
+   },
+   "template": "full_body",
+   "place": "s18_door",
+   "purpose": "power",
+   "picture": "ACHOO: the blast knocks Pip back on his pad",
+   "change": "a cloud bursts beside him",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "l",
+     "face": "scream",
+     "clip": "recoil",
+     "hat": "strawberry"
+    },
+    {
+     "id": "pip2",
+     "at": "r",
+     "face": "grin"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "word",
+     "text": "ACHOO!",
+     "at": 0.08,
+     "style": "pink",
+     "y": 0.15,
+     "size": 110
+    }
+   ],
+   "vfx": [
+    {
+     "type": "poof",
+     "at": 0,
+     "r": 230,
+     "k": 0.9,
+     "who": "pip2"
+    },
+    {
+     "type": "shake",
+     "at": 0.04,
+     "amp": 12
+    }
+   ],
+   "fx18": {
+    "flash": {
+     "at": 0.05,
+     "k": 0.5
+    }
+   },
+   "hit": true,
+   "setO": {
+    "door2": {
+     "open": 0,
+     "p1": 1,
+     "p2": 1
+    }
+   }
+  },
+  {
+   "id": "a23",
+   "start": {
+    "line": 20,
+    "word": 0
+   },
+   "template": "mcu",
+   "place": "s18_door",
+   "purpose": "setup",
+   "picture": "Mina starts to say bless you",
+   "change": "Pip's hand cuts her off",
+   "cast": [
+    {
+     "id": "mina",
+     "at": "c",
+     "face": "happy",
+     "clip": "wave"
+    }
+   ],
+   "punch": false,
+   "camera": {
+    "push": 0
+   }
+  },
+  {
+   "id": "a24",
+   "start": {
+    "line": 21,
+    "word": 0
+   },
+   "template": "two_shot",
+   "place": "s18_door",
+   "purpose": "joke",
+   "picture": "Pip shushes Mina without looking",
+   "change": "Mina shrinks back",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "l",
+     "face": "angry",
+     "clip": "stopPalm",
+     "hat": "strawberry"
+    },
+    {
+     "id": "mina",
+     "at": "r",
+     "face": "embarrassed"
+    }
+   ],
+   "punch": false,
+   "cap": {
+    "y": 0.815
+   }
+  },
+  {
+   "id": "a25",
+   "start": {
+    "line": 22,
+    "word": 0
+   },
+   "template": "two_shot",
+   "place": "s18_door",
+   "purpose": "reveal",
+   "picture": "a second Pip on pad P2, shushing too",
+   "change": "the copy copies the palm",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "r",
+     "face": "smug",
+     "clip": "stopPalm"
+    },
+    {
+     "id": "pip2",
+     "at": "l",
+     "face": "angry",
+     "clip": "stopPalm",
+     "hat": "strawberry"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "word",
+     "text": "WE?",
+     "at": 0.9,
+     "style": "blue",
+     "y": 0.22,
+     "size": 124
+    }
+   ],
+   "setO": {
+    "door2": {
+     "open": 0,
+     "p1": 1,
+     "p2": 1
+    }
+   },
+   "punch": false,
+   "camera": {
+    "push": 0
+   },
+   "cap": {
+    "y": 0.815
+   }
+  },
+  {
+   "id": "a26",
+   "start": {
+    "line": 23,
+    "word": 0
+   },
+   "template": "face_cu",
+   "place": "s18_door",
+   "purpose": "shock",
+   "picture": "the real Pip does a double take",
+   "change": "his eyes go huge",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "confused",
+     "hat": "strawberry",
+     "faces": [
+      [
+       0.3,
+       "jawdrop"
+      ]
+     ]
+    }
+   ],
+   "graphics": [
+    {
+     "type": "symbol",
+     "kind": "exclaim",
+     "at": 0.1
+    }
+   ],
+   "punch": false,
+   "camera": {
+    "push": 0
+   }
+  },
+  {
+   "id": "b01",
+   "start": {
+    "line": 24,
+    "word": 0
+   },
+   "template": "two_shot",
+   "place": "s18_door",
+   "purpose": "reveal",
+   "picture": "two identical Pips, only one with the hat",
+   "change": "they copy each other's cheer",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "l",
+     "face": "grin",
+     "clip": "cheer",
+     "hat": "strawberry"
+    },
+    {
+     "id": "pip2",
+     "at": "r",
+     "face": "grin",
+     "clip": "cheer"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "dayCard",
+     "at": 0,
+     "opts": {
+      "day": 2,
+      "title": "CHAPTER",
+      "sub": "TWO OF YOU",
+      "style": "plate",
+      "dots": 7,
+      "today": 2,
+      "y": 0.13
+     }
+    }
+   ],
+   "setO": {
+    "door2": {
+     "open": 0,
+     "p1": 1,
+     "p2": 1
+    }
+   },
+   "punch": false,
+   "camera": {
+    "push": 0
+   },
+   "cap": {
+    "y": 0.815
+   }
+  },
+  {
+   "id": "b02",
+   "start": {
+    "line": 25,
+    "word": 0
+   },
+   "template": "two_shot",
+   "place": "s18_door",
+   "purpose": "payoff",
+   "picture": "one Pip on each pad, both pads green",
+   "change": "the lamps on the gate turn green",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "l",
+     "face": "determined",
+     "hat": "strawberry"
+    },
+    {
+     "id": "pip2",
+     "at": "r",
+     "face": "determined"
+    }
+   ],
+   "setO": {
+    "door2": {
+     "open": 0,
+     "p1": 1,
+     "p2": 1
+    }
+   },
+   "punch": false,
+   "cap": {
+    "y": 0.815
+   }
+  },
+  {
+   "id": "b03",
+   "start": {
+    "line": 25,
+    "word": 4
+   },
+   "template": "full_body",
+   "place": "s18_door",
+   "purpose": "payoff",
+   "picture": "the gate slides open on golden light",
+   "change": "the leaves part, light pours out",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "l",
+     "face": "laugh",
+     "clip": "cheer",
+     "hat": "strawberry"
+    },
+    {
+     "id": "pip2",
+     "at": "r",
+     "face": "grin",
+     "clip": "cheer"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "word",
+     "text": "OPEN!",
+     "at": 0.08,
+     "style": "green",
+     "y": 0.22,
+     "size": 124
+    }
+   ],
+   "vfx": [
+    {
+     "type": "sparks",
+     "at": 0.6,
+     "n": 30
+    }
+   ],
+   "setO": {
+    "door2": {
+     "open": [
+      [
+       0,
+       0
+      ],
+      [
+       1.0,
+       1
+      ]
+     ],
+     "p1": 1,
+     "p2": 1
+    }
+   },
+   "punch": false
+  },
+  {
+   "id": "b04",
+   "start": {
+    "line": 26,
+    "word": 0
+   },
+   "template": "mcu",
+   "place": "s18_door",
+   "purpose": "joke",
+   "picture": "Pip taps his nose, proud",
+   "change": "he grins wider on each word",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "grin",
+     "clip": "point",
+     "hat": "strawberry"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "word",
+     "text": "BEST NOSE",
+     "at": 0.2,
+     "style": "yellow",
+     "y": 0.22,
+     "size": 124
+    }
+   ],
+   "punch": false
+  },
+  {
+   "id": "b05",
+   "start": {
+    "line": 26,
+    "word": 2
+   },
+   "template": "two_shot",
+   "place": "s18_door",
+   "purpose": "joke",
+   "picture": "the two Pips fist-bump",
+   "change": "their fists meet with a spark",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "l",
+     "face": "laugh",
+     "clip": "fist",
+     "hat": "strawberry"
+    },
+    {
+     "id": "pip2",
+     "at": "r",
+     "face": "laugh",
+     "clip": "fist"
+    }
+   ],
+   "vfx": [
+    {
+     "type": "sparks",
+     "at": 0.3,
+     "n": 14
+    }
+   ],
+   "setO": {
+    "door2": {
+     "open": 1,
+     "p1": 1,
+     "p2": 1
+    }
+   },
+   "punch": false,
+   "camera": {
+    "push": 0
+   },
+   "cap": {
+    "y": 0.815
+   }
+  },
+  {
+   "id": "b06",
+   "start": {
+    "line": 27,
+    "word": 3
+   },
+   "template": "wide_establish",
+   "place": "s18_tycoon",
+   "purpose": "reveal",
+   "picture": "behind the door: a glittering money tycoon",
+   "change": "droppers start and gems roll down the belt",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "l",
+     "face": "jawdrop",
+     "hat": "strawberry"
+    },
+    {
+     "id": "pip2",
+     "at": "r",
+     "face": "grin"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "word",
+     "text": "TYCOON",
+     "at": 0.08,
+     "style": "green",
+     "y": 0.2,
+     "size": 124
+    }
+   ],
+   "transition": "whip",
+   "punch": false
+  },
+  {
+   "id": "b07",
+   "start": {
+    "line": 28,
+    "word": 0
+   },
+   "template": "two_shot",
+   "place": "s18_tycoon",
+   "purpose": "setup",
+   "picture": "each Pip stands on a cash button",
+   "change": "both buttons sink, cash ticks up",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "btn0",
+     "face": "grin",
+     "hat": "strawberry"
+    },
+    {
+     "id": "pip2",
+     "at": "btn1",
+     "face": "grin"
+    }
+   ],
+   "setO": {
+    "press": 0
+   },
+   "punch": false,
+   "camera": {
+    "push": 0
+   },
+   "cap": {
+    "y": 0.815
+   }
+  },
+  {
+   "id": "b08",
+   "start": {
+    "line": 28,
+    "word": 4
+   },
+   "template": "screen_ui",
+   "place": "s18_tycoon",
+   "purpose": "escalation",
+   "picture": "the cash board doubles",
+   "change": "the number rolls from 50 to 100",
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "counter",
+     "at": 0,
+     "opts": {
+      "big": true,
+      "y": 0.38,
+      "w": 0.6,
+      "label": "CASH",
+      "icon": "coin",
+      "value": [
+       [
+        0,
+        50
+       ],
+       [
+        0.25,
+        100
+       ]
+      ],
+      "gold": true
+     }
+    }
+   ],
+   "vfx": [
+    {
+     "type": "coins",
+     "at": 0.25,
+     "n": 12
+    }
+   ],
+   "punch": false
+  },
+  {
+   "id": "b09",
+   "start": {
+    "line": 29,
+    "word": 0
+   },
+   "template": "mcu",
+   "place": "s18_tycoon",
+   "purpose": "joke",
+   "picture": "Pip with money in his eyes",
+   "change": "his grin goes greedy",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "greedy",
+     "hat": "strawberry",
+     "faces": [
+      [
+       0.4,
+       "greed"
+      ]
+     ]
+    }
+   ],
+   "graphics": [
+    {
+     "type": "symbol",
+     "kind": "sparkles",
+     "at": 0.1
+    }
+   ],
+   "punch": false,
+   "camera": {
+    "push": 0
+   }
+  },
+  {
+   "id": "b10",
+   "start": {
+    "line": 29,
+    "word": 2
+   },
+   "template": "two_shot",
+   "place": "s18_tycoon",
+   "purpose": "joke",
+   "picture": "both Pips rub their hands, scheming",
+   "change": "they lean in together",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "l",
+     "face": "scheme",
+     "clip": "gloat",
+     "hat": "strawberry"
+    },
+    {
+     "id": "pip2",
+     "at": "r",
+     "face": "scheme",
+     "clip": "gloat"
+    }
+   ],
+   "punch": false,
+   "cap": {
+    "y": 0.815
+   }
+  },
+  {
+   "id": "b11",
+   "start": {
+    "line": 30,
+    "word": 1
+   },
+   "template": "wide_establish",
+   "place": "s18_garden",
+   "purpose": "setup",
+   "picture": "a floating island of flowers, one flower taller than Pip",
+   "change": "Pip charges at it",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "l",
+     "face": "determined",
+     "clip": "run",
+     "hat": "strawberry",
+     "params": {
+      "toDx": 260
+     }
+    }
+   ],
+   "vfx": [
+    {
+     "type": "motes",
+     "n": 16,
+     "color": "#FFE27A"
+    }
+   ],
+   "object": {
+    "prop": "giantFlower",
+    "at": "r",
+    "w": 420,
+    "opts": {
+     "col": "#FF6FA8"
+    }
+   },
+   "punch": false,
+   "camera": {
+    "push": 0
+   }
+  },
+  {
+   "id": "b12",
+   "start": {
+    "line": 30,
+    "word": 6
+   },
+   "template": "ms",
+   "place": "s18_garden",
+   "purpose": "joke",
+   "picture": "Pip buries his face in the giant flower",
+   "change": "pollen puffs out round his head",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "cheeks",
+     "clip": "reach",
+     "hat": "strawberry"
+    }
+   ],
+   "vfx": [
+    {
+     "type": "motes",
+     "n": 30,
+     "color": "#FFE27A"
+    }
+   ],
+   "allow": {
+    "props-face": "his face is buried in the flower on purpose"
+   },
+   "object": {
+    "prop": "giantFlower",
+    "at": "c",
+    "dx": 120,
+    "w": 380,
+    "opts": {
+     "col": "#FF6FA8"
+    }
+   },
+   "punch": false
+  },
+  {
+   "id": "b13",
+   "start": {
+    "line": 31,
+    "word": 1
+   },
+   "template": "group",
+   "place": "s18_garden",
+   "purpose": "power",
+   "picture": "ACHOO: two Pips become four",
+   "change": "two clouds burst and two more stand up",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "ll",
+     "face": "scream",
+     "clip": "recoil",
+     "hat": "strawberry"
+    },
+    {
+     "id": "pip2",
+     "at": "l",
+     "face": "grin"
+    },
+    {
+     "id": "pip3",
+     "at": "r",
+     "face": "grin",
+     "clip": "cheer"
+    },
+    {
+     "id": "pip4",
+     "at": "rr",
+     "face": "grin",
+     "clip": "cheer"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "word",
+     "text": "ACHOO!",
+     "at": 0.08,
+     "style": "pink",
+     "y": 0.22,
+     "size": 124
+    }
+   ],
+   "vfx": [
+    {
+     "type": "poof",
+     "at": 0,
+     "r": 170,
+     "k": 0.9,
+     "who": "pip3"
+    },
+    {
+     "type": "poof",
+     "at": 0.05,
+     "r": 170,
+     "k": 0.9,
+     "who": "pip4"
+    },
+    {
+     "type": "shake",
+     "at": 0.03,
+     "amp": 12
+    }
+   ],
+   "fx18": {
+    "flash": {
+     "at": 0.05,
+     "k": 0.5
+    }
+   },
+   "punch": false
+  },
+  {
+   "id": "b14",
+   "start": {
+    "line": 32,
+    "word": 0
+   },
+   "template": "group",
+   "place": "s18_tycoon",
+   "purpose": "escalation",
+   "picture": "four Pips on four buttons",
+   "change": "they cheer in a wave",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "ll",
+     "face": "laugh",
+     "clip": "cheer",
+     "hat": "strawberry"
+    },
+    {
+     "id": "pip2",
+     "at": "l",
+     "face": "laugh",
+     "clip": "cheer"
+    },
+    {
+     "id": "pip3",
+     "at": "r",
+     "face": "laugh",
+     "clip": "cheer"
+    },
+    {
+     "id": "pip4",
+     "at": "rr",
+     "face": "laugh",
+     "clip": "cheer"
+    }
+   ],
+   "punch": false
+  },
+  {
+   "id": "b15",
+   "start": {
+    "line": 32,
+    "word": 3
+   },
+   "template": "screen_ui",
+   "place": "s18_tycoon",
+   "purpose": "escalation",
+   "picture": "the cash board: x4",
+   "change": "the counter rolls to 400 and turns gold",
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "counter",
+     "at": 0,
+     "opts": {
+      "big": true,
+      "y": 0.38,
+      "w": 0.6,
+      "label": "CASH (x4)",
+      "icon": "coin",
+      "value": [
+       [
+        0,
+        100
+       ],
+       [
+        0.25,
+        400
+       ]
+      ],
+      "gold": true
+     }
+    }
+   ],
+   "vfx": [
+    {
+     "type": "coins",
+     "at": 0.25,
+     "n": 18
+    }
+   ],
+   "punch": false
+  },
+  {
+   "id": "b16",
+   "start": {
+    "line": 33,
+    "word": 1
+   },
+   "template": "screen_ui",
+   "place": "s18_tycoon",
+   "purpose": "joke",
+   "picture": "the shop: BABY DRAGON, Buy",
+   "change": "the cursor clicks Buy, Purchased pops",
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "shopCard",
+     "at": 0,
+     "opts": {
+      "title": "Buy Pet",
+      "name": "Baby Dragon",
+      "kind": "Pet",
+      "rarity": "Legendary",
+      "price": 9999,
+      "currency": "coin",
+      "buy": 0.7
+     }
+    }
+   ],
+   "punch": false
+  },
+  {
+   "id": "b17",
+   "start": {
+    "line": 33,
+    "word": 4
+   },
+   "template": "group",
+   "place": "s18_tycoon",
+   "purpose": "joke",
+   "picture": "all four Pips reach for the shop at once",
+   "change": "four greedy faces lunge",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "ll",
+     "face": "scheme",
+     "clip": "reach",
+     "hat": "strawberry"
+    },
+    {
+     "id": "pip2",
+     "at": "l",
+     "face": "yell",
+     "clip": "reach"
+    },
+    {
+     "id": "pip3",
+     "at": "r",
+     "face": "scheme",
+     "clip": "reach"
+    },
+    {
+     "id": "pip4",
+     "at": "rr",
+     "face": "yell",
+     "clip": "reach"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "word",
+     "text": "MINE!",
+     "at": 0.08,
+     "style": "orange",
+     "y": 0.22,
+     "size": 124
+    }
+   ],
+   "punch": false,
+   "vfx": [
+    {
+     "type": "motes",
+     "n": 14,
+     "color": "#FFF4C2"
+    }
+   ]
+  },
+  {
+   "id": "b18",
+   "start": {
+    "line": 34,
+    "word": 0
+   },
+   "template": "group",
+   "place": "s18_tycoon",
+   "purpose": "threat",
+   "picture": "Mom's giant face in the sky, squinting at the screen",
+   "change": "the four Pips freeze mid-grab",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "ll",
+     "face": "shock",
+     "hat": "strawberry"
+    },
+    {
+     "id": "pip2",
+     "at": "l",
+     "face": "shock"
+    },
+    {
+     "id": "pip3",
+     "at": "r",
+     "face": "shock"
+    },
+    {
+     "id": "pip4",
+     "at": "rr",
+     "face": "shock"
+    }
+   ],
+   "setO": {
+    "skyFace": {
+     "id": "mom",
+     "face": "suspicious",
+     "x": 0.5,
+     "y": 0.26,
+     "s": 4.0
+    }
+   },
+   "punch": false
+  },
+  {
+   "id": "b19",
+   "start": {
+    "line": 34,
+    "word": 3
+   },
+   "template": "group",
+   "place": "s18_tycoon",
+   "purpose": "reaction",
+   "picture": "four Pips act innocent in a row",
+   "change": "four sweat drops drip together",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "ll",
+     "face": "nervous",
+     "clip": "innocent",
+     "hat": "strawberry"
+    },
+    {
+     "id": "pip2",
+     "at": "l",
+     "face": "nervous",
+     "clip": "innocent"
+    },
+    {
+     "id": "pip3",
+     "at": "r",
+     "face": "nervous",
+     "clip": "innocent"
+    },
+    {
+     "id": "pip4",
+     "at": "rr",
+     "face": "nervous",
+     "clip": "innocent"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "symbol",
+     "kind": "sweat",
+     "at": 0.1
+    }
+   ],
+   "punch": false,
+   "camera": {
+    "push": 0
+   },
+   "vfx": [
+    {
+     "type": "motes",
+     "n": 14,
+     "color": "#FFF4C2"
+    }
+   ]
+  },
+  {
+   "id": "b20",
+   "start": {
+    "line": 35,
+    "word": 0
+   },
+   "template": "mcu",
+   "place": "s18_tycoon",
+   "purpose": "joke",
+   "picture": "the real Pip winks at the sky",
+   "change": "a smug wink",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "smug",
+     "hat": "strawberry",
+     "faces": [
+      [
+       0.3,
+       "wink"
+      ]
+     ]
+    }
+   ],
+   "graphics": [
+    {
+     "type": "word",
+     "text": "TEAMWORK",
+     "at": 0.08,
+     "style": "blue",
+     "y": 0.22,
+     "size": 100
+    }
+   ],
+   "punch": false
+  },
+  {
+   "id": "c01",
+   "start": {
+    "line": 36,
+    "word": 0
+   },
+   "template": "group",
+   "place": "s18_tycoon",
+   "purpose": "setup",
+   "picture": "four Pips dancing on a pile of gems",
+   "change": "the dance stops dead",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "ll",
+     "face": "laugh",
+     "clip": "dance",
+     "hat": "strawberry"
+    },
+    {
+     "id": "pip2",
+     "at": "l",
+     "face": "laugh",
+     "clip": "dance"
+    },
+    {
+     "id": "pip3",
+     "at": "r",
+     "face": "laugh",
+     "clip": "dance"
+    },
+    {
+     "id": "pip4",
+     "at": "rr",
+     "face": "laugh",
+     "clip": "dance"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "dayCard",
+     "at": 0,
+     "opts": {
+      "day": 3,
+      "title": "CHAPTER",
+      "sub": "THE GLITCH",
+      "style": "plate",
+      "dots": 7,
+      "today": 3,
+      "y": 0.13
+     }
+    }
+   ],
+   "punch": false,
+   "camera": {
+    "push": 0
+   },
+   "vfx": [
+    {
+     "type": "motes",
+     "n": 14,
+     "color": "#FFF4C2"
+    }
+   ]
+  },
+  {
+   "id": "c02",
+   "start": {
+    "line": 36,
+    "word": 3
+   },
+   "template": "mcu",
+   "place": "s18_tycoon",
+   "purpose": "threat",
+   "picture": "one copy's nose twitches",
+   "change": "his eyes cross",
+   "cast": [
+    {
+     "id": "pip3",
+     "at": "c",
+     "face": "nervous",
+     "faces": [
+      [
+       0.5,
+       "scream"
+      ]
+     ]
+    }
+   ],
+   "vfx": [
+    {
+     "type": "speedLines",
+     "kind": "radial",
+     "alpha": 0.3
+    }
+   ],
+   "punch": false
+  },
+  {
+   "id": "c03",
+   "start": {
+    "line": 37,
+    "word": 0
+   },
+   "template": "ms",
+   "place": "s18_tycoon",
+   "purpose": "power",
+   "picture": "the copy sneezes",
+   "change": "a cloud bursts and the screen jolts",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "scream",
+     "clip": "recoil"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "word",
+     "text": "ACHOO!",
+     "at": 0.08,
+     "style": "pink",
+     "y": 0.22,
+     "size": 124
+    }
+   ],
+   "vfx": [
+    {
+     "type": "poof",
+     "at": 0.02,
+     "r": 200,
+     "k": 0.9
+    },
+    {
+     "type": "shake",
+     "at": 0.03,
+     "amp": 12
+    }
+   ],
+   "fx18": {
+    "flash": {
+     "at": 0.05,
+     "k": 0.5
+    }
+   },
+   "punch": false
+  },
+  {
+   "id": "c04",
+   "start": {
+    "line": 38,
+    "word": 0
+   },
+   "template": "two_shot",
+   "place": "s18_tycoon",
+   "purpose": "shock",
+   "picture": "the real Pip points at the sneezing copy",
+   "change": "he scowls, the copy shrugs",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "l",
+     "face": "angry",
+     "clip": "pointAt",
+     "hat": "strawberry"
+    },
+    {
+     "id": "pip3",
+     "at": "r",
+     "face": "innocent",
+     "clip": "shrug"
+    }
+   ],
+   "punch": false,
+   "cap": {
+    "y": 0.815
+   }
+  },
+  {
+   "id": "c05",
+   "start": {
+    "line": 39,
+    "word": 0
+   },
+   "template": "group",
+   "place": "s18_tycoon",
+   "purpose": "escalation",
+   "picture": "eight Pips, packed shoulder to shoulder",
+   "change": "four new clouds clear",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "shock",
+     "hat": "strawberry"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "word",
+     "text": "8",
+     "at": 0.08,
+     "style": "yellow",
+     "y": 0.22,
+     "size": 170
+    }
+   ],
+   "vfx": [
+    {
+     "type": "poof",
+     "at": 0,
+     "r": 260,
+     "k": 0.9
+    }
+   ],
+   "setO": {
+    "clones": {
+     "n": 7,
+     "mood": "idle",
+     "y0": 0.82,
+     "y1": 0.86,
+     "x0": -760,
+     "x1": 760,
+     "scale": 0.42
+    }
+   },
+   "punch": false
+  },
+  {
+   "id": "c06",
+   "start": {
+    "line": 40,
+    "word": 1
+   },
+   "template": "screen_ui",
+   "place": "s18_glitch",
+   "purpose": "threat",
+   "picture": "a red system warning drops over a breaking world",
+   "change": "the banner pulses red, the picture glitches",
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "notify",
+     "at": 0,
+     "opts": {
+      "text": "DUPLICATE GLITCH DETECTED",
+      "kind": "warn",
+      "y": 0.2
+     }
+    }
+   ],
+   "fx18": {
+    "glitch": 0.5
+   },
+   "punch": false
+  },
+  {
+   "id": "c07",
+   "start": {
+    "line": 41,
+    "word": 0
+   },
+   "template": "ms",
+   "place": "s18_glitch",
+   "purpose": "threat",
+   "picture": "eight Pips on a cracked baseplate in the void",
+   "change": "blocks break away under them",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "worried",
+     "hat": "strawberry"
+    }
+   ],
+   "setO": {
+    "clones": {
+     "n": 7,
+     "mood": "panic",
+     "y0": 0.8,
+     "y1": 0.86,
+     "x0": -800,
+     "x1": 800,
+     "scale": 0.4
+    }
+   },
+   "fx18": {
+    "glitch": 0.12
+   },
+   "allow": {
+    "vfx-face": "the glitch tears across the frame on purpose"
+   },
+   "punch": false
+  },
+  {
+   "id": "c08",
+   "start": {
+    "line": 41,
+    "word": 2
+   },
+   "template": "screen_ui",
+   "place": "s18_glitch",
+   "purpose": "premise",
+   "picture": "RULE 1: one sneeze doubles every copy",
+   "change": "the rule card stamps down",
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "ruleCard",
+     "at": 0,
+     "opts": {
+      "y": 0.4,
+      "n": 1,
+      "title": "RULE #1",
+      "text": "ONE SNEEZE DOUBLES EVERY COPY"
+     }
+    }
+   ],
+   "hold": true,
+   "punch": false
+  },
+  {
+   "id": "c09",
+   "start": {
+    "line": 42,
+    "word": 3
+   },
+   "template": "screen_ui",
+   "place": "s18_glitch",
+   "purpose": "premise",
+   "picture": "RULE 2: the real player needs a bless you",
+   "change": "the second card stamps on top",
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "ruleCard",
+     "at": 0,
+     "opts": {
+      "y": 0.4,
+      "n": 2,
+      "title": "RULE #2",
+      "text": "ONLY A BLESS YOU FOR THE REAL PLAYER STOPS IT"
+     }
+    }
+   ],
+   "punch": false
+  },
+  {
+   "id": "c10",
+   "start": {
+    "line": 42,
+    "word": 8
+   },
+   "template": "two_shot",
+   "place": "s18_glitch",
+   "purpose": "sad",
+   "picture": "Pip turns to Mina, guilty",
+   "change": "he rubs his neck, she looks away",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "l",
+     "face": "guilty",
+     "clip": "innocent",
+     "hat": "strawberry"
+    },
+    {
+     "id": "mina",
+     "at": "r",
+     "face": "disappointed",
+     "clip": "cross"
+    }
+   ],
+   "cap": {
+    "y": 0.825
+   },
+   "camera": {
+    "push": 0
+   },
+   "punch": false
+  },
+  {
+   "id": "c11",
+   "start": {
+    "line": 43,
+    "word": 0
+   },
+   "template": "mcu",
+   "place": "s18_glitch",
+   "purpose": "sad",
+   "picture": "Mina, arms crossed, eyes wet",
+   "change": "a tear wells",
+   "cast": [
+    {
+     "id": "mina",
+     "at": "c",
+     "face": "sad"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "symbol",
+     "kind": "tears",
+     "at": 0.1
+    }
+   ],
+   "punch": false,
+   "camera": {
+    "push": 0
+   }
+  },
+  {
+   "id": "c12",
+   "start": {
+    "line": 43,
+    "word": 3
+   },
+   "template": "ms",
+   "place": "s18_glitch",
+   "purpose": "reaction",
+   "picture": "Pip shrinks under the hat",
+   "change": "his shoulders drop",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "guilty",
+     "clip": "deflate",
+     "hat": "strawberry"
+    }
+   ],
+   "punch": false
+  },
+  {
+   "id": "d01",
+   "start": {
+    "line": 44,
+    "word": 0
+   },
+   "template": "screen_ui",
+   "place": "s18_maths",
+   "purpose": "threat",
+   "picture": "a dark grid and one number: 8",
+   "change": "the 8 throbs",
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "counter",
+     "at": 0,
+     "opts": {
+      "big": true,
+      "y": 0.4,
+      "w": 0.62,
+      "label": "COPIES",
+      "icon": "follower",
+      "value": 8
+     }
+    }
+   ],
+   "punch": false
+  },
+  {
+   "id": "d02",
+   "start": {
+    "line": 45,
+    "word": 0
+   },
+   "template": "group",
+   "place": "s18_glitch",
+   "purpose": "threat",
+   "picture": "eight Pips, eight noses",
+   "change": "every nose twitches at once",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "nervous",
+     "hat": "strawberry"
+    }
+   ],
+   "setO": {
+    "clones": {
+     "n": 7,
+     "mood": "idle",
+     "y0": 0.8,
+     "y1": 0.86,
+     "x0": -800,
+     "x1": 800,
+     "scale": 0.42,
+     "faces": [
+      "nervous"
+     ]
+    }
+   },
+   "punch": false
+  },
+  {
+   "id": "d03",
+   "start": {
+    "line": 45,
+    "word": 4
+   },
+   "template": "face_cu",
+   "place": "s18_glitch",
+   "purpose": "threat",
+   "picture": "one copy's nose up close",
+   "change": "the nostrils flare",
+   "cast": [
+    {
+     "id": "pip5",
+     "at": "c",
+     "face": "nervous",
+     "faces": [
+      [
+       0.4,
+       "scream"
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "push": 0
+   },
+   "punch": false
+  },
+  {
+   "id": "d04",
+   "start": {
+    "line": 46,
+    "word": 0
+   },
+   "template": "screen_ui",
+   "place": "s18_maths",
+   "purpose": "escalation",
+   "picture": "10 SNEEZES: the number snaps to 1,024",
+   "change": "the counter lands on 1,024",
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "counter",
+     "at": 0,
+     "opts": {
+      "big": true,
+      "y": 0.38,
+      "w": 0.64,
+      "label": "10 SNEEZES",
+      "icon": "follower",
+      "value": [
+       [
+        0,
+        8
+       ],
+       [
+        0.18,
+        1024
+       ]
+      ],
+      "gold": true
+     }
+    }
+   ],
+   "punch": false
+  },
+  {
+   "id": "d05",
+   "start": {
+    "line": 47,
+    "word": 0
+   },
+   "template": "crowd_ews",
+   "place": "s18_park",
+   "purpose": "escalation",
+   "picture": "20 SNEEZES: a million Pips fill the lobby under the number",
+   "change": "the crowd swells as the number lands on a million",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "jawdrop",
+     "hat": "strawberry"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "counter",
+     "at": 0,
+     "opts": {
+      "big": true,
+      "y": 0.22,
+      "w": 0.54,
+      "label": "20 SNEEZES",
+      "icon": "follower",
+      "value": [
+       [
+        0,
+        1024
+       ],
+       [
+        0.18,
+        1048576
+       ]
+      ],
+      "gold": true
+     }
+    }
+   ],
+   "setO": {
+    "clones": [
+     {
+      "n": 260,
+      "mood": "idle",
+      "y0": 0.46,
+      "y1": 0.64,
+      "x0": -1300,
+      "x1": 1300,
+      "scale": 0.11,
+      "p": 0.7
+     },
+     {
+      "n": 100,
+      "mood": "cheer",
+      "y0": 0.66,
+      "y1": 0.86,
+      "x0": -1300,
+      "x1": 1300,
+      "scale": 0.25,
+      "appear": {
+       "at": 0,
+       "from": 20,
+       "dur": 0.5
+      }
+     }
+    ]
+   },
+   "camera": {
+    "push": -0.02
+   },
+   "punch": false,
+   "vfx": [
+    {
+     "type": "motes",
+     "n": 14,
+     "color": "#FFF4C2"
+    }
+   ]
+  },
+  {
+   "id": "d06",
+   "start": {
+    "line": 48,
+    "word": 0
+   },
+   "template": "screen_ui",
+   "place": "s18_maths3",
+   "purpose": "reveal",
+   "picture": "33 SNEEZES: 8,589,934,592",
+   "change": "the counter slams to over eight billion",
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "counter",
+     "at": 0,
+     "opts": {
+      "big": true,
+      "y": 0.38,
+      "w": 0.68,
+      "label": "33 SNEEZES",
+      "icon": "follower",
+      "value": [
+       [
+        0,
+        1048576
+       ],
+       [
+        0.18,
+        8589934592
+       ]
+      ],
+      "gold": true
+     }
+    }
+   ],
+   "vfx": [
+    {
+     "type": "sparks",
+     "at": 0.2,
+     "n": 30
+    }
+   ],
+   "punch": false
+  },
+  {
+   "id": "d07",
+   "start": {
+    "line": 48,
+    "word": 6
+   },
+   "template": "high_overview",
+   "place": "s18_glitch",
+   "purpose": "reveal",
+   "picture": "eight Pips stare up at the number, EARTH 8.3 billion below it",
+   "change": "the Earth tag drops in below",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "jawdrop",
+     "hat": "strawberry"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "counter",
+     "at": 0,
+     "opts": {
+      "big": true,
+      "y": 0.2,
+      "w": 0.58,
+      "label": "COPIES OF YOU",
+      "icon": "follower",
+      "value": 8589934592
+     }
+    },
+    {
+     "type": "ui",
+     "fn": "label",
+     "at": 0.2,
+     "opts": {
+      "text": "EVERYONE ON EARTH: 8.3 BILLION",
+      "y": 0.35,
+      "size": 54,
+      "color": "#4CEB7A"
+     }
+    }
+   ],
+   "setO": {
+    "clones": {
+     "n": 7,
+     "mood": "idle",
+     "y0": 0.8,
+     "y1": 0.86,
+     "x0": -800,
+     "x1": 800,
+     "scale": 0.42,
+     "faces": [
+      "shock"
+     ]
+    }
+   },
+   "punch": false,
+   "vfx": [
+    {
+     "type": "motes",
+     "n": 14,
+     "color": "#FFF4C2"
+    }
+   ]
+  },
+  {
+   "id": "d08",
+   "start": {
+    "line": 49,
+    "word": 0
+   },
+   "template": "group",
+   "place": "s18_glitch",
+   "purpose": "joke",
+   "picture": "eight Pips puff their cheeks, holding their breath",
+   "change": "eight faces go red",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "blank",
+     "clip": "cheeks",
+     "hat": "strawberry"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "word",
+     "text": "HOLD IT!",
+     "at": 0.08,
+     "style": "red",
+     "y": 0.22,
+     "size": 124
+    }
+   ],
+   "setO": {
+    "clones": {
+     "n": 7,
+     "mood": "idle",
+     "y0": 0.8,
+     "y1": 0.86,
+     "x0": -800,
+     "x1": 800,
+     "scale": 0.42,
+     "faces": [
+      "blank"
+     ]
+    }
+   },
+   "punch": false
+  },
+  {
+   "id": "d09",
+   "start": {
+    "line": 49,
+    "word": 3
+   },
+   "template": "ms",
+   "place": "s18_glitch",
+   "purpose": "joke",
+   "picture": "the real Pip throws up a palm: no flowers",
+   "change": "his face hardens",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "determined",
+     "clip": "stopPalm",
+     "hat": "strawberry"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "word",
+     "text": "NO FLOWERS!",
+     "at": 0.08,
+     "style": "red",
+     "y": 0.22,
+     "size": 100
+    }
+   ],
+   "punch": false
+  },
+  {
+   "id": "e01",
+   "start": {
+    "line": 50,
+    "word": 0
+   },
+   "template": "wide_establish",
+   "place": "s18_park",
+   "purpose": "setup",
+   "picture": "eight Pips frozen in the lobby, cheeks puffed",
+   "change": "a timer counts the quiet minute",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "blank",
+     "clip": "cheeks",
+     "hat": "strawberry"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "dayCard",
+     "at": 0,
+     "opts": {
+      "day": 4,
+      "title": "CHAPTER",
+      "sub": "SPRING UPDATE",
+      "style": "plate",
+      "dots": 7,
+      "today": 4,
+      "y": 0.13
+     }
+    },
+    {
+     "type": "ui",
+     "fn": "timer",
+     "at": 0,
+     "opts": {
+      "secs": 0,
+      "up": true,
+      "rate": 30,
+      "label": "NO SNEEZES",
+      "y": 0.08
+     }
+    }
+   ],
+   "setO": {
+    "clones": {
+     "n": 7,
+     "mood": "idle",
+     "y0": 0.76,
+     "y1": 0.84,
+     "x0": -900,
+     "x1": 900,
+     "scale": 0.4,
+     "faces": [
+      "blank"
+     ]
+    }
+   },
+   "punch": false
+  },
+  {
+   "id": "e02",
+   "start": {
+    "line": 51,
+    "word": 2
+   },
+   "template": "screen_ui",
+   "place": "s18_park",
+   "purpose": "threat",
+   "picture": "a loading bar: UPDATING",
+   "change": "the bar fills",
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "loading",
+     "at": 0,
+     "opts": {
+      "progress": {
+       "from": 0,
+       "to": 1,
+       "t0": 0,
+       "t1": 1.2
+      },
+      "title": "New update!",
+      "full": false
+     }
+    }
+   ],
+   "punch": false
+  },
+  {
+   "id": "e03",
+   "start": {
+    "line": 52,
+    "word": 0
+   },
+   "template": "wide_establish",
+   "place": "s18_park_spring",
+   "purpose": "threat",
+   "picture": "flowers burst up all over the lobby",
+   "change": "thousands of flowers pop out of the ground",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "jawdrop",
+     "hat": "strawberry"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "word",
+     "text": "SPRING UPDATE!",
+     "at": 0.08,
+     "style": "pink",
+     "y": 0.16,
+     "size": 104
+    }
+   ],
+   "setO": {
+    "flowers": {
+     "n": 90,
+     "y0": 0.64,
+     "y1": 0.98,
+     "scale": 38,
+     "grow": [
+      [
+       0,
+       0
+      ],
+      [
+       1.2,
+       1
+      ]
+     ]
+    },
+    "clones": {
+     "n": 7,
+     "mood": "idle",
+     "y0": 0.76,
+     "y1": 0.84,
+     "x0": -900,
+     "x1": 900,
+     "scale": 0.4,
+     "faces": [
+      "shock"
+     ]
+    }
+   },
+   "transition": "whip",
+   "punch": false
+  },
+  {
+   "id": "e04",
+   "start": {
+    "line": 52,
+    "word": 2
+   },
+   "template": "high_overview",
+   "place": "s18_park_spring",
+   "purpose": "threat",
+   "picture": "from above: flowers to the horizon",
+   "change": "the camera drifts over the field",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "shock",
+     "hat": "strawberry"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "label",
+     "at": 0.1,
+     "opts": {
+      "text": "+10,000,000 FLOWERS",
+      "y": 0.15,
+      "size": 56,
+      "color": "#FF6FA8"
+     }
+    }
+   ],
+   "punch": false,
+   "vfx": [
+    {
+     "type": "motes",
+     "n": 14,
+     "color": "#FFF4C2"
+    }
+   ]
+  },
+  {
+   "id": "e05",
+   "start": {
+    "line": 53,
+    "word": 0
+   },
+   "template": "face_cu",
+   "place": "s18_park_spring",
+   "purpose": "shock",
+   "picture": "Pip, pollen on his nose",
+   "change": "panic, then the scream starts",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "panic",
+     "hat": "strawberry",
+     "faces": [
+      [
+       0.6,
+       "scream"
+      ]
+     ]
+    }
+   ],
+   "graphics": [
+    {
+     "type": "symbol",
+     "kind": "sweat",
+     "at": 0.1
+    }
+   ],
+   "punch": false,
+   "camera": {
+    "push": 0
+   }
+  },
+  {
+   "id": "e06",
+   "start": {
+    "line": 54,
+    "word": 0
+   },
+   "template": "group",
+   "place": "s18_park_spring",
+   "purpose": "escalation",
+   "picture": "SIXTEEN: Pips sneeze in a chain",
+   "change": "clouds pop along the row",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "scream",
+     "hat": "strawberry"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "word",
+     "text": "16",
+     "at": 0.08,
+     "style": "yellow",
+     "y": 0.22,
+     "size": 170
+    }
+   ],
+   "fx18": {
+    "flash": {
+     "at": 0.05,
+     "k": 0.5
+    }
+   },
+   "setO": {
+    "clones": {
+     "n": 15,
+     "mood": "panic",
+     "y0": 0.7,
+     "y1": 0.84,
+     "x0": -1000,
+     "x1": 1000,
+     "scale": 0.38,
+     "appear": {
+      "at": 0,
+      "from": 7,
+      "dur": 0.4
+     }
+    }
+   },
+   "punch": false
+  },
+  {
+   "id": "e07",
+   "start": {
+    "line": 54,
+    "word": 1
+   },
+   "template": "full_body",
+   "place": "s18_park_spring",
+   "purpose": "escalation",
+   "picture": "SIXTY-FOUR: the lobby fills",
+   "change": "rows of Pips pop in behind",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "scream",
+     "hat": "strawberry"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "word",
+     "text": "64",
+     "at": 0.08,
+     "style": "orange",
+     "y": 0.22,
+     "size": 170
+    }
+   ],
+   "setO": {
+    "clones": {
+     "n": 63,
+     "mood": "panic",
+     "y0": 0.6,
+     "y1": 0.86,
+     "x0": -1300,
+     "x1": 1300,
+     "scale": 0.32,
+     "appear": {
+      "at": 0,
+      "from": 15,
+      "dur": 0.5
+     }
+    }
+   },
+   "punch": false
+  },
+  {
+   "id": "e08",
+   "start": {
+    "line": 54,
+    "word": 2
+   },
+   "template": "crowd_ews",
+   "place": "s18_park_spring",
+   "purpose": "escalation",
+   "picture": "TWO HUNDRED FIFTY-SIX: a wall of Pips",
+   "change": "the wall grows to the back fence",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "panic",
+     "hat": "strawberry"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "word",
+     "text": "256",
+     "at": 0.08,
+     "style": "red",
+     "y": 0.22,
+     "size": 170
+    }
+   ],
+   "setO": {
+    "clones": {
+     "n": 255,
+     "mood": "panic",
+     "y0": 0.52,
+     "y1": 0.86,
+     "x0": -1300,
+     "x1": 1300,
+     "scale": 0.26,
+     "appear": {
+      "at": 0,
+      "from": 63,
+      "dur": 0.7
+     }
+    }
+   },
+   "punch": false,
+   "vfx": [
+    {
+     "type": "motes",
+     "n": 14,
+     "color": "#FFF4C2"
+    }
+   ]
+  },
+  {
+   "id": "e09",
+   "start": {
+    "line": 55,
+    "word": 0
+   },
+   "template": "high_overview",
+   "place": "s18_park_spring",
+   "purpose": "escalation",
+   "picture": "four thousand Pips from above",
+   "change": "the crowd ripples like a field",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "shock",
+     "hat": "strawberry"
+    }
+   ],
+   "setO": {
+    "clones": [
+     {
+      "n": 420,
+      "mood": "cheer",
+      "y0": 0.45,
+      "y1": 0.64,
+      "x0": -1300,
+      "x1": 1300,
+      "scale": 0.13,
+      "p": 0.8
+     },
+     {
+      "n": 120,
+      "mood": "cheer",
+      "y0": 0.66,
+      "y1": 0.9,
+      "x0": -1300,
+      "x1": 1300,
+      "scale": 0.3,
+      "real": [
+       0.48,
+       0.5
+      ]
+     }
+    ]
+   },
+   "punch": false
+  },
+  {
+   "id": "e10",
+   "start": {
+    "line": 55,
+    "word": 3
+   },
+   "template": "screen_ui",
+   "place": "s18_park_spring",
+   "purpose": "reveal",
+   "picture": "SERVER FULL",
+   "change": "the toast slides in, the player list fills",
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "toast",
+     "at": 0,
+     "opts": {
+      "title": "SERVER FULL",
+      "text": "4,096 / 4,096 players"
+     }
+    },
+    {
+     "type": "ui",
+     "fn": "players",
+     "at": 0.2,
+     "opts": {
+      "title": "Players",
+      "stat": "",
+      "list": [
+       "Pip",
+       "Pip",
+       "Pip",
+       "Pip",
+       "Pip",
+       "Pip",
+       "Pip",
+       "Pip"
+      ],
+      "count": 4096
+     }
+    }
+   ],
+   "punch": false
+  },
+  {
+   "id": "e11",
+   "start": {
+    "line": 56,
+    "word": 3
+   },
+   "template": "ms",
+   "place": "s18_park_spring",
+   "purpose": "joke",
+   "picture": "the real Pip shrugs in a sea of himself",
+   "change": "he grins at the camera",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "grin",
+     "clip": "shrugGrin",
+     "hat": "strawberry"
+    }
+   ],
+   "setO": {
+    "clones": {
+     "n": 60,
+     "mood": "idle",
+     "y0": 0.64,
+     "y1": 0.86,
+     "x0": -1300,
+     "x1": 1300,
+     "scale": 0.36
+    }
+   },
+   "punch": false
+  },
+  {
+   "id": "e12",
+   "start": {
+    "line": 57,
+    "word": 0
+   },
+   "template": "screen_ui",
+   "place": "s18_park_spring",
+   "purpose": "joke",
+   "picture": "the leaderboard: Pip, Pip, Pip",
+   "change": "rows slide in one by one",
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "players",
+     "at": 0,
+     "opts": {
+      "title": "Leaderboard",
+      "stat": "Cash",
+      "list": [
+       {
+        "name": "Pip",
+        "val": "1st",
+        "you": true
+       },
+       {
+        "name": "Pip",
+        "val": "2nd"
+       },
+       {
+        "name": "Pip",
+        "val": "3rd"
+       },
+       {
+        "name": "Pip",
+        "val": "4th"
+       },
+       {
+        "name": "Pip",
+        "val": "5th"
+       }
+      ],
+      "x": 0.5,
+      "w": 0.36,
+      "y": 0.18,
+      "rows": 5
+     }
+    }
+   ],
+   "punch": false
+  },
+  {
+   "id": "e13",
+   "start": {
+    "line": 57,
+    "word": 5
+   },
+   "template": "mcu",
+   "place": "s18_park_spring",
+   "purpose": "joke",
+   "picture": "copy number one gloats",
+   "change": "he flexes",
+   "cast": [
+    {
+     "id": "pip2",
+     "at": "c",
+     "face": "smugmax",
+     "clip": "gloat"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "label",
+     "at": 0,
+     "opts": {
+      "text": "#1",
+      "y": 0.14,
+      "size": 72,
+      "color": "#FFD23F"
+     }
+    }
+   ],
+   "punch": false
+  },
+  {
+   "id": "e14",
+   "start": {
+    "line": 58,
+    "word": 0
+   },
+   "template": "ms",
+   "place": "s18_park_spring",
+   "purpose": "joke",
+   "picture": "copy number two gloats the same way",
+   "change": "the same flex, one beat later",
+   "cast": [
+    {
+     "id": "pip3",
+     "at": "c",
+     "face": "smug",
+     "clip": "gloat"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "label",
+     "at": 0,
+     "opts": {
+      "text": "#2",
+      "y": 0.14,
+      "size": 72,
+      "color": "#C9D2DE"
+     }
+    }
+   ],
+   "punch": false
+  },
+  {
+   "id": "e15",
+   "start": {
+    "line": 58,
+    "word": 3
+   },
+   "template": "face_cu",
+   "place": "s18_park_spring",
+   "purpose": "joke",
+   "picture": "copy number three, also gloating",
+   "change": "a third identical flex",
+   "cast": [
+    {
+     "id": "pip4",
+     "at": "c",
+     "face": "smug",
+     "clip": "gloat"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "label",
+     "at": 0,
+     "opts": {
+      "text": "#3",
+      "y": 0.14,
+      "size": 72,
+      "color": "#E8955A"
+     }
+    }
+   ],
+   "punch": false,
+   "camera": {
+    "push": 0
+   }
+  },
+  {
+   "id": "e16",
+   "start": {
+    "line": 59,
+    "word": 0
+   },
+   "template": "ms",
+   "place": "s18_park_spring",
+   "purpose": "joke",
+   "picture": "the real Pip cheers, the crowd cheers with him",
+   "change": "confetti bursts",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "starry",
+     "clip": "victory",
+     "hat": "strawberry"
+    }
+   ],
+   "vfx": [
+    {
+     "type": "confetti",
+     "at": 0.2
+    }
+   ],
+   "setO": {
+    "clones": {
+     "n": 70,
+     "mood": "cheer",
+     "y0": 0.64,
+     "y1": 0.86,
+     "x0": -1300,
+     "x1": 1300,
+     "scale": 0.36
+    }
+   },
+   "punch": false
+  },
+  {
+   "id": "e17",
+   "start": {
+    "line": 60,
+    "word": 3
+   },
+   "template": "crowd_ews",
+   "place": "s18_park_spring",
+   "purpose": "escalation",
+   "picture": "a MILLION Pips: the crowd fills the whole map",
+   "change": "the camera pulls back and back",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "shock",
+     "hat": "strawberry"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "word",
+     "text": "1,000,000",
+     "at": 0.08,
+     "style": "yellow",
+     "y": 0.16,
+     "size": 120
+    }
+   ],
+   "setO": {
+    "clones": [
+     {
+      "n": 320,
+      "mood": "idle",
+      "y0": 0.46,
+      "y1": 0.64,
+      "x0": -1300,
+      "x1": 1300,
+      "scale": 0.11,
+      "p": 0.7
+     },
+     {
+      "n": 130,
+      "mood": "idle",
+      "y0": 0.66,
+      "y1": 0.86,
+      "x0": -1300,
+      "x1": 1300,
+      "scale": 0.26,
+      "real": [
+       0.3,
+       0.6
+      ]
+     }
+    ]
+   },
+   "camera": {
+    "push": -0.025
+   },
+   "punch": false
+  },
+  {
+   "id": "e18",
+   "start": {
+    "line": 61,
+    "word": 0
+   },
+   "template": "ms",
+   "place": "s18_park_spring",
+   "purpose": "joke",
+   "picture": "the real Pip stuck mid-step, stuttering",
+   "change": "the picture freezes and jumps",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "confused",
+     "clip": "run",
+     "hat": "strawberry"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "label",
+     "at": 0,
+     "opts": {
+      "text": "LAG 9,999 ms",
+      "y": 0.13,
+      "size": 60,
+      "color": "#FF5A6E"
+     }
+    }
+   ],
+   "fx18": {
+    "glitch": 0.55
+   },
+   "allow": {
+    "vfx-face": "lag glitch on purpose"
+   },
+   "punch": false
+  },
+  {
+   "id": "e19",
+   "start": {
+    "line": 62,
+    "word": 0
+   },
+   "template": "two_shot",
+   "place": "s18_park_spring",
+   "purpose": "joke",
+   "picture": "a copy yells the answer in his face",
+   "change": "the real Pip leans back",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "r",
+     "face": "yell",
+     "clip": "point"
+    },
+    {
+     "id": "pip2",
+     "at": "l",
+     "face": "confused",
+     "clip": "recoil",
+     "hat": "strawberry"
+    }
+   ],
+   "fx18": {
+    "glitch": 0.25
+   },
+   "allow": {
+    "vfx-face": "lag glitch on purpose"
+   },
+   "punch": false,
+   "cap": {
+    "y": 0.815
+   }
+  },
+  {
+   "id": "f01",
+   "start": {
+    "line": 63,
+    "word": 0
+   },
+   "template": "ms",
+   "place": "s18_homework",
+   "purpose": "cta",
+   "picture": "in a real bedroom, a Pip copy does homework at a desk",
+   "change": "his pencil flies across the page",
+   "cast": [
+    {
+     "id": "pip2",
+     "at": "desk",
+     "face": "determined",
+     "clip": "think"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "word",
+     "text": "QUICK BREAK",
+     "at": 0.08,
+     "style": "blue",
+     "y": 0.12,
+     "size": 88
+    }
+   ],
+   "transition": "whip",
+   "camera": {
+    "push": 0
+   },
+   "punch": false
+  },
+  {
+   "id": "f02",
+   "start": {
+    "line": 63,
+    "word": 2
+   },
+   "template": "screen_ui",
+   "place": "s18_homework",
+   "purpose": "cta",
+   "picture": "the subscribe button gets pressed",
+   "change": "it flips to SUBSCRIBED",
+   "graphics": [
+    {
+     "type": "subscribe",
+     "y": 0.5,
+     "press": 0.5
+    }
+   ],
+   "punch": false
+  },
+  {
+   "id": "f03",
+   "start": {
+    "line": 63,
+    "word": 6
+   },
+   "template": "mcu",
+   "place": "s18_homework",
+   "purpose": "cta",
+   "picture": "the copy holds up finished homework",
+   "change": "he grins, an A+ pops",
+   "cast": [
+    {
+     "id": "pip2",
+     "at": "desk",
+     "face": "grin",
+     "clip": "present"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "label",
+     "at": 0.2,
+     "opts": {
+      "text": "A+",
+      "y": 0.2,
+      "size": 90,
+      "color": "#4CEB7A"
+     }
+    }
+   ],
+   "punch": false,
+   "camera": {
+    "push": 0
+   }
+  },
+  {
+   "id": "f04",
+   "start": {
+    "line": 64,
+    "word": 0
+   },
+   "template": "ms",
+   "place": "s18_snacks",
+   "purpose": "cta",
+   "picture": "in a kitchen, another copy raids the snacks",
+   "change": "his cheeks balloon",
+   "cast": [
+    {
+     "id": "pip3",
+     "at": "counter",
+     "face": "happy",
+     "clip": "cheeks"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "symbol",
+     "kind": "hearts",
+     "at": 0.1
+    }
+   ],
+   "punch": false
+  },
+  {
+   "id": "f05",
+   "start": {
+    "line": 64,
+    "word": 6
+   },
+   "template": "split_screen",
+   "place": "s18_homework",
+   "purpose": "joke",
+   "picture": "split: homework copy vs snack copy",
+   "change": "VS slams between them",
+   "cast": [
+    {
+     "id": "pip2",
+     "at": "desk",
+     "face": "determined"
+    },
+    {
+     "id": "pip3",
+     "at": "counter",
+     "face": "happy"
+    }
+   ],
+   "split": [
+    {
+     "place": "s18_homework",
+     "cast": [
+      {
+       "id": "pip2",
+       "at": "desk",
+       "face": "determined",
+       "clip": "think"
+      }
+     ]
+    },
+    {
+     "place": "s18_snacks",
+     "cast": [
+      {
+       "id": "pip3",
+       "at": "counter",
+       "face": "happy",
+       "clip": "cheeks"
+      }
+     ]
+    }
+   ],
+   "punch": false
+  },
+  {
+   "id": "g01",
+   "start": {
+    "line": 65,
+    "word": 2
+   },
+   "template": "crowd_ews",
+   "place": "s18_park_evening",
+   "purpose": "threat",
+   "picture": "the crowd surges and sweeps the real Pip along",
+   "change": "the hat bobs away across the frame",
+   "cast": [
+    {
+     "id": "mina",
+     "at": "ll",
+     "face": "worried"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "dayCard",
+     "at": 0,
+     "opts": {
+      "day": 5,
+      "title": "CHAPTER",
+      "sub": "LOST IN THE CROWD",
+      "style": "plate",
+      "dots": 7,
+      "today": 5,
+      "y": 0.13
+     }
+    }
+   ],
+   "setO": {
+    "clones": {
+     "n": 240,
+     "mood": "run",
+     "y0": 0.56,
+     "y1": 0.88,
+     "x0": -1300,
+     "x1": 1300,
+     "scale": 0.3,
+     "real": [
+      0.7,
+      0.62
+     ],
+     "dir": 1,
+     "speed": 260
+    }
+   },
+   "punch": false
+  },
+  {
+   "id": "g02",
+   "start": {
+    "line": 65,
+    "word": 5
+   },
+   "template": "ms",
+   "place": "s18_park_evening",
+   "purpose": "threat",
+   "picture": "the real Pip shoved between copies",
+   "change": "he tumbles out of shot",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "panic",
+     "clip": "scared",
+     "hat": "strawberry"
+    }
+   ],
+   "setO": {
+    "clones": {
+     "n": 60,
+     "mood": "run",
+     "y0": 0.66,
+     "y1": 0.88,
+     "x0": -1300,
+     "x1": 1300,
+     "scale": 0.4,
+     "speed": 320
+    }
+   },
+   "punch": false
+  },
+  {
+   "id": "g03",
+   "start": {
+    "line": 66,
+    "word": 0
+   },
+   "template": "ms",
+   "place": "s18_park_evening",
+   "purpose": "sad",
+   "picture": "Mina alone at the edge of the crowd, calling",
+   "change": "she cups her hands",
+   "cast": [
+    {
+     "id": "mina",
+     "at": "c",
+     "face": "worried",
+     "clip": "cheeks"
+    }
+   ],
+   "setO": {
+    "clones": {
+     "n": 40,
+     "mood": "idle",
+     "y0": 0.62,
+     "y1": 0.8,
+     "x0": -1300,
+     "x1": 1300,
+     "scale": 0.3
+    }
+   },
+   "punch": false
+  },
+  {
+   "id": "g04",
+   "start": {
+    "line": 67,
+    "word": 0
+   },
+   "template": "crowd_ews",
+   "place": "s18_park_evening",
+   "purpose": "joke",
+   "picture": "a thousand Pips answer ME",
+   "change": "every arm shoots up",
+   "cast": [
+    {
+     "id": "mina",
+     "at": "c",
+     "face": "shock"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "word",
+     "text": "ME!",
+     "at": 0.08,
+     "style": "red",
+     "y": 0.22,
+     "size": 170
+    }
+   ],
+   "vfx": [
+    {
+     "type": "shake",
+     "at": 0.02,
+     "amp": 12
+    }
+   ],
+   "setO": {
+    "clones": {
+     "n": 260,
+     "mood": "shout",
+     "y0": 0.55,
+     "y1": 0.88,
+     "x0": -1300,
+     "x1": 1300,
+     "scale": 0.3,
+     "real": [
+      0.15,
+      0.75
+     ]
+    }
+   },
+   "punch": false
+  },
+  {
+   "id": "g05",
+   "start": {
+    "line": 68,
+    "word": 1
+   },
+   "template": "wide_establish",
+   "place": "s18_park_evening",
+   "purpose": "reveal",
+   "picture": "a spawn beam: Mom joins the game",
+   "change": "Mom drops in on the beam",
+   "cast": [
+    {
+     "id": "mom",
+     "at": "c",
+     "face": "determined",
+     "clip": "hips"
+    },
+    {
+     "id": "mina",
+     "at": "r",
+     "face": "relieved"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "toast",
+     "at": 0.2,
+     "opts": {
+      "title": "Mom joined the game",
+      "text": "Player 1,048,577"
+     }
+    }
+   ],
+   "setO": {
+    "spawn": [
+     [
+      0,
+      1
+     ],
+     [
+      1.2,
+      0
+     ]
+    ],
+    "clones": {
+     "n": 120,
+     "mood": "idle",
+     "y0": 0.6,
+     "y1": 0.8,
+     "x0": -1300,
+     "x1": 1300,
+     "scale": 0.28
+    }
+   },
+   "punch": false
+  },
+  {
+   "id": "g06",
+   "start": {
+    "line": 69,
+    "word": 0
+   },
+   "template": "ms",
+   "place": "s18_park_evening",
+   "purpose": "setup",
+   "picture": "Mom, hands on hips, the interrogation face",
+   "change": "one eyebrow goes up",
+   "cast": [
+    {
+     "id": "mom",
+     "at": "c",
+     "face": "suspicious",
+     "clip": "hips"
+    }
+   ],
+   "punch": false,
+   "camera": {
+    "push": 0
+   }
+  },
+  {
+   "id": "g07",
+   "start": {
+    "line": 69,
+    "word": 7
+   },
+   "template": "two_shot",
+   "place": "s18_park_evening",
+   "purpose": "setup",
+   "picture": "Mom and Mina face the crowd",
+   "change": "Mina nods: good question",
+   "cast": [
+    {
+     "id": "mom",
+     "at": "l",
+     "face": "determined",
+     "clip": "point"
+    },
+    {
+     "id": "mina",
+     "at": "r",
+     "face": "curious",
+     "clip": "nod"
+    }
+   ],
+   "setO": {
+    "clones": {
+     "n": 60,
+     "mood": "idle",
+     "y0": 0.62,
+     "y1": 0.8,
+     "x0": -1300,
+     "x1": 1300,
+     "scale": 0.3
+    }
+   },
+   "cap": {
+    "y": 0.825
+   },
+   "camera": {
+    "push": 0
+   },
+   "punch": false
+  },
+  {
+   "id": "g08",
+   "start": {
+    "line": 70,
+    "word": 0
+   },
+   "template": "crowd_ews",
+   "place": "s18_park_evening",
+   "purpose": "joke",
+   "picture": "CEREAL! a million voices",
+   "change": "the crowd jumps as one",
+   "cast": [
+    {
+     "id": "mom",
+     "at": "c",
+     "face": "jawdrop"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "word",
+     "text": "CEREAL!",
+     "at": 0.08,
+     "style": "yellow",
+     "y": 0.18,
+     "size": 140
+    }
+   ],
+   "setO": {
+    "clones": {
+     "n": 180,
+     "mood": "shout",
+     "y0": 0.56,
+     "y1": 0.84,
+     "x0": -1300,
+     "x1": 1300,
+     "scale": 0.28,
+     "real": [
+      0.82,
+      0.5
+     ]
+    }
+   },
+   "punch": false,
+   "vfx": [
+    {
+     "type": "motes",
+     "n": 14,
+     "color": "#FFF4C2"
+    }
+   ]
+  },
+  {
+   "id": "g09",
+   "start": {
+    "line": 71,
+    "word": 0
+   },
+   "template": "two_shot",
+   "place": "s18_park_evening",
+   "purpose": "reaction",
+   "picture": "Mom facepalms, Mina sags",
+   "change": "two sighs at once",
+   "cast": [
+    {
+     "id": "mom",
+     "at": "l",
+     "face": "disappointed",
+     "clip": "facepalm"
+    },
+    {
+     "id": "mina",
+     "at": "r",
+     "face": "sad",
+     "clip": "deflate"
+    }
+   ],
+   "setO": {
+    "clones": {
+     "n": 60,
+     "mood": "idle",
+     "y0": 0.62,
+     "y1": 0.8,
+     "x0": -1300,
+     "x1": 1300,
+     "scale": 0.3
+    }
+   },
+   "hold": true,
+   "cap": {
+    "y": 0.825
+   },
+   "camera": {
+    "push": 0
+   },
+   "punch": false
+  },
+  {
+   "id": "g10",
+   "start": {
+    "line": 72,
+    "word": 3
+   },
+   "template": "crowd_ews",
+   "place": "s18_park_evening",
+   "purpose": "escalation",
+   "picture": "A BILLION: Pips to the edge of the world",
+   "change": "the camera rises over the crowd",
+   "cast": [
+    {
+     "id": "mom",
+     "at": "c",
+     "face": "panic"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "word",
+     "text": "1,000,000,000",
+     "at": 0.08,
+     "style": "red",
+     "y": 0.16,
+     "size": 104
+    }
+   ],
+   "setO": {
+    "clones": [
+     {
+      "n": 360,
+      "mood": "idle",
+      "y0": 0.46,
+      "y1": 0.64,
+      "x0": -1300,
+      "x1": 1300,
+      "scale": 0.1,
+      "p": 0.6
+     },
+     {
+      "n": 130,
+      "mood": "idle",
+      "y0": 0.66,
+      "y1": 0.86,
+      "x0": -1300,
+      "x1": 1300,
+      "scale": 0.25,
+      "real": [
+       0.6,
+       0.4
+      ]
+     }
+    ]
+   },
+   "camera": {
+    "push": -0.025
+   },
+   "punch": false,
+   "vfx": [
+    {
+     "type": "motes",
+     "n": 14,
+     "color": "#FFF4C2"
+    }
+   ]
+  },
+  {
+   "id": "g11",
+   "start": {
+    "line": 73,
+    "word": 0
+   },
+   "template": "screen_ui",
+   "place": "s18_maths2",
+   "purpose": "threat",
+   "picture": "the counter: 1,073,741,824, three sneezes from the end",
+   "change": "three red sneeze icons appear",
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "counter",
+     "at": 0,
+     "opts": {
+      "big": true,
+      "y": 0.38,
+      "w": 0.68,
+      "label": "COPIES OF YOU",
+      "icon": "follower",
+      "value": 1073741824
+     }
+    },
+    {
+     "type": "ui",
+     "fn": "label",
+     "at": 0.3,
+     "opts": {
+      "text": "3 MORE SNEEZES",
+      "y": 0.6,
+      "size": 60,
+      "color": "#FF5A6E"
+     }
+    }
+   ],
+   "punch": false
+  },
+  {
+   "id": "g12",
+   "start": {
+    "line": 73,
+    "word": 5
+   },
+   "template": "high_overview",
+   "place": "s18_park_evening",
+   "purpose": "threat",
+   "picture": "YOU 8.6 BILLION vs EARTH 8.3 BILLION over a sea of Pips",
+   "change": "the YOU number overtakes the EARTH tag",
+   "cast": [
+    {
+     "id": "mom",
+     "at": "c",
+     "face": "shock"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "counter",
+     "at": 0,
+     "opts": {
+      "big": true,
+      "y": 0.21,
+      "w": 0.58,
+      "label": "YOU",
+      "icon": "follower",
+      "value": [
+       [
+        0,
+        1073741824
+       ],
+       [
+        0.22,
+        8589934592
+       ]
+      ],
+      "gold": true
+     }
+    },
+    {
+     "type": "ui",
+     "fn": "label",
+     "at": 0.2,
+     "opts": {
+      "text": "EARTH: 8,300,000,000",
+      "y": 0.37,
+      "size": 56,
+      "color": "#4CEB7A"
+     }
+    }
+   ],
+   "setO": {
+    "clones": [
+     {
+      "n": 320,
+      "mood": "idle",
+      "y0": 0.46,
+      "y1": 0.64,
+      "x0": -1300,
+      "x1": 1300,
+      "scale": 0.1,
+      "p": 0.6
+     },
+     {
+      "n": 120,
+      "mood": "idle",
+      "y0": 0.66,
+      "y1": 0.86,
+      "x0": -1300,
+      "x1": 1300,
+      "scale": 0.25,
+      "real": [
+       0.45,
+       0.5
+      ]
+     }
+    ]
+   },
+   "camera": {
+    "push": -0.02
+   },
+   "punch": false,
+   "vfx": [
+    {
+     "type": "motes",
+     "n": 14,
+     "color": "#FFF4C2"
+    }
+   ]
+  },
+  {
+   "id": "h01b",
+   "start": {
+    "line": 74,
+    "word": 0
+   },
+   "template": "ms",
+   "place": "s18_park_evening",
+   "purpose": "reveal",
+   "picture": "Dad spawns in with a finger in the air",
+   "change": "a lightbulb pops over his head",
+   "cast": [
+    {
+     "id": "dad",
+     "at": "c",
+     "face": "curious",
+     "clip": "point"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "dayCard",
+     "at": 0,
+     "opts": {
+      "day": 6,
+      "title": "CHAPTER",
+      "sub": "GO AFK",
+      "style": "plate",
+      "dots": 7,
+      "today": 6,
+      "y": 0.13
+     }
+    },
+    {
+     "type": "symbol",
+     "kind": "bulb",
+     "at": 0.1
+    }
+   ],
+   "vfx": [
+    {
+     "type": "sparks",
+     "at": 0.05
+    }
+   ],
+   "punch": false
+  },
+  {
+   "id": "h02b",
+   "start": {
+    "line": 74,
+    "word": 1
+   },
+   "template": "two_shot",
+   "place": "s18_park_evening",
+   "purpose": "setup",
+   "picture": "Dad explains to Mom",
+   "change": "a fact card slides in",
+   "cast": [
+    {
+     "id": "dad",
+     "at": "l",
+     "face": "determined",
+     "clip": "point"
+    },
+    {
+     "id": "mom",
+     "at": "r",
+     "face": "curious"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "toast",
+     "at": 0.3,
+     "opts": {
+      "title": "REAL FACT",
+      "text": "You can't sneeze while asleep"
+     }
+    }
+   ],
+   "punch": false,
+   "camera": {
+    "push": 0
+   },
+   "cap": {
+    "y": 0.815
+   }
+  },
+  {
+   "id": "h03b",
+   "start": {
+    "line": 75,
+    "word": 0
+   },
+   "template": "mcu",
+   "place": "s18_park_evening",
+   "purpose": "setup",
+   "picture": "Mom gives the order",
+   "change": "she points at the crowd",
+   "cast": [
+    {
+     "id": "mom",
+     "at": "c",
+     "face": "determined",
+     "clip": "point"
+    }
+   ],
+   "punch": false
+  },
+  {
+   "id": "h04b",
+   "start": {
+    "line": 75,
+    "word": 4
+   },
+   "template": "crowd_ews",
+   "place": "s18_park_night",
+   "purpose": "payoff",
+   "picture": "night falls, a billion Pips lie down",
+   "change": "zzz rises over the crowd",
+   "cast": [
+    {
+     "id": "mom",
+     "at": "c",
+     "face": "relieved"
+    }
+   ],
+   "setO": {
+    "clones": {
+     "n": 300,
+     "mood": "sleep",
+     "y0": 0.55,
+     "y1": 0.88,
+     "x0": -1300,
+     "x1": 1300,
+     "scale": 0.26,
+     "real": [
+      0.5,
+      0.7
+     ]
+    }
+   },
+   "transition": "dip",
+   "punch": false,
+   "vfx": [
+    {
+     "type": "motes",
+     "n": 14,
+     "color": "#FFF4C2"
+    }
+   ]
+  },
+  {
+   "id": "h05b",
+   "start": {
+    "line": 76,
+    "word": 3
+   },
+   "template": "ms",
+   "place": "s18_park_night",
+   "purpose": "payoff",
+   "picture": "copies asleep in a pile, snoring",
+   "change": "their eyes close one by one",
+   "cast": [
+    {
+     "id": "pip2",
+     "at": "c",
+     "face": "sleepy",
+     "clip": "idle"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "symbol",
+     "kind": "zzz",
+     "at": 0.1,
+     "who": "pip2"
+    }
+   ],
+   "setO": {
+    "clones": {
+     "n": 50,
+     "mood": "sleep",
+     "y0": 0.66,
+     "y1": 0.88,
+     "x0": -1300,
+     "x1": 1300,
+     "scale": 0.4
+    }
+   },
+   "punch": false
+  },
+  {
+   "id": "h06b",
+   "start": {
+    "line": 76,
+    "word": 7
+   },
+   "template": "screen_ui",
+   "place": "s18_park_night",
+   "purpose": "payoff",
+   "picture": "the copy counter freezes: PAUSED",
+   "change": "the number stops rolling and goes grey",
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "counter",
+     "at": 0,
+     "opts": {
+      "big": true,
+      "y": 0.4,
+      "w": 0.62,
+      "label": "PAUSED",
+      "icon": "follower",
+      "value": 1073741824,
+      "col": "#5B6478"
+     }
+    }
+   ],
+   "punch": false
+  },
+  {
+   "id": "h07b",
+   "start": {
+    "line": 77,
+    "word": 0
+   },
+   "template": "two_shot",
+   "place": "s18_park_night",
+   "purpose": "joke",
+   "picture": "Dad cheers, Mom sighs with relief",
+   "change": "Dad does a tiny dance",
+   "cast": [
+    {
+     "id": "dad",
+     "at": "l",
+     "face": "laugh",
+     "clip": "dance"
+    },
+    {
+     "id": "mom",
+     "at": "r",
+     "face": "relieved"
+    }
+   ],
+   "punch": false,
+   "cap": {
+    "y": 0.815
+   }
+  },
+  {
+   "id": "h08b",
+   "start": {
+    "line": 78,
+    "word": 0
+   },
+   "template": "ms",
+   "place": "s18_park_night",
+   "purpose": "threat",
+   "picture": "Mina tugs Mom's sleeve",
+   "change": "her face goes pale",
+   "cast": [
+    {
+     "id": "mina",
+     "at": "c",
+     "face": "worried",
+     "clip": "reach"
+    }
+   ],
+   "punch": false
+  },
+  {
+   "id": "h09b",
+   "start": {
+    "line": 78,
+    "word": 2
+   },
+   "template": "screen_ui",
+   "place": "s18_park_night",
+   "purpose": "threat",
+   "picture": "the idle warning: you will be kicked",
+   "change": "the error box shakes",
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "error",
+     "at": 0,
+     "opts": {
+      "title": "Disconnected",
+      "text": "You were idle for 20 minutes",
+      "code": "Error Code: 278",
+      "button": "Reconnect",
+      "button2": "Leave",
+      "y": 0.38,
+      "scale": 0.95
+     }
+    }
+   ],
+   "hold": true,
+   "cap": {
+    "y": 0.825
+   },
+   "punch": false
+  },
+  {
+   "id": "h10b",
+   "start": {
+    "line": 79,
+    "word": 2
+   },
+   "template": "ms",
+   "place": "s18_park_night",
+   "purpose": "threat",
+   "picture": "the real Pip asleep somewhere in the crowd, the hat glowing",
+   "change": "a ring pulses round the hat",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "sleepy",
+     "hat": "strawberry"
+    }
+   ],
+   "vfx": [
+    {
+     "type": "rings",
+     "at": 0.1,
+     "r": 260,
+     "color": "#FFD23F"
+    }
+   ],
+   "setO": {
+    "clones": {
+     "n": 60,
+     "mood": "sleep",
+     "y0": 0.64,
+     "y1": 0.88,
+     "x0": -1300,
+     "x1": 1300,
+     "scale": 0.38
+    }
+   },
+   "punch": false
+  },
+  {
+   "id": "h11b",
+   "start": {
+    "line": 79,
+    "word": 6
+   },
+   "template": "mcu",
+   "place": "s18_park_night",
+   "purpose": "shock",
+   "picture": "Mom realises",
+   "change": "her jaw drops",
+   "cast": [
+    {
+     "id": "mom",
+     "at": "c",
+     "face": "shock",
+     "faces": [
+      [
+       0.3,
+       "jawdrop"
+      ]
+     ]
+    }
+   ],
+   "punch": false
+  },
+  {
+   "id": "i01",
+   "start": {
+    "line": 80,
+    "word": 0
+   },
+   "template": "screen_ui",
+   "place": "s18_park_night",
+   "purpose": "threat",
+   "picture": "a huge countdown: 20:00",
+   "change": "the seconds start ticking",
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "dayCard",
+     "at": 0,
+     "opts": {
+      "day": 7,
+      "title": "CHAPTER",
+      "sub": "20 MINUTES",
+      "style": "plate",
+      "dots": 7,
+      "today": 7,
+      "y": 0.13
+     }
+    },
+    {
+     "type": "ui",
+     "fn": "timer",
+     "at": 0,
+     "opts": {
+      "secs": 1200,
+      "rate": 1,
+      "style": "big",
+      "fmt": "mm:ss",
+      "y": 0.42
+     }
+    }
+   ],
+   "punch": false
+  },
+  {
+   "id": "i02",
+   "start": {
+    "line": 80,
+    "word": 3
+   },
+   "template": "crowd_ews",
+   "place": "s18_park_night",
+   "purpose": "threat",
+   "picture": "a billion sleeping Pips under the moon",
+   "change": "zzz drifts across",
+   "cast": [
+    {
+     "id": "mina",
+     "at": "c",
+     "face": "worried"
+    }
+   ],
+   "setO": {
+    "clones": [
+     {
+      "n": 700,
+      "mood": "sleep",
+      "y0": 0.44,
+      "y1": 0.64,
+      "x0": -1300,
+      "x1": 1300,
+      "scale": 0.1,
+      "p": 0.7
+     },
+     {
+      "n": 200,
+      "mood": "sleep",
+      "y0": 0.66,
+      "y1": 0.9,
+      "x0": -1300,
+      "x1": 1300,
+      "scale": 0.26,
+      "real": [
+       0.12,
+       0.3
+      ]
+     }
+    ]
+   },
+   "punch": false
+  },
+  {
+   "id": "i03",
+   "start": {
+    "line": 81,
+    "word": 0
+   },
+   "template": "mcu",
+   "place": "s18_park_night",
+   "purpose": "setup",
+   "picture": "Mina makes a fist",
+   "change": "her worry turns to determination",
+   "cast": [
+    {
+     "id": "mina",
+     "at": "c",
+     "face": "worried",
+     "clip": "fist",
+     "faces": [
+      [
+       0.4,
+       "determined"
+      ]
+     ]
+    }
+   ],
+   "punch": false,
+   "camera": {
+    "push": 0
+   }
+  },
+  {
+   "id": "i04",
+   "start": {
+    "line": 82,
+    "word": 1
+   },
+   "template": "wide_establish",
+   "place": "s18_tycoon_night",
+   "purpose": "chase",
+   "picture": "Mina runs through the tycoon past sleeping copies",
+   "change": "she checks each hat as she passes",
+   "cast": [
+    {
+     "id": "mina",
+     "at": "l",
+     "face": "determined",
+     "clip": "run",
+     "params": {
+      "toDx": 420
+     }
+    }
+   ],
+   "setO": {
+    "clones": {
+     "n": 40,
+     "mood": "sleep",
+     "y0": 0.7,
+     "y1": 0.84,
+     "x0": -1300,
+     "x1": 1300,
+     "scale": 0.34
+    }
+   },
+   "punch": false
+  },
+  {
+   "id": "i05",
+   "start": {
+    "line": 82,
+    "word": 4
+   },
+   "template": "ms",
+   "place": "s18_tycoon_night",
+   "purpose": "sad",
+   "picture": "no hats here, just Pips",
+   "change": "Mina shakes her head",
+   "cast": [
+    {
+     "id": "mina",
+     "at": "c",
+     "face": "disappointed",
+     "clip": "shake"
+    }
+   ],
+   "setO": {
+    "clones": {
+     "n": 30,
+     "mood": "sleep",
+     "y0": 0.74,
+     "y1": 0.86,
+     "x0": -1300,
+     "x1": 1300,
+     "scale": 0.4
+    }
+   },
+   "punch": false,
+   "camera": {
+    "push": 0
+   }
+  },
+  {
+   "id": "i06",
+   "start": {
+    "line": 83,
+    "word": 1
+   },
+   "template": "wide_establish",
+   "place": "s18_lava",
+   "purpose": "chase",
+   "picture": "the lava island at night, copies asleep on the edge",
+   "change": "Mina hops between them",
+   "cast": [
+    {
+     "id": "mina",
+     "at": "c",
+     "face": "determined",
+     "clip": "run",
+     "params": {
+      "toDx": 300
+     }
+    }
+   ],
+   "setO": {
+    "clones": {
+     "n": 36,
+     "mood": "sleep",
+     "y0": 0.7,
+     "y1": 0.84,
+     "x0": -1300,
+     "x1": 1300,
+     "scale": 0.32
+    }
+   },
+   "punch": false
+  },
+  {
+   "id": "i07",
+   "start": {
+    "line": 83,
+    "word": 4
+   },
+   "template": "mcu",
+   "place": "s18_lava",
+   "purpose": "sad",
+   "picture": "Mina, sweating, the timer at 10:00",
+   "change": "a sweat drop falls",
+   "cast": [
+    {
+     "id": "mina",
+     "at": "c",
+     "face": "worried"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "symbol",
+     "kind": "sweat",
+     "at": 0.1
+    }
+   ],
+   "punch": false,
+   "camera": {
+    "push": 0
+   }
+  },
+  {
+   "id": "i08",
+   "start": {
+    "line": 84,
+    "word": 1
+   },
+   "template": "high_overview",
+   "place": "s18_island_night",
+   "purpose": "chase",
+   "picture": "the whole map from above, copies on every island",
+   "change": "tiny Mina runs along the edge",
+   "cast": [
+    {
+     "id": "mina",
+     "at": "c",
+     "face": "determined",
+     "clip": "run",
+     "params": {
+      "toDx": 260
+     }
+    }
+   ],
+   "setO": {
+    "clones": [
+     {
+      "n": 260,
+      "mood": "sleep",
+      "y0": 0.5,
+      "y1": 0.7,
+      "x0": -1300,
+      "x1": 1300,
+      "scale": 0.12,
+      "p": 0.8
+     },
+     {
+      "n": 80,
+      "mood": "sleep",
+      "y0": 0.72,
+      "y1": 0.9,
+      "x0": -1300,
+      "x1": 1300,
+      "scale": 0.26
+     }
+    ]
+   },
+   "punch": false
+  },
+  {
+   "id": "i09",
+   "start": {
+    "line": 84,
+    "word": 5
+   },
+   "template": "face_cu",
+   "place": "s18_island_night",
+   "purpose": "sad",
+   "picture": "Mina close, tears building",
+   "change": "her eyes fill",
+   "cast": [
+    {
+     "id": "mina",
+     "at": "c",
+     "face": "sad",
+     "faces": [
+      [
+       0.5,
+       "sob"
+      ]
+     ]
+    }
+   ],
+   "graphics": [
+    {
+     "type": "symbol",
+     "kind": "tears",
+     "at": 0.1
+    }
+   ],
+   "punch": false,
+   "camera": {
+    "push": 0
+   }
+  },
+  {
+   "id": "i10",
+   "start": {
+    "line": 85,
+    "word": 0
+   },
+   "template": "wide_establish",
+   "place": "s18_door_night",
+   "purpose": "setup",
+   "picture": "Mina walks back to the last door",
+   "change": "the gate looms in the dark",
+   "cast": [
+    {
+     "id": "mina",
+     "at": "r",
+     "face": "sad",
+     "clip": "walk",
+     "params": {
+      "toDx": -180
+     }
+    }
+   ],
+   "setO": {
+    "door2": {
+     "open": 0,
+     "p1": 1,
+     "p2": 0
+    }
+   },
+   "punch": false
+  },
+  {
+   "id": "i11",
+   "start": {
+    "line": 85,
+    "word": 6
+   },
+   "template": "full_body",
+   "place": "s18_door_night",
+   "purpose": "reveal",
+   "picture": "the last door, P1 glowing green",
+   "change": "a small shape sits on P1",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "l",
+     "face": "sleepy",
+     "hat": "strawberry",
+     "speaks": false
+    }
+   ],
+   "setO": {
+    "door2": {
+     "open": 0,
+     "p1": 1,
+     "p2": 0
+    }
+   },
+   "punch": false,
+   "vfx": [
+    {
+     "type": "motes",
+     "n": 14,
+     "color": "#FFF4C2"
+    }
+   ]
+  },
+  {
+   "id": "i12",
+   "start": {
+    "line": 86,
+    "word": 0
+   },
+   "template": "ms",
+   "place": "s18_door_night",
+   "purpose": "reveal",
+   "picture": "Mina gasps",
+   "change": "her hands fly to her mouth",
+   "cast": [
+    {
+     "id": "mina",
+     "at": "c",
+     "face": "shock",
+     "clip": "cheeks"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "symbol",
+     "kind": "exclaim",
+     "at": 0.1
+    }
+   ],
+   "punch": false
+  },
+  {
+   "id": "i13",
+   "start": {
+    "line": 86,
+    "word": 4
+   },
+   "template": "ms",
+   "place": "s18_door_night",
+   "purpose": "payoff",
+   "picture": "ONE STRAWBERRY HAT: the real Pip, asleep on his pad",
+   "change": "the hat glows warm",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "sleepy",
+     "hat": "strawberry",
+     "speaks": false
+    }
+   ],
+   "vfx": [
+    {
+     "type": "glow",
+     "r": 380,
+     "color": "#FFD9A8"
+    },
+    {
+     "type": "motes",
+     "n": 14,
+     "color": "#FFE9A8"
+    }
+   ],
+   "punch": false
+  },
+  {
+   "id": "i14",
+   "start": {
+    "line": 87,
+    "word": 1
+   },
+   "template": "full_body",
+   "place": "s18_door_night",
+   "purpose": "payoff",
+   "picture": "Pip asleep on P1, zzz rising",
+   "change": "he snores, the pad hums green",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "l",
+     "face": "sleepy",
+     "hat": "strawberry",
+     "speaks": false
+    }
+   ],
+   "graphics": [
+    {
+     "type": "symbol",
+     "kind": "zzz",
+     "at": 0.1
+    }
+   ],
+   "setO": {
+    "door2": {
+     "open": 0,
+     "p1": 1,
+     "p2": 0
+    }
+   },
+   "punch": false
+  },
+  {
+   "id": "i15",
+   "start": {
+    "line": 88,
+    "word": 4
+   },
+   "template": "wide_establish",
+   "place": "s18_door_night",
+   "purpose": "sad",
+   "picture": "P2 empty beside him, waiting",
+   "change": "the empty pad blinks slowly",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "l",
+     "face": "sleepy",
+     "hat": "strawberry",
+     "speaks": false
+    },
+    {
+     "id": "mina",
+     "at": "rr",
+     "face": "shock"
+    }
+   ],
+   "setO": {
+    "door2": {
+     "open": 0,
+     "p1": 1,
+     "p2": 0
+    }
+   },
+   "hold": true,
+   "punch": false,
+   "camera": {
+    "push": 0
+   },
+   "vfx": [
+    {
+     "type": "motes",
+     "n": 14,
+     "color": "#FFF4C2"
+    }
+   ]
+  },
+  {
+   "id": "i16",
+   "start": {
+    "line": 89,
+    "word": 0
+   },
+   "template": "mcu",
+   "place": "s18_door_night",
+   "purpose": "sad",
+   "picture": "Mina, touched, eyes shining",
+   "change": "a tear runs, she smiles",
+   "cast": [
+    {
+     "id": "mina",
+     "at": "c",
+     "face": "cry",
+     "faces": [
+      [
+       0.6,
+       "smile"
+      ]
+     ]
+    }
+   ],
+   "graphics": [
+    {
+     "type": "symbol",
+     "kind": "tears",
+     "at": 0.1
+    }
+   ],
+   "punch": false
+  },
+  {
+   "id": "i17",
+   "start": {
+    "line": 90,
+    "word": 0
+   },
+   "template": "screen_ui",
+   "place": "s18_door_night",
+   "purpose": "reveal",
+   "picture": "patch notes: Unequip fixed, 5 hours ago",
+   "change": "the note pops up front and center",
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "modal",
+     "at": 0,
+     "opts": {
+      "title": "PATCH NOTES",
+      "text": "Unequip button fixed - 5 hours ago",
+      "y": 0.36,
+      "buttons": [
+       {
+        "label": "OK",
+        "col": "#4CEB7A"
+       }
+      ]
+     }
+    }
+   ],
+   "punch": false
+  },
+  {
+   "id": "i18",
+   "start": {
+    "line": 90,
+    "word": 5
+   },
+   "template": "two_shot",
+   "place": "s18_door_night",
+   "purpose": "payoff",
+   "picture": "Mina kneels beside sleeping Pip and his hat",
+   "change": "she smiles at the hat",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "l",
+     "face": "sleepy",
+     "hat": "strawberry",
+     "speaks": false
+    },
+    {
+     "id": "mina",
+     "at": "r",
+     "face": "love"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "symbol",
+     "kind": "hearts",
+     "at": 0.1,
+     "who": "mina"
+    }
+   ],
+   "setO": {
+    "door2": {
+     "open": 0,
+     "p1": 1,
+     "p2": 0
+    }
+   },
+   "punch": false,
+   "cap": {
+    "y": 0.815
+   }
+  },
+  {
+   "id": "i19",
+   "start": {
+    "line": 91,
+    "word": 0
+   },
+   "template": "mcu",
+   "place": "s18_door_night",
+   "purpose": "joke",
+   "picture": "one of Pip's eyes opens, cheeks pink",
+   "change": "he mumbles, embarrassed",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "embarrassed",
+     "hat": "strawberry"
+    }
+   ],
+   "punch": false,
+   "camera": {
+    "push": 0
+   }
+  },
+  {
+   "id": "i20",
+   "start": {
+    "line": 92,
+    "word": 0
+   },
+   "template": "screen_ui",
+   "place": "s18_door_night",
+   "purpose": "threat",
+   "picture": "the countdown: 0:10, red",
+   "change": "it shakes on every second",
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "timer",
+     "at": 0,
+     "opts": {
+      "secs": 10,
+      "rate": 1,
+      "style": "big",
+      "y": 0.42,
+      "urgent": 10
+     }
+    }
+   ],
+   "punch": false
+  },
+  {
+   "id": "i21",
+   "start": {
+    "line": 92,
+    "word": 3
+   },
+   "template": "face_cu",
+   "place": "s18_door_night",
+   "purpose": "threat",
+   "picture": "Pip's nose twitches",
+   "change": "his face scrunches",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "nervous",
+     "hat": "strawberry"
+    }
+   ],
+   "vfx": [
+    {
+     "type": "speedLines",
+     "kind": "radial",
+     "alpha": 0.3
+    }
+   ],
+   "camera": {
+    "push": 0
+   },
+   "punch": false
+  },
+  {
+   "id": "i22",
+   "start": {
+    "line": 93,
+    "word": 0
+   },
+   "template": "face_cu",
+   "place": "s18_door_night",
+   "purpose": "threat",
+   "picture": "Pip winds up the last sneeze",
+   "change": "eyes squeeze, head back",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "nervous",
+     "hat": "strawberry",
+     "faces": [
+      [
+       0.6,
+       "scream"
+      ]
+     ]
+    }
+   ],
+   "punch": false,
+   "camera": {
+    "push": 0
+   }
+  },
+  {
+   "id": "i23",
+   "start": {
+    "line": 94,
+    "word": 0
+   },
+   "template": "two_shot",
+   "place": "s18_door_dawn",
+   "purpose": "payoff",
+   "picture": "sunrise: Mina steps onto P2 and says it",
+   "change": "P2 turns green under her feet",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "l",
+     "face": "scream",
+     "clip": "recoil",
+     "hat": "strawberry"
+    },
+    {
+     "id": "mina",
+     "at": "r",
+     "face": "love",
+     "clip": "wave"
+    }
+   ],
+   "vfx": [
+    {
+     "type": "glow",
+     "r": 500,
+     "color": "#FFE2A8"
+    }
+   ],
+   "setO": {
+    "door2": {
+     "open": 0,
+     "p1": 1,
+     "p2": [
+      [
+       0,
+       0
+      ],
+      [
+       0.4,
+       1
+      ]
+     ]
+    }
+   },
+   "hold": true,
+   "transition": "dip",
+   "punch": false,
+   "camera": {
+    "push": 0
+   },
+   "cap": {
+    "y": 0.815
+   }
+  },
+  {
+   "id": "i24",
+   "start": {
+    "line": 95,
+    "word": 0
+   },
+   "template": "mcu",
+   "place": "s18_door_dawn",
+   "purpose": "payoff",
+   "picture": "Pip, awake, smiling softly",
+   "change": "his grin melts to warm",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "relieved",
+     "hat": "strawberry",
+     "faces": [
+      [
+       0.5,
+       "smile"
+      ]
+     ]
+    }
+   ],
+   "punch": false
+  },
+  {
+   "id": "j01",
+   "start": {
+    "line": 96,
+    "word": 0
+   },
+   "template": "crowd_ews",
+   "place": "s18_park_dawn",
+   "purpose": "payoff",
+   "picture": "POP: half the crowd vanishes",
+   "change": "Pips blink out in waves",
+   "cast": [
+    {
+     "id": "mom",
+     "at": "c",
+     "face": "shock"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "word",
+     "text": "POP!",
+     "at": 0.08,
+     "style": "pink",
+     "y": 0.18,
+     "size": 120
+    }
+   ],
+   "setO": {
+    "clones": {
+     "n": 200,
+     "mood": "idle",
+     "y0": 0.56,
+     "y1": 0.86,
+     "x0": -1300,
+     "x1": 1300,
+     "scale": 0.26,
+     "vanish": {
+      "at": 0.05,
+      "to": 100,
+      "dur": 0.8
+     }
+    }
+   },
+   "camera": {
+    "push": -0.02
+   },
+   "transition": "whip",
+   "punch": false,
+   "vfx": [
+    {
+     "type": "motes",
+     "n": 14,
+     "color": "#FFF4C2"
+    }
+   ]
+  },
+  {
+   "id": "j02",
+   "start": {
+    "line": 97,
+    "word": 0
+   },
+   "template": "high_overview",
+   "place": "s18_island_night",
+   "purpose": "payoff",
+   "picture": "Pips vanish island by island",
+   "change": "the islands empty out",
+   "cast": [
+    {
+     "id": "mina",
+     "at": "c",
+     "face": "happy"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "word",
+     "text": "POP!",
+     "at": 0.08,
+     "style": "pink",
+     "y": 0.22,
+     "size": 124
+    }
+   ],
+   "setO": {
+    "time": "morning",
+    "clones": {
+     "n": 240,
+     "mood": "idle",
+     "y0": 0.5,
+     "y1": 0.88,
+     "x0": -1300,
+     "x1": 1300,
+     "scale": 0.16,
+     "vanish": {
+      "at": 0,
+      "to": 20,
+      "dur": 0.7
+     }
+    }
+   },
+   "punch": false
+  },
+  {
+   "id": "j03",
+   "start": {
+    "line": 97,
+    "word": 3
+   },
+   "template": "wide_establish",
+   "place": "s18_tycoon",
+   "purpose": "payoff",
+   "picture": "the tycoon empties: A MILLION gone",
+   "change": "copies pop off the buttons",
+   "cast": [
+    {
+     "id": "dad",
+     "at": "c",
+     "face": "shock"
+    }
+   ],
+   "setO": {
+    "clones": {
+     "n": 60,
+     "mood": "idle",
+     "y0": 0.7,
+     "y1": 0.86,
+     "x0": -1300,
+     "x1": 1300,
+     "scale": 0.32,
+     "vanish": {
+      "at": 0,
+      "to": 0,
+      "dur": 0.5
+     }
+    }
+   },
+   "punch": false,
+   "vfx": [
+    {
+     "type": "motes",
+     "n": 14,
+     "color": "#FFF4C2"
+    }
+   ]
+  },
+  {
+   "id": "j04",
+   "start": {
+    "line": 97,
+    "word": 5
+   },
+   "template": "wide_establish",
+   "place": "s18_lava",
+   "purpose": "payoff",
+   "picture": "the lava island: A THOUSAND gone",
+   "change": "the last sleepers pop",
+   "cast": [
+    {
+     "id": "mina",
+     "at": "c",
+     "face": "happy"
+    }
+   ],
+   "setO": {
+    "time": "morning",
+    "clones": {
+     "n": 40,
+     "mood": "sleep",
+     "y0": 0.7,
+     "y1": 0.84,
+     "x0": -1300,
+     "x1": 1300,
+     "scale": 0.32,
+     "vanish": {
+      "at": 0,
+      "to": 0,
+      "dur": 0.4
+     }
+    }
+   },
+   "punch": false
+  },
+  {
+   "id": "j05",
+   "start": {
+    "line": 97,
+    "word": 6
+   },
+   "template": "two_shot",
+   "place": "s18_door_dawn",
+   "purpose": "payoff",
+   "picture": "TWO: the real Pip and one last copy",
+   "change": "the copy waves and pops",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "l",
+     "face": "relieved",
+     "hat": "strawberry"
+    },
+    {
+     "id": "pip2",
+     "at": "r",
+     "face": "happy",
+     "clip": "wave"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "poof",
+     "at": 0.25,
+     "r": 200,
+     "k": 0.9,
+     "who": "pip2"
+    }
+   ],
+   "setO": {
+    "door2": {
+     "open": 0,
+     "p1": 1,
+     "p2": 1
+    }
+   },
+   "punch": false,
+   "camera": {
+    "push": 0
+   },
+   "cap": {
+    "y": 0.815
+   }
+  },
+  {
+   "id": "j06",
+   "start": {
+    "line": 98,
+    "word": 0
+   },
+   "template": "ms",
+   "place": "s18_door_dawn",
+   "purpose": "payoff",
+   "picture": "ONE: just Pip, in his hat",
+   "change": "the copy counter lands on 1",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "smile",
+     "hat": "strawberry"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "word",
+     "text": "1",
+     "at": 0.08,
+     "style": "yellow",
+     "y": 0.22,
+     "size": 170
+    }
+   ],
+   "setO": {
+    "door2": {
+     "open": 0,
+     "p1": 1,
+     "p2": 0
+    }
+   },
+   "punch": false
+  },
+  {
+   "id": "j07",
+   "start": {
+    "line": 99,
+    "word": 2
+   },
+   "template": "screen_ui",
+   "place": "s18_tycoon",
+   "purpose": "joke",
+   "picture": "the cash board crashes to zero",
+   "change": "the number rolls all the way down",
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "counter",
+     "at": 0,
+     "opts": {
+      "big": true,
+      "y": 0.38,
+      "w": 0.6,
+      "label": "CASH",
+      "icon": "coin",
+      "value": [
+       [
+        0,
+        9999999
+       ],
+       [
+        0.3,
+        0
+       ]
+      ]
+     }
+    }
+   ],
+   "punch": false
+  },
+  {
+   "id": "j08",
+   "start": {
+    "line": 100,
+    "word": 4
+   },
+   "template": "full_body",
+   "place": "s18_door_dawn",
+   "purpose": "joke",
+   "picture": "the gate SLAMS shut",
+   "change": "the leaves bang closed, dust jumps",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "l",
+     "face": "shock",
+     "clip": "recoil",
+     "hat": "strawberry"
+    },
+    {
+     "id": "mina",
+     "at": "r",
+     "face": "shock"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "word",
+     "text": "SLAM!",
+     "at": 0.08,
+     "style": "orange",
+     "y": 0.16,
+     "size": 110
+    }
+   ],
+   "vfx": [
+    {
+     "type": "shake",
+     "at": 0.25,
+     "amp": 14
+    }
+   ],
+   "hit": true,
+   "setO": {
+    "door2": {
+     "open": [
+      [
+       0,
+       1
+      ],
+      [
+       0.25,
+       0
+      ]
+     ],
+     "p1": 1,
+     "p2": 0
+    }
+   }
+  },
+  {
+   "id": "j09",
+   "start": {
+    "line": 101,
+    "word": 0
+   },
+   "template": "two_shot",
+   "place": "s18_door_dawn",
+   "purpose": "payoff",
+   "picture": "Pip turns to Mina, smiling",
+   "change": "he waves her over",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "l",
+     "face": "smile",
+     "clip": "wave",
+     "hat": "strawberry"
+    },
+    {
+     "id": "mina",
+     "at": "r",
+     "face": "curious"
+    }
+   ],
+   "setO": {
+    "door2": {
+     "open": 0,
+     "p1": 1,
+     "p2": 0
+    }
+   },
+   "punch": false,
+   "camera": {
+    "push": 0
+   },
+   "cap": {
+    "y": 0.815
+   }
+  },
+  {
+   "id": "j10",
+   "start": {
+    "line": 101,
+    "word": 5
+   },
+   "template": "full_body",
+   "place": "s18_door_dawn",
+   "purpose": "payoff",
+   "picture": "Mina hops onto P2, the gate opens",
+   "change": "both lamps go green, gold light spills out",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "l",
+     "face": "grin",
+     "clip": "cheer",
+     "hat": "strawberry"
+    },
+    {
+     "id": "mina",
+     "at": "r",
+     "face": "laugh",
+     "clip": "jump"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "word",
+     "text": "PLAYER 2!",
+     "at": 0.08,
+     "style": "green",
+     "y": 0.22,
+     "size": 124
+    }
+   ],
+   "vfx": [
+    {
+     "type": "sparks",
+     "at": 1.0,
+     "n": 26
+    }
+   ],
+   "setO": {
+    "door2": {
+     "open": [
+      [
+       0.4,
+       0
+      ],
+      [
+       1.6,
+       1
+      ]
+     ],
+     "p1": 1,
+     "p2": [
+      [
+       0,
+       0
+      ],
+      [
+       0.3,
+       1
+      ]
+     ]
+    }
+   },
+   "punch": false
+  },
+  {
+   "id": "j11",
+   "start": {
+    "line": 102,
+    "word": 0
+   },
+   "template": "mcu",
+   "place": "s18_door_dawn",
+   "purpose": "joke",
+   "picture": "Mina, teasing",
+   "change": "a cheeky grin",
+   "cast": [
+    {
+     "id": "mina",
+     "at": "c",
+     "face": "mischief"
+    }
+   ],
+   "punch": false,
+   "camera": {
+    "push": 0
+   }
+  },
+  {
+   "id": "j12",
+   "start": {
+    "line": 103,
+    "word": 0
+   },
+   "template": "two_shot",
+   "place": "s18_door_dawn",
+   "purpose": "payoff",
+   "picture": "Pip hugs his sister in the doorway",
+   "change": "hearts pop over them",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "l",
+     "face": "smile",
+     "clip": "hug",
+     "hat": "strawberry"
+    },
+    {
+     "id": "mina",
+     "at": "r",
+     "face": "love",
+     "clip": "hug"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "symbol",
+     "kind": "hearts",
+     "at": 0.1,
+     "who": "mina"
+    }
+   ],
+   "setO": {
+    "door2": {
+     "open": 1,
+     "p1": 1,
+     "p2": 1
+    }
+   },
+   "hold": true,
+   "punch": false,
+   "cap": {
+    "y": 0.815
+   }
+  },
+  {
+   "id": "j13",
+   "start": {
+    "line": 104,
+    "word": 0
+   },
+   "template": "two_shot",
+   "place": "s18_door_dawn",
+   "purpose": "payoff",
+   "picture": "the two of them in the open door, a comment box below",
+   "change": "HAT types into the comments",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "l",
+     "face": "grin",
+     "clip": "wave",
+     "hat": "strawberry"
+    },
+    {
+     "id": "mina",
+     "at": "r",
+     "face": "happy",
+     "clip": "wave"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "comments",
+     "word": "HAT",
+     "comments": [
+      {
+       "user": "@BlockFan",
+       "text": "HAT! found him at 0:12"
+      }
+     ],
+     "y": 0.05
+    }
+   ],
+   "setO": {
+    "door2": {
+     "open": 1,
+     "p1": 1,
+     "p2": 1
+    }
+   },
+   "hold": true,
+   "punch": false,
+   "camera": {
+    "push": 0
+   },
+   "cap": {
+    "y": 0.815
+   }
+  },
+  {
+   "id": "j14",
+   "start": {
+    "line": 105,
+    "word": 2
+   },
+   "template": "full_body",
+   "place": "s18_door_dawn",
+   "purpose": "loop",
+   "picture": "Mina sneezes and a second Mina pops out",
+   "change": "a cloud, then two Minas",
+   "cast": [
+    {
+     "id": "mina",
+     "at": "l",
+     "face": "scream",
+     "clip": "recoil"
+    },
+    {
+     "id": "mina2",
+     "at": "r",
+     "face": "grin",
+     "clip": "cheer"
+    },
+    {
+     "id": "pip",
+     "at": "ll",
+     "face": "jawdrop",
+     "hat": "strawberry"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "word",
+     "text": "ACHOO!",
+     "at": 0.08,
+     "style": "pink",
+     "y": 0.22,
+     "size": 124
+    }
+   ],
+   "vfx": [
+    {
+     "type": "poof",
+     "at": 0,
+     "r": 200,
+     "k": 0.9,
+     "who": "mina2"
+    }
+   ],
+   "fx18": {
+    "flash": {
+     "at": 0.05,
+     "k": 0.5
+    }
+   },
+   "setO": {
+    "door2": {
+     "open": 1,
+     "p1": 1,
+     "p2": 1
+    }
+   },
+   "punch": false
+  },
+  {
+   "id": "j15",
+   "start": {
+    "line": 106,
+    "word": 0
+   },
+   "template": "two_shot",
+   "place": "s18_door_dawn",
+   "purpose": "loop",
+   "picture": "two Minas cheer: Player three!",
+   "change": "they bounce together",
+   "cast": [
+    {
+     "id": "mina2",
+     "at": "l",
+     "face": "laugh",
+     "clip": "cheer"
+    },
+    {
+     "id": "mina",
+     "at": "r",
+     "face": "laugh",
+     "clip": "jump"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "ui",
+     "fn": "label",
+     "at": 0.1,
+     "opts": {
+      "text": "PLAYER 3",
+      "y": 0.16,
+      "size": 64
+     }
+    }
+   ],
+   "punch": false,
+   "camera": {
+    "push": 0
+   },
+   "cap": {
+    "y": 0.815
+   }
+  },
+  {
+   "id": "j16",
+   "start": {
+    "line": 107,
+    "word": 0
+   },
+   "template": "mcu",
+   "place": "s18_door_dawn",
+   "purpose": "loop",
+   "picture": "Pip shouting bless you in a panic",
+   "change": "he shouts louder each time",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "panic",
+     "clip": "stopPalm",
+     "hat": "strawberry",
+     "faces": [
+      [
+       0.6,
+       "yell"
+      ]
+     ]
+    }
+   ],
+   "graphics": [
+    {
+     "type": "word",
+     "text": "BLESS YOU!",
+     "at": 0.1,
+     "style": "red",
+     "y": 0.12,
+     "size": 100
+    }
+   ],
+   "punch": false
+  },
+  {
+   "id": "j17",
+   "start": {
+    "line": 107,
+    "word": 4
+   },
+   "template": "face_cu",
+   "place": "s18_door_dawn",
+   "purpose": "loop",
+   "picture": "Pip's face, yelling, fills the frame",
+   "change": "the scream, then the rewind",
+   "cast": [
+    {
+     "id": "pip",
+     "at": "c",
+     "face": "scream",
+     "hat": "strawberry"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "word",
+     "text": "BLESS YOU!!",
+     "at": 0.08,
+     "style": "red",
+     "y": 0.13,
+     "size": 106
+    }
+   ],
+   "camera": {
+    "push": 0
+   },
+   "punch": false
+  }
+ ],
+ "missing_parts": [
+  {
+   "part": "sound bed",
+   "where": "whole video",
+   "need": "the competitor runs music and SFX under every second (-28 dB between words); studio rule is voice only, owner to decide"
+  },
+  {
+   "part": "clone lip sync",
+   "where": "crowd shouts (ME!, CEREAL!)",
+   "need": "crowd copies are sprites with open-mouth faces, not lip-synced"
+  },
+  {
+   "part": "opening rewind montage",
+   "where": "h16",
+   "need": "the competitor scrubs back through later scenes; we use a 1 s rewind look on the crowd"
+  }
+ ]
+}

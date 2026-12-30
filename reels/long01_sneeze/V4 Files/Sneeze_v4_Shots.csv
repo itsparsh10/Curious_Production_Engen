@@ -1,0 +1,88 @@
+﻿Shot,Scene,Old workprint edit,New in (m:ss),New out exclusive (m:ss),First frame (0-based),Last frame inclusive,Speaker,Dialogue,Staging and camera
+S01,Cold open,Replace 0:00–0:21,0:00,0:03,0,89,Narrator,What if every sneeze doubled you in Roblox?,Start on Pip’s twitching nose. At 1.8 seconds a sneeze sends a copy sliding into him. Crop above the eyebrows. Keep the hat out of the teaser by framing alone.
+S02,Cold open,Replace 0:00–0:21,0:03,0:05.5,90,164,Pip,Don’t you dare…,The copy inhales. Pip reaches across too late. A second sneeze splits both of them. Show four distinct blue torsos from behind a shop awning.
+S03,Cold open,Replace 0:00–0:21,0:05.5,0:07,165,209,Mom,Pip?!,"Match four turning shoulders to a sea of them. From behind Mom, the nearest row blocks the horizon."
+S04,Cold open,Replace 0:00–0:21,0:07,0:08.5,210,254,Crowd,WHAT?!,Hundreds turn together. Mom recoils. One tiny hand waves from the back.
+S05,Cold open,Replace 0:00–0:21,0:08.5,0:11,255,329,Mom,Which one’s my son?!,Three boys take her outstretched hand at once. Pull up to reveal the plaza overflowing.
+S06,Cold open,Replace 0:00–0:21,0:11,0:15,330,449,Narrator,A billion Pips. Ten seconds to save the real one.,Jump ahead to night. A sleeping player’s blue sleeve rests over a green pad. Show AUTO-KICK 00:10. Keep the face out of frame.
+S07,Cold open,Replace 0:00–0:21,0:15,0:18,450,539,Mina,Pip! Wake up!,Her hand reaches in. Cut on the touch to Pip’s hand reaching toward the same pad in daylight. Small EARLIER label. No rewind montage.
+S08,The empty button,Restage 0:21–0:42,0:18,0:22,540,659,Narrator,It started at the last door of the hardest obby in Roblox.,"Tilt up the purple door. TWO PLAYERS NEEDED. P1 left, P2 right. Pip’s hand misses P2. He lands on P1."
+S09,The empty button,Restage 0:21–0:42,0:22,0:25,660,749,Pip,One… two!,Pip jumps from left to right. P1 goes dark the instant he leaves it. His grin drops.
+S10,The empty button,Restage 0:21–0:42,0:25,0:28,750,839,Pip,"Oh, come ON.",He tries to span both pads. His feet slide apart. A hand grabs his sleeve before he falls into the lava.
+S11,The empty button,Restage 0:21–0:42,0:28,0:31,840,929,Mina,Need a player two?,"Reveal his little sister pulling him back. She moves toward P2, smiling."
+S12,The empty button,Restage 0:21–0:42,0:31,0:34,930,1019,Pip,"Mina, you fell off the tutorial.",He blocks her with his arm. Hold on the offered hand.
+S13,The empty button,Restage 0:21–0:42,0:34,0:36,1020,1079,Mina,I just saved you.,She looks down at his sleeve. Pip quietly pulls it free.
+S14,The empty button,Restage 0:21–0:42,0:36,0:39,1080,1169,Mina,Here. I made you something.,She opens a gift box with a hand-stitched strawberry hat. A tiny white patch on its brim matches her sleeve.
+S15,The empty button,Restage 0:21–0:42,0:39,0:42,1170,1259,Mina,Now I can find you in a crowd.,She puts it on him. Let the hat slip over his eyes. He pushes it up with one finger.
+S16,The wrong teammate,Rebuild 0:42–1:04,0:42,0:46,1260,1379,Pip,That is the worst hat I’ve ever seen.,He sees his reflection in the door. Tap UNEQUIP twice. Show TEMPORARILY DISABLED beside the button.
+S17,The wrong teammate,Rebuild 0:42–1:04,0:46,0:49,1380,1469,Mina,You’re welcome.,She turns away but stays on the right ledge. A speck of pollen floats up from the flowers below.
+S18,The wrong teammate,Rebuild 0:42–1:04,0:49,0:52,1470,1559,Pip,Ah… ACHOO!,"Start tight, then widen before the sneeze. A bareheaded copy skids between them. Keep Pip, copy, Mina and both pads visible through the next three lines."
+S19,The wrong teammate,Rebuild 0:42–1:04,0:52,0:53.5,1560,1604,Mina,Bless y…,Mina reaches toward Pip. The copy gets in the way.
+S20,The wrong teammate,Rebuild 0:42–1:04,0:53.5,0:55.5,1605,1664,Pip,Shh! I’m busy.,"Pip steps onto P1, signaling the copy to take P2."
+S21,The wrong teammate,Rebuild 0:42–1:04,0:55.5,0:57,1665,1709,Copy,We’re busy.,Copy lands on P2. Light the second pad only on contact.
+S22,The wrong teammate,Rebuild 0:42–1:04,0:57,0:59,1710,1769,Pip,We?,He turns. The door opens. They high-five. Mina drops her hand.
+S23,The wrong teammate,Rebuild 0:42–1:04,0:59,1:03,1770,1889,Mina,I was right here.,The boys race through. She follows before the door shuts behind all three. A small sign reads RETURN TO START on the far side.
+S24,A very profitable mistake,Tighten 1:04–1:24,1:03,1:07,1890,2009,Narrator,"On the other side, every player earned fifty bucks a jump.",Track beside the conveyor. Two landings pay $50 each. Set TOTAL PIPS to 2. Show $100 earned.
+S25,A very profitable mistake,Tighten 1:04–1:24,1:07,1:10,2010,2099,Pip,Wait. I get paid for BOTH of us?,His eyes follow two coins into the same wallet. He spots a planter.
+S26,A very profitable mistake,Tighten 1:04–1:24,1:10,1:13,2100,2189,Copy,You’re not seriously gonna…,Pip gently lifts a giant flower by its stem. The copy backs up.
+S27,A very profitable mistake,Tighten 1:04–1:24,1:13,1:15,2190,2249,Pip,ACHOO!,Both split. Four land together. Add $200 to the previous $100.
+S28,A very profitable mistake,Tighten 1:04–1:24,1:15,1:19,2250,2369,Pip,Three hundred! We can get the dragon!,Show BABY DRAGON · $300. Pip taps once. One dragon hatches. The wallet drops to zero.
+S29,A very profitable mistake,Tighten 1:04–1:24,1:19,1:22,2370,2459,All four,Mine!,Four hands reach for it. The dragon ducks and sneezes a tiny flame onto a flower. Pollen blows toward a bareheaded copy.
+S30,A very profitable mistake,Tighten 1:04–1:24,1:22,1:24,2460,2519,Pip,"Oh, no.","Hold Pip’s hand over his own mouth. Behind him, the copy inhales."
+S31,The copies can do it too,Replace 1:24–2:08,1:24,1:26,2520,2579,Copy,ACHOO!,Keep the original in frame. Four become eight. The conveyor buckles under their weight.
+S32,The copies can do it too,Replace 1:24–2:08,1:26,1:28,2580,2639,Pip,That wasn’t me!,Pip points at the copy. The copy points straight back.
+S33,The copies can do it too,Replace 1:24–2:08,1:28,1:31,2640,2729,Copy,It was a little bit you.,The dragon backs away from all eight. A red reflection crosses their faces.
+S34,The copies can do it too,Replace 1:24–2:08,1:31,1:35,2730,2849,Narrator,"Turns out, any Pip could double the whole group.",Tilt up from the conveyor to a warning above it. DUPLICATE GLITCH · ANY PIP SNEEZES = ALL DOUBLE. Stay in the tycoon.
+S35,The copies can do it too,Replace 1:24–2:08,1:35,1:38,2850,2939,Mina,Bless you!,She taps the closest copy’s shoulder and looks him in the eye. His tag flashes COPY. The number stays at eight.
+S36,The copies can do it too,Replace 1:24–2:08,1:38,1:42,2940,3059,Mina,Wrong one. Where’s my brother?,The others all point in different directions. Show the cure once on the failed tag. SAY “BLESS YOU” FACE-TO-FACE WITH THE ORIGINAL.
+S37,The copies can do it too,Replace 1:24–2:08,1:42,1:45,3060,3149,Pip,I’m right…,A conveyor carries him past the opening into the plaza before Mina can turn. Another Pip fills his place.
+S38,The copies can do it too,Replace 1:24–2:08,1:45,1:49,3150,3269,Narrator,Eight noses. One flower. You do the math.,"From the plaza, show eight Pips staring at the planter rolling off the conveyor. Keep the count at eight."
+S39,The copies can do it too,Replace 1:24–2:08,1:49,1:53,3270,3389,Pip,Nobody move.,He lowers a clear glass over the bloom. All eight hold their breath. The dragon lands on top.
+S40,The copies can do it too,Replace 1:24–2:08,1:53,1:56,3390,3479,Pip,There. We’re fine.,Hold the relief. A tiny shoot cracks the pavement between his shoes.
+S41,The copies can do it too,Replace 1:24–2:08,1:56,1:59,3480,3569,Game,Spring update installed.,"The glass lifts on a rising stalk. Show +10,000,000 FLOWERS in a small update notification."
+S42,The copies can do it too,Replace 1:24–2:08,1:59,2:02,3570,3659,Pip,You’ve got to be kidding me.,Rack focus from his face to a whole street of flowers opening behind him.
+S43,The crowd separates them,Replace 2:08–2:38 and remove the desk break,2:02,2:05,3660,3749,Action,,Pollen rolls down the street. One sneeze makes 16. Two more bring the count to 64. Cut from the shop doorway to street level.
+S44,The crowd separates them,Replace 2:08–2:38 and remove the desk break,2:05,2:09,3750,3869,Narrator,"By the eighth sneeze, there were 256 of him.","Crane to a rooftop. Keep the red hat moving toward Mina. Use a ripple of sneezes, one count change per event."
+S45,The crowd separates them,Replace 2:08–2:38 and remove the desk break,2:09,2:13,3870,3989,Mina,Pip! Grab my hand!,"At 4,096, look straight down. They reach across a stream of copies. Their fingers almost meet."
+S46,The crowd separates them,Replace 2:08–2:38 and remove the desk break,2:13,2:17,3990,4109,Pip,I’m trying!,"Lag repeats the same reaching movement twice. The crowd pushes him backward. Counter passes 1,048,576. Drop the leaderboard."
+S47,The crowd separates them,Replace 2:08–2:38 and remove the desk break,2:17,2:21,4110,4229,Mina,Your hat! I can see your…,A wave of heads blocks her view. Pip lands by the RETURN TO START portal.
+S48,The crowd separates them,Replace 2:08–2:38 and remove the desk break,2:21,2:26,4230,4379,Action,,"A small EQUIPMENT FIXED notice appears. His thumb hovers over the working UNEQUIP button. He sees Mina’s stitches, closes the menu and pulls the hat snug."
+S49,The crowd separates them,Replace 2:08–2:38 and remove the desk break,2:26,2:30,4380,4499,Pip,Mina! I’ll save you a spot!,He points back toward the obby. She catches only the last two words through the crowd. He dives into the portal.
+S50,The crowd separates them,Replace 2:08–2:38 and remove the desk break,2:30,2:34,4500,4619,Mina,A spot? Where?,She tries to follow. The crowd sweeps her past the portal. A pink spawn ring lights up in front of her.
+S51,The crowd separates them,Replace 2:08–2:38 and remove the desk break,2:34,2:36,4620,4679,Mom,Pip?!,Repeat the exact shot from the teaser. Let the alert counter disappear during the exchange.
+S52,The crowd separates them,Replace 2:08–2:38 and remove the desk break,2:36,2:38,4680,4739,Crowd,WHAT?!,Same synchronized turn. Reveal Mina beside Mom this time.
+S53,Mom’s test and the bad fix,Keep the breakfast joke from 2:38–2:59 and repair 2:59–3:19,2:38,2:41,4740,4829,Mom,Which one’s my son?!,Three boys take her hand. Mina pulls her free.
+S54,Mom’s test and the bad fix,Keep the breakfast joke from 2:38–2:59 and repair 2:59–3:19,2:41,2:45,4830,4949,Mom,Okay. What did you have for breakfast?,Mom crouches to eye level with one boy. The entire square leans in.
+S55,Mom’s test and the bad fix,Keep the breakfast joke from 2:38–2:59 and repair 2:59–3:19,2:45,2:47,4950,5009,Crowd,CEREAL!,Whip across identical cereal stains. Mom looks at the smear on her own sleeve.
+S56,Mom’s test and the bad fix,Keep the breakfast joke from 2:38–2:59 and repair 2:59–3:19,2:47,2:51,5010,5129,Mom,Of course. Same memories.,She wipes her sleeve. A flower brushes a copy’s nose. Sneezes travel down the street.
+S57,Mom’s test and the bad fix,Keep the breakfast joke from 2:38–2:59 and repair 2:59–3:19,2:51,2:55,5130,5249,Narrator,Ten more sneezes. Over a billion Pips.,"Aerial pullback. At sneeze 30 show 1,073,741,824 once, then 1.07B. Cut briefly to a blue shoe landing on P1 away from the crowd."
+S58,Mom’s test and the bad fix,Keep the breakfast joke from 2:38–2:59 and repair 2:59–3:19,2:55,2:59,5250,5369,Dad,I can put every Pip in sleep mode.,Dad opens the game’s emergency panel. Target reads ALL PIPS. Mina and her parents remain awake.
+S59,Mom’s test and the bad fix,Keep the breakfast joke from 2:38–2:59 and repair 2:59–3:19,2:59,3:03,5370,5489,Mom,Do it before they sneeze again!,Dad taps SLEEP. Freeze noses mid-inhale. Shift the plaza to twilight. Keep the sleeping bodies visible.
+S60,Mom’s test and the bad fix,Keep the breakfast joke from 2:38–2:59 and repair 2:59–3:19,3:03,3:06,5490,5579,Dad,There. Nobody’s sneezing.,A sleeping copy slumps against him. Dad catches him. The counter reads PAUSED.
+S61,Mom’s test and the bad fix,Keep the breakfast joke from 2:38–2:59 and repair 2:59–3:19,3:06,3:10,5580,5699,Mina,Dad… what’s that little clock?,Follow her finger to a warning on the original player’s tile. AUTO-KICK IN 20:00. He is still connected.
+S62,Mom’s test and the bad fix,Keep the breakfast joke from 2:38–2:59 and repair 2:59–3:19,3:10,3:14,5700,5819,Mom,"If Pip gets kicked, the copies stay forever.",Show ORIGINAL LEAVES = COPIES STAY. This is a fictional rule of this game. Keep the player portrait generic.
+S63,Mom’s test and the bad fix,Keep the breakfast joke from 2:38–2:59 and repair 2:59–3:19,3:14,3:18,5820,5939,Mina,Then I’ve got twenty minutes to find my brother.,She climbs onto the conveyor rail to scan the sleeping crowd. Cut on her jump.
+S64,How Mina finds him,Redirect 3:19–3:35,3:18,3:22,5940,6059,Mina,Red! There!,15:00. Track past sleeping Pips in the tycoon. She lifts a red flower from a copy’s head. His hair is bare.
+S65,How Mina finds him,Redirect 3:19–3:35,3:22,3:26,6060,6179,Mina,Seriously?,"10:00. On the lava course, a red shape turns out to be the baby dragon. It tugs her cuff."
+S66,How Mina finds him,Redirect 3:19–3:35,3:26,3:29,6180,6269,Action,,02:00. Follow the dragon’s gaze to a distant purple sign pulsing 1/2. A half-second memory shows Pip blocking Mina’s foot.
+S67,How Mina finds him,Redirect 3:19–3:35,3:29,3:32,6270,6359,Pip (memory),I’ll save you a spot!,Replay his pointing gesture without the crowd obscuring it. Mina looks from the sign to her own shoe.
+S68,How Mina finds him,Redirect 3:19–3:35,3:32,3:35,6360,6449,Mina,Player two.,She runs. Follow her past the last obstacle and cut on her landing. Advance the clock only across visible edits.
+S69,He kept it,Protect the reveal from 3:35–3:50,3:35,3:39,6450,6569,Action,,00:48. Start low on empty P2. Focus past it to Pip asleep on P1. The white stitches catch a warm reflection from the door.
+S70,He kept it,Protect the reveal from 3:35–3:50,3:39,3:43,6570,6689,Mina,You saved my spot?,00:31. She kneels beside him without touching P2. Leave the door closed.
+S71,He kept it,Protect the reveal from 3:35–3:50,3:43,3:46,6690,6779,Mina,They fixed that button.,00:20. A brief insert recalls his thumb closing the working menu. Return to her fingers tracing the stitches.
+S72,He kept it,Protect the reveal from 3:35–3:50,3:46,3:50,6780,6899,Mina,You kept my hat.,00:14. Stay on her small smile. No tears overlay. Cut to the exact sleeping sleeve from the teaser.
+S73,The last ten seconds,Replace 3:50–3:59,3:50,3:52,6900,6959,Mina,Pip! Wake up!,"00:10. Repeat the opening touch. From here run the clock in real time. His eyes open, but the avatar remains idle on P1."
+S74,The last ten seconds,Replace 3:50–3:59,3:52,3:54,6960,7019,Pip,Don’t tell anyone.,00:08. He blushes and pulls the brim down. A pollen speck lands on his nose.
+S75,The last ten seconds,Replace 3:50–3:59,3:54,3:56,7020,7079,Pip,Ah… ah…,00:06. His hand starts the same shushing gesture. Mina hesitates.
+S76,The last ten seconds,Replace 3:50–3:59,3:56,3:57,7080,7109,Action,,"00:04. Pip lowers his hand, turns to Mina and waits. Hold both faces together."
+S77,The last ten seconds,Replace 3:50–3:59,3:57,3:58,7110,7139,Mina,Bless you!,"Finish “you” at 3:58, exactly 00:02. Replace the warning with SAFE immediately. The sneeze dies away."
+S78,The last ten seconds,Replace 3:50–3:59,3:58,4:00,7140,7199,Pip,"Thanks, Mina.",His shoulders settle. Keep his eyes on her as the first glow travels outward.
+S79,Player two,Repair 3:59–4:15 and replace the comments panel at 4:16–4:25,4:00,4:05,7200,7349,Action,,Sweep from the plaza through the tycoon as copies dissolve. The last copy waves from the conveyor. TOTAL PIPS falls to 1. The dragon and copy-funded rewards disappear. The door remains closed.
+S80,Player two,Repair 3:59–4:15 and replace the comments panel at 4:16–4:25,4:05,4:08,7350,7439,Mina,Your dragon’s gone.,"At the door, Mina sees the empty pet slot. Pip closes the inventory without looking at it."
+S81,Player two,Repair 3:59–4:15 and replace the comments panel at 4:16–4:25,4:08,4:11,7440,7529,Pip,I’m sorry I shut you out.,Match the earlier wide shot. Pip starts to raise his arm. This time he offers her his hand.
+S82,Player two,Repair 3:59–4:15 and replace the comments panel at 4:16–4:25,4:11,4:14,7530,7619,Pip,Still wanna be player two?,Keep both feet and both pressure plates visible. Let Mina choose to take his hand.
+S83,Player two,Repair 3:59–4:15 and replace the comments panel at 4:16–4:25,4:14,4:18,7620,7739,Mina,Only if I go first.,"She steps onto P2. Pad compresses, light turns green, door opens. Let her pull him through."
+S84,Player two,Repair 3:59–4:15 and replace the comments panel at 4:16–4:25,4:18,4:20,7740,7799,Pip,Deal.,Follow them from behind. A stray petal catches on Mina’s nose. Hide all counters.
+S85,Player two,Repair 3:59–4:15 and replace the comments panel at 4:16–4:25,4:20,4:22,7800,7859,Mina,Ah… ACHOO!,"A second Mina pops out sideways, catching the first one just as she caught Pip at the beginning."
+S86,Player two,Repair 3:59–4:15 and replace the comments panel at 4:16–4:25,4:22,4:23.5,7860,7904,Second Mina,Player three!,Both reach for Pip’s hands. He takes one look at the second Mina and spins toward the original.
+S87,Player two,Repair 3:59–4:15 and replace the comments panel at 4:16–4:25,4:23.5,4:25.5,7905,7964,Pip,BLESS YOU!,He finishes by 4:25. The copy winks out. Hold their relieved faces for the final 0.5 seconds. Cut clean.

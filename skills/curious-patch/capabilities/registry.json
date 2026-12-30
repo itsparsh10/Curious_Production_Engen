@@ -1,0 +1,2996 @@
+{
+ "schema": "cp-capabilities/1",
+ "engine": "skills/curious-patch/engine2",
+ "baseline": "V10.5 (2026-12-27), audited for V11 Phase 0",
+ "notes": "Curated. One entry per reusable creative capability. 'api' names real engine members (checked by capabilities.py validate against the runtime scan). 'regression' names the test that would catch a break. Status is a claim: supported needs a regression or a reviewed render; anything weaker is partial.",
+ "capabilities": [
+  {
+   "id": "char.identity",
+   "category": "character",
+   "name": "Locked cast",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Draw any of the 12 locked characters (Pip, Mina, Bean, Mom, Dad, Nana, Pops, Leo, Ms. Bloom, Zoe, h0llow, noob) and Button the dog with their approved faces, hair, wardrobe and proportions.",
+   "inputs": "CP.draw(ctx, {id, x, y, s, pose, face, t, flip}); s = adult head width (S0 = 150*U)",
+   "characters": [
+    "all"
+   ],
+   "environments": [
+    "any"
+   ],
+   "api": [
+    "CP.draw",
+    "CP.drawDog",
+    "CP.CAST",
+    "CP.metrics",
+    "CP.totalHeight",
+    "CP.halfWidth"
+   ],
+   "limitations": "LOCKED (LOCK.json). Never edit a cast entry for an episode; a one-off outfit uses CP.draw({look: {...CP.CAST.pip, ...}}). Front-facing body only.",
+   "tested_examples": [
+    "cast/out/01_family_lineup.png",
+    "engine2/test/motion_suite T1-T10"
+   ],
+   "regression": [
+    "engine2/test/motion_suite (motion_qa)",
+    "lock_check.py"
+   ],
+   "keywords": [
+    "character",
+    "cast",
+    "pip",
+    "mina",
+    "mom",
+    "dad",
+    "glasses",
+    "hair",
+    "wardrobe",
+    "identity"
+   ]
+  },
+  {
+   "id": "char.dad_glasses_watch",
+   "category": "character",
+   "name": "Dad's glasses and watch business",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Dad pushes his glasses up (outside temple, eyes kept clear) or raises his wrist to check the watch beside his face.",
+   "inputs": "[t, 'adjustSpecs', {...}] in Dad's do-list; watch: true for the wrist beside the face",
+   "characters": [
+    "dad"
+   ],
+   "environments": [
+    "any"
+   ],
+   "api": [
+    "ACT.CLIPS.adjustSpecs"
+   ],
+   "limitations": "Production model is dadVariants.B; A and C exist only for review. Check eyebrow clearance at phone size.",
+   "tested_examples": [
+    ".work/v10_4 (Dad review boards)"
+   ],
+   "regression": [
+    "engine2/tools/dad_review.js"
+   ],
+   "tools": [
+    "engine2/tools/dad_review.js"
+   ],
+   "keywords": [
+    "glasses",
+    "specs",
+    "watch",
+    "dad",
+    "time"
+   ]
+  },
+  {
+   "id": "char.faces",
+   "category": "character",
+   "name": "Expressions",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "32 named faces (happy, grin, shock, guilty, suspicious, mischief, panic, relieved, sob, ...) plus tears, sweat, blush, lids, brows.",
+   "inputs": "face: 'name' or {eyes, brows, mouth, tears, sweat, look}; [t, 'face', 'react'] adds the character's reaction delay",
+   "characters": [
+    "all"
+   ],
+   "environments": [
+    "any"
+   ],
+   "api": [
+    "CP.FACES"
+   ],
+   "limitations": "Faces are drawn front-on; under a 3/4 head turn the features shift but the head stays a front block.",
+   "tested_examples": [
+    "cast/out/04_expressions.png"
+   ],
+   "regression": [
+    "engine2/test/test_motion.js motion.emote"
+   ],
+   "keywords": [
+    "face",
+    "expression",
+    "emotion",
+    "tears",
+    "cry",
+    "shock"
+   ]
+  },
+  {
+   "id": "char.lipsync",
+   "category": "character",
+   "name": "Lip sync",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Mouths follow the voice loudness per frame (amp.js) with 10 Hz viseme changes; off-camera speakers are traced too.",
+   "inputs": "web/amp.js + web/words.js from align.py; speaks: 'auto' on ACT.make",
+   "characters": [
+    "all"
+   ],
+   "environments": [
+    "any"
+   ],
+   "api": [
+    "ACT.mouthAt",
+    "ACT.MOUTHS",
+    "ACT.speaking"
+   ],
+   "tools": [
+    "engine2/tools/align.py",
+    "engine2/tools/av_sync.py"
+   ],
+   "limitations": "LOCKED. Driven by loudness, not phonemes; one voice track (overlapping speakers share one loudness curve).",
+   "tested_examples": [
+    ".work/v10_5/results/long (LIP_SYNC_LAG PASS r=0.78)"
+   ],
+   "regression": [
+    "engine2/tools/av_sync.py",
+    "engine2/tools/check_episode.sh"
+   ],
+   "keywords": [
+    "lip",
+    "mouth",
+    "sync",
+    "talk",
+    "speech"
+   ]
+  },
+  {
+   "id": "char.gaze",
+   "category": "character",
+   "name": "Gaze and head turn",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "One gaze resolver: the eyes jump first, the head follows (3/4 head turn, tilt, nod); blinks.",
+   "inputs": "look: id | [x, y] | timeline on ACT.make; headTurn in clips",
+   "characters": [
+    "all"
+   ],
+   "environments": [
+    "any"
+   ],
+   "api": [
+    "PHYS.GAZE",
+    "PHYS.gazeOf",
+    "ACT.blink"
+   ],
+   "limitations": "Head yaw is a 2D 3/4 cheat; no full profile head.",
+   "tested_examples": [
+    "engine2/test/test_motion.js motion.head"
+   ],
+   "regression": [
+    "motion_qa GAZE_TIMING"
+   ],
+   "keywords": [
+    "gaze",
+    "look",
+    "eyes",
+    "head",
+    "turn",
+    "blink"
+   ]
+  },
+  {
+   "id": "char.walk",
+   "category": "motion",
+   "name": "Walk with personality",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Planted-foot walk in 8 styles (normal, nervous, proud, excited, angry, tired, late, sneak); carry a prop on the walk.",
+   "inputs": "[t, 'walk', {to, style, carryHand}]",
+   "characters": [
+    "all"
+   ],
+   "environments": [
+    "any floor"
+   ],
+   "api": [
+    "ACT.CLIPS.walk",
+    "PHYS.WALKSTYLE",
+    "PHYS.gait",
+    "PHYS.travel"
+   ],
+   "limitations": "Front-facing crab walk across the screen; no walk toward or away from the camera.",
+   "tested_examples": [
+    "motion_suite T7",
+    "cinematic T7 LATE FOR CLASS"
+   ],
+   "regression": [
+    "motion_qa FOOT_SLIDE"
+   ],
+   "keywords": [
+    "walk",
+    "sneak",
+    "stroll",
+    "march",
+    "tiptoe",
+    "move"
+   ]
+  },
+  {
+   "id": "char.run",
+   "category": "motion",
+   "name": "Run with acceleration and braking",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Run gait with a ramp-up over the first step and a ramp-down over the last (skid stop in T7).",
+   "inputs": "[t, 'run', {to}]",
+   "characters": [
+    "all"
+   ],
+   "environments": [
+    "any floor"
+   ],
+   "api": [
+    "ACT.CLIPS.run",
+    "PHYS.gait"
+   ],
+   "limitations": "Screen-parallel only; a chase toward the camera needs a scale cheat (episode choreography).",
+   "tested_examples": [
+    "engine2/test/test_motion.js motion.run",
+    "cinematic T7"
+   ],
+   "regression": [
+    "motion_qa FOOT_SLIDE"
+   ],
+   "keywords": [
+    "run",
+    "chase",
+    "sprint",
+    "pursuit",
+    "brake",
+    "skid"
+   ]
+  },
+  {
+   "id": "char.jump",
+   "category": "motion",
+   "name": "Jump (crouch, take-off, ceiling contact, landing)",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Physical jump between surfaces with anticipation, arms swing, optional ceiling hit, squash and a 2-frame landing absorb; soft surfaces deform.",
+   "inputs": "[t, 'jump', {to, h, ceiling, surf}]; PHYS.jumpPlan",
+   "characters": [
+    "all"
+   ],
+   "environments": [
+    "any"
+   ],
+   "api": [
+    "ACT.CLIPS.jump",
+    "PHYS.jumpPlan",
+    "PHYS.jumpEvents"
+   ],
+   "limitations": "Arc is in the screen plane.",
+   "tested_examples": [
+    "motion_suite T3 BED LAUNCH",
+    "motion_suite T4 OBBY EDGE"
+   ],
+   "regression": [
+    "motion_qa CEILING_COLLISION",
+    "motion_qa FOOT_REACH"
+   ],
+   "keywords": [
+    "jump",
+    "leap",
+    "launch",
+    "bounce",
+    "cushion",
+    "land"
+   ]
+  },
+  {
+   "id": "char.hop",
+   "category": "motion",
+   "name": "One-foot hop across supports",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Hop along a path of platforms on one foot; supports sink under the foot (lava cushions).",
+   "inputs": "PHYS.hopPlan({path, foot, hop, h, contact}); PHYS.hopSink",
+   "characters": [
+    "all"
+   ],
+   "environments": [
+    "any"
+   ],
+   "api": [
+    "ACT.CLIPS.hop",
+    "PHYS.hopPlan",
+    "PHYS.hopSink"
+   ],
+   "limitations": "No failed-contact variant yet (v10.5 note: an unprotected foot touching lava is not shown).",
+   "tested_examples": [
+    "motion_suite T5",
+    "engine2/test/story_short"
+   ],
+   "regression": [
+    "motion_qa FOOT_SLIDE"
+   ],
+   "keywords": [
+    "hop",
+    "lava",
+    "platform",
+    "stepping",
+    "cushion"
+   ]
+  },
+  {
+   "id": "char.pickup_toss",
+   "category": "props",
+   "name": "Pick up and throw into a container",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Hand reaches the grip point on the contact frame, the prop rides the hand, leaves on a parabola and lands inside a container.",
+   "inputs": "props: [{grab: {by, clip: 'pickup', hand}, release: {clip: 'toss', into}}] + do-list pickup/toss",
+   "characters": [
+    "all"
+   ],
+   "environments": [
+    "any"
+   ],
+   "api": [
+    "ACT.CLIPS.pickup",
+    "ACT.CLIPS.toss",
+    "PROPS.gripOf",
+    "PROPS.inside"
+   ],
+   "limitations": "Single-hand grip per prop; the hand is a rigid block (no finger poses).",
+   "tested_examples": [
+    "motion_suite T1 SOCK PICKUP + THROW"
+   ],
+   "regression": [
+    "motion_qa HAND_CONTACT",
+    "motion_qa PROP_CONTAINMENT",
+    "motion_qa PROP_TELEPORT"
+   ],
+   "keywords": [
+    "pickup",
+    "grab",
+    "throw",
+    "toss",
+    "basket",
+    "hand",
+    "object"
+   ]
+  },
+  {
+   "id": "char.two_hand_lift",
+   "category": "props",
+   "name": "Two-handed lift and carry",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Both hands on two handle points, the object drawn between torso and arms; carry while walking.",
+   "inputs": "prop grips: [[L], [R]], grab: {clip: 'lift'}; [t, 'lift'], [t, 'carry']",
+   "characters": [
+    "all"
+   ],
+   "environments": [
+    "any"
+   ],
+   "api": [
+    "ACT.CLIPS.lift",
+    "ACT.CLIPS.carry",
+    "PROPS.gripsOf"
+   ],
+   "limitations": "Weight reads through posture and timing only; no strain secondary motion on the object.",
+   "tested_examples": [
+    "motion_suite T9 DAD TWO-HAND LIFT"
+   ],
+   "regression": [
+    "motion_qa GRIP_CONTINUITY"
+   ],
+   "keywords": [
+    "carry",
+    "lift",
+    "basket",
+    "two hands",
+    "heavy",
+    "box"
+   ]
+  },
+  {
+   "id": "char.reach_ik",
+   "category": "props",
+   "name": "Reach to a point",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Rigid-arm reach to any world point (press a button, touch a wall, point at an object).",
+   "inputs": "[t, 'reach', {to: [x, y], hand}]; ACT.ik",
+   "characters": [
+    "all"
+   ],
+   "environments": [
+    "any"
+   ],
+   "api": [
+    "ACT.CLIPS.reach",
+    "ACT.ik",
+    "PHYS.reach"
+   ],
+   "limitations": "Shoulder hinge only in rigid style; elbows bend only with EPISODE.motion = 'soft'.",
+   "tested_examples": [
+    "engine2/test/test_motion.js motion.gestures"
+   ],
+   "regression": [
+    "motion_qa HAND_JUMP"
+   ],
+   "keywords": [
+    "reach",
+    "touch",
+    "press",
+    "button",
+    "ik"
+   ]
+  },
+  {
+   "id": "char.slip",
+   "category": "motion",
+   "name": "Slip on a visible loose object and recover",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "A slip caused by an object already visible in frame, with teeter and recovery.",
+   "inputs": "PHYS.slipObject + [t, 'slip'], [t, 'teeter']",
+   "characters": [
+    "all"
+   ],
+   "environments": [
+    "any floor"
+   ],
+   "api": [
+    "ACT.CLIPS.slip",
+    "ACT.CLIPS.teeter",
+    "PHYS.slipObject"
+   ],
+   "limitations": "The cause must be on screen before the slip (house rule).",
+   "tested_examples": [
+    "motion_suite T8"
+   ],
+   "regression": [
+    "motion_qa FOOT_SLIDE"
+   ],
+   "keywords": [
+    "slip",
+    "fall",
+    "trip",
+    "balance",
+    "teeter"
+   ]
+  },
+  {
+   "id": "char.gestures",
+   "category": "acting",
+   "name": "Gesture and reaction clips",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Dialogue and reaction acting: point, pointAt, stopPalm, shrug, facepalm, cheeks, think, cross, hips, innocent, cover, lean, deflate, gloat, fist, explain, scratch, lookAround, doubleTake, shock, recoil, tremble, scared, cry, hug, cheer, victory, dance, nod, shake, wave, present, stare, typing, sit, stand, fall.",
+   "inputs": "[t, '<clip>', {...}] in ACT.make do-lists; per-character persona sets amplitude and stillness",
+   "characters": [
+    "all"
+   ],
+   "environments": [
+    "any"
+   ],
+   "api": [
+    "ACT.CLIPS.pointAt",
+    "ACT.CLIPS.stopPalm",
+    "ACT.CLIPS.doubleTake",
+    "ACT.CLIPS.explain",
+    "ACT.GESTURES",
+    "ACT.personaOf"
+   ],
+   "limitations": "Hands are rigid blocks: no finger poses; wrist turn only. Gestures are front-facing.",
+   "tested_examples": [
+    "motion_suite T6 SCAN + DOUBLE TAKE",
+    "engine2/test/acting_lab"
+   ],
+   "regression": [
+    "engine2/test/test_motion.js motion.gestures",
+    "motion_qa SPEECH_EMOTION_MISMATCH"
+   ],
+   "keywords": [
+    "gesture",
+    "point",
+    "shrug",
+    "react",
+    "listen",
+    "acting",
+    "facepalm"
+   ]
+  },
+  {
+   "id": "char.listener_reaction",
+   "category": "acting",
+   "name": "Listener reaction while another speaks",
+   "status": "partial",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "The non-speaking character reacts (face, gesture, eye line) to a line, timed to an aligned word.",
+   "inputs": "dialogue JSON reactOn:'fixed', listener; or a do-list face at WORD_IN(line, WORD, a)",
+   "characters": [
+    "all"
+   ],
+   "environments": [
+    "any"
+   ],
+   "api": [
+    "WORD_IN",
+    "ACT.make"
+   ],
+   "tools": [
+    "engine2/tools/dialogue.py"
+   ],
+   "limitations": "Automatic only for two-speaker dialogue.json scenes; groups and narrators need authored do-lists.",
+   "tested_examples": [
+    "engine2/test/watch"
+   ],
+   "keywords": [
+    "listener",
+    "reaction",
+    "dialogue",
+    "reply"
+   ]
+  },
+  {
+   "id": "char.squash_stretch",
+   "category": "motion",
+   "name": "Squash, stretch, anticipation, follow-through",
+   "status": "partial",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Squash on landings and impacts, anticipation crouch, blend overshoot; springs and jiggle for secondary motion.",
+   "inputs": "built into jump/land/impact clips; spring(), jiggle() for authored secondary motion",
+   "characters": [
+    "all"
+   ],
+   "environments": [
+    "any"
+   ],
+   "api": [
+    "spring",
+    "jiggle",
+    "ACT.CLIPS.jump"
+   ],
+   "limitations": "No general squash control on arbitrary clips; R6 blocks keep straight limbs by design.",
+   "tested_examples": [
+    "motion_suite T3"
+   ],
+   "keywords": [
+    "squash",
+    "stretch",
+    "anticipation",
+    "overshoot",
+    "follow-through",
+    "weight"
+   ]
+  },
+  {
+   "id": "char.scale_change",
+   "category": "motion",
+   "name": "Shrink or grow a character",
+   "status": "partial",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Change a character's size over time (magic shrinking) by animating its scale s.",
+   "inputs": "ACT.make spec s, or CP.draw s from kf(t, ...)",
+   "characters": [
+    "all"
+   ],
+   "environments": [
+    "any"
+   ],
+   "api": [
+    "CP.draw",
+    "kf",
+    "FX.morph"
+   ],
+   "limitations": "Physics clips plan feet at a constant s; a scale change during a planted-foot clip is untested. Use it in held or idle beats and pair with FX.poof/morph.",
+   "keywords": [
+    "shrink",
+    "grow",
+    "scale",
+    "tiny",
+    "giant",
+    "magic"
+   ]
+  },
+  {
+   "id": "char.views",
+   "category": "character",
+   "name": "Side, rear and full 3/4 body views",
+   "status": "missing",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Draw the cast in profile, from behind or in a full three-quarter body turn.",
+   "limitations": "The rig (cast.js, LOCKED) draws a front-facing body with a 3/4 head cheat. OTS shots use a shoulder silhouette. A new view would be a reusable engine extension that must not change the front view; it needs a lock-exception review.",
+   "keywords": [
+    "side view",
+    "profile",
+    "rear",
+    "back view",
+    "three-quarter",
+    "turn around"
+   ]
+  },
+  {
+   "id": "char.dog",
+   "category": "character",
+   "name": "Button the dog",
+   "status": "partial",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "The family dog drawn standing with a face, as a background or story character.",
+   "inputs": "an ACT actor with id 'button' (ACT.make('button', {x, y, s})), or CP.drawDog(ctx, {x, y, s, face, t, flip})",
+   "characters": [
+    "button"
+   ],
+   "environments": [
+    "any"
+   ],
+   "api": [
+    "CP.drawDog"
+   ],
+   "limitations": "CP.drawDog reads only x, y, s, face, t and flip: one standing pose, no sit/beg/run poses (those were Engine 1), no physics clips, cannot hold a prop in its mouth. Motion is authored (move x, bob y); anything more is episode choreography or an engine extension.",
+   "keywords": [
+    "dog",
+    "button",
+    "pet",
+    "animal"
+   ]
+  },
+  {
+   "id": "creature.rig",
+   "category": "creature",
+   "name": "Episode-specific creature or living object",
+   "status": "partial",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Original living objects with their own silhouette, face, legs, gait and personality: cracker (scurries), popcorn (hops, swarms), tower sandwich (stomps, tall), strawberry (wobbles); dormant -> wake -> walk / run / hop / react / follow a hand or a mouth.",
+   "combines": [
+    "prop.library",
+    "char.faces",
+    "fx.impacts"
+   ],
+   "limitations": "V11 Phase 5 (first four types). Planted feet verified by its own check (creatures.feet: 0.00 px drift) but creatures are not in the motion_qa trace; no grip points (a hand carries one through follow); the mouth opens from spec.mouth(t), not automatically from AMP_BY; a new species is a new body builder in creatures.js.",
+   "keywords": [
+    "creature",
+    "monster",
+    "living",
+    "legs",
+    "walking object",
+    "refrigerator",
+    "fridge",
+    "robot",
+    "pet",
+    "animal"
+   ],
+   "api": [
+    "CREATURE.make",
+    "CREATURE.draw",
+    "CREATURE.eval",
+    "CREATURE.swarm",
+    "CREATURE.TYPES"
+   ],
+   "inputs": "CREATURE.make(type, {x, y, s, do: [[t, 'dormant'|'wake'|'walk'|'run'|'hop'|'react'|'follow', opts]], faces, look}); CREATURE.draw(ctx, spec, t)",
+   "tested_examples": [
+    "engine2/test/test_creatures.js (concept sheets, both formats)",
+    "productions/shorts/CP-S-0001_shared-snacks (animatic)"
+   ],
+   "regression": [
+    "engine2/test/test_creatures.js creatures.feet"
+   ]
+  },
+  {
+   "id": "prop.library",
+   "category": "props",
+   "name": "Prop library",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Household props that can rest, be held, be thrown or act as platforms: sock, goldSock, basket, pillow, ball, books, coin, comic, shirt, starMobile, toyCar, wallClock, washer, patchPlatform.",
+   "inputs": "PROP.<name>(opts) -> draw(ctx, w); scene props: [{id, draw, w, at, story}]",
+   "characters": [
+    "all"
+   ],
+   "environments": [
+    "any"
+   ],
+   "api": [
+    "PROP.sock",
+    "PROP.basket",
+    "PROP.pillow",
+    "PROP.wallClock",
+    "PROP.patchPlatform",
+    "PROPS.bbox"
+   ],
+   "limitations": "14 props. A new story object is an episode asset (a draw function with bottom-centre at 0,0, own tinted outline).",
+   "tested_examples": [
+    "motion_suite T1, T5, T9"
+   ],
+   "regression": [
+    "motion_qa PROP_TELEPORT"
+   ],
+   "keywords": [
+    "prop",
+    "object",
+    "sock",
+    "basket",
+    "pillow",
+    "clock",
+    "toy"
+   ]
+  },
+  {
+   "id": "prop.custom",
+   "category": "props",
+   "name": "New episode prop",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Author a new story object as a draw function and give it grip points so the existing contact solver can hold, throw and contain it.",
+   "inputs": "{id, draw: (ctx, w, u, lw, part) => ..., w, at, grip | grips, container}",
+   "characters": [
+    "all"
+   ],
+   "environments": [
+    "any"
+   ],
+   "api": [
+    "PROPS.gripOf",
+    "PROPS.inside",
+    "PROPS.opening"
+   ],
+   "limitations": "Follow CONTRACT.md house look (INK outline, panel() fills). Test it at phone size before use.",
+   "tested_examples": [
+    "engine2/test/watch/props.js"
+   ],
+   "regression": [
+    "motion_qa HAND_CONTACT"
+   ],
+   "keywords": [
+    "custom prop",
+    "new object",
+    "asset"
+   ]
+  },
+  {
+   "id": "cam.framing",
+   "category": "camera",
+   "name": "Shot sizes by format",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "ECU, CU, MCU, MS, MWS, WS, EWS framed by head width and eye line per format; two-shots.",
+   "inputs": "CAM.frame(anchor, size, {side, angle}); CAM.frame2(a, b, {size})",
+   "characters": [
+    "all"
+   ],
+   "environments": [
+    "any"
+   ],
+   "api": [
+    "CAM.frame",
+    "CAM.frame2",
+    "FRAMING"
+   ],
+   "limitations": "",
+   "tested_examples": [
+    "engine2/test/test_core.js core.cam.framing"
+   ],
+   "regression": [
+    "review.js FACE/EYE-JUMP",
+    "framing_report.py"
+   ],
+   "keywords": [
+    "framing",
+    "close-up",
+    "wide",
+    "medium",
+    "two-shot",
+    "shot size"
+   ]
+  },
+  {
+   "id": "cam.intent",
+   "category": "camera",
+   "name": "Shot by story intent (CAMDIR)",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Pick and fit a camera from the story purpose: establish, action, walk, comedy, dialogue, twoShot, emotion, reaction, insert, foot; frames the swept bounds of the movement.",
+   "inputs": "CAMDIR.shot(intent, {actors, t0, t1, points, lead, side, angle, zMul, prop})",
+   "characters": [
+    "all"
+   ],
+   "environments": [
+    "any"
+   ],
+   "api": [
+    "CAMDIR.shot",
+    "CAMDIR.SIZE",
+    "CAMDIR.bounds"
+   ],
+   "limitations": "Intent sizes are fixed per format; overrides via frac/zMul.",
+   "tested_examples": [
+    "engine2/test/cinematic",
+    "engine2/test/story_short"
+   ],
+   "regression": [
+    "ten_tests.sh"
+   ],
+   "keywords": [
+    "establish",
+    "insert",
+    "reaction",
+    "emotion",
+    "camera",
+    "intent"
+   ]
+  },
+  {
+   "id": "cam.beat_recipes",
+   "category": "camera",
+   "name": "Camera recipes by beat",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Measured per-format recipe for hook, shock, joke, threat, power, sad, realization, triumph, chase, dialogue, transformation, cta, loop: size, angle, push, punch, transition.",
+   "inputs": "beat: 'shock' on scene({on}) or beatShot(beat, t0, t1, fn)",
+   "characters": [
+    "all"
+   ],
+   "environments": [
+    "any"
+   ],
+   "api": [
+    "RECIPES",
+    "beatShot",
+    "OPENING"
+   ],
+   "limitations": "Measured from competitor norms: treat as defaults to override, not a fixed sequence.",
+   "tested_examples": [
+    "engine2/test/test_core.js core.cam.opening"
+   ],
+   "keywords": [
+    "hook",
+    "beat",
+    "recipe",
+    "opening",
+    "punch-in"
+   ]
+  },
+  {
+   "id": "cam.moves",
+   "category": "camera",
+   "name": "Camera moves",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Motivated push-in, pull-back reveal, dolly, track (lagged follow), settle, punch on a word, impact zoom, controlled shake, roll.",
+   "inputs": "CAMDIR.move(a, b, lt, t0, t1, ease); CAMDIR.track(spec, lt, o); CAM.push/punch/impact/shake",
+   "characters": [
+    "all"
+   ],
+   "environments": [
+    "any"
+   ],
+   "api": [
+    "CAMDIR.move",
+    "CAMDIR.track",
+    "CAM.push",
+    "CAM.punch",
+    "CAM.impact",
+    "CAM.dolly",
+    "CAMDIR.shake"
+   ],
+   "limitations": "Do not zoom over a hand contact. No shake to raise metrics.",
+   "tested_examples": [
+    "engine2/test/test_core.js core.cam.peak"
+   ],
+   "keywords": [
+    "push",
+    "pull",
+    "reveal",
+    "track",
+    "follow",
+    "dolly",
+    "zoom",
+    "shake"
+   ]
+  },
+  {
+   "id": "cam.angles",
+   "category": "camera",
+   "name": "High and low angles",
+   "status": "partial",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "High angle (smallness, overview) and low angle (power, threat) by keystone plus parallax tilt.",
+   "inputs": "CAM.angle(cam, 'high' | 'low', k) or CAMDIR.shot(..., {angle})",
+   "characters": [
+    "all"
+   ],
+   "environments": [
+    "sets that honour the tilt formula"
+   ],
+   "api": [
+    "CAM.angle",
+    "CAM.keystone",
+    "CAM.warp",
+    "toView"
+   ],
+   "limitations": "A 2D keystone cheat: the cast is not redrawn from above or below. Strong tilts can show set edges on sets that do their own projection.",
+   "tested_examples": [
+    "engine2/test/test_core.js core.cam.angles"
+   ],
+   "keywords": [
+    "low angle",
+    "high angle",
+    "overhead",
+    "power",
+    "threat",
+    "top-down"
+   ]
+  },
+  {
+   "id": "cam.pov_ots",
+   "category": "camera",
+   "name": "POV and over-the-shoulder",
+   "status": "partial",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "First-person view with hands, and OTS with a foreground shoulder silhouette.",
+   "inputs": "SCENE {pov, hands} / {ots, otsSide}; DIRECT(beat, {otsOf, hands})",
+   "characters": [
+    "all"
+   ],
+   "environments": [
+    "any"
+   ],
+   "api": [
+    "SCENE",
+    "DIRECT"
+   ],
+   "limitations": "OTS shoulder is a silhouette, not a rear view of the rig.",
+   "tested_examples": [
+    "engine2/test/cinematic"
+   ],
+   "keywords": [
+    "pov",
+    "first person",
+    "over the shoulder",
+    "ots"
+   ]
+  },
+  {
+   "id": "cam.top_down",
+   "category": "camera",
+   "name": "True top-down / overhead explanation shot",
+   "status": "missing",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "An overhead map-like view of a room or route (the reference explains the lava route from above).",
+   "limitations": "Sets are drawn as front elevations; no plan view. Episode workaround: a UI/graphic map (UI.* panels or a custom draw) or a high-angle keystone shot.",
+   "keywords": [
+    "top-down",
+    "overhead",
+    "map",
+    "bird's eye",
+    "plan view"
+   ]
+  },
+  {
+   "id": "cam.depth",
+   "category": "camera",
+   "name": "Depth: parallax, depth of field, foreground",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Parallax layers (sky .1-.3, walls .7, floor 1, foreground 1.3-1.8), focus blur by depth, blurred foreground reveals.",
+   "inputs": "applyCam(ctx, cam, p); CAM.blurAt(cam, p); a set's fg()",
+   "characters": [
+    "all"
+   ],
+   "environments": [
+    "all sets"
+   ],
+   "api": [
+    "applyCam",
+    "CAM.blurAt",
+    "layer"
+   ],
+   "limitations": "",
+   "tested_examples": [
+    "engine2/test/test_sets_home.js sets_home.*.close"
+   ],
+   "keywords": [
+    "parallax",
+    "depth",
+    "blur",
+    "foreground",
+    "bokeh",
+    "dof"
+   ]
+  },
+  {
+   "id": "edit.block_timeline",
+   "category": "editing",
+   "name": "One physical timeline across cuts (BLOCK)",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "A scene of several shots on one clock: cuts never reset a pose, prop or face; cut on action; coverage cutaways inside a parent shot.",
+   "inputs": "BLOCK(id, name, dur, a => ({shots, lines, cues, coverage, direct}))",
+   "characters": [
+    "all"
+   ],
+   "environments": [
+    "any"
+   ],
+   "api": [
+    "BLOCK",
+    "WORD_IN",
+    "LINE"
+   ],
+   "limitations": "LOCKED behaviour (shared timeline). Lines must be placed at fixed scene times.",
+   "tested_examples": [
+    "engine2/test/cinematic",
+    "engine2/test/story_short",
+    "engine2/test/story_long"
+   ],
+   "regression": [
+    "ten_tests.sh",
+    "story_qa.py"
+   ],
+   "keywords": [
+    "scene",
+    "block",
+    "timeline",
+    "cut",
+    "continuity"
+   ]
+  },
+  {
+   "id": "edit.transitions",
+   "category": "editing",
+   "name": "Transitions",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "cut, whip, smear, push, wipe, stitch (brand), iris, starIris, dip, poof, smoke, pixel, glitch, spin, zoomThrough, flash.",
+   "inputs": "shot(..., {tr: 'stitch', trDur})",
+   "characters": [
+    "any"
+   ],
+   "environments": [
+    "any"
+   ],
+   "api": [
+    "TRANS.cut",
+    "TRANS.whip",
+    "TRANS.stitch",
+    "TRANS.iris",
+    "TRANS.zoomThrough",
+    "TRANS.glitch"
+   ],
+   "limitations": "Match cuts, object wipes and sound bridges are authored (no preset). House rule: no flash.",
+   "tested_examples": [
+    "engine2/test/test_fx.js fx.trans."
+   ],
+   "regression": [
+    "engine2/test/test_fx.js fx.trans.recipes"
+   ],
+   "keywords": [
+    "transition",
+    "wipe",
+    "whip",
+    "cut",
+    "iris",
+    "match cut"
+   ]
+  },
+  {
+   "id": "edit.rewind_loop",
+   "category": "editing",
+   "name": "Rewind loop ending",
+   "status": "supported",
+   "formats": [
+    "short"
+   ],
+   "purpose": "VHS-style rewind back to frame 0 for a looping Short.",
+   "inputs": "EPISODE.rewind {at, dur}; FX.rewind",
+   "characters": [
+    "any"
+   ],
+   "environments": [
+    "any"
+   ],
+   "api": [
+    "FX.rewind"
+   ],
+   "limitations": "A competitor signature (S1, S3, S5-S8): use only when the story needs a loop, never by default. Start it when the last word ends (LINE(i, 'e')).",
+   "tested_examples": [
+    "engine2/test/test_fx.js fx.rewind"
+   ],
+   "keywords": [
+    "rewind",
+    "loop",
+    "ending"
+   ]
+  },
+  {
+   "id": "edit.split_screen",
+   "category": "editing",
+   "name": "Split screen",
+   "status": "partial",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Two simultaneous views in one frame.",
+   "inputs": "FX.splitScreen",
+   "characters": [
+    "any"
+   ],
+   "environments": [
+    "any"
+   ],
+   "api": [
+    "FX.splitScreen"
+   ],
+   "limitations": "Tested as an effect sheet only; not yet used in a reviewed episode.",
+   "tested_examples": [
+    "engine2/test/test_fx.js fx.splitScreen"
+   ],
+   "keywords": [
+    "split screen",
+    "simultaneous",
+    "phone call"
+   ]
+  },
+  {
+   "id": "env.home_sets",
+   "category": "environment",
+   "name": "Home and school sets",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "livingRoom, kitchen, bedroom, backyard, street, schoolExterior, classroom, hallway with time of day, mess, damage, blockify and spots (stand/sit points).",
+   "inputs": "SETS.<name>(ctx, cam, t, {time, mess, damage, blockify, state, seed}) -> {floor, spots, fg}; SPOTS(name)",
+   "characters": [
+    "all"
+   ],
+   "environments": [
+    "home",
+    "school",
+    "street"
+   ],
+   "api": [
+    "SETS.livingRoom",
+    "SETS.kitchen",
+    "SETS.bedroom",
+    "SETS.backyard",
+    "SETS.street",
+    "SETS.schoolExterior",
+    "SETS.classroom",
+    "SETS.hallway",
+    "SPOTS"
+   ],
+   "limitations": "One front elevation per set; reverse and 3/4 views do not exist (see env.views).",
+   "tested_examples": [
+    "engine2/test/test_sets_home.js"
+   ],
+   "regression": [
+    "engine2/test/test_sets_home.js"
+   ],
+   "keywords": [
+    "kitchen",
+    "bedroom",
+    "living room",
+    "school",
+    "classroom",
+    "street",
+    "backyard",
+    "hallway",
+    "house"
+   ]
+  },
+  {
+   "id": "env.game_worlds",
+   "category": "environment",
+   "name": "Game worlds",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "patchPark, obby, lava, tycoon, hatchArena, voidServer, skyIsland, crowds of avatars, sky face.",
+   "inputs": "SETS.<world>(ctx, cam, t, o); CROWD.draw",
+   "characters": [
+    "all"
+   ],
+   "environments": [
+    "game"
+   ],
+   "api": [
+    "SETS.patchPark",
+    "SETS.obby",
+    "SETS.lava",
+    "SETS.tycoon",
+    "SETS.hatchArena",
+    "SETS.voidServer",
+    "SETS.skyIsland",
+    "CROWD.draw"
+   ],
+   "limitations": "Roblox-like but original; no competitor logos.",
+   "tested_examples": [
+    "engine2/test/test_sets_world.js"
+   ],
+   "regression": [
+    "engine2/test/test_sets_world.js"
+   ],
+   "keywords": [
+    "game",
+    "obby",
+    "lava",
+    "tycoon",
+    "arena",
+    "void",
+    "island",
+    "roblox",
+    "crowd",
+    "lobby"
+   ]
+  },
+  {
+   "id": "env.room_transform",
+   "category": "environment",
+   "name": "Room state change (floor becomes lava, blockify, damage)",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "A real place changes state on a story cue: cracks spread from a point, floor melts, a room becomes blocky, walls and floors take damage, mess.",
+   "inputs": "set options state / blockify / damage / mess animated over t; SETKIT.morph, damageWall, damageFloor",
+   "characters": [
+    "all"
+   ],
+   "environments": [
+    "home sets"
+   ],
+   "api": [
+    "SETKIT.damageWall",
+    "SETKIT.damageFloor",
+    "FX.morph"
+   ],
+   "limitations": "Transformations are per-set options; a new kind of transformation is episode choreography.",
+   "tested_examples": [
+    "engine2/test/story_short (bedroom -> lava)",
+    "engine2/test/test_sets_home.js *.blockify, *.damage"
+   ],
+   "keywords": [
+    "transform",
+    "lava",
+    "melt",
+    "blockify",
+    "damage",
+    "mess",
+    "change"
+   ]
+  },
+  {
+   "id": "env.new_set",
+   "category": "environment",
+   "name": "Build a new set from kits",
+   "status": "partial",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Construct a new location (beach, shop, spaceship, hospital, miniature world) from SETKIT (walls, doors, windows, furniture, outdoor pieces) and WORLDKIT (blocks, islands, trees, buildings).",
+   "inputs": "web/sets_<name>.js: SETS.<name> = (ctx, cam, t, o) => ({floor, spots, fg}); README 'New environments'",
+   "characters": [
+    "all"
+   ],
+   "environments": [
+    "new"
+   ],
+   "api": [
+    "SETKIT.wall",
+    "SETKIT.floor",
+    "SETKIT.door",
+    "SETKIT.fridge",
+    "SETKIT.counter",
+    "SETKIT.tree",
+    "SETKIT.house",
+    "WORLDKIT.block",
+    "WORLDKIT.island",
+    "WORLDKIT.building"
+   ],
+   "limitations": "No layout system: a new set is hand-placed code. World coordinates and spots are a convention, not validated. Needs its own test sheet in both formats.",
+   "keywords": [
+    "new environment",
+    "new location",
+    "build set",
+    "beach",
+    "shop",
+    "spaceship",
+    "world"
+   ]
+  },
+  {
+   "id": "env.views",
+   "category": "environment",
+   "name": "Reverse, 3/4 and overhead views of one set",
+   "status": "missing",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Show the same room from another side (reverse kitchen angle, 3/4 kitchen) with consistent geography.",
+   "limitations": "Each set is one hand-drawn elevation. A reverse view today means a second hand-built set that shares the room's object list by convention. A shared room description (objects with world positions) is a planned engine extension (V11 Phase 4).",
+   "keywords": [
+    "reverse angle",
+    "three-quarter",
+    "3/4 kitchen",
+    "other side",
+    "overhead"
+   ]
+  },
+  {
+   "id": "light.grades",
+   "category": "lighting",
+   "name": "Looks and grades",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "morning, afternoon, evening, night, warm, danger, sad, mystery, hype grades; gradeMix and dayCycle for progression; cast lit mildly (max 15 % tint) so faces stay readable.",
+   "inputs": "scene light / mood; LIGHT.grade(ctx, look, k); LIGHT.gradeMix",
+   "characters": [
+    "all"
+   ],
+   "environments": [
+    "any"
+   ],
+   "api": [
+    "LIGHT.grade",
+    "LIGHT.gradeMix",
+    "LIGHT.dayCycle",
+    "LIGHT.emotion",
+    "LIGHT.castLight"
+   ],
+   "limitations": "",
+   "tested_examples": [
+    "engine2/test/test_light.js light.look."
+   ],
+   "regression": [
+    "engine2/test/test_light.js"
+   ],
+   "keywords": [
+    "grade",
+    "mood",
+    "night",
+    "sunset",
+    "danger",
+    "mystery",
+    "evening",
+    "colour"
+   ]
+  },
+  {
+   "id": "light.local",
+   "category": "lighting",
+   "name": "Local light sources",
+   "status": "partial",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Screen glow (phone, TV, game screen), light pools, spotlights, god rays, rim, halo, reflections, flicker, lightning, colour pulse.",
+   "inputs": "LIGHT.screenGlow / pool / spot / godRays / rim / halo / reflect",
+   "characters": [
+    "all"
+   ],
+   "environments": [
+    "any"
+   ],
+   "api": [
+    "LIGHT.screenGlow",
+    "LIGHT.pool",
+    "LIGHT.spot",
+    "LIGHT.godRays",
+    "LIGHT.rim",
+    "LIGHT.halo",
+    "LIGHT.reflect",
+    "LIGHT.flicker"
+   ],
+   "limitations": "Light is painted onto the frame, not cast onto the rig's surfaces: a golden reflection on a face or a fridge light on a character needs an episode overlay clipped to the character (layer + rim).",
+   "tested_examples": [
+    "engine2/test/test_light.js light.screenGlow.phone, light.pool, light.spot"
+   ],
+   "keywords": [
+    "glow",
+    "lamp",
+    "light",
+    "reflection",
+    "fridge light",
+    "screen",
+    "spotlight",
+    "rays"
+   ]
+  },
+  {
+   "id": "light.shadows",
+   "category": "lighting",
+   "name": "Contact and cast shadows",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Soft contact shadows under feet and props, cast shadows, backdrop separation.",
+   "inputs": "LIGHT.contact, LIGHT.castShadow, LIGHT.backdrop",
+   "characters": [
+    "all"
+   ],
+   "environments": [
+    "any"
+   ],
+   "api": [
+    "LIGHT.contact",
+    "LIGHT.castShadow",
+    "LIGHT.backdrop"
+   ],
+   "limitations": "",
+   "tested_examples": [
+    "engine2/test/test_light.js light.contact"
+   ],
+   "keywords": [
+    "shadow",
+    "contact",
+    "ground"
+   ]
+  },
+  {
+   "id": "color.look_system",
+   "category": "lighting",
+   "name": "Colour direction (LOOK A/B/C)",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Episode look: calmer environment palette, key light on the subject, edge fall-off, story-object rim and size, local cool backing behind a same-hue character.",
+   "inputs": "EPISODE.look 'A' | 'B' | 'C'; prop story: true; scene backing: [{at | id, r, col, a}]",
+   "characters": [
+    "all"
+   ],
+   "environments": [
+    "any"
+   ],
+   "api": [
+    "LOOK.c",
+    "LOOK.backing",
+    "LOOK.keyLight",
+    "LOOK.rim"
+   ],
+   "limitations": "Never fix separation with global saturation.",
+   "tested_examples": [
+    ".work/v10_2/final/COLOR_REPORT.md"
+   ],
+   "regression": [
+    "engine2/tools/color_lab.sh"
+   ],
+   "tools": [
+    "engine2/tools/color_lab.sh"
+   ],
+   "keywords": [
+    "colour",
+    "palette",
+    "separation",
+    "rim",
+    "backing",
+    "hierarchy"
+   ]
+  },
+  {
+   "id": "fx.impacts",
+   "category": "fx",
+   "name": "Impact and physical effects",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Dust, impact stars, impact frames, speed lines, trails, shatter, explosion, smoke, poof, rings, sparks.",
+   "inputs": "FX.<name>(ctx, t, {t0, x, y, ...}) at a contact point",
+   "characters": [
+    "any"
+   ],
+   "environments": [
+    "any"
+   ],
+   "api": [
+    "FX.dust",
+    "FX.impactStar",
+    "FX.impactFrame",
+    "FX.speedLines",
+    "FX.trail",
+    "FX.shatter",
+    "FX.poof"
+   ],
+   "limitations": "Emit from the contact point; do not cover the eyes (v10.5 T3: burst hid Pip's eyes).",
+   "tested_examples": [
+    "engine2/test/test_fx.js"
+   ],
+   "regression": [
+    "engine2/test/test_fx.js fx.determinism"
+   ],
+   "keywords": [
+    "impact",
+    "dust",
+    "burst",
+    "speed lines",
+    "crash",
+    "hit",
+    "poof",
+    "smoke"
+   ]
+  },
+  {
+   "id": "fx.elements",
+   "category": "fx",
+   "name": "Elemental effects",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Fire, water, rain, ice spread, frost, ice block.",
+   "inputs": "FX.fire / water / ice",
+   "characters": [
+    "any"
+   ],
+   "environments": [
+    "any"
+   ],
+   "api": [
+    "FX.fire",
+    "FX.water",
+    "FX.ice"
+   ],
+   "limitations": "",
+   "tested_examples": [
+    "engine2/test/test_fx.js fx.fire, fx.water, fx.ice.*"
+   ],
+   "keywords": [
+    "fire",
+    "water",
+    "rain",
+    "ice",
+    "frost",
+    "freeze",
+    "lava"
+   ]
+  },
+  {
+   "id": "fx.reward_magic",
+   "category": "fx",
+   "name": "Reward and magic effects",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Confetti, coins, reward bursts, sunburst, sparkles, glow, morph (magical transformation), respawn beam.",
+   "inputs": "FX.reward / coins / confetti / sunburst / morph / respawnBeam / glow",
+   "characters": [
+    "any"
+   ],
+   "environments": [
+    "any"
+   ],
+   "api": [
+    "FX.reward",
+    "FX.coins",
+    "FX.confetti",
+    "FX.sunburst",
+    "FX.morph",
+    "FX.respawnBeam",
+    "FX.glow"
+   ],
+   "limitations": "Sunburst (hypeBurst) at most twice per episode.",
+   "tested_examples": [
+    "engine2/test/test_fx.js fx.reward, fx.morph."
+   ],
+   "keywords": [
+    "reward",
+    "sparkle",
+    "magic",
+    "coins",
+    "confetti",
+    "transformation",
+    "glow",
+    "win"
+   ]
+  },
+  {
+   "id": "fx.symbols_words",
+   "category": "fx",
+   "name": "Expression symbols and sound words",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Alert, question, sweat, anger, heart symbols; comic sound words (SLAP!) for silent action.",
+   "inputs": "FX.symbol(ctx, t, {kind, ...}); FX.word(ctx, t, {text, t0, x, y})",
+   "characters": [
+    "any"
+   ],
+   "environments": [
+    "any"
+   ],
+   "api": [
+    "FX.symbol",
+    "FX.word",
+    "FX.icon"
+   ],
+   "limitations": "Sound words only in gaps between spoken captions.",
+   "tested_examples": [
+    "engine2/test/test_fx.js fx.symbol.*, fx.word"
+   ],
+   "keywords": [
+    "alert",
+    "symbol",
+    "sweat",
+    "exclamation",
+    "question mark",
+    "sound word",
+    "onomatopoeia"
+   ]
+  },
+  {
+   "id": "ui.game",
+   "category": "ui",
+   "name": "Game UI",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Counters, timers, meters, quest tracker, game HUD, player list, nameplates, level patch, hatch timer, shop card, trade window, emote wheel, admin panel, ban screen, loading, error.",
+   "inputs": "UI.<name>(ctx, t, {...}) after the scene (screen space)",
+   "characters": [
+    "any"
+   ],
+   "environments": [
+    "any"
+   ],
+   "api": [
+    "UI.counter",
+    "UI.timer",
+    "UI.meter",
+    "UI.questTracker",
+    "UI.gameHud",
+    "UI.players",
+    "UI.nameplate",
+    "UI.levelPatch"
+   ],
+   "limitations": "Keep inside the frame and off eyes and mouth (ui_counter_test.js).",
+   "tested_examples": [
+    "engine2/test/test_ui.js"
+   ],
+   "regression": [
+    "engine2/tools/ui_counter_test.js"
+   ],
+   "keywords": [
+    "ui",
+    "counter",
+    "timer",
+    "hud",
+    "score",
+    "quest",
+    "objective",
+    "meter",
+    "game"
+   ]
+  },
+  {
+   "id": "ui.story",
+   "category": "ui",
+   "name": "Story UI and devices",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Day cards, chat, typewriter, phone, tablet, monitor, video player, comment sheet, subscribe gag, speech and thought bubbles, labels, toasts, modals, rule card.",
+   "inputs": "UI.dayCard / chat / phone / speech / thought / ruleCard / commentSheet",
+   "characters": [
+    "any"
+   ],
+   "environments": [
+    "any"
+   ],
+   "api": [
+    "UI.dayCard",
+    "UI.chat",
+    "UI.phone",
+    "UI.speech",
+    "UI.thought",
+    "UI.ruleCard",
+    "UI.commentSheet",
+    "UI.subscribeGag"
+   ],
+   "limitations": "",
+   "tested_examples": [
+    "engine2/test/test_ui.js"
+   ],
+   "keywords": [
+    "day card",
+    "chat",
+    "phone",
+    "speech bubble",
+    "thought",
+    "rule",
+    "comments",
+    "subscribe",
+    "patch notes"
+   ]
+  },
+  {
+   "id": "ui.captions",
+   "category": "ui",
+   "name": "Captions",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Word-timed captions with meaning colours and face avoidance; 3 words max under the chin in portrait, empty side of frame in landscape.",
+   "inputs": "automatic from words.js; scene fx.capY; EPISODE caption options",
+   "characters": [
+    "any"
+   ],
+   "environments": [
+    "any"
+   ],
+   "api": [
+    "SCENE"
+   ],
+   "limitations": "Long-form QA asks for ~47 % caption coverage, which conflicts with the rule never to add captions only for coverage (Phase 0 defect D3).",
+   "tested_examples": [
+    "engine2/test/cinematic"
+   ],
+   "regression": [
+    "review.js CAPTION"
+   ],
+   "keywords": [
+    "caption",
+    "subtitle",
+    "text",
+    "words"
+   ]
+  },
+  {
+   "id": "audio.kokoro",
+   "category": "audio",
+   "name": "Local TTS draft voice (Kokoro)",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Diagnostic and draft voice: one voice per speaker, format-aware speed.",
+   "inputs": "make.sh <episode> kokoro",
+   "characters": [
+    "all"
+   ],
+   "environments": [
+    "any"
+   ],
+   "tools": [
+    "engine2/tools/tts.py"
+   ],
+   "limitations": "Internal drafts and tests only. Refused by make.sh when the episode has an external voice manifest.",
+   "tested_examples": [
+    ".work/v10_5/results"
+   ],
+   "regression": [
+    "ten_tests.sh"
+   ],
+   "keywords": [
+    "tts",
+    "kokoro",
+    "voice",
+    "draft"
+   ]
+  },
+  {
+   "id": "audio.external_voice",
+   "category": "audio",
+   "name": "External voice (ElevenLabs or recorded)",
+   "status": "partial",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Ingest approved recordings (one file per line, or one master) with a speaker manifest; validate; keep originals byte-exact; build the voice timeline without TTS or speed change.",
+   "inputs": "voice/manifest.json (see references/10_audio_editorial.md); voice_ingest.py; make.sh <episode> external",
+   "characters": [
+    "all"
+   ],
+   "environments": [
+    "any"
+   ],
+   "tools": [
+    "engine2/tools/voice_ingest.py",
+    "engine2/tools/delivery_sheet.py"
+   ],
+   "limitations": "Extra language tracks are stored and checksummed; only the primary track drives timing. Speaker identity is checked from metadata only. Tested on fixtures; real ElevenLabs recordings pending.",
+   "keywords": [
+    "elevenlabs",
+    "external voice",
+    "recording",
+    "voice actor",
+    "dialogue",
+    "ingest"
+   ],
+   "tested_examples": [
+    ".work/v11/phase2/e2e_external_short (ten tests on per-line external files: QA 0 fail, lip sync r=0.79)",
+    ".work/v11/phase2/voice_tests_run3 (master mode on an ElevenLabs file)"
+   ],
+   "regression": [
+    "engine2/test/voice_ingest/run_tests.py (19 cases)"
+   ]
+  },
+  {
+   "id": "audio.nonverbal_lines",
+   "category": "audio",
+   "name": "Nonverbal and creature lines",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Recorded sounds (gasps, laughs, growls, creature calls) as script lines with kind nonverbal or creature: ingested, checksummed and placed like speech.",
+   "inputs": "script.json / manifest line kind: 'nonverbal' | 'creature'",
+   "characters": [
+    "all"
+   ],
+   "environments": [
+    "any"
+   ],
+   "tools": [
+    "engine2/tools/voice_ingest.py"
+   ],
+   "limitations": "Event tokens (no spoken caption unless a sound word is given; a mouth only for mouth events); creature mouths are animated by the asset from AMP_BY. Verified on fixtures.",
+   "keywords": [
+    "nonverbal",
+    "growl",
+    "gasp",
+    "laugh",
+    "creature sound",
+    "sound effect",
+    "squeak"
+   ],
+   "tested_examples": [
+    ".work/v11/validation/04_external_audio"
+   ]
+  },
+  {
+   "id": "char.eat",
+   "category": "acting",
+   "name": "Eating, biting, chewing",
+   "status": "missing",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "A character bites or eats an object with a hand-to-mouth move and chewing.",
+   "limitations": "No clip. Episode choreography: a reach to the mouth point (ACT.CLIPS.reach to the head anchor), the prop hidden or swapped for a bitten version at the contact frame, mouth shapes via the face, crumbs with FX.dust. Used in CP-S-0001 S6 (bitten state at the contact frame).",
+   "keywords": [
+    "eat",
+    "bite",
+    "chew",
+    "food",
+    "snack",
+    "swallow"
+   ]
+  },
+  {
+   "id": "prop.handoff",
+   "category": "props",
+   "name": "Hand an object to another character",
+   "status": "missing",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "One character gives a held object to another (hand to hand).",
+   "limitations": "A prop has one holder (grab by one actor; release only through toss). Episode workaround: two props with the same draw, the giver's prop gone and the receiver's appearing in the hand on the same contact frame, both hands at the same world point (reach clips). Planned engine extension: release { to: actorId }. Used in CP-S-0001 S6 (two props, one contact frame); still an episode workaround.",
+   "keywords": [
+    "give",
+    "hand over",
+    "pass",
+    "handoff",
+    "share",
+    "receive"
+   ]
+  },
+  {
+   "id": "prop.becomes_creature",
+   "category": "props",
+   "name": "A held object comes alive and leaves the hand",
+   "status": "partial",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "A prop in a character's hand turns into a creature that moves on its own.",
+   "limitations": "Pattern: the object is a dormant creature that follows the holder's hand point, wakes (CREATURE.stitch for the gold-stitch rule) and leaves by hop / walk. Hand contact is approximate (follow a point), not the prop grip solver.",
+   "keywords": [
+    "comes alive",
+    "jumps out of hand",
+    "escapes",
+    "living object",
+    "transform"
+   ],
+   "api": [
+    "CREATURE.make"
+   ],
+   "tested_examples": [
+    "productions/shorts/CP-S-0001_shared-snacks S4 (the sandwich)"
+   ]
+  },
+  {
+   "id": "audio.align",
+   "category": "audio",
+   "name": "Word timing and voice placement",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Word timings from the actual audio (Parakeet via sherpa-onnx), followed against the script; lines placed where scenes ask (voicePlace).",
+   "inputs": "align.py (automatic in make.sh); EPISODE.voicePlace + BLOCK lines",
+   "characters": [
+    "all"
+   ],
+   "environments": [
+    "any"
+   ],
+   "tools": [
+    "engine2/tools/align.py",
+    "engine2/tools/align_fix.py",
+    "engine2/tools/voice_place.py"
+   ],
+   "limitations": "Short cartoon lines (Ow., three-two) are re-estimated inside their window by align_fix.",
+   "tested_examples": [
+    ".work/v10_5/results"
+   ],
+   "regression": [
+    "check_episode.sh MOUTH_COVERAGE"
+   ],
+   "keywords": [
+    "alignment",
+    "word timing",
+    "align",
+    "placement"
+   ]
+  },
+  {
+   "id": "audio.sfx_music",
+   "category": "audio",
+   "name": "Sound effects and music",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "43 SFX, physical-event sounds from the motion trace (steps, landings, contacts), mood-based music bed, mix at -14 LUFS.",
+   "inputs": "BLOCK cues: [[offset, sfx, gain]]; automatic trace cues",
+   "characters": [
+    "any"
+   ],
+   "environments": [
+    "any"
+   ],
+   "tools": [
+    "engine2/tools/audio.py",
+    "engine2/tools/suite_cues.py"
+   ],
+   "limitations": "Creature voices and non-verbal character sounds come from the external recordings or the SFX bank only.",
+   "tested_examples": [
+    ".work/v10_5/results"
+   ],
+   "regression": [
+    "qa.py loudness"
+   ],
+   "keywords": [
+    "sfx",
+    "sound",
+    "music",
+    "foley",
+    "mix"
+   ]
+  },
+  {
+   "id": "pipe.staged_build",
+   "category": "pipeline",
+   "name": "Staged build with approval gate",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "prepare -> validate-input -> voice -> align -> direct -> compile -> storyboard -> preview -> review -> render -> mix -> validate -> approve -> deliver, status.json at every stage, human approval tied to the exact MP4 sha256.",
+   "inputs": "make.sh <episode> [voice]; STAGE=<stage>; MODE=diagnostic; RESUME=1",
+   "characters": [
+    "any"
+   ],
+   "environments": [
+    "any"
+   ],
+   "tools": [
+    "engine2/make.sh"
+   ],
+   "limitations": "LOCKED approval system. Diagnostic builds can never be approved or delivered.",
+   "tested_examples": [
+    ".work/v10_5/results"
+   ],
+   "regression": [
+    "ten_tests.sh"
+   ],
+   "keywords": [
+    "build",
+    "render",
+    "pipeline",
+    "approve",
+    "deliver"
+   ]
+  },
+  {
+   "id": "pipe.dialogue_compiler",
+   "category": "pipeline",
+   "name": "Two-speaker dialogue to shots",
+   "status": "partial",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Compile a two-speaker script ([set] headings) into an editable first-pass BLOCK edit with listener reactions and measured line lengths.",
+   "inputs": "from_script.sh script.txt short|long|both <new dir>; dialogue.py source.json",
+   "characters": [
+    "all"
+   ],
+   "environments": [
+    "home sets"
+   ],
+   "tools": [
+    "engine2/tools/from_script.sh",
+    "engine2/tools/dialogue.py"
+   ],
+   "limitations": "Two speakers per scene, Kokoro voice in from_script.sh; travel, props and groups are authored by hand.",
+   "tested_examples": [
+    "engine2/test/watch"
+   ],
+   "keywords": [
+    "dialogue",
+    "script to video",
+    "compiler",
+    "first pass"
+   ]
+  },
+  {
+   "id": "pipe.plan_to_shots",
+   "category": "pipeline",
+   "name": "Plan to shots compiler (general)",
+   "status": "partial",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Compile a cp-plan/11 plan into an executable BLOCK edit: actors, clips, faces, looks, line placement, camera intents with points, sound cues and per-beat director overrides; reports unsupported actions, unknown spots, faces, sets, intents, lines that cannot finish, missing assets, and the share of beats that still need authored choreography.",
+   "limitations": "V11 Phase 6 first version: compiles structured beat fields only (do, faces, look, camera); free-text beats, props, creatures and effects stay authored (counted as manual intervention). Spot names checked for kitchen and livingRoom only.",
+   "keywords": [
+    "plan to shots",
+    "automation",
+    "shot generator",
+    "compiler"
+   ],
+   "tools": [
+    "engine2/tools/plan_compile.py"
+   ],
+   "tested_examples": [
+    ".work/v11/validation/03_skill_validation/plan_compile (compiled edit rendered; broken plan refused with 3 errors)"
+   ],
+   "regression": [
+    "engine2/test/plan_compile/"
+   ]
+  },
+  {
+   "id": "pipe.plan_check",
+   "category": "pipeline",
+   "name": "Production plan validation",
+   "status": "partial",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Validate a V11 plan.json: structure, IDs, script and voice revisions, cast and sets, beat references, cause and consequence, and every requirement's capability resolution.",
+   "inputs": "plan_check.py <episode>; automatic in make.sh direct stage when plan.schema is cp-plan/11",
+   "characters": [
+    "any"
+   ],
+   "environments": [
+    "any"
+   ],
+   "tools": [
+    "engine2/tools/plan_check.py",
+    "engine2/tools/capabilities.py"
+   ],
+   "limitations": "V11 Phase 1. Checks consistency, not creative quality.",
+   "keywords": [
+    "plan",
+    "validate",
+    "schema",
+    "production plan"
+   ],
+   "tested_examples": [
+    ".work/v11/productions/fresh_session_snacks/short (fresh-session Mode A plan, 0 errors)"
+   ],
+   "regression": [
+    "engine2/test/plan_check/run_tests.py (13 cases)"
+   ]
+  },
+  {
+   "id": "qa.motion",
+   "category": "qa",
+   "name": "Physical motion QA",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "FOOT_SLIDE, FOOT_REACH, HAND_CONTACT, GRIP_CONTINUITY, PROP_TELEPORT, PROP_CONTAINMENT, CEILING_COLLISION, GAZE_TIMING, HAND_JUMP, EYE_OCCLUSION, RENDER_DETERMINISM and more from a frame trace.",
+   "inputs": "trace.js -> motion_qa.py",
+   "characters": [
+    "all"
+   ],
+   "environments": [
+    "any"
+   ],
+   "tools": [
+    "engine2/tools/trace.js",
+    "engine2/tools/motion_qa.py"
+   ],
+   "limitations": "LOCKED. A check that cannot run is UNVERIFIED, never PASS.",
+   "tested_examples": [
+    ".work/v10_5/results"
+   ],
+   "regression": [
+    "ten_tests.sh"
+   ],
+   "keywords": [
+    "qa",
+    "foot slide",
+    "contact",
+    "trace",
+    "physics check"
+   ]
+  },
+  {
+   "id": "qa.edit_norms",
+   "category": "qa",
+   "name": "Edit and render QA",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Resolution, cuts per minute, shot lengths, punch-ins, camera motion share, black and frozen frames, loudness, sound events, caption coverage, hook cuts, audio present.",
+   "inputs": "qa.py <mp4> --format",
+   "characters": [
+    "any"
+   ],
+   "environments": [
+    "any"
+   ],
+   "tools": [
+    "engine2/tools/qa.py",
+    "engine2/norms.json"
+   ],
+   "limitations": "LOCKED thresholds. Norms are competitor benchmarks, not creative goals.",
+   "tested_examples": [
+    ".work/v10_5/results"
+   ],
+   "regression": [
+    "ten_tests.sh"
+   ],
+   "keywords": [
+    "qa",
+    "cuts per minute",
+    "loudness",
+    "norms"
+   ]
+  },
+  {
+   "id": "qa.staging_review",
+   "category": "qa",
+   "name": "Staging review",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Overlapping characters, faces leaving frame, captions over faces, eye-line jumps at cuts; framing report and lip-sync checks.",
+   "inputs": "review.js (in an episode), check_episode.sh, framing_report.py",
+   "characters": [
+    "any"
+   ],
+   "environments": [
+    "any"
+   ],
+   "tools": [
+    "engine2/tools/review.js",
+    "engine2/tools/check_episode.sh",
+    "engine2/tools/framing_report.py"
+   ],
+   "limitations": "Numbers flag places to look; they do not judge the shot.",
+   "tested_examples": [
+    ".work/v10_5/results"
+   ],
+   "regression": [
+    "ten_tests.sh"
+   ],
+   "keywords": [
+    "review",
+    "overlap",
+    "framing",
+    "eye line",
+    "caption over face"
+   ]
+  },
+  {
+   "id": "qa.originality",
+   "category": "qa",
+   "name": "Originality comparison",
+   "status": "partial",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Compare a new episode's frames and plan with previous Curious Patch productions (visual similarity + plan metadata) and record intended recurring motifs.",
+   "inputs": "originality.py <episode> --against <episodes...>",
+   "characters": [
+    "any"
+   ],
+   "environments": [
+    "any"
+   ],
+   "tools": [
+    "engine2/tools/originality.py"
+   ],
+   "limitations": "V11 Phase 1. Visual similarity is a thumbnail-hash measure that flags places to look; a person or AI still reviews the flagged pairs.",
+   "keywords": [
+    "originality",
+    "repetition",
+    "similarity",
+    "variety"
+   ],
+   "tested_examples": [
+    ".work/v11/phase2/e2e_external_short/review/ORIGINALITY.md (positive control: 100 % close vs the identical baseline, 0 % vs other episodes)"
+   ]
+  },
+  {
+   "id": "qa.lock",
+   "category": "qa",
+   "name": "Protected foundation lock",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Detect any change to a protected file (cast identity, physics, lip sync, timeline, approval, QA, profiles) against the sealed baseline; production builds stop on an unsealed change.",
+   "inputs": "lock_check.py verify | status | seal-fix",
+   "characters": [
+    "any"
+   ],
+   "environments": [
+    "any"
+   ],
+   "tools": [
+    "engine2/tools/lock_check.py",
+    "LOCK.json"
+   ],
+   "limitations": "Detects changes; it does not prevent edits. A verified bug fix is sealed with a reason and regression evidence.",
+   "tested_examples": [
+    ".work/v11/phase0/AUDIT.md",
+    "skills/curious-patch/LOCK_CHANGES.md"
+   ],
+   "regression": [
+    "make.sh prepare stage"
+   ],
+   "keywords": [
+    "lock",
+    "protected",
+    "baseline",
+    "integrity"
+   ]
+  },
+  {
+   "id": "fx.stitch",
+   "category": "fx",
+   "name": "Gold running stitch (brand transformation)",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "The Curious Patch transformation device: a gold running stitch travels from a fingertip or mouth round an object's outline with a needle and twinkle.",
+   "inputs": "CREATURE.stitch(ctx, spec, t, t0, dur, {from, scale, hold})",
+   "characters": [
+    "any"
+   ],
+   "environments": [
+    "any"
+   ],
+   "api": [
+    "CREATURE.stitch"
+   ],
+   "limitations": "Follows the creature body outline (four types); other objects use an invisible dormant creature of a similar shape.",
+   "tested_examples": [
+    "engine2/test/test_creatures.js creatures.wake.*"
+   ],
+   "regression": [
+    "engine2/test/test_creatures.js"
+   ],
+   "keywords": [
+    "stitch",
+    "sew",
+    "magic",
+    "transform",
+    "patch",
+    "comes alive"
+   ]
+  },
+  {
+   "id": "pipe.studio",
+   "category": "pipeline",
+   "name": "Studio production folders and external-voice builds",
+   "status": "partial",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "cp_studio.py: CP-S/L-NNNN_slug production folders (00_admin ... 10_delivery), delivery sheet, ingest, build with the external voice (never Kokoro), evidence collection, status.",
+   "inputs": "cp_studio.py new|sheet|ingest|build|collect|status|path",
+   "characters": [
+    "any"
+   ],
+   "environments": [
+    "any"
+   ],
+   "tools": [
+    "engine2/tools/cp_studio.py"
+   ],
+   "limitations": "Tested on fixture recordings in both formats; real ElevenLabs recordings pending.",
+   "tested_examples": [
+    ".work/v11/validation/04_external_audio/productions"
+   ],
+   "keywords": [
+    "studio",
+    "production folder",
+    "naming",
+    "build command"
+   ]
+  },
+  {
+   "id": "qa.captions",
+   "category": "qa",
+   "name": "Caption intelligence checks",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Spoken completeness, sync, nonverbal leaks, face / emblem / hand / watch / prop cover, size at phone size, contrast, mobile band, coverage (info); the engine moves captions off emblems, hands and story props inside the house band.",
+   "inputs": "node caption_qa.js (in an episode); automatic in V11 production builds",
+   "characters": [
+    "any"
+   ],
+   "environments": [
+    "any"
+   ],
+   "tools": [
+    "engine2/tools/caption_qa.js"
+   ],
+   "limitations": "Emblem and hand boxes are estimated from the rig metrics; staying inside the qa.py caption band leaves some emblem overlaps (WARN).",
+   "tested_examples": [
+    ".work/v11/phase2_5/caption_before vs probe_captions"
+   ],
+   "regression": [
+    "engine2/tools/caption_qa.js"
+   ],
+   "keywords": [
+    "caption",
+    "subtitle",
+    "emblem",
+    "watch",
+    "readability"
+   ]
+  },
+  {
+   "id": "qa.approval",
+   "category": "qa",
+   "name": "Approval integrity",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Validation evidence (audio/validated.json) with the MP4 hash and an input fingerprint; approve and deliver refuse diagnostic, failed, stale, edited or mismatched productions.",
+   "inputs": "automatic in make.sh validate / approve / deliver; approval.py verify",
+   "characters": [
+    "any"
+   ],
+   "environments": [
+    "any"
+   ],
+   "tools": [
+    "engine2/tools/approval.py"
+   ],
+   "limitations": "Local JSON records: protects against accidents, not against deliberate forgery of every record.",
+   "tested_examples": [
+    ".work/v11/validation/04_external_audio/approval_tests"
+   ],
+   "regression": [
+    "engine2/test/approval/run_tests.py"
+   ],
+   "keywords": [
+    "approval",
+    "integrity",
+    "delivery",
+    "stale"
+   ]
+  },
+  {
+   "id": "qa.competitor_scorecard",
+   "category": "qa",
+   "name": "Competitor scorecard and liveliness gates",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Measure one of our videos with the same tools that measured the 14 competitor videos (study.py every frame + words.py) and print it against the right competitor group (short, long-sitcom, long-game) with gates: motion per frame, words per minute, speech gaps, loudness range, near-silence, camera moves, shake, punch size, hook cuts, length, loop seam, caption share (pixel detector and our caption log).",
+   "inputs": "kit/.venv/bin/python engine2/tools/gap_report.py <video.mp4> --format short|long-sitcom|long-game [--episode <07_animation>] [--strict]; gap_report.py benchmark | selftest",
+   "characters": [
+    "any"
+   ],
+   "environments": [
+    "any"
+   ],
+   "tools": [
+    "engine2/tools/gap_report.py",
+    "analysis/tools/study.py",
+    "analysis/data/benchmark.json"
+   ],
+   "limitations": "V12 Phase 0. Gates WARN by default (--strict makes them FAIL); not yet called by make.sh. Measures picture and sound, not humour or story. Graphic-element share per shot is not measured yet (Phase 2).",
+   "keywords": [
+    "benchmark",
+    "competitor",
+    "scorecard",
+    "gap",
+    "motion energy",
+    "words per minute",
+    "loudness range"
+   ],
+   "tested_examples": [
+    ".work/v12/phase0/v11_fixture (73 s Short measured in 39.9 s, reproduces mistakes.txt PART B)",
+    ".work/v12/phase0/ref_S6_fresh (720p competitor re-studied: picture metrics identical to the stored study)"
+   ],
+   "regression": [
+    "gap_report.py selftest (14 competitor videos recomputed, 0 differences)"
+   ]
+  },
+  {
+   "id": "pipe.script_density",
+   "category": "pipeline",
+   "name": "Script density gate",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Fail a Short plan that is too sparse or has dead air: target_s 52-59, 130-155 spoken words, at most 1 planned gap over 0.5 s per minute; warn on a hook line outside 6-14 words; long form warns below 110 words per minute.",
+   "inputs": "automatic in plan_check.py for cp-plan/11 plans (make.sh direct stage); density_check.py <episode> on its own. MODE=diagnostic reports instead of failing.",
+   "characters": [
+    "any"
+   ],
+   "environments": [
+    "any"
+   ],
+   "tools": [
+    "engine2/tools/density_check.py",
+    "engine2/tools/plan_check.py",
+    "engine2/tools/delivery_sheet.py"
+   ],
+   "limitations": "V12 Phase 1. Counts words and planned gaps from the voice manifest; the real gaps come from the recordings (measure the render with gap_report.py). Plans under 30 s are treated as test clips.",
+   "keywords": [
+    "words per minute",
+    "density",
+    "dead air",
+    "gaps",
+    "script length"
+   ],
+   "tested_examples": [
+    "productions/shorts/CP-S-0001_shared-snacks/01_script/proposals (141 words, 0 planned gaps: PASS)",
+    "CP-S-0001 current script (80 words, 6 gaps: FAIL)"
+   ],
+   "regression": [
+    "engine2/test/plan_check/run_tests.py (13 cases, incl. short_too_sparse)"
+   ]
+  },
+  {
+   "id": "audio.master_v12",
+   "category": "audio",
+   "name": "Competitor-range master",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Master a V11 production to the competitor's loudness range: levelling, compression, limiter and loudnorm I -14 / LRA 3 / TP -1.5 (competitor Shorts: LRA 2.2 LU, 3 % near-silent windows).",
+   "inputs": "automatic in make.sh validate stage for V11 productions (episode_manifest.json cp-episode/11); MASTER=legacy keeps the V10 chain; the chain is engine2/tools/master_v12.af",
+   "characters": [
+    "any"
+   ],
+   "environments": [
+    "any"
+   ],
+   "tools": [
+    "engine2/make.sh",
+    "engine2/tools/master_v12.af"
+   ],
+   "limitations": "V12 Phase 1. Tested on the fixture mix (Kokoro stand-in voice); confirm on real ElevenLabs recordings by ear.",
+   "keywords": [
+    "master",
+    "loudness",
+    "LUFS",
+    "LRA",
+    "compression",
+    "mix"
+   ],
+   "tested_examples": [
+    ".work/v12/phase1/master (fixture mix: LRA 7.5 -> 2.2 LU, near-silence 8.7 % -> 2.6 %, -14.1 LUFS)"
+   ],
+   "regression": [
+    "legacy and diagnostic-test folders keep the identical V10 filter string"
+   ]
+  },
+  {
+   "id": "pipe.direction_pass",
+   "category": "pipeline",
+   "name": "Direction pass and dress layer",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Put the engine's existing graphics on every shot without touching shot code: an emotion symbol on every speaker's emotion change (from the script emotions), SFX words on nonverbal / creature lines and physical hit cues, and a persistent story counter from plan.json dress.counter. Placement never covers a face.",
+   "inputs": "automatic in make.sh compile stage of a V11 production (tools/direction_pass.py -> web/dress_data.js, drawn by web/dress.js); DRESS=keep keeps a hand-run result, DRESS=0 turns it off; plan.json \"dress\": {counter, symbols, auto, extra_words, energy}; QA: node tools/dress_qa.js (audio/dress_qa.json)",
+   "characters": [
+    "any"
+   ],
+   "environments": [
+    "any"
+   ],
+   "tools": [
+    "engine2/tools/direction_pass.py",
+    "engine2/web/dress.js",
+    "engine2/tools/dress_qa.js"
+   ],
+   "limitations": "V12 Phase 2. Symbols come from keyword matching of the emotion text (first keyword wins); SFX words from authored CUES only (trace-derived contact sounds are made after the render); no UI panels (shop, trade, chat) yet: those stay story-specific shot work.",
+   "keywords": [
+    "graphics",
+    "symbols",
+    "sfx words",
+    "counter",
+    "hud",
+    "direction",
+    "dress"
+   ],
+   "tested_examples": [
+    ".work/v12/phase2/animatic_dress (CP-S-0001 animatic: 33 of 33 shots carry a graphic, 0 face overlaps, 10 symbols, 9 SFX words, SNACKS STOLEN 1-4)"
+   ],
+   "regression": [
+    "engine2/test/dress/run_tests.py (4 cases)",
+    "node tools/dress_qa.js"
+   ]
+  },
+  {
+   "id": "cam.energy_v12",
+   "category": "camera",
+   "name": "Competitor camera energy",
+   "status": "supported",
+   "formats": [
+    "short",
+    "long"
+   ],
+   "purpose": "Scale every shot's camera style toward the competitor's: push x2, punches x3 (capped 0.25), a decaying shake on physical hit cues.",
+   "inputs": "plan.json dress.energy (default on for V11 productions through direction_pass.py; false = off)",
+   "characters": [
+    "any"
+   ],
+   "environments": [
+    "any"
+   ],
+   "tools": [
+    "engine2/web/dress.js",
+    "engine2/tools/direction_pass.py"
+   ],
+   "limitations": "V12 Phase 3.4. The house auto-punch in comp.js keeps its V10 value; energy works through CAM.style.",
+   "keywords": [
+    "camera",
+    "push",
+    "punch",
+    "shake",
+    "energy"
+   ],
+   "tested_examples": [
+    ".work/v12/phase3 (CP-S-0001 animatic: original vs dress vs dress + energy, gap_report.py)"
+   ],
+   "regression": [
+    "energy off = identical camera (DRESS.energy absent)"
+   ]
+  },
+  {
+   "formats": [
+    "short",
+    "long"
+   ],
+   "characters": [
+    "any"
+   ],
+   "environments": [
+    "any"
+   ],
+   "id": "char.life_layer",
+   "category": "acting",
+   "name": "Life layer (never still)",
+   "status": "supported",
+   "purpose": "Every visible character keeps moving: head drift, breathing nod, a head tilt per spoken line, eye darts, a weight-shift lean, a small arm sway when the hands are empty.",
+   "inputs": "plan.json dress.life (default on for V11 productions via direction_pass.py; false = off)",
+   "tools": [
+    "engine2/web/dress.js",
+    "engine2/tools/direction_pass.py"
+   ],
+   "limitations": "V12 Phase 3.1. Wraps ACT.eval: planted feet and grips verified on the V11 fixture; creatures and the dog are not affected.",
+   "keywords": [
+    "idle",
+    "life",
+    "breathing",
+    "eye darts",
+    "head tilt"
+   ],
+   "tested_examples": [
+    ".work/v12/phase3/voiced (FOOT_SLIDE / HAND_CONTACT PASS)"
+   ],
+   "regression": [
+    "check_episode.sh motion_qa on a dressed build"
+   ]
+  },
+  {
+   "formats": [
+    "short",
+    "long"
+   ],
+   "characters": [
+    "any"
+   ],
+   "environments": [
+    "any"
+   ],
+   "id": "char.extreme_faces",
+   "category": "acting",
+   "name": "Big-beat extreme faces",
+   "status": "supported",
+   "purpose": "A face that snaps to an extreme state and holds on a big beat (jawdrop, scream, rage, greed, starstruck, lovestruck, busted, smugmax), built from the rig's own face parts.",
+   "inputs": "automatic from strong emotion words (direction_pass.py XEMO) or plan.json dress.extremes [{line, who, face, dur}]",
+   "tools": [
+    "engine2/web/dress.js",
+    "engine2/tools/direction_pass.py"
+   ],
+   "limitations": "V12 Phase 3.3. Uses existing eye / mouth / brow parts; no new drawing (bloodshot eyes, coin pupils are not drawn).",
+   "keywords": [
+    "face",
+    "extreme",
+    "shock",
+    "snap"
+   ],
+   "tested_examples": [
+    ".work/v12/phase3/animatic_life (4 big-beat faces)"
+   ],
+   "regression": [
+    "engine2/test/dress/run_tests.py"
+   ]
+  },
+  {
+   "formats": [
+    "short",
+    "long"
+   ],
+   "characters": [
+    "any"
+   ],
+   "environments": [
+    "any"
+   ],
+   "id": "edit.reframes",
+   "category": "editing",
+   "name": "In-set reframes and hook cuts",
+   "status": "supported",
+   "purpose": "Cut long shots into wide / close segments of the same set-up (the competitor's pace), denser in the first 3 s for the hook.",
+   "inputs": "plan.json dress.reframes (default on for V11 productions; false = off)",
+   "tools": [
+    "engine2/web/dress.js"
+   ],
+   "limitations": "V12 Phase 4. Close framing is capped at half the frame width for the face; it is not a new camera angle.",
+   "keywords": [
+    "pace",
+    "cuts",
+    "reframe",
+    "hook"
+   ],
+   "tested_examples": [
+    ".work/v12/phase3/voiced (37.8 -> 52.7 cuts per minute)"
+   ],
+   "regression": [
+    "gap_report.py cuts_per_min / hook_cuts"
+   ]
+  },
+  {
+   "formats": [
+    "short",
+    "long"
+   ],
+   "characters": [
+    "any"
+   ],
+   "environments": [
+    "any"
+   ],
+   "id": "edit.loop_rewind",
+   "category": "editing",
+   "name": "VHS rewind loop to frame 1",
+   "status": "supported",
+   "purpose": "End every Short on a 1 s VHS rewind that lands exactly on frame 1, so the video loops (8 of 8 competitor Shorts).",
+   "inputs": "automatic (web/dress_pre.js written by direction_pass.py sets EPISODE.rewind); plan dress.rewind false = off",
+   "tools": [
+    "engine2/tools/direction_pass.py",
+    "engine2/web/comp.js"
+   ],
+   "limitations": "V12 Phase 4.3. Adds 1.0 s (1.6 s long form) after the last shot.",
+   "keywords": [
+    "loop",
+    "rewind",
+    "ending"
+   ],
+   "tested_examples": [
+    ".work/v12/phase4/panels_test (last frame = first frame)"
+   ],
+   "regression": [
+    "gap_report.py last_shot"
+   ]
+  },
+  {
+   "formats": [
+    "short",
+    "long"
+   ],
+   "characters": [
+    "any"
+   ],
+   "environments": [
+    "any"
+   ],
+   "id": "ui.story_panels",
+   "category": "ui",
+   "name": "Day cards, mid-roll subscribe, comment CTA",
+   "status": "supported",
+   "purpose": "Draw the story devices from the plan: a DAY card on each day line, the in-world subscribe gag, the comment sheet with the word typing in; placed off faces.",
+   "inputs": "plan.json story.days / story.midroll / story.cta (or dress.days / subscribe / cta)",
+   "tools": [
+    "engine2/web/dress.js",
+    "engine2/tools/direction_pass.py"
+   ],
+   "limitations": "V12 Phase 4.4 / 5. The spoken lines (\"Day two.\", \"Everyone who subscribes ...\", \"Comment X if ...\") must be in the approved script.",
+   "keywords": [
+    "day card",
+    "subscribe",
+    "cta",
+    "comments"
+   ],
+   "tested_examples": [
+    ".work/v12/phase4/panels_sheet2.jpg"
+   ],
+   "regression": [
+    "dress_qa.js FACE_COVER"
+   ]
+  },
+  {
+   "formats": [
+    "short"
+   ],
+   "characters": [
+    "any"
+   ],
+   "environments": [
+    "any"
+   ],
+   "id": "pipe.story_engine",
+   "category": "pipeline",
+   "name": "Story engine check",
+   "status": "supported",
+   "purpose": "Fail a Short plan without a declared story shape: days structure (4-6 days in new places, long last day, twist, warm beat, mid-roll at 54-66 %, CTA at 85-95 %, button) or free (rule, escalations, turn, payoff); plants, catchphrase and counter checked.",
+   "inputs": "automatic in plan_check.py for cp-plan/11 Shorts of 30 s and more; story_check.py <episode>",
+   "tools": [
+    "engine2/tools/story_check.py",
+    "engine2/tools/plan_check.py"
+   ],
+   "limitations": "V12 Phase 5. Checks structure and timing, not whether the jokes are funny.",
+   "keywords": [
+    "story",
+    "days",
+    "twist",
+    "cta",
+    "midroll"
+   ],
+   "tested_examples": [
+    "engine2/test/story_engine (CP-S-0002, CP-S-0003, CP-S-0004 pass)"
+   ],
+   "regression": [
+    "engine2/test/story_engine/run_tests.py (13 cases)"
+   ]
+  },
+  {
+   "formats": [
+    "short",
+    "long"
+   ],
+   "characters": [
+    "any"
+   ],
+   "environments": [
+    "any"
+   ],
+   "id": "qa.recipe_range",
+   "category": "qa",
+   "name": "Recipe range check",
+   "status": "supported",
+   "purpose": "Test every camera recipe value against the range its own competitor note cites, raw and as played with the V12 energy.",
+   "inputs": "engine2/tools/recipe_check.py",
+   "tools": [
+    "engine2/tools/recipe_check.py"
+   ],
+   "limitations": "V12 Phase 3.5. Reads ranges written as N-M % in the notes.",
+   "keywords": [
+    "recipe",
+    "camera",
+    "punch",
+    "push"
+   ],
+   "tested_examples": [
+    ".work/v12/phase3/recipe_check.json (0 below as played)"
+   ],
+   "regression": [
+    "recipe_check.py exit 0"
+   ]
+  }
+ ]
+}

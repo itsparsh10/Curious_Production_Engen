@@ -1,0 +1,28 @@
+line,id,speaker,voice,text,kind,event,caption,emotion,intention,emphasis,tags,pause_after,action,pronounce,file
+0,L001,pip,,What if every sticky note Dad writes... comes true?,speech,,,"curious, a secret",,,,0.0,,,L001_pip.wav
+1,L002,dad,,Note one: breakfast makes itself.,speech,,,"proud, showing off",,,,0.0,,,L002_dad.wav
+2,L003,narrator,,Day one. The kitchen.,speech,,,storyteller,,,,0.0,,,L003_narrator.wav
+3,L004,narrator,,(pancakes flip themselves onto every plate),nonverbal,,FLIP!,comic,,,,0.0,,,L004_narrator.wav
+4,L005,pip,,"Dad, the pancakes are flipping themselves!",speech,,,amazed,,,,0.0,,,L005_pip.wav
+5,L006,dad,,Told you. Notes work.,speech,,,smug,,,,0.0,,,L006_dad.wav
+6,L007,narrator,,Day two. The street.,speech,,,storyteller,,,,0.0,,,L007_narrator.wav
+7,L008,dad,,Note two: the car washes itself.,speech,,,proud,,,,0.0,,,L008_dad.wav
+8,L009,pip,,It's washing the mailman too!,speech,,,"panic, laughing",,,,0.0,,,L009_pip.wav
+9,L010,narrator,,Day three. The backyard.,speech,,,storyteller,,,,0.0,,,L010_narrator.wav
+10,L011,dad,,Note three: the grass cuts itself.,speech,,,confident,,,,0.0,,,L011_dad.wav
+11,L012,mina,,"Dad, it cut a giant smiley face!",speech,,,delight,,,,0.0,,,L012_mina.wav
+12,L013,dad,,Art. Pure art.,speech,,,proud,,,,0.0,,,L013_dad.wav
+13,L014,narrator,,Day four. The living room.,speech,,,storyteller,,,,0.0,,,L014_narrator.wav
+14,L015,dad,,Note four: the toys clean up.,speech,,,confident,,,,0.0,,,L015_dad.wav
+15,L016,pip,,Everyone who subscribes gets one free sticky note!,speech,,,"excited, to the camera",,,,0.0,,,L016_pip.wav
+16,L017,narrator,,(the toys march into the toy box like a parade),nonverbal,,MARCH!,comic,,,,0.0,,,L017_narrator.wav
+17,L018,narrator,,Day five. Bedtime.,speech,,,"storyteller, quieter",,,,0.0,,,L018_narrator.wav
+18,L019,mom,,"Pip, did you see Dad's notes?",speech,,,suspicious,,,,0.0,,,L019_mom.wav
+19,L020,pip,,I wrote one too. Dad does my homework.,speech,,,mischief,,,,0.0,,,L020_pip.wav
+20,L021,dad,,Wait. Who wrote 'Dad sleeps standing up'?,speech,,,shock,,,,0.0,,,L021_dad.wav
+21,L022,mina,,"Me. Goodnight, Daddy.",speech,,,"sweet, sly",,,,0.0,,,L022_mina.wav
+22,L023,narrator,,"(Dad snores, standing up, like a flamingo)",nonverbal,,ZZZ!,comic,,,,0.0,,,L023_narrator.wav
+23,L024,mom,,Notes are fun. Hugs are better.,speech,,,warm,,,,0.0,,,L024_mom.wav
+24,L025,dad,,Note five: family hug.,speech,,,"warm, sleepy",,,,0.0,,,L025_dad.wav
+25,L026,pip,,Comment NOTE if you'd write one too!,speech,,,"excited, to the camera",,,,0.0,,,L026_pip.wav
+26,L027,pip,,Wait... who wrote 'Pip cleans his room'?,speech,,,"busted, horrified",,,,0.0,,,L027_pip.wav

@@ -1,0 +1,5 @@
+{
+  "episode": { "title": "NEW EPISODE", "format": "long", "profile": "profiles/LONG.md", "look": "C" },
+  "premise": "", "objective": "", "stakes": "", "rules": [], "speakers": {}, "script": [], "props": [], "environments": [],
+  "scenes": [], "audio": { "voice": "kokoro, placed by scene", "music": "happy, low", "sfx": "physical events + cues" }
+}

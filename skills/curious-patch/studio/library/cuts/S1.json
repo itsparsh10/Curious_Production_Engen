@@ -1,0 +1,371 @@
+[
+ {
+  "cut": 1,
+  "t": 0.867,
+  "from_shot": 0,
+  "to_shot": 1,
+  "words": "What if Roblox | had a real life response",
+  "dur_a": 0.867,
+  "dur_b": 0.433
+ },
+ {
+  "cut": 2,
+  "t": 1.3,
+  "from_shot": 1,
+  "to_shot": 2,
+  "words": "if Roblox had a real | life response button?",
+  "dur_a": 0.433,
+  "dur_b": 0.333
+ },
+ {
+  "cut": 3,
+  "t": 1.633,
+  "from_shot": 2,
+  "to_shot": 3,
+  "words": "had a real life response | button?",
+  "dur_a": 0.333,
+  "dur_b": 5.033
+ },
+ {
+  "cut": 4,
+  "t": 6.667,
+  "from_shot": 3,
+  "to_shot": 4,
+  "words": "what's | this? You",
+  "dur_a": 5.033,
+  "dur_b": 4.267
+ },
+ {
+  "cut": 5,
+  "t": 10.933,
+  "from_shot": 4,
+  "to_shot": 5,
+  "words": "bed. Brand new. | Day one: you drop",
+  "dur_a": 4.267,
+  "dur_b": 2.3
+ },
+ {
+  "cut": 6,
+  "t": 13.233,
+  "from_shot": 5,
+  "to_shot": 6,
+  "words": "ice cream. Respawn. | Clean shirt. The",
+  "dur_a": 2.3,
+  "dur_b": 0.8
+ },
+ {
+  "cut": 7,
+  "t": 14.033,
+  "from_shot": 6,
+  "to_shot": 7,
+  "words": "Clean shirt. | The ice cream stays on",
+  "dur_a": 0.8,
+  "dur_b": 2.933
+ },
+ {
+  "cut": 8,
+  "t": 16.967,
+  "from_shot": 7,
+  "to_shot": 8,
+  "words": "says thanks. | Day two:",
+  "dur_a": 2.933,
+  "dur_b": 2.133
+ },
+ {
+  "cut": 9,
+  "t": 19.1,
+  "from_shot": 8,
+  "to_shot": 9,
+  "words": "you trip in front | of the whole school.",
+  "dur_a": 2.133,
+  "dur_b": 0.8
+ },
+ {
+  "cut": 10,
+  "t": 19.9,
+  "from_shot": 9,
+  "to_shot": 10,
+  "words": "in front of the whole school. | Respawn!",
+  "dur_a": 0.8,
+  "dur_b": 3.267
+ },
+ {
+  "cut": 11,
+  "t": 23.167,
+  "from_shot": 10,
+  "to_shot": 11,
+  "words": "into blocks though. | Day three, dodgeball.",
+  "dur_a": 3.267,
+  "dur_b": 1.233
+ },
+ {
+  "cut": 12,
+  "t": 24.4,
+  "from_shot": 11,
+  "to_shot": 12,
+  "words": "three, dodgeball. | You move your spawn pad",
+  "dur_a": 1.233,
+  "dur_b": 0.3
+ },
+ {
+  "cut": 13,
+  "t": 24.7,
+  "from_shot": 12,
+  "to_shot": 13,
+  "words": "dodgeball. | You move your spawn pad to the",
+  "dur_a": 0.3,
+  "dur_b": 0.733
+ },
+ {
+  "cut": 14,
+  "t": 25.433,
+  "from_shot": 13,
+  "to_shot": 14,
+  "words": "You move your spawn pad | to the gym. Respawn.",
+  "dur_a": 0.733,
+  "dur_b": 2.533
+ },
+ {
+  "cut": 15,
+  "t": 27.967,
+  "from_shot": 14,
+  "to_shot": 15,
+  "words": "field. Every ball | bounces off.",
+  "dur_a": 2.533,
+  "dur_b": 0.233
+ },
+ {
+  "cut": 16,
+  "t": 28.2,
+  "from_shot": 15,
+  "to_shot": 16,
+  "words": "Every ball bounces | off.",
+  "dur_a": 0.233,
+  "dur_b": 2.1
+ },
+ {
+  "cut": 17,
+  "t": 30.3,
+  "from_shot": 16,
+  "to_shot": 17,
+  "words": "Missed me. | Day four, homework?",
+  "dur_a": 2.1,
+  "dur_b": 1.8
+ },
+ {
+  "cut": 18,
+  "t": 32.1,
+  "from_shot": 17,
+  "to_shot": 18,
+  "words": "homework? Respawn. | Broccoli? Respawn.",
+  "dur_a": 1.8,
+  "dur_b": 1.3
+ },
+ {
+  "cut": 19,
+  "t": 33.4,
+  "from_shot": 18,
+  "to_shot": 19,
+  "words": "Respawn. | The dentist? Respawn.",
+  "dur_a": 1.3,
+  "dur_b": 1.267
+ },
+ {
+  "cut": 20,
+  "t": 34.667,
+  "from_shot": 19,
+  "to_shot": 20,
+  "words": "dentist? Respawn. | Everyone who",
+  "dur_a": 1.267,
+  "dur_b": 0.467
+ },
+ {
+  "cut": 21,
+  "t": 35.133,
+  "from_shot": 20,
+  "to_shot": 21,
+  "words": "Respawn. | Everyone who subscribes",
+  "dur_a": 0.467,
+  "dur_b": 3.0
+ },
+ {
+  "cut": 22,
+  "t": 38.133,
+  "from_shot": 21,
+  "to_shot": 22,
+  "words": "field. | Day five,",
+  "dur_a": 3.0,
+  "dur_b": 1.2
+ },
+ {
+  "cut": 23,
+  "t": 39.333,
+  "from_shot": 22,
+  "to_shot": 23,
+  "words": "five, | mom finds your spawn",
+  "dur_a": 1.2,
+  "dur_b": 0.633
+ },
+ {
+  "cut": 24,
+  "t": 39.967,
+  "from_shot": 23,
+  "to_shot": 24,
+  "words": "mom finds | your spawn pad",
+  "dur_a": 0.633,
+  "dur_b": 1.3
+ },
+ {
+  "cut": 25,
+  "t": 41.267,
+  "from_shot": 24,
+  "to_shot": 25,
+  "words": "pad and | moves it.",
+  "dur_a": 1.3,
+  "dur_b": 0.6
+ },
+ {
+  "cut": 26,
+  "t": 41.867,
+  "from_shot": 25,
+  "to_shot": 26,
+  "words": "and moves | it. Bedtime?",
+  "dur_a": 0.6,
+  "dur_b": 0.467
+ },
+ {
+  "cut": 27,
+  "t": 42.333,
+  "from_shot": 26,
+  "to_shot": 27,
+  "words": "moves it. | Bedtime? Respawn.",
+  "dur_a": 0.467,
+  "dur_b": 1.733
+ },
+ {
+  "cut": 28,
+  "t": 44.067,
+  "from_shot": 27,
+  "to_shot": 28,
+  "words": "Respawn. | Splash!",
+  "dur_a": 1.733,
+  "dur_b": 3.233
+ },
+ {
+  "cut": 29,
+  "t": 47.3,
+  "from_shot": 28,
+  "to_shot": 29,
+  "words": "the bathtub. | Respawn!",
+  "dur_a": 3.233,
+  "dur_b": 0.333
+ },
+ {
+  "cut": 30,
+  "t": 47.633,
+  "from_shot": 29,
+  "to_shot": 30,
+  "words": "Respawn! | The broccoli!",
+  "dur_a": 0.333,
+  "dur_b": 1.833
+ },
+ {
+  "cut": 31,
+  "t": 49.467,
+  "from_shot": 30,
+  "to_shot": 31,
+  "words": "broccoli! Respawn! | The dentist chair!",
+  "dur_a": 1.833,
+  "dur_b": 1.4
+ },
+ {
+  "cut": 32,
+  "t": 50.867,
+  "from_shot": 31,
+  "to_shot": 32,
+  "words": "The dentist chair! | Respawn all you",
+  "dur_a": 1.4,
+  "dur_b": 2.1
+ },
+ {
+  "cut": 33,
+  "t": 52.967,
+  "from_shot": 32,
+  "to_shot": 33,
+  "words": "want, sweetie. | Comment",
+  "dur_a": 2.1,
+  "dur_b": 2.733
+ },
+ {
+  "cut": 34,
+  "t": 55.7,
+  "from_shot": 33,
+  "to_shot": 34,
+  "words": "escape broccoli too. | Respawn?",
+  "dur_a": 2.733,
+  "dur_b": 0.867
+ },
+ {
+  "cut": 35,
+  "t": 56.567,
+  "from_shot": 34,
+  "to_shot": 35,
+  "words": "Respawn? | ",
+  "dur_a": 0.867,
+  "dur_b": 0.767
+ },
+ {
+  "cut": 36,
+  "t": 57.333,
+  "from_shot": 35,
+  "to_shot": 36,
+  "words": " | ",
+  "dur_a": 0.767,
+  "dur_b": 0.1
+ },
+ {
+  "cut": 37,
+  "t": 57.433,
+  "from_shot": 36,
+  "to_shot": 37,
+  "words": " | ",
+  "dur_a": 0.1,
+  "dur_b": 0.1
+ },
+ {
+  "cut": 38,
+  "t": 57.533,
+  "from_shot": 37,
+  "to_shot": 38,
+  "words": " | ",
+  "dur_a": 0.1,
+  "dur_b": 0.167
+ },
+ {
+  "cut": 39,
+  "t": 57.7,
+  "from_shot": 38,
+  "to_shot": 39,
+  "words": " | ",
+  "dur_a": 0.167,
+  "dur_b": 0.1
+ },
+ {
+  "cut": 40,
+  "t": 57.8,
+  "from_shot": 39,
+  "to_shot": 40,
+  "words": " | ",
+  "dur_a": 0.1,
+  "dur_b": 0.1
+ },
+ {
+  "cut": 41,
+  "t": 57.9,
+  "from_shot": 40,
+  "to_shot": 41,
+  "words": " | ",
+  "dur_a": 0.1,
+  "dur_b": 0.433
+ }
+]

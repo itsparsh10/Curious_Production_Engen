@@ -1,0 +1,59 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Episode asset manifest",
+ "type": "object",
+ "required": [
+  "assets"
+ ],
+ "properties": {
+  "assets": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "kind",
+     "file",
+     "status"
+    ],
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "kind": {
+      "enum": [
+       "environment",
+       "prop",
+       "creature",
+       "costume",
+       "graphic",
+       "fx"
+      ]
+     },
+     "file": {
+      "type": "string"
+     },
+     "status": {
+      "enum": [
+       "planned",
+       "built",
+       "tested"
+      ]
+     },
+     "engine": {
+      "type": "string"
+     },
+     "grip": {
+      "type": "array"
+     },
+     "states": {
+      "type": "array"
+     },
+     "sheet": {
+      "type": "string"
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,1 @@
+window.DRESS = { symbols: [], words: [], auto: { lines: false, cues: false }, energy: { push: 1.7, punch: 1.0, punchMax: .09, minPush: .05, pushMax: 1.16, float: true, wordPunch: 0, hitShake: 0, drift: .012 }, life: { k: 1.6, arms: true }, extremes: [] };

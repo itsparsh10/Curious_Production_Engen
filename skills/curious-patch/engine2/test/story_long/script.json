@@ -1,0 +1,19 @@
+[
+ {"who": "pip", "text": "Okay. Pillow bridge, almost done."},
+ {"who": "mina", "text": "Pip... what's it for?"},
+ {"who": "pip", "text": "It's an obby. Obviously."},
+ {"who": "mina", "text": "An obby needs lava."},
+ {"who": "pip", "text": "There's no lava in a bedroom, Mina."},
+ {"who": "mina", "text": "The floor is LAVA!"},
+ {"who": "pip", "text": "Whoa! It's actually lava!"},
+ {"who": "mina", "text": "Only the golden sock can touch it. Rules are rules."},
+ {"who": "pip", "text": "Golden sock... on!"},
+ {"who": "pip", "text": "Hot, hot, hot!"},
+ {"who": "pip", "text": "Whoa, whoa, whoa!"},
+ {"who": "pip", "text": "Checkpoint!"},
+ {"who": "mom", "text": "Pip. Why are you wearing one gold sock?"},
+ {"who": "pip", "text": "It's... for science?"},
+ {"who": "mom", "text": "Mina?"},
+ {"who": "mina", "text": "I didn't do anything."},
+ {"who": "mina", "text": "The floor is lava."}
+]

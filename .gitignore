@@ -1,0 +1,35 @@
+# Local toolchains, virtualenvs, models & caches
+kit/node_modules/
+kit/vendor/
+kit/models
+kit/models/
+kit/.venv/
+__pycache__/
+*.pyc
+.work/
+*.snaps/
+.env
+.DS_Store
+
+# Reference competitor videos (never commit copyrighted media)
+Compitator_Long/
+refrence_videos/*.mp4
+refrence_videos/*.mov
+refrence_videos/*.webm
+
+# Heavy rendered videos / raw intermediate segments (keep lightweight code, JSON & showcase JPGs)
+*.mp4
+*.mov
+*.mkv
+reels/*/workprint/*.mp4
+reels/*/seg/
+reels/*/stills/
+reels/*/silent.mp4
+reels/*/audio/*.wav
+skills/stick-figure/engine/template/seg/
+skills/stick-figure/engine/template/stills/
+skills/stick-figure/engine/template/silent.mp4
+
+# Optional local large audio assets
+BGmusic/
+Voices/*.wav

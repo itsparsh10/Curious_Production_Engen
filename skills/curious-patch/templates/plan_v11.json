@@ -1,0 +1,198 @@
+{
+ "schema": "cp-plan/11",
+ "episode": {
+  "id": "<folder-safe id, e.g. shadow_strike_short>",
+  "title": "<working title>",
+  "format": "short",
+  "profile": "profiles/SHORT.md",
+  "target_s": 55,
+  "look": "C",
+  "script_revision": "<sha256 of script.json: shasum -a 256 script.json>",
+  "voice": {
+   "mode": "pending",
+   "revision": "<pending until recorded; then mode external + audio/external.json vo_sha256>"
+  }
+ },
+ "premise": "<one sentence: what changes in the world>",
+ "objective": "<what the hero wants, visibly>",
+ "stakes": "<what it costs if they fail>",
+ "concept": {
+  "alternatives": [
+   {
+    "name": "<concept A>",
+    "summary": "<key image, escalation, payoff image>",
+    "why_not": "<observable reason>"
+   },
+   {
+    "name": "<concept B>",
+    "summary": "<...>",
+    "why_not": "<...>"
+   }
+  ],
+  "selected": "<concept C name + summary>",
+  "reasons": "<observable reasons: the rule reads in one image; the payoff uses the object planted in S1; ...>",
+  "visual_brief": {
+   "theme": "<the one visual idea>",
+   "shape_language": "<round vs angular for the new objects, against the blocky cast>",
+   "color_progression": "<start -> turn -> end>",
+   "motifs": [
+    "<image that repeats and changes meaning>"
+   ],
+   "key_surprises": [
+    "<reveal and what hides it until then>"
+   ],
+   "original_props": [
+    "<story object: what it means>"
+   ],
+   "camera_approach": "<how the camera behaves in this film, and why>",
+   "lighting_progression": "<per act>",
+   "effects_language": "<what each effect means in this world>",
+   "performance": "<how this story makes each character move>",
+   "final_impression": "<the feeling and image the viewer leaves with>"
+  },
+  "recurring_motifs": [
+   "Pip's gold patch",
+   "Patch Lane kitchen geography"
+  ]
+ },
+ "rules": [
+  {
+   "rule": "<the changed rule of life>",
+   "established_in": "S1",
+   "shown_by": "<what the audience sees>"
+  }
+ ],
+ "characters": {
+  "pip": {
+   "objective": "<...>",
+   "arc": "<from -> to>"
+  }
+ },
+ "script": [
+  {
+   "line": 0,
+   "id": "L001",
+   "emotion": "<emotion>",
+   "intent": "<why the line exists>",
+   "emphasis": "<word>",
+   "pause_after": 0.3,
+   "action": "<what is on screen>"
+  }
+ ],
+ "props": [
+  {
+   "id": "<id>",
+   "draw": "PROP.<name> | ASSET.<name>",
+   "owner": "<who holds it when>",
+   "meaning": "<story meaning>"
+  }
+ ],
+ "assets": [
+  {
+   "id": "<id>",
+   "kind": "creature",
+   "purpose": "<what the story needs it for>",
+   "file": "assets/<id>.js",
+   "status": "planned"
+  }
+ ],
+ "environments": [
+  {
+   "id": "kitchen",
+   "set": "kitchen",
+   "geography": "<left/right/back/front, entrances, story objects>",
+   "states": [
+    "NORMAL",
+    "<changed>"
+   ]
+  }
+ ],
+ "requirements": [
+  {
+   "id": "R1",
+   "event": "<story event from the script>",
+   "importance": "major",
+   "scene": "S1",
+   "resolution": "existing",
+   "uses": [
+    "env.home_sets",
+    "char.walk"
+   ]
+  },
+  {
+   "id": "R2",
+   "event": "<event that needs something new>",
+   "importance": "major",
+   "scene": "S2",
+   "resolution": "episode_asset",
+   "uses": [
+    "prop.custom",
+    "fx.impacts"
+   ],
+   "asset": "<asset id>",
+   "deliverable": "<what is built and where>",
+   "gap": "<the missing capability that forced this route, e.g. creature.rig>"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "S1",
+   "name": "<name>",
+   "dur": 6.0,
+   "location": "kitchen",
+   "characters": {
+    "pip": {
+     "wants": "<...>",
+     "knows": "<...>",
+     "emotion": "<a -> b>"
+    }
+   },
+   "beats": [
+    {
+     "id": "S1.B1",
+     "t": 0,
+     "what": "<what happens>",
+     "why": "<why now>",
+     "line": 0,
+     "camera": {
+      "intent": "emotion",
+      "why": "<what the viewer learns or feels>"
+     },
+     "action": "<physical action>",
+     "sound": "<cue>"
+    }
+   ],
+   "contacts": [
+    {
+     "actor": "pip",
+     "event": "<pickup / jump / ...>",
+     "support": "<surface or prop>"
+    }
+   ],
+   "lighting": "<look, progression>",
+   "effects": "<fx and where they start>",
+   "continuity": {
+    "pip": "<position at scene end>",
+    "inventory": {},
+    "room": "<state>"
+   },
+   "cause": "<what makes this scene happen>",
+   "consequence": "<what it changes for the next scene>"
+  }
+ ],
+ "verification": [
+  "<a story-specific check on the render, e.g. 'the umbrella snaps open before it speaks (S2 00:08)'>",
+  "density (Short): 130-155 spoken words for target_s 52-59, at most 1 planned gap over 0.5 s per minute, hook line 8-12 words (plan_check.py FAILS otherwise; references/04_story.md)",
+  "render: gap_report.py <video> --format short --episode <07_animation> (words/min >= 135, gaps <= 1/min, loudness range <= 3.5 LU)"
+ ],
+ "audio": {
+  "voice": "external (voice/manifest.json)",
+  "music": "<mood plan>",
+  "sfx": "physical events + authored cues"
+ },
+ "render": {
+  "engine": "engine2",
+  "fps": 30,
+  "size": "1080x1920"
+ }
+}

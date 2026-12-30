@@ -1,0 +1,41 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Verification record (one check)",
+ "type": "object",
+ "required": [
+  "check",
+  "status",
+  "method"
+ ],
+ "properties": {
+  "check": {
+   "type": "string"
+  },
+  "status": {
+   "enum": [
+    "PASS",
+    "WARN",
+    "FAIL",
+    "UNVERIFIED",
+    "NOT_APPLICABLE",
+    "INFO"
+   ]
+  },
+  "method": {
+   "enum": [
+    "automated",
+    "sampled_visual",
+    "full_playback",
+    "dense_frames",
+    "human"
+   ]
+  },
+  "value": {},
+  "evidence": {
+   "type": "string"
+  },
+  "timestamps": {
+   "type": "array"
+  }
+ }
+}

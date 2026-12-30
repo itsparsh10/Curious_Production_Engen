@@ -1,0 +1,11 @@
+{
+ "format": "short",
+ "results": [
+  {
+   "check": "resolution",
+   "status": "FAIL",
+   "value": "720x1280",
+   "reference": "1080x1920"
+  }
+ ]
+}

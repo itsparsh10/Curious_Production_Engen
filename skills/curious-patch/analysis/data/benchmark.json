@@ -1,0 +1,1007 @@
+{
+ "schema": "cp-benchmark/1",
+ "tool": "analysis/tools/study.py + kit/words.py (same settings as gap_report.py)",
+ "built": "2026-12-28 08:58",
+ "videos": {
+  "S1": {
+   "duration": 58.333,
+   "shots": 42,
+   "cuts_per_min": 43.20024685855348,
+   "median_shot": 1.0335,
+   "share_over_2_5s": 0.19047619047619047,
+   "moving": 0.8333333333333334,
+   "push_med": 0.07999999999999996,
+   "punches_per_min": 50.40028800164573,
+   "punch_p90": 8.650000000000011,
+   "shake": 0.6190476190476191,
+   "blur": 0.2857142857142857,
+   "motion_median": 6.791110992431641,
+   "caption_on": 0.506,
+   "cap_chg_min": 72.00041143092247,
+   "hook_cuts": 3,
+   "last_shot": 0.433,
+   "onsets_per_min": 84.4,
+   "lufs": -14.1,
+   "lra": 1.6,
+   "quiet": 0.059931506849315065,
+   "luma": 154.289794921875,
+   "sat": 106.35042572021484,
+   "words": 150,
+   "wpm": 154.2865959234053,
+   "speech_share": 0.9720055543174534,
+   "gaps05_min": 0.0,
+   "first_word": 0.16,
+   "caption_best": 0.506,
+   "video": "What If Roblox Had a Real-Life RESPAWN Button_ \ud83d\udd01.mp4",
+   "group": "short"
+  },
+  "S2": {
+   "duration": 56.067,
+   "shots": 36,
+   "cuts_per_min": 38.52533575900262,
+   "median_shot": 1.0335,
+   "share_over_2_5s": 0.19444444444444445,
+   "moving": 0.9444444444444444,
+   "push_med": 0.10000000000000009,
+   "punches_per_min": 37.45518754347477,
+   "punch_p90": 7.396000000000001,
+   "shake": 0.4444444444444444,
+   "blur": 0.08333333333333333,
+   "motion_median": 6.556649208068848,
+   "caption_on": 0.707,
+   "cap_chg_min": 85.61185724222806,
+   "hook_cuts": 3,
+   "last_shot": 0.067,
+   "onsets_per_min": 83.5,
+   "lufs": -14.0,
+   "lra": 2.2,
+   "quiet": 0.0285204991087344,
+   "luma": 163.02615356445312,
+   "sat": 107.16932678222656,
+   "words": 139,
+   "wpm": 148.75060195837122,
+   "speech_share": 0.9852497904293078,
+   "gaps05_min": 0.0,
+   "first_word": 0.24,
+   "caption_best": 0.707,
+   "video": "What If You Became a Roblox NPC_ \ud83e\udd16.mp4",
+   "group": "short"
+  },
+  "S3": {
+   "duration": 55.867,
+   "shots": 62,
+   "cuts_per_min": 66.5867148764029,
+   "median_shot": 0.7,
+   "share_over_2_5s": 0.06451612903225806,
+   "moving": 0.8548387096774194,
+   "push_med": 0.07300000000000006,
+   "punches_per_min": 28.99744034940126,
+   "punch_p90": 7.842000000000003,
+   "shake": 0.3870967741935484,
+   "blur": 0.3225806451612903,
+   "motion_median": 8.104679107666016,
+   "caption_on": 0.409,
+   "cap_chg_min": 57.99488069880252,
+   "hook_cuts": 3,
+   "last_shot": 0.133,
+   "onsets_per_min": 75.2,
+   "lufs": -14.0,
+   "lra": 2.7,
+   "quiet": 0.03935599284436494,
+   "luma": 141.42245483398438,
+   "sat": 117.1404800415039,
+   "words": 143,
+   "wpm": 153.57903592460667,
+   "speech_share": 0.981975047881576,
+   "gaps05_min": 0.0,
+   "first_word": 0.24,
+   "caption_best": 0.409,
+   "video": "What If You Could TRADE Your Family in Roblox_ \ud83d\udd04.mp4",
+   "group": "short"
+  },
+  "S4": {
+   "duration": 56.7,
+   "shots": 56,
+   "cuts_per_min": 59.25925925925925,
+   "median_shot": 0.8335,
+   "share_over_2_5s": 0.03571428571428571,
+   "moving": 0.9642857142857143,
+   "push_med": 0.05250000000000005,
+   "punches_per_min": 39.15343915343915,
+   "punch_p90": 10.033999999999997,
+   "shake": 0.6964285714285714,
+   "blur": 0.19642857142857142,
+   "motion_median": 8.413177490234375,
+   "caption_on": 0.529,
+   "cap_chg_min": 82.53968253968253,
+   "hook_cuts": 2,
+   "last_shot": 0.7,
+   "onsets_per_min": 76.2,
+   "lufs": -14.0,
+   "lra": 1.8,
+   "quiet": 0.010582010582010581,
+   "luma": 141.95590209960938,
+   "sat": 111.83302307128906,
+   "words": 141,
+   "wpm": 149.2063492063492,
+   "speech_share": 0.9935978835978834,
+   "gaps05_min": 0.0,
+   "first_word": 0.24,
+   "caption_best": 0.529,
+   "video": "What If You Got 1 ROBUX Every Time You Blinked_ \ud83d\udc40.mp4",
+   "group": "short"
+  },
+  "S5": {
+   "duration": 53.467,
+   "shots": 63,
+   "cuts_per_min": 70.69781360465333,
+   "median_shot": 0.667,
+   "share_over_2_5s": 0.031746031746031744,
+   "moving": 0.7936507936507937,
+   "push_med": 0.052999999999999936,
+   "punches_per_min": 37.03218807862794,
+   "punch_p90": 10.712000000000003,
+   "shake": 0.47619047619047616,
+   "blur": 0.19047619047619047,
+   "motion_median": 5.733663558959961,
+   "caption_on": 0.501,
+   "cap_chg_min": 68.45343856958497,
+   "hook_cuts": 3,
+   "last_shot": 0.1,
+   "onsets_per_min": 76.4,
+   "lufs": -14.0,
+   "lra": 2.4,
+   "quiet": 0.04672897196261682,
+   "luma": 123.21187591552734,
+   "sat": 119.56455993652344,
+   "words": 126,
+   "wpm": 141.39562720930667,
+   "speech_share": 0.9822881403482522,
+   "gaps05_min": 0.0,
+   "first_word": 0.24,
+   "caption_best": 0.501,
+   "video": "What If You NEVER Stopped Playing Roblox_ \ud83c\udfae (1).mp4",
+   "group": "short"
+  },
+  "S6": {
+   "duration": 57.033,
+   "shots": 60,
+   "cuts_per_min": 63.12135079690705,
+   "median_shot": 0.7835000000000001,
+   "share_over_2_5s": 0.05,
+   "moving": 0.9,
+   "push_med": 0.07850000000000001,
+   "punches_per_min": 37.87281047814423,
+   "punch_p90": 7.955,
+   "shake": 0.48333333333333334,
+   "blur": 0.06666666666666667,
+   "motion_median": 6.3921356201171875,
+   "caption_on": 0.587,
+   "cap_chg_min": 90.47393614223344,
+   "hook_cuts": 3,
+   "last_shot": 0.1,
+   "onsets_per_min": 81.0,
+   "lufs": -14.0,
+   "lra": 1.7,
+   "quiet": 0.028021015761821366,
+   "luma": 147.99832153320312,
+   "sat": 114.61036682128906,
+   "words": 150,
+   "wpm": 157.80337699226763,
+   "speech_share": 0.9910928760542143,
+   "gaps05_min": 0.0,
+   "first_word": 0.4,
+   "caption_best": 0.587,
+   "video": "What If Your DAD Played Roblox_ \ud83d\ude0e.mp4",
+   "group": "short"
+  },
+  "S7": {
+   "duration": 58.0,
+   "shots": 64,
+   "cuts_per_min": 66.20689655172414,
+   "median_shot": 0.6,
+   "share_over_2_5s": 0.046875,
+   "moving": 0.796875,
+   "push_med": 0.03749999999999998,
+   "punches_per_min": 34.13793103448276,
+   "punch_p90": 7.280000000000001,
+   "shake": 0.328125,
+   "blur": 0.234375,
+   "motion_median": 7.23575496673584,
+   "caption_on": 0.541,
+   "cap_chg_min": 92.06896551724138,
+   "hook_cuts": 3,
+   "last_shot": 0.167,
+   "onsets_per_min": 80.7,
+   "lufs": -14.1,
+   "lra": 3.4,
+   "quiet": 0.02586206896551724,
+   "luma": 130.48114013671875,
+   "sat": 107.43299865722656,
+   "words": 151,
+   "wpm": 156.20689655172413,
+   "speech_share": 0.9886206896551725,
+   "gaps05_min": 0.0,
+   "first_word": 0.24,
+   "caption_best": 0.541,
+   "video": "What If Your MOM Became a Roblox YOUTUBER_ \ud83c\udfa5.mp4",
+   "group": "short"
+  },
+  "S8": {
+   "duration": 54.433,
+   "shots": 42,
+   "cuts_per_min": 46.295445777377694,
+   "median_shot": 0.983,
+   "share_over_2_5s": 0.14285714285714285,
+   "moving": 0.8571428571428572,
+   "push_med": 0.045999999999999985,
+   "punches_per_min": 22.045450370179854,
+   "punch_p90": 5.246000000000006,
+   "shake": 0.4523809523809524,
+   "blur": 0.09523809523809523,
+   "motion_median": 6.965624809265137,
+   "caption_on": 0.634,
+   "cap_chg_min": 74.95453125861151,
+   "hook_cuts": 2,
+   "last_shot": 0.133,
+   "onsets_per_min": 80.5,
+   "lufs": -14.0,
+   "lra": 2.0,
+   "quiet": 0.01834862385321101,
+   "luma": 136.40402221679688,
+   "sat": 125.20730590820312,
+   "words": 128,
+   "wpm": 141.09088236915107,
+   "speech_share": 0.9802876931273309,
+   "gaps05_min": 0.0,
+   "first_word": 0.32,
+   "caption_best": 0.634,
+   "video": "What If Your TEACHER Played Roblox_ \ud83c\udf4e.mp4",
+   "group": "short"
+  },
+  "L1": {
+   "duration": 954.833,
+   "shots": 179,
+   "cuts_per_min": 11.248040233213557,
+   "median_shot": 4.433,
+   "share_over_2_5s": 0.8435754189944135,
+   "moving": 0.8491620111731844,
+   "push_med": 0.122,
+   "punches_per_min": 9.048702757445543,
+   "punch_p90": 7.045000000000003,
+   "shake": 0.1564245810055866,
+   "blur": 0.12849162011173185,
+   "motion_median": 1.9610589742660522,
+   "caption_on": 0.547,
+   "cap_chg_min": 14.45278912647552,
+   "hook_cuts": 0,
+   "last_shot": 0.133,
+   "onsets_per_min": 75.8,
+   "lufs": -14.0,
+   "lra": 2.5,
+   "quiet": 0.08694743442365974,
+   "luma": 166.11465454101562,
+   "sat": 87.52618408203125,
+   "words": 1812,
+   "wpm": 113.86284303118975,
+   "speech_share": 0.9407508957063689,
+   "gaps05_min": 2.136499262174642,
+   "first_word": 0.24,
+   "caption_best": 0.547,
+   "video": "Every CUTE Shrinks Me in HALF! \ud83d\ude31.mp4",
+   "group": "long-sitcom"
+  },
+  "L2": {
+   "duration": 1356.556,
+   "shots": 306,
+   "cuts_per_min": 13.534273557449895,
+   "median_shot": 3.9835000000000003,
+   "share_over_2_5s": 0.7352941176470589,
+   "moving": 0.8169934640522876,
+   "push_med": 0.05349999999999999,
+   "punches_per_min": 3.272994258991151,
+   "punch_p90": 16.56300000000001,
+   "shake": 0.058823529411764705,
+   "blur": 0.1568627450980392,
+   "motion_median": 1.2071527242660522,
+   "caption_on": 0.463,
+   "cap_chg_min": 19.328357988907204,
+   "hook_cuts": 0,
+   "last_shot": 0.133,
+   "onsets_per_min": 81.7,
+   "lufs": -14.0,
+   "lra": 3.3,
+   "quiet": 0.14688143571638718,
+   "luma": 136.9031524658203,
+   "sat": 83.89137268066406,
+   "words": 2538,
+   "wpm": 112.25485715296678,
+   "speech_share": 0.9062213428712118,
+   "gaps05_min": 3.6710611283279126,
+   "first_word": 0.24,
+   "caption_best": 0.463,
+   "video": "Every GOOD NIGHT Sends Us TWICE as Far Into the Future! \ud83c\udf19.mp4",
+   "group": "long-sitcom"
+  },
+  "L3": {
+   "duration": 578.633,
+   "shots": 260,
+   "cuts_per_min": 26.960093876429447,
+   "median_shot": 1.533,
+   "share_over_2_5s": 0.27692307692307694,
+   "moving": 0.8615384615384616,
+   "push_med": 0.059,
+   "punches_per_min": 10.369266875549787,
+   "punch_p90": 18.096,
+   "shake": 0.13846153846153847,
+   "blur": 0.15,
+   "motion_median": 2.4251041412353516,
+   "caption_on": 0.436,
+   "cap_chg_min": 16.383441663368664,
+   "hook_cuts": 0,
+   "last_shot": 4.367,
+   "onsets_per_min": 87.6,
+   "lufs": -14.2,
+   "lra": 3.7,
+   "quiet": 0.08777375409553372,
+   "luma": 128.1767120361328,
+   "sat": 117.95188903808594,
+   "words": 1369,
+   "wpm": 141.95526352627658,
+   "speech_share": 0.9533503965380478,
+   "gaps05_min": 1.2443120250659745,
+   "first_word": 0.24,
+   "caption_best": 0.436,
+   "video": "What If YOU STOLE the SECRET EGG in Roblox STEAL AN EGG_ \ud83d\ude31.mp4",
+   "group": "long-game"
+  },
+  "L4": {
+   "duration": 506.2,
+   "shots": 213,
+   "cuts_per_min": 25.246937969182145,
+   "median_shot": 1.733,
+   "share_over_2_5s": 0.3427230046948357,
+   "moving": 0.7934272300469484,
+   "push_med": 0.05699999999999994,
+   "punches_per_min": 17.54247333069933,
+   "punch_p90": 9.725000000000001,
+   "shake": 0.2676056338028169,
+   "blur": 0.3755868544600939,
+   "motion_median": 4.588871479034424,
+   "caption_on": 0.533,
+   "cap_chg_min": 9.956538917423945,
+   "hook_cuts": 2,
+   "last_shot": 0.1,
+   "onsets_per_min": 78.5,
+   "lufs": -14.1,
+   "lra": 3.4,
+   "quiet": 0.03666469544648137,
+   "luma": 129.78309631347656,
+   "sat": 103.58161163330078,
+   "words": 1056,
+   "wpm": 125.16791781904386,
+   "speech_share": 0.9282497036744368,
+   "gaps05_min": 2.25207427894113,
+   "first_word": 0.24,
+   "caption_best": 0.533,
+   "video": "What If You Got Sucked INTO Roblox_ \ud83d\ude31.mp4",
+   "group": "long-game"
+  },
+  "L5": {
+   "duration": 505.067,
+   "shots": 265,
+   "cuts_per_min": 31.480971831459982,
+   "median_shot": 1.467,
+   "share_over_2_5s": 0.23773584905660378,
+   "moving": 0.9018867924528302,
+   "push_med": 0.06899999999999995,
+   "punches_per_min": 16.1562723361455,
+   "punch_p90": 15.05,
+   "shake": 0.16226415094339622,
+   "blur": 0.2,
+   "motion_median": 3.0054688453674316,
+   "caption_on": 0.466,
+   "cap_chg_min": 40.15308860012632,
+   "hook_cuts": 0,
+   "last_shot": 4.833,
+   "onsets_per_min": 87.3,
+   "lufs": -14.0,
+   "lra": 3.6,
+   "quiet": 0.05572021339656195,
+   "luma": 146.47454833984375,
+   "sat": 99.68336486816406,
+   "words": 1178,
+   "wpm": 139.94182949984852,
+   "speech_share": 0.9629217509756132,
+   "gaps05_min": 0.5939806005935846,
+   "first_word": 0.24,
+   "caption_best": 0.466,
+   "video": "What If Your MOM OWNED Roblox_ \ud83d\ude31.mp4",
+   "group": "long-game"
+  },
+  "L6": {
+   "duration": 519.633,
+   "shots": 334,
+   "cuts_per_min": 38.56568000877542,
+   "median_shot": 1.367,
+   "share_over_2_5s": 0.1377245508982036,
+   "moving": 0.9401197604790419,
+   "push_med": 0.08250000000000002,
+   "punches_per_min": 18.012712818469957,
+   "punch_p90": 6.055,
+   "shake": 0.12574850299401197,
+   "blur": 0.11077844311377245,
+   "motion_median": 3.157916784286499,
+   "caption_on": 0.371,
+   "cap_chg_min": 17.78178060284855,
+   "hook_cuts": 0,
+   "last_shot": 0.133,
+   "onsets_per_min": 86.7,
+   "lufs": -14.0,
+   "lra": 3.0,
+   "quiet": 0.07278663337814481,
+   "luma": 154.05528259277344,
+   "sat": 106.8115463256836,
+   "words": 1272,
+   "wpm": 146.87288913521658,
+   "speech_share": 0.9739951080858988,
+   "gaps05_min": 0.0,
+   "first_word": 0.24,
+   "caption_best": 0.371,
+   "video": "What If Your SCHOOL Became ROBLOX_ \ud83d\ude31.mp4",
+   "group": "long-game"
+  }
+ },
+ "groups": {
+  "short": {
+   "duration": {
+    "mean": 56.2375,
+    "min": 53.467,
+    "max": 58.333
+   },
+   "cuts_per_min": {
+    "mean": 56.73663293548506,
+    "min": 38.52533575900262,
+    "max": 70.69781360465333
+   },
+   "median_shot": {
+    "mean": 0.82925,
+    "min": 0.6,
+    "max": 1.0335
+   },
+   "share_over_2_5s": {
+    "mean": 0.09457865303379416,
+    "min": 0.031746031746031744,
+    "max": 0.19444444444444445
+   },
+   "moving": {
+    "mean": 0.8680713565668203,
+    "min": 0.7936507936507937,
+    "max": 0.9642857142857143
+   },
+   "push_med": {
+    "mean": 0.06506250000000001,
+    "min": 0.03749999999999998,
+    "max": 0.10000000000000009
+   },
+   "punches_per_min": {
+    "mean": 35.886841876174465,
+    "min": 22.045450370179854,
+    "max": 50.40028800164573
+   },
+   "punch_p90": {
+    "mean": 8.139375000000003,
+    "min": 5.246000000000006,
+    "max": 10.712000000000003
+   },
+   "shake": {
+    "mean": 0.48588089637736814,
+    "min": 0.328125,
+    "max": 0.6964285714285714
+   },
+   "blur": {
+    "mean": 0.18435159850230415,
+    "min": 0.06666666666666667,
+    "max": 0.3225806451612903
+   },
+   "motion_median": {
+    "mean": 7.0240994691848755,
+    "min": 5.733663558959961,
+    "max": 8.413177490234375
+   },
+   "wpm": {
+    "mean": 150.28992076689772,
+    "min": 141.09088236915107,
+    "max": 157.80337699226763
+   },
+   "gaps05_min": {
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "speech_share": {
+    "mean": 0.9843897094263988,
+    "min": 0.9720055543174534,
+    "max": 0.9935978835978834
+   },
+   "caption_on": {
+    "mean": 0.55175,
+    "min": 0.409,
+    "max": 0.707
+   },
+   "cap_chg_min": {
+    "mean": 78.01221292491336,
+    "min": 57.99488069880252,
+    "max": 92.06896551724138
+   },
+   "hook_cuts": {
+    "mean": 2.75,
+    "min": 2,
+    "max": 3
+   },
+   "first_word": {
+    "mean": 0.26,
+    "min": 0.16,
+    "max": 0.4
+   },
+   "last_shot": {
+    "mean": 0.229125,
+    "min": 0.067,
+    "max": 0.7
+   },
+   "onsets_per_min": {
+    "mean": 79.7375,
+    "min": 75.2,
+    "max": 84.4
+   },
+   "lufs": {
+    "mean": -14.025,
+    "min": -14.1,
+    "max": -14.0
+   },
+   "lra": {
+    "mean": 2.225,
+    "min": 1.6,
+    "max": 3.4
+   },
+   "quiet": {
+    "mean": 0.03216883624094893,
+    "min": 0.010582010582010581,
+    "max": 0.059931506849315065
+   },
+   "luma": {
+    "mean": 142.348708152771,
+    "min": 123.21187591552734,
+    "max": 163.02615356445312
+   },
+   "sat": {
+    "mean": 113.66356086730957,
+    "min": 106.35042572021484,
+    "max": 125.20730590820312
+   }
+  },
+  "long-sitcom": {
+   "duration": {
+    "mean": 1155.6945,
+    "min": 954.833,
+    "max": 1356.556
+   },
+   "cuts_per_min": {
+    "mean": 12.391156895331726,
+    "min": 11.248040233213557,
+    "max": 13.534273557449895
+   },
+   "median_shot": {
+    "mean": 4.20825,
+    "min": 3.9835000000000003,
+    "max": 4.433
+   },
+   "share_over_2_5s": {
+    "mean": 0.7894347683207361,
+    "min": 0.7352941176470589,
+    "max": 0.8435754189944135
+   },
+   "moving": {
+    "mean": 0.833077737612736,
+    "min": 0.8169934640522876,
+    "max": 0.8491620111731844
+   },
+   "push_med": {
+    "mean": 0.08775,
+    "min": 0.05349999999999999,
+    "max": 0.122
+   },
+   "punches_per_min": {
+    "mean": 6.160848508218347,
+    "min": 3.272994258991151,
+    "max": 9.048702757445543
+   },
+   "punch_p90": {
+    "mean": 11.804000000000006,
+    "min": 7.045000000000003,
+    "max": 16.56300000000001
+   },
+   "shake": {
+    "mean": 0.10762405520867566,
+    "min": 0.058823529411764705,
+    "max": 0.1564245810055866
+   },
+   "blur": {
+    "mean": 0.14267718260488554,
+    "min": 0.12849162011173185,
+    "max": 0.1568627450980392
+   },
+   "motion_median": {
+    "mean": 1.5841058492660522,
+    "min": 1.2071527242660522,
+    "max": 1.9610589742660522
+   },
+   "wpm": {
+    "mean": 113.05885009207827,
+    "min": 112.25485715296678,
+    "max": 113.86284303118975
+   },
+   "gaps05_min": {
+    "mean": 2.9037801952512776,
+    "min": 2.136499262174642,
+    "max": 3.6710611283279126
+   },
+   "speech_share": {
+    "mean": 0.9234861192887904,
+    "min": 0.9062213428712118,
+    "max": 0.9407508957063689
+   },
+   "caption_on": {
+    "mean": 0.505,
+    "min": 0.463,
+    "max": 0.547
+   },
+   "cap_chg_min": {
+    "mean": 16.89057355769136,
+    "min": 14.45278912647552,
+    "max": 19.328357988907204
+   },
+   "hook_cuts": {
+    "mean": 0,
+    "min": 0,
+    "max": 0
+   },
+   "first_word": {
+    "mean": 0.24,
+    "min": 0.24,
+    "max": 0.24
+   },
+   "last_shot": {
+    "mean": 0.133,
+    "min": 0.133,
+    "max": 0.133
+   },
+   "onsets_per_min": {
+    "mean": 78.75,
+    "min": 75.8,
+    "max": 81.7
+   },
+   "lufs": {
+    "mean": -14.0,
+    "min": -14.0,
+    "max": -14.0
+   },
+   "lra": {
+    "mean": 2.9,
+    "min": 2.5,
+    "max": 3.3
+   },
+   "quiet": {
+    "mean": 0.11691443507002346,
+    "min": 0.08694743442365974,
+    "max": 0.14688143571638718
+   },
+   "luma": {
+    "mean": 151.50890350341797,
+    "min": 136.9031524658203,
+    "max": 166.11465454101562
+   },
+   "sat": {
+    "mean": 85.70877838134766,
+    "min": 83.89137268066406,
+    "max": 87.52618408203125
+   }
+  },
+  "long-game": {
+   "duration": {
+    "mean": 527.38325,
+    "min": 505.067,
+    "max": 578.633
+   },
+   "cuts_per_min": {
+    "mean": 30.56342092146175,
+    "min": 25.246937969182145,
+    "max": 38.56568000877542
+   },
+   "median_shot": {
+    "mean": 1.525,
+    "min": 1.367,
+    "max": 1.733
+   },
+   "share_over_2_5s": {
+    "mean": 0.24877662039318,
+    "min": 0.1377245508982036,
+    "max": 0.3427230046948357
+   },
+   "moving": {
+    "mean": 0.8742430611293205,
+    "min": 0.7934272300469484,
+    "max": 0.9401197604790419
+   },
+   "push_med": {
+    "mean": 0.06687499999999998,
+    "min": 0.05699999999999994,
+    "max": 0.08250000000000002
+   },
+   "punches_per_min": {
+    "mean": 15.520181340216144,
+    "min": 10.369266875549787,
+    "max": 18.012712818469957
+   },
+   "punch_p90": {
+    "mean": 12.2315,
+    "min": 6.055,
+    "max": 18.096
+   },
+   "shake": {
+    "mean": 0.1735199565504409,
+    "min": 0.12574850299401197,
+    "max": 0.2676056338028169
+   },
+   "blur": {
+    "mean": 0.2090913243934666,
+    "min": 0.11077844311377245,
+    "max": 0.3755868544600939
+   },
+   "motion_median": {
+    "mean": 3.2943403124809265,
+    "min": 2.4251041412353516,
+    "max": 4.588871479034424
+   },
+   "wpm": {
+    "mean": 138.48447499509638,
+    "min": 125.16791781904386,
+    "max": 146.87288913521658
+   },
+   "gaps05_min": {
+    "mean": 1.0225917261501722,
+    "min": 0.0,
+    "max": 2.25207427894113
+   },
+   "speech_share": {
+    "mean": 0.9546292398184991,
+    "min": 0.9282497036744368,
+    "max": 0.9739951080858988
+   },
+   "caption_on": {
+    "mean": 0.4515,
+    "min": 0.371,
+    "max": 0.533
+   },
+   "cap_chg_min": {
+    "mean": 21.06871244594187,
+    "min": 9.956538917423945,
+    "max": 40.15308860012632
+   },
+   "hook_cuts": {
+    "mean": 0.5,
+    "min": 0,
+    "max": 2
+   },
+   "first_word": {
+    "mean": 0.24,
+    "min": 0.24,
+    "max": 0.24
+   },
+   "last_shot": {
+    "mean": 2.35825,
+    "min": 0.1,
+    "max": 4.833
+   },
+   "onsets_per_min": {
+    "mean": 85.025,
+    "min": 78.5,
+    "max": 87.6
+   },
+   "lufs": {
+    "mean": -14.075,
+    "min": -14.2,
+    "max": -14.0
+   },
+   "lra": {
+    "mean": 3.425,
+    "min": 3.0,
+    "max": 3.7
+   },
+   "quiet": {
+    "mean": 0.06323632407918046,
+    "min": 0.03666469544648137,
+    "max": 0.08777375409553372
+   },
+   "luma": {
+    "mean": 139.62240982055664,
+    "min": 128.1767120361328,
+    "max": 154.05528259277344
+   },
+   "sat": {
+    "mean": 107.0071029663086,
+    "min": 99.68336486816406,
+    "max": 117.95188903808594
+   }
+  }
+ },
+ "gates": {
+  "short": {
+   "motion_median": [
+    ">=",
+    5.5
+   ],
+   "wpm": [
+    ">=",
+    135
+   ],
+   "gaps05_min": [
+    "<=",
+    1.0
+   ],
+   "lra": [
+    "<=",
+    3.5
+   ],
+   "quiet": [
+    "<=",
+    0.05
+   ],
+   "moving": [
+    ">=",
+    0.85
+   ],
+   "share_over_2_5s": [
+    "<=",
+    0.12
+   ],
+   "hook_cuts": [
+    ">=",
+    3
+   ],
+   "duration": [
+    "range",
+    [
+     52,
+     59
+    ]
+   ],
+   "cuts_per_min": [
+    "range",
+    [
+     55,
+     70
+    ]
+   ],
+   "punch_p90": [
+    ">=",
+    7.0
+   ],
+   "shake": [
+    ">=",
+    0.4
+   ],
+   "lufs": [
+    "range",
+    [
+     -14.3,
+     -13.7
+    ]
+   ],
+   "caption_best": [
+    ">=",
+    0.45
+   ],
+   "first_word": [
+    "<=",
+    0.4
+   ],
+   "last_shot": [
+    "<=",
+    0.7
+   ]
+  },
+  "long-sitcom": {
+   "motion_median": [
+    ">=",
+    1.2
+   ],
+   "wpm": [
+    ">=",
+    110
+   ],
+   "gaps05_min": [
+    "<=",
+    3.8
+   ],
+   "lra": [
+    "<=",
+    3.5
+   ],
+   "quiet": [
+    "<=",
+    0.15
+   ],
+   "moving": [
+    ">=",
+    0.82
+   ],
+   "cuts_per_min": [
+    "range",
+    [
+     10,
+     16
+    ]
+   ],
+   "lufs": [
+    "range",
+    [
+     -14.3,
+     -13.7
+    ]
+   ],
+   "caption_best": [
+    ">=",
+    0.4
+   ]
+  },
+  "long-game": {
+   "motion_median": [
+    ">=",
+    2.4
+   ],
+   "wpm": [
+    ">=",
+    125
+   ],
+   "gaps05_min": [
+    "<=",
+    2.5
+   ],
+   "lra": [
+    "<=",
+    3.8
+   ],
+   "quiet": [
+    "<=",
+    0.09
+   ],
+   "moving": [
+    ">=",
+    0.79
+   ],
+   "cuts_per_min": [
+    "range",
+    [
+     24,
+     40
+    ]
+   ],
+   "median_shot": [
+    "<=",
+    1.8
+   ],
+   "lufs": [
+    "range",
+    [
+     -14.3,
+     -13.7
+    ]
+   ],
+   "caption_best": [
+    ">=",
+    0.4
+   ]
+  }
+ }
+}
